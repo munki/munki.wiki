@@ -5,6 +5,7 @@
 * [[Demonstration Setup]]
 * [[Glossary]]
 * [Frequently Asked Questions](FAQ)
+* [[Contributing to Munki]]
 * [[Release Notes]]
 
 ### New in Munki 2
