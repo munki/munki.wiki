@@ -23,6 +23,9 @@ Germany:
 * [Creative IT Service GmbH](http://www.creative-it-service.de)
 * [wycomco](http://www.wycomco.de)
 
+Ireland:
+* [dataJAR](https://www.datajar.co.uk)
+
 New Zealand:
 * [Imagetext Integrated Solutions](http://www.imagetext.co.nz)
 
