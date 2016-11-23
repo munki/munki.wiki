@@ -188,7 +188,7 @@ Non-admin users of machines managed by Munki will not be able to access or read 
 
 - ManagedInstallDir
 - InstallAppleSoftwareUpdates
-- AppleUpdatesOnly
+- AppleSoftwareUpdatesOnly
 - ShowRemovalDetail
 - InstallRequiresLogout
 - HelpURL
