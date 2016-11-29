@@ -1,0 +1,34 @@
+>### Important note
+>
+>This is a new feature added [here.](https://github.com/munki/munki/commit/5ae397eee4e7ce3023deccc9452ec4969984cd26) -- it is not yet in an official release.
+
+## Introduction
+
+As of munki tools version 2.8.2.2878, munki has the ability to perform a Filevault 2 Authorized Restart. This restarts the system, bypassing the initial unlock. This is useful for when doing full OS upgrades, it allows munki to mimic the workflow similar to that of Apple's Install macOS.app.
+
+
+## Requirements
+
+### munki
+
+In order for munki to perform an authorized restart it needs to have the following [preferences] (https://github.com/munki/munki/wiki/Preferences) configured.
+
+#### PerformAuthRestarts (boolean)
+
+The `PerformAuthRestarts` preference key must be set to a boolean value of True.
+
+#### RecoveryKeyFile (string)
+
+The `RecoveryKeyFile` preference key should be set to the path of a plist file on the system that contains the credentials used to authenticate with filevault for the restart. This plist file should contain a key `RecoveryKey` with the value set to either a recovery key or the password for a authorized users enable in filevault. An example of the file may look like this.   
+
+### system
+
+Not all versions of macOS and not all hardware types are capable of performing authrestarts. munki uses `fdesetup` to check to make sure the machine meets the necessary criteria as well as for the restart.
+
+##### isactive
+
+munki will check to make sure filevault is active (on). If filevault isn't on you probably don't need to be performing an authorized restart. This is checked by running `/usr/bin/fdesetup isactive`
+ 
+##### supportsauthrestart
+
+The authorized restart ability works on 10.8(+) and must also have supported hardware. This is checked by running `/usr/bin/fdesetup supportsauthrestart`.
