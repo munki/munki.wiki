@@ -1,13 +1,14 @@
 >### Important note
 >
->This is a new feature added [here.](https://github.com/munki/munki/commit/5ae397eee4e7ce3023deccc9452ec4969984cd26) -- it is not yet in an official release.
+>This is a new feature added [here.](https://github.com/munki/munki/commit/5ae397eee4e7ce3023deccc9452ec4969984cd26) -- It is not yet in an official release.
 
 ## Introduction
 
-As of munki tools version 2.8.2.2878, munki has the ability to perform a Filevault 2 Authorized Restart. This restarts the system, bypassing the initial unlock. This is useful for when doing full OS upgrades, it allows munki to mimic the workflow similar to that of Apple's Install macOS.app.
-
+As of munki tools version 2.8.2.2878, munki has the ability to perform a Filevault 2 Authorized Restart. If all the below requirements are met munki will attempt to perform an authrestart instead of a normal restart. This restarts the system, bypassing the initial unlock. This is useful for when doing full OS upgrades, it allows munki to mimic the workflow similar to that of Apple's Install macOS.app.
 
 ## Requirements
+
+All the requirements listed here must be met. If even one is not met munki will perform a normal restart. 
 
 ### munki
 
@@ -44,3 +45,8 @@ munki will check to make sure filevault is active (on). If filevault isn't on yo
 ##### supportsauthrestart
 
 The authorized restart ability works on 10.8(+) and must also have supported hardware. This is checked by running `/usr/bin/fdesetup supportsauthrestart`.
+
+## WARNING!
+ 
+
+
