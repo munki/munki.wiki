@@ -73,7 +73,8 @@ Here's a sample /Library/Preferences/ManagedInstalls.plist:
 | LocalOnlyManifest | string | (empty) | Defines the name of your LocalOnlyManifest. Setting this activates the feature. Unsetting it means Munki will remove the file on the next run. See [LocalOnlyManifest](#localonlymanifest) |
 | FollowHTTPRedirects | string | none | Defines whether Munki will follow all, some or no redirects from the web server. See [FollowHTTPRedirects](#followhttpredirects) |
 | IgnoreSystemProxies | boolean | false | If true, HTTP and/or HTTPS proxies set system-wide will be ignored, connections will be made directly.|
-
+| PerformAuthRestarts | boolean | false | If true, munki will attempt to perform a filevault auth restart. See [[Authorized-Restarts]].|
+| RecoveryKeyFile | string | none | Abosolute path to a plist file containing filevault credentials in key/value format. Used to perform auth restarts. See [[Authorized-Restarts]].|
 
 #### Additional Notes
 
