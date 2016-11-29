@@ -63,7 +63,7 @@
 - [[License Seat Tracking]]
 - [[LaunchD Jobs and Changing When Munki Runs]]
 - [Web Request Middleware](Middleware)
-- [[Authorized-Restarts]]
+- [[Authorized Restarts]]
 
 ### Related tasks
 - [[Repackaging]]
