@@ -33,7 +33,6 @@ The `RecoveryKeyFile` preference key should be set to the path of a plist file o
 </plist>
 ```
 
-
 ### system
 
 Not all versions of macOS and not all hardware types are capable of performing authrestarts. munki uses `fdesetup` to check to make sure the machine meets the necessary criteria as well as for the restart.
@@ -47,6 +46,5 @@ munki will check to make sure filevault is active (on). If filevault isn't on yo
 The authorized restart ability works on 10.8(+) and must also have supported hardware. This is checked by running `/usr/bin/fdesetup supportsauthrestart`.
 
 ## WARNING!
- 
 
-
+Leaving a recovery key or password on disk may pose an additional security risk. The use of this feature is up to the discretion of the admin.
