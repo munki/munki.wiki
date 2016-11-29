@@ -19,7 +19,19 @@ The `PerformAuthRestarts` preference key must be set to a boolean value of True.
 
 #### RecoveryKeyFile (string)
 
-The `RecoveryKeyFile` preference key should be set to the path of a plist file on the system that contains the credentials used to authenticate with filevault for the restart. This plist file should contain a key `RecoveryKey` with the value set to either a recovery key or the password for a authorized users enable in filevault. An example of the file may look like this.   
+The `RecoveryKeyFile` preference key should be set to the path of a plist file on the system that contains the credentials used to authenticate with filevault for the restart. e.g. `/var/root/restart.plist` This plist file should contain a key `RecoveryKey` with the value set to either a recovery key or the password of an authorized user enabled in filevault. An example of the file is below.
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>RecoveryKey</key>
+	<string>password</string>
+</dict>
+</plist>
+```
+
 
 ### system
 
