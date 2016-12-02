@@ -12,7 +12,9 @@ Upon installing a configuration profile, Munki writes a receipt to the client's 
 
 The `profiles` command will replace an existing profile with a new profile if the profiles share an identifier. Therefore, the profile's identifier value is used for determining identity. The UUID is not considered.
 
-From there, you can treat it in manifests as you would any other piece of software -- you can add it to managed_installs, managed_uninstalls, optional_installs, etc.
+You can treat a profile item in manifests as you would any other piece of software -- you can add it to managed_installs, managed_uninstalls, optional_installs, etc.
+
+If you need to update a profile, be sure to keep the identifier the same and bump the version number in the pkginfo. Do not attempt to use the `PayloadVersion` key inside the profile itself to track your internal version info -- that refers to the version of the configuration profile format -- which to date, is always 1.
 
 ### How Munki Determines if a Profile Should be Installed
 When examining whether to install a profile, Munki considers several conditions. If _any_ of these conditions are false, Munki will try to install the profile.
