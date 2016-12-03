@@ -246,7 +246,7 @@ The disadvantage is that your printer installation is tethered to Munki compatib
 
 If the printer driver that is specified is not installed at the time `lpadmin` installs the printer, you won't see it show up in the Printers pane of the System Preferences.  However, you will still see it listed via `lpstat` or `lpinfo` - which is why Munki may think the printer is installed, even if your users can't actually use it.  
 
-In other words, it's import that `/Library/Printers/PPDs/Contents/Resources/DRIVER` exists *before* you use `lpadmin` to install a printer using that driver. You can do this with Munki logic, by adding a "Requires" array and adding your printer driver packages to it, which will guarantee that the printer won't be installed until after Munki has successfully installed the driver.
+In other words, it's important that `/Library/Printers/PPDs/Contents/Resources/DRIVER` exists *before* you use `lpadmin` to install a printer using that driver. You can do this with Munki logic, by adding a "Requires" array and adding your printer driver packages to it, which will guarantee that the printer won't be installed until after Munki has successfully installed the driver.
 
 ### How do I find out what options are available to configure the printer with (Duplex, etc.)?
 
