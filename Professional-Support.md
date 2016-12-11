@@ -26,6 +26,9 @@ Germany:
 Ireland:
 * [dataJAR](https://www.datajar.co.uk)
 
+Japan:
+* [mrHappyMac](http://mrhappymac.solutions) (Tokyo)
+
 New Zealand:
 * [Imagetext Integrated Solutions](http://www.imagetext.co.nz)
 
