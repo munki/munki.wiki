@@ -169,7 +169,7 @@ This example ensures Firefox remains installed and GoogleChrome remains uninstal
 
 By default, Munki will not follow redirects that are returned by the web server. The `FollowHTTPRedirects` preference defines whether Munki should follow all redirects or only redirect to HTTPS URLs. The possible values for `FollowHTTPRedirects` are:
 
-* ``none`` - This is the default and is the same as the present behaviour. No redirects are followed.
+* ``none`` - This is the default and is the same as Munki's original behaviour. No redirects are followed.
 * ``https`` - Only redirects to URLs using HTTPS are followed. Redirects to HTTP URLs are not followed.
 * ``all`` - Redirects to both HTTP and HTTPS URLs are followed.
 
