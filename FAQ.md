@@ -63,7 +63,11 @@ Munki does _not_ directly support other third-party installer formats like Insta
 
 #### Q: Can Munki upgrade itself? Can I use Munki to install an updated version of Munki?
 
-**A**: Yes. See [[Updating Munki Tools|Updating-Munki-Tools]]
+**A**: Yes. See [[Updating Munki Tools|Updating-Munki-Tools]].
+
+#### Q: Can I use Munki to install major OS X/macOS upgrades (like upgrade machines to Sierra)?
+
+**A**: Yes. See [[Installing OS X|Installing-OS-X]].
 
 ***
 ### Munki Behaviors
