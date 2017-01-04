@@ -23,7 +23,7 @@
 **A**: It is non-trivial to load launchd jobs, especially user-level LaunchAgents, in the correct Mach context from a package postinstall script in all possible execution contexts in which a package can be installed. But more importantly, the launchd jobs control Munki itself, and so Munki could not unload and reload these jobs without killing itself during the unload. So for maximum reliability, we require a restart so we ensure the jobs are loaded in the correct context and that Munki can actually complete the task!
 As for unattended updates of the Munki tools, in most cases it *is* possible to upgrade them without requiring a logout or restart. See [[Updating Munki Tools|Updating-Munki-Tools]] for additional information.
 
-#### Q: Can I skip the installation of the Munki admin tools on my managed client?
+#### Q: Can I skip the installation of the Munki admin tools on my managed clients?
 
 **A**: Yes, but it's probably not worth the effort. In order to make changes to the Munki repo, your clients/users need write access to it. Having the repo editing tools installed is no more "dangerous" than having a text editor, `vi`, or `PlistBuddy` installed. On the other hand, having the admin tools installed means you don't have to track which machines belong to people who are Munki admins in your org. If you really, really want to not install the admin tools, take a look here: [[ChoiceChangesXML|ChoiceChangesXML]] and here [[Updating Munki Tools|Updating-Munki-Tools]] for info on how you could skip the install of the admin tools. (No, it's not spelled out explicitly -- because it's recommended to just install the entire set of tools.)
 
