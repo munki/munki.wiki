@@ -18,8 +18,11 @@ Pkginfo items created for this purpose (providing additional Apple software upda
 
 Apple Software Update items are uniquely identified by their ProductKey. You can find the ProductKey in a Reposado product listing, or by getting detail on an update using Apple's Software Update Service.
 
-If the item is currently offered by softwareupdate on a client machine, you can also do this:
-`softwareupdate -l -f /tmp/updatelist.plist` and examine /tmp/updatelist.plist for ProductKeys.
+Some recent versions of OS X/macOS also record the product keys for pending updates in /Library/Preferences/com.apple.SoftwareUpdate.plist under 'RecommendedUpdates'.
+
+You may also browse the contents of /Library/Updates.
+
+Finally, you might find this tool useful: [https://github.com/hjuutilainen/sus-inspector](https://github.com/hjuutilainen/sus-inspector)
 
 Here's an example of using Reposado to find ProductKeys for iTunes:
 
