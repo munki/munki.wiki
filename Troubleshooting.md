@@ -20,6 +20,8 @@ By default, logs are written to /Library/Managed Installs/Logs/
 ManagedSoftwareUpdate.log is the main log; errors and warnings from the most recent run are in errors.log and warnings.log, respectively. The Managed Software Center application runs as the user, and uses a different path, described here:
 https://github.com/munki/munki/wiki/MSU-Logging
 
+Munki can be configured to install Apple updates; in that case it calls `/usr/sbin/softwareupdate`. Apple's `softwareupdate` tool logs to /var/log/install.log.
+
 #### Server troubleshooting
 
 The Munki client talks to the Munki server via normal web protocols -- you may be able to troubleshoot by using a web browser to download the same info:
