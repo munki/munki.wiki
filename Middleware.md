@@ -1,6 +1,6 @@
->### Important note
->
->This is a new feature added here https://github.com/munki/munki/commit/cc2d6cbba8d4717c21a893ca69a89b560adc33fe (or https://munkibuilds.org/2.6.1.2719/) -- it is not yet in an official release, but is planned to be part of the 2.7 release)
+### Important note
+
+This is a new feature requires Munki version 2.7.0 or greater!
 
 
 ### Introduction
