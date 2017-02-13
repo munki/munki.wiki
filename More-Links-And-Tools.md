@@ -20,7 +20,6 @@ Here you'll find additional links and tools of interest to Munki admins.
   <tr><td>[[MunkiReport-PHP|https://github.com/munkireport/munkireport-php]]</td><td>PHP-based reporting console for Munki clients</td></tr>
   <tr><td>[[Sal|https://github.com/salopensource/sal]]</td><td>Python-based multi-organization reporting console for Munki clients</td></tr>
   <tr><td>[[MunkiWebAdmin2|https://github.com/munki/mwa2]]</td><td>Web-based management interface for Munki. Written in Django (which itself is Python)</td></tr>
-  <tr><td>[[Mandrill|https://github.com/wollardj/Mandrill]]</td><td>NodeJS-based multi-user web front-end for managing a Munki repository.</td></tr>
   <tr><td>[[Moscargo|https://github.com/arubdesu/Moscargo]]</td><td>Helps techs and other savvy folk find the most current version of the software you curate, and makes them available for ad-hoc download.</td></tr>
 </table>
 
