@@ -37,7 +37,7 @@ This is a list of all the supported keys for pkginfo files.  See [[Pkginfo Files
 | package_path          | string           | Relative path to the package from the root of a mounted disk image. Useful if there are multiple packages on a disk image or the package you'd like to install is not located at the root of the mounted disk image.|
 | installcheck_script   | string           | If present, this script is executed to determine if an item needs to be installed. A return code of 0 means install is needed; any other return code causes install to be skipped.|
 | uninstallcheck_script | string           | If present, this script is executed to determine if an item needs to be uninstalled. A return code of 0 means uninstall is needed; any other return code causes uninstall to be skipped.|
-| OnDemand              | boolean          | Whether this item should be treated as an "OnDemand" install. |
+| OnDemand              | boolean          | Whether this item should be treated as an "OnDemand" install. [More info](https://github.com/munki/munki/wiki/On-Demand-Items)|
 | postinstall_script    | string           | A script to be executed after a successful install.|
 | postuninstall_script  | string           | A script to be executed after a successful uninstall.|
 | preinstall_alert      | dictionary       | An alert dialog to be shown to the user before an attempted install. [More info](https://github.com/munki/munki/wiki/Pkginfo-Files#preinstall_alertpreuninstall_alert)|
