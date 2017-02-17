@@ -4,6 +4,9 @@
 
 See [here](Overview) for a basic overview of what Munki does and does not do.
 
+### Search
+To search this wiki use the "Search" field in the navigation field and select the "Wiki" option or [click here](https://github.com/munki/munki/search?q=&type=Wikis&utf8=%E2%9C%93).
+
 ### Details
 
 See [[Demonstration Setup]] for a walk-through of setting up a functional Munki client and server on a single machine; no separate web server needed. This is a quick and easy way to get started with Munki, and is a recommended starting point for people new to Munki.
