@@ -63,3 +63,28 @@ Items must have a functional uninstall method.
 Items need not be in the current SelfServeManifest managed\_installs to be considered for removal; they need only be in optional_installs in any applicable manifest.
 
 `unused_software_removal_info` is stored in pkginfo items. If you add this information to ExpensiveSoftware-1.0 and later import ExpensiveSoftware-1.1, be sure to copy the `unused_software_removal_info` to the new pkginfo.
+
+
+### Database schema
+
+The database contains two tables. Here are the SQL statements that create them:
+``` 
+CREATE TABLE application_usage (
+    event TEXT,
+    bundle_id TEXT,
+    app_version TEXT,
+    app_path TEXT,
+    last_time INTEGER DEFAULT 0,
+    number_times INTEGER DEFAULT 0,
+    PRIMARY KEY (event, bundle_id)
+)
+
+CREATE TABLE install_requests (
+    event TEXT,
+    item_name TEXT,
+    item_version TEXT,
+    last_time INTEGER DEFAULT 0,
+    number_times INTEGER DEFAULT 0,
+    PRIMARY KEY (event, item_name)
+)
+```
