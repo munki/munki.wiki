@@ -58,6 +58,8 @@ During a managedsoftwareupdate run, Munki processes optional\_installs from the 
 
 This functionality works _only_ with optional\_installs. Items listed as managed\_installs will not be considered for removal due to non-use.
 
+Since this feature works by checking the usage of _applications_, it cannot be used to remove unused software that does not have an application component: for example, you could not use this mechanism to reliably remove unused fonts, or the Adobe Flash Player plugin due to non-use.
+
 Items must have a functional uninstall method.
 
 Items need not be in the current SelfServeManifest managed\_installs to be considered for removal; they need only be in optional_installs in any applicable manifest.
