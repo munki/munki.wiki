@@ -70,3 +70,8 @@ Below are a few relevant munki talks:
   <tr><td>[[Thin OS X Deployment with Munki |http://youtu.be/uABzxX2KrVw]]</td><td> Matt Willmore & Clarence Helm, Penn State MacAdmins 2013</td></tr>
 
 </table>
+
+### Mac Admin Community Groups
+<table>
+  <tr><td>[[Mac Meetups|https://macmeetups.com/]]</td><td>Independent List of Macadmin Meetup Groups</td></tr>
+</table>
