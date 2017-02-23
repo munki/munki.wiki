@@ -310,7 +310,17 @@ Again, the uninstaller package won't do the right thing, so an **uninstall_scrip
 	<true/>
 ```
 
-## Updating Adobe CC Products Using aamporter
+## Updating Adobe CC Products
+
+Adobe CC is in the middle of transition of their installer tools, and so the methods available to add updates to Munki depend on exactly which applications and versions. [aamporter](https://github.com/timsutton/aamporter) was a convenient additional tool for automatically adding Adobe's "patch" installers but is of little relevance in early 2017, with most applications having been moved over to the newer installer tools. The old aamporter content in this wiki is preserved in the "2015 and earlier" section below, but if one is packaging current (as of 2017) applications, only a few applications still using the legacy "RIBS" installer remain (Lightroom 2015 being one).
+
+### 2015.5 and later
+
+All CC 2017 releases and the 2015 ".5" releases from June 2016 ship using a new installer technology known by Adobe as HyperDrive. This supports completely self-contained "update" installers which, to use Adobe's description, can be ["installed without a base version."](https://helpx.adobe.com/creative-cloud/packager/apps-deployed-without-their-base-versions.html)
+
+To add these updates, package new versions using CCP and add them as previous versions were added. Any related updates like Camera Raw may be either included in the new packages or added separately as their own Munki items using `update_for` relationships.
+
+### 2015 and earlier
 
 Creative Cloud Packager is an important tool for creating standard Apple packages for Adobe's Creative Cloud products, and it helpfully bundles in updates with it.  You could use it to deploy updates for Adobe's CC products by repackaging them each time an update comes out, but doing this for each of the 23 separate products quickly becomes tedious.
 
