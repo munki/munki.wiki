@@ -9,7 +9,7 @@
 * [[Release Notes]]
 
 ### Munki 3 plans
-[[Munki 3 Plans]]
+* [[Munki 3 Plans]]
 
 ### New in Munki 2
 - [Introduction](Munki2 Introduction)
