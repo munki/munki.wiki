@@ -2,6 +2,8 @@
 
 Notification Center support will be added to a future release of Munki.
 
+### Background/History
+
 You might be wondering about this:
 
 >https://github.com/munki/munki/wiki/FAQ#q-does-munki-support-notification-center-notifications
@@ -13,9 +15,19 @@ So what changed?
 
 It occurred to me that if Munki started tracking the dates updates first became available, that we could change the notification behavior if one or more updates had been pending for "too long".  We could use Notification Manager to notify about pending updates, but if the user had turned off notifications or is ignoring the notifications, after a few days we can "escalate" the notification by returning to the previous behavior of launching Managed Software Center.app.
 
-So now, when it decides to notify the user of pending updates, instead of launching Managed Software Center.app, it launches munki-notifier.app, a new Cocoa application you can find inside MSC.app/Contents/Resources. This app then either posts a Notification Center notification or launches MSC.app as appropriate.
+### Implemented behavior
+
+When Munki decides to notify the user of pending updates, instead of launching Managed Software Center.app, it launches munki-notifier.app, a new Cocoa application you can find inside MSC.app/Contents/Resources. This app then either posts a Notification Center notification or launches MSC.app as appropriate.
 
 The default "escalation period" is three days. IOW, if any pending update has been available for over three days, munki-notifier will skip posting a Notification Center notification, and will instead launch MSC.app. Admins can customize this grace period by setting the ManagedInstalls preference "UseNotificationCenterDays" to the number of days Notification Center notifications should be attempted before switching to launching MSC.app.
+
+### ManagedInstalls preferences
+
+| Key | Type | Default | Description |
+| --- | -------- | ------- | ----------- |
+| UseNotificationCenterDays | integer | 3 | Number of days Notification Center notifications should be used before switching to launching Managed Software Center|
+
+### Localized notifications
 
 Notifications have been (possibly poorly) localized into all the languages supported by Managed Software Center.app. If you notice a poor localization, let me know or (better) file a PR. Localized strings are in the *.lproj folders here: https://github.com/munki/munki/tree/notification-center/code/apps/munki-notifier/munki-notifier
 
