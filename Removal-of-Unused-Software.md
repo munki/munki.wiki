@@ -40,7 +40,7 @@ The `unused_software_removal_info` dictionary can contain two keys:
 
 ### How it works
 
-Munki 2.9.0 introduces a new background process (`app_usage_monitor`) that registers for some notifications.
+The new version of Munki introduces a new background process (`app_usage_monitor`) that registers for some notifications.
 
 It registers for the NSWorkspace notifications for app launch, quit and activate, and records these events in a database named "application_usage.sqlite" in Munki's local data directory (typically /Library/Managed Installs).
 
