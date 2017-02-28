@@ -9,11 +9,11 @@ Code branch is available at https://github.com/munki/munki/tree/Munki3
 One intriguing possibility this opens up is a Git plugin for better integration with Git repos.
 
 * Auto-removal of optionally-installed applications that have not been used in an admin-specified time period. 
-  See [[Removal-of-Unused-Software]]
+  See [[Removal of Unused Software]]
 
 * Notification Manager notification support.
   This requires some launchd changes that will probably require a restart when upgrading from Munki 2.x to 3.x.
-  See [[Notification-Manager-Support]]
+  See [[Notification Center Support]]
 
 * A major refactoring of the code base, which should make it easier to add additional features in the future.
 
