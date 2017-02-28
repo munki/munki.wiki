@@ -8,10 +8,12 @@ Code branch is available at https://github.com/munki/munki/tree/Munki3
   Allows the creation of plugins to enable the Munki command-line tools to work with cloud-based repos, or repos not available via traditional file paths.
 One intriguing possibility this opens up is a Git plugin for better integration with Git repos.
 
-* Auto-removal of optionally-installed applications that have not been used in an admin-specified time period.
+* Auto-removal of optionally-installed applications that have not been used in an admin-specified time period. 
+  See [[Removal-of-Unused-Software]]
 
 * Notification Manager notification support.
   This requires some launchd changes that will probably require a restart when upgrading from Munki 2.x to 3.x.
+  See [[Notification-Manager-Support]]
 
 * A major refactoring of the code base, which should make it easier to add additional features in the future.
 
