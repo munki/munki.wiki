@@ -11,6 +11,7 @@
 ### Munki 3 planning
 * [[Munki 3 Plans]]
 * [[Removal of Unused Software]]
+* [[Notification Center Support]]
 
 ### New in Munki 2
 - [Introduction](Munki2 Introduction)
