@@ -1,6 +1,10 @@
-## Current Munki 3 plans:
+## Munki 3 Plans
 
-Code branch is available at https://github.com/munki/munki/tree/Munki3
+Last updated Thurs, March 2, 2017
+
+Code branch is available at https://github.com/munki/munki/tree/Munki3  
+Run `./code/tools/make_munki_mpkg.sh` from the Munki3 branch to build an installer package from the current code.  
+Prebuilt packages _may_ be found at: https://munkibuilds.org/_branches/Munki3/ 
 
 ### Adding:
 
