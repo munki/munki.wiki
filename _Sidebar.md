@@ -9,7 +9,7 @@
 * [[Release Notes]]
 
 ### Munki 3 Development
-* [[Munki 3 Plans]]
+* [Munki 3 Plans and Status](Munki 3 Plans)
 * [[Removal of Unused Software]]
 * [[Notification Center Support]]
 
