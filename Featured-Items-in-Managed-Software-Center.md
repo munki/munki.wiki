@@ -1,0 +1,16 @@
+## About Featured Items
+
+Support for Featured Items in Managed Software Center will be added in a future release of Munki.
+
+### Overview
+
+Managed Software Center will display "Featured" items if there are any in the list of optional installs. If there are any "Featured" items, it replaces the "All Items" view.
+
+### Implementation
+
+Add
+```xml
+	<key>featured</key>
+	<true/>
+```
+to the pkginfo for one or more items that will be made available via optional_installs to make use of this feature.
