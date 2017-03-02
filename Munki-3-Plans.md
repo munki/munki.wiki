@@ -1,10 +1,14 @@
-## Munki 3 Plans
+## Munki 3 Plans and Status
 
 Code branch is available at https://github.com/munki/munki/tree/Munki3  
 Run `./code/tools/make_munki_mpkg.sh` from the Munki3 branch to build an installer package from the current code.  
 Prebuilt packages _may_ be found at: https://munkibuilds.org/_branches/Munki3/ 
 
-### Adding:
+### Testing
+
+All the new features listed under Munki 3 new features are ready for testing. The more testing and feedback they get, the faster Munki 3 will be released.
+
+### Munki 3 new features:
 
 * Repo plugin support contributed by Centrify.
   Allows the creation of plugins to enable the Munki command-line tools to work with cloud-based repos, or repos not available via traditional file paths.
@@ -22,7 +26,7 @@ One intriguing possibility this opens up is a Git plugin for better integration 
 * A major refactoring of the code base, which should make it easier to add additional features in the future.
 
 
-### Removing:
+### Features removed in Munki 3:
 
 * Support for 10.6 and 10.7. No intentional breakage just yet, but no testing will be done on these OS versions and no 10.6 and 10.7 specific fixes are likely. (Recent testing I've done has shown there are some issues with the current MSC.app under 10.6.8 that no-one has reported to me, so I'm inclined to suspect that very, very few people are still using 10.6.8 in any significant capacity.)
 
