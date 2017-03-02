@@ -14,3 +14,7 @@ Add
 	<true/>
 ```
 to the pkginfo for one or more items that will be made available via optional_installs to make use of this feature.
+
+### Localization notes
+
+The "Featured items" label and "Featured" category label will need to be localized into the languages supported by Managed Software Center.
