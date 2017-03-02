@@ -14,14 +14,15 @@ All the new features listed under Munki 3 new features are ready for testing. Th
   Allows the creation of plugins to enable the Munki command-line tools to work with cloud-based repos, or repos not available via traditional file paths.
 One intriguing possibility this opens up is a Git plugin for better integration with Git repos.
 
-* Auto-removal of optionally-installed applications that have not been used in an admin-specified time period. 
+* Auto-removal of optionally-installed applications that have not been used in an admin-specified time period.  
   See [[Removal of Unused Software]]
 
 * Notification Manager notification support.
-  This requires some launchd changes that will probably require a restart when upgrading from Munki 2.x to 3.x.
+  This requires some launchd changes that will probably require a restart when upgrading from Munki 2.x to 3.x.  
   See [[Notification Center Support]]
 
-* Support for a new "Featured" psuedo-category to be used with Managed Software Center. If there are optional installs that are marked as "Featured", the display of All optional installs in MSC app will be replaced by a display of Featured items.
+* Support for a new "Featured" psuedo-category to be used with Managed Software Center. If there are optional installs that are marked as "Featured", the display of All optional installs in MSC app will be replaced by a display of Featured items.  
+See [Featured Items](Featured Items in Managed Software Center).
 
 * A major refactoring of the code base, which should make it easier to add additional features in the future.
 
@@ -37,8 +38,8 @@ One intriguing possibility this opens up is a Git plugin for better integration 
 
 * Update the build environment to work well under Xcode 8.
 
-* Moving the bulk of Munki code out of /usr/local/munki and to some other location, likely under /Library. This definitely will require launchd changes that will require a restart. If this happens, it's likely the /usr/local/munki directory will still exist, but will be populated with symlinks pointing to the new home for the tools. This will mitigate against having virtually all the existing documentation becoming very wrong and will also help third-party scripts and tools that expect the Munki tools and libs to be under /usr/local/munki. 
-So why even do this? The Homebrew installer stomps on everything under /usr/local, changing ownership (and mode?) It's unfortunate that a single vendor's badly-behaved product is having us contemplate such a disruptive change.
+* Moving the bulk of Munki code out of /usr/local/munki and to some other location, likely under /Library. This definitely will require launchd changes that will require a restart. If this happens, it's likely the /usr/local/munki directory will still exist, but will be populated with symlinks pointing to the new home for the tools. This will mitigate against having virtually all the existing documentation becoming very wrong and will also help third-party scripts and tools that expect the Munki tools and libs to be under /usr/local/munki.  
+So why even do this? The Homebrew installer stomps on everything under /usr/local, changing ownership (and mode?) It's unfortunate that a single vendor's badly-behaved product is having us contemplate such a disruptive change.  
 _(Update: it appears Homebrew has addressed this behavior in their installer. This makes this move less needed.)_
 
 ### Not planned at this time:
