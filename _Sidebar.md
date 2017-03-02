@@ -12,6 +12,7 @@
 * [Munki 3 Plans and Status](Munki 3 Plans)
 * [[Removal of Unused Software]]
 * [[Notification Center Support]]
+* [Featured Items](Featured Items in Managed Software Center)
 
 ### New in Munki 2
 - [Introduction](Munki2 Introduction)
