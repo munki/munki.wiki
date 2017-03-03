@@ -10,6 +10,8 @@ All the new features listed under Munki 3 new features are ready for testing. Th
 
 ### Munki 3 new features:
 
+* Support for authorized restarts. See [[Authorized Restarts]].
+
 * Repo plugin support contributed by Centrify.
   Allows the creation of plugins to enable the Munki command-line tools to work with cloud-based repos, or repos not available via traditional file paths.
 One intriguing possibility this opens up is a Git plugin for better integration with Git repos.
