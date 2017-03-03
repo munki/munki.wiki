@@ -13,6 +13,7 @@
 * [[Removal of Unused Software]]
 * [[Notification Center Support]]
 * [Featured Items](Featured Items in Managed Software Center)
+* [[Authorized Restarts]]
 
 ### New in Munki 2
 - [Introduction](Munki2 Introduction)
