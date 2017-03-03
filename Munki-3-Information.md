@@ -8,7 +8,7 @@ Prebuilt packages _may_ be found at: https://munkibuilds.org/_branches/Munki3/
 
 ### Testing
 
-All the new features listed under Munki 3 new features are ready for testing. The more testing and feedback they get, the faster Munki 3 will be released.
+All the new features listed under [Munki 3 new features](#munki-3-new-features) are ready for testing. The more testing and feedback they get, the faster Munki 3 will be released.
 
 ### Munki 3 new features:
 
