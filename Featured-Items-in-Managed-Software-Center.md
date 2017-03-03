@@ -17,4 +17,4 @@ to the pkginfo for one or more items that will be made available via optional_in
 
 ### Localization notes
 
-The "Featured items" label and "Featured" category label will need to be localized into the languages supported by Managed Software Center.
+The "Featured items" label and "Featured" category label will need to be localized into the languages supported by Managed Software Center. ("Featured items" could also be "Featured software" if that translates more clearly.)
