@@ -50,6 +50,6 @@ Most of the time you'll answer 'y' to rebuild the catalogs after you've made cha
 
 ### Additional notes
 
-By default the pkginfo file is opened with the defined pkginfo editor. If you wish to avoid this you can set the pkginfo editor to an empty string (or the preference is undefined) the pkginfo is not opened in an editor.
+By default the pkginfo file is opened with the defined pkginfo editor. If you wish to avoid this you can set the pkginfo editor to an empty string (or delete the preference from com.googlecode.munki.munkiimport). If this preference is empty or undefined the pkginfo is not opened in an editor.
 
 Preferences set by `--configure` are stored in the OS X preferences domain "com.googlecode.munki.munkiimport", which is has file storage for the current user account in `~/Library/Preferences/com.googlecode.munki.munkiimport.plist`
