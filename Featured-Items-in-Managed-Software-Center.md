@@ -10,8 +10,8 @@ Managed Software Center will display "Featured" items if there are any in the li
 
 Add a featured_items section to a manifest containing the items you wish to feature:
 ```xml
-	<key>featured_items</key>
-	<array>
+        <key>featured_items</key>
+        <array>
             <string>Office2016</string>
             <string>Slack</string>
             <string>SuperSolitaire2017</string>
