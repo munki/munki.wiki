@@ -8,12 +8,16 @@ Managed Software Center will display "Featured" items if there are any in the li
 
 ### Implementation
 
-Add
+Add a featured_items section to a manifest containing the items you wish to feature:
 ```xml
-	<key>featured</key>
-	<true/>
+	<key>featured_items</key>
+	<array>
+            <string>Office2016</string>
+            <string>Slack</string>
+            <string>SuperSolitaire2017</string>
+        </array>
 ```
-to the pkginfo for one or more items that will be made available via optional_installs to make use of this feature.
+Featured items must be available via optional_installs; in other words, adding an item to featured_items does not automatically make it an optional\_install -- it only makes it "Featured" _if_ it is an optional\_install
 
 ### Localization notes
 
