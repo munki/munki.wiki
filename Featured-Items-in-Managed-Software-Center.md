@@ -1,5 +1,13 @@
 ## About Featured Items
 
+> Note:
+> This page documents functionality that will be included in a future release
+> of Munki. To use/experiment with this functionality you may need to build
+> and install Munki from source code.
+>
+> This functionality is a work-in-progress and may change dramatically before
+> release. Do not use this in production yet.
+
 Support for Featured Items in Managed Software Center is a planned new feature for Munki 3.
 
 ### Overview
