@@ -1,6 +1,14 @@
+> Note:
+> This page documents functionality that will be included in a future release
+> of Munki. To use/experiment with this functionality you may need to build
+> and install Munki from source code.
+>
+> This functionality is a work-in-progress and may change dramatically before
+> release. Do not use this in production yet.
+
 ## About Notification Center Support
 
-Notification Center support will be added to a future release of Munki.
+Notification Center is a new feature in Munki 3.
 
 ### Background/History
 
