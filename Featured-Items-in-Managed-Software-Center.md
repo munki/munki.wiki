@@ -1,6 +1,6 @@
 ## About Featured Items
 
-Support for Featured Items in Managed Software Center will be added in a future release of Munki.
+Support for Featured Items in Managed Software Center is a planned new feature for Munki 3.
 
 ### Overview
 
