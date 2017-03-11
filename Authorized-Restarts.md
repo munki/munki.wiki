@@ -1,6 +1,7 @@
 >### Important note
 >
 >This is a new feature added [here.](https://github.com/munki/munki/commit/5ae397eee4e7ce3023deccc9452ec4969984cd26) -- It is not yet in an official release.
+> It is likely that the first official release containing this functionality will be Munki 3.
 
 ## Introduction
 
