@@ -14,6 +14,7 @@
 * [[Notification Center Support]]
 * [Featured Items](Featured Items in Managed Software Center)
 * [[Authorized Restarts]]
+* [[Repo Plugins]]
 
 ### New in Munki 2
 - [Introduction](Munki2 Introduction)
