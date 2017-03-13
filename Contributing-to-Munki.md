@@ -4,7 +4,7 @@ The Munki project welcomes contributions!
 All contributors must complete and sign a Contributor License Agreement. A copy can be found [here](https://disney-animation.s3.amazonaws.com/uploads/production/open_source_pdf/2/pdf/TestCLA-1.pdf). 
 
 #### GitHub ID
-The CLA does not explicitly ask for this, but when you send your signed CLA in, please mention your GitHub ID to make it easier to map between real/legal names required by the CLA and GitHub names.
+The CLA does not explicitly ask for this, but when you send in your signed CLA, please mention your GitHub ID to make it easier to map between real/legal names required by the CLA and GitHub names.
 
 ### Preferred contribution methods
 #### Bug fixes
