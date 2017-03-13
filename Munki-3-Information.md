@@ -16,14 +16,15 @@ All the new features listed under [Munki 3 new features](#munki-3-new-features) 
 
 * Repo plugin support contributed by Centrify.
   Allows the creation of plugins to enable the Munki command-line tools to work with cloud-based repos, or repos not available via traditional file paths.
-One intriguing possibility this opens up is a Git plugin for better integration with Git repos.
+One sample/demonstration plugin is the GitFileRepo plugin for better integration with Git repos.  
+See [[Repo Plugins]].
 
 * Auto-removal of optionally-installed applications that have not been used in an admin-specified time period.  
-  See [[Removal of Unused Software]]
+  See [[Removal of Unused Software]].
 
 * Notification Manager notification support.
   This requires some launchd changes that will probably require a restart when upgrading from Munki 2.x to 3.x.  
-  See [[Notification Center Support]]
+  See [[Notification Center Support]].
 
 * Support for a new "Featured" psuedo-category to be used with Managed Software Center. If there are optional installs that are marked as "Featured", the display of All optional installs in MSC app will be replaced by a display of Featured items.  
 See [Featured Items](Featured Items in Managed Software Center).
