@@ -35,7 +35,7 @@ Next, we need to tell Apache2 to serve the `munki_repo` directory via HTTP. You 
 ```bash
 sudo ln -s /Users/Shared/munki_repo /Library/WebServer/Documents/
 ```
-This creates a symlink inside `/Library/WebServer/Documents/` that points to our new `munki_repo` directory. By default on Mac OS X, `/Library/WebServer/Documents/` is Apache 2 ‘s DocumentRoot, so it will serve anything in that directory via HTTP.
+This creates a symlink inside `/Library/WebServer/Documents/` that points to our new `munki_repo` directory. By default on Mac OS X, `/Library/WebServer/Documents/` is Apache 2 ‘s DocumentRoot, so it will serve anything in that directory via HTTP.  However, by default on MacOS Server the web server's DocumentRoot is located in `/Library/Server/Web/Data/Sites/Default`.
 
 #### Activate Apache
 
