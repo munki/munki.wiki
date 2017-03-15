@@ -6,9 +6,9 @@ repo plugins are written in Python and installed the the munkilib/munkirepo dire
 
 FileRepo is the default plugin and handles both local file repos and repos hosted on fileshares.
 
-GitFileRepo is a proof-of-concept plugin. It inherits the behavior of FileRepo and does git commits for file changes in the repo (which must be already configured/initialized as a git repo)
+GitFileRepo is a proof-of-concept/demonstration plugin. It inherits the behavior of FileRepo and does git commits for file changes in the repo (which must be already configured/initialized as a git repo)
 
-MWA2APIRepo is a proof-of-concept plugin that talks to a remote repo via the [MWA2 API](https://github.com/munki/mwa2/wiki/API-notes). It requires the [latest MWA2 code from GitHub](https://github.com/munki/mwa2).
+MWA2APIRepo is a proof-of-concept/demonstration plugin that talks to a remote repo via the [MWA2 API](https://github.com/munki/mwa2/wiki/API-notes). It requires the [latest MWA2 code from GitHub](https://github.com/munki/mwa2).
 
 ### Command-line tools
 These command-line admin tools have been updated to use the new-style repo plugins:
