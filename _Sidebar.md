@@ -12,18 +12,18 @@
 * [[Munki 3 Information]]
 * [[Removal of Unused Software]]
 * [[Notification Center Support]]
-* [Featured Items](Featured Items in Managed Software Center)
+* [Featured Items](Featured-Items-in-Managed-Software-Center)
 * [[Authorized Restarts]]
 * [[Repo Plugins]]
 
 ### New in Munki 2
-- [Introduction](Munki2 Introduction)
+- [Introduction](Munki2-Introduction)
 - [[Munki Links]]
 - [[Product Icons|Product icons]]
 - [[Screenshots In Product Descriptions|Screenshots in Product Descriptions]]
 - [[Client Customization|Client customization]]
 - [[Custom Help Content|Custom Help content]]
-- [Upgrading to Munki 2](Upgrading To Munki2)
+- [Upgrading to Munki 2](Upgrading-To-Munki2)
 
 ### Tools
 - [[makepkginfo]]
@@ -58,10 +58,10 @@
 
 ### Advanced configuration
 - Securing the Munki repo
-  - [Using SSL client certificates](Using Munki With SSL Client Certificates)
+  - [Using SSL client certificates](Using-Munki-With-SSL-Client-Certificates)
   - [[Using Basic Authentication]]
 - Preflight And Postflight Scripts
-  - [Introduction](Preflight And Postflight Scripts)
+  - [Introduction](Preflight-And-Postflight-Scripts)
   - [[Dynamic Client Configurations Via Preflight Scripting]]
   - [[WPKG like Dynamic Manifests Without CGI]]
 - [[Report Broken Client]]
@@ -77,7 +77,7 @@
 - [[Repackaging]]
 - [[Creating Disk Images]]
 - Stupid Munki Tricks
-  - [Introduction](What Are Stupid Munki Tricks)
+  - [Introduction](What-Are-Stupid-Munki-Tricks)
   - [[Managing Printers With Munki]]
   - [[Managing Admin Rights With Munki]]
   - [[Execute Munki With a LogoutHook]]
@@ -86,7 +86,7 @@
 - [[Troubleshooting]]
 - [[Professional Support]]
 - [[Known Issues and Workarounds]]
-- [Building Munki 2](Building Munki2 Pkgs)
+- [Building Munki 2](Building-Munki2-Pkgs)
 - [[Removing Munki|Removing Munki]]
 - [[More Links And Tools|More Links and Tools]]
 - [[Munki Configuration Script|Munki Configuration Script]]
@@ -96,22 +96,22 @@
 - Adobe Products
   - [[Adobe Reader]]
   - [[Adobe Flash Player]]
-  - [Acrobat 9 Pro](Munki And Acrobat 9 Pro)
-  - [CS3](Munki And Adobe CS3)
-  - [CS4](Munki And Adobe CS4)
-  - [CS5](Munki And Adobe CS5)
-  - [CS5 updates](Munki And Adobe CS5 Updates)
-  - [CS5 update dependencies](Adobe CS5 Update Dependencies)
-  - [CS6](Munki And Adobe CS6)
-  - [CC](Munki And Adobe CC)
+  - [Acrobat 9 Pro](Munki-And-Acrobat-9-Pro)
+  - [CS3](Munki-And-Adobe-CS3)
+  - [CS4](Munki-And-Adobe-CS4)
+  - [CS5](Munki-And-Adobe-CS5)
+  - [CS5 updates](Munki-And-Adobe-CS5-Updates)
+  - [CS5 update dependencies](Adobe-CS5-Update-Dependencies)
+  - [CS6](Munki-And-Adobe-CS6)
+  - [CC](Munki-And-Adobe-CC)
 - [[GarageBand]]
 - Microsoft Office
-  - [Office 2008](Munki And Office 2008)
-  - [Office 2011 updates](Munki And Office 2011 Updates)
-  - [Office 2016](Munki And Office 2016)
+  - [Office 2008](Munki-And-Office-2008)
+  - [Office 2011 updates](Munki-And-Office-2011-Updates)
+  - [Office 2016](Munki-And-Office-2016)
 - [[Xcode]]
-- [Installing OS X with Munki](Installing OS X)
+- [Installing OS X with Munki](Installing-OS-X)
 - [[Updating Munki Tools]]
 
 ### Legacy Documentation
-- [Building Munki 1](Building Munki)
+- [Building Munki 1](Building-Munki)
