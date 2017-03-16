@@ -19,6 +19,8 @@ These command-line admin tools have been updated to use the new-style repo plugi
 `munkiimport`  
 `repoclean`
 
+Available options for these tools may have changed; use `<toolname> --help` to see the usage.
+
 When using the `--configure` option with `manifestutil` and `munkiimport`, there are three major changes to be aware of:
 
 - You will no longer be prompted for a repo path. The repo_path preference may be deprecated in the future -- I'm not sure it's needed any longer.
