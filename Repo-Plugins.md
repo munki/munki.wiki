@@ -17,8 +17,7 @@ These command-line admin tools have been updated to use the new-style repo plugi
 `makecatalogs`  
 `manifestutil`  
 `munkiimport`  
-
-`repoclean` has not yet been updated and currently works only with local file-based repos (including mounted fileshares).
+`repoclean`
 
 When using the `--configure` option with `manifestutil` and `munkiimport`, there are three major changes to be aware of:
 
