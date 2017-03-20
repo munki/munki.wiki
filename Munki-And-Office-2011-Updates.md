@@ -12,7 +12,7 @@ The MSOffice2011Updates.munki recipe finds the latest Office 2011 update, downlo
 
 ### Additional notes
 
-####Office 2011 14.1.2 and 14.1.3 Updates
+#### Office 2011 14.1.2 and 14.1.3 Updates
 
 Office 2011 updates typically work with little modification as downloaded from Microsoft.  Unfortunately, the Office 14.1.2 update brought a new issue where it will hang while trying to install at the login window. This same issue affects the Office 2011 14.1.3 update as well; the workaround is the same.
 
@@ -36,7 +36,7 @@ This installer_choices_xml section tells the installer to NOT install the "quit"
 
 You can learn more about Munki's support for installer choice changes XML here: [[ChoiceChangesXML]]
 
-###Office 2011 14.1.4 Update
+### Office 2011 14.1.4 Update
 
 With prior Office 2011 updates, it was recommended to use an installer_choices_xml file to disable the installation of the package that quit open apps.
 
@@ -161,7 +161,7 @@ It's a bad idea to put applications that have no UI into the blocking_applicatio
 <string>Safari</string>
 ```
 
-###Office 2011 14.2.0 Update
+### Office 2011 14.2.0 Update
 
 This update, released in mid-April 2012, has deployment issues with JAMF Casper and Munki. In Munki's case, the installation hangs for a very long time at the end. Munki's supervisor module will eventually kill the process, but that only happens after two hours. This hang is due to a script that is launched at the beginning of the install process. This script waits until the installer exits, then does some temp file cleanup. Unfortunately, in many circumstances, the script fails to detect that the install is complete and hangs indefinitely.
 
