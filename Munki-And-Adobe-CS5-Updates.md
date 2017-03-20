@@ -1,8 +1,8 @@
-###Introduction
+### Introduction
 
 Information on using munki with Adobe CS5 updates
 
-###Details
+### Details
 
 Starting with version 0.5.2.553.0 of the munki tools, munki can handle Adobe CS5 updates, which have an application named "AdobePatchInstaller.app" at the root of the disk image.
 
@@ -59,7 +59,7 @@ Workaround: using munki tools 0.6.0.633.0 or later, add the following key to the
 
 This causes munki to copy the disk image contents to the local disk before installing them. Currently, this key works only with Adobe CS5 updates.
 
-####makepkginfo and Adobe CS5 updates
+#### makepkginfo and Adobe CS5 updates
 
 Run makepkginfo against an update disk image to generate a basic pkginfo file. munki will generate a (hopefully) functional "installs" key based on the AdobeCodes for the installed payloads. You can manually add additional "installs" items, and must manually add an "update_for" entry. Here's an example:
 
