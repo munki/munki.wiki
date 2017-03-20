@@ -1,8 +1,8 @@
-###Introduction
+### Introduction
 
 Version 0.6.0.640.0 of the munki tools supports deployment of Adobe CS5 products packaged using the Adobe Application Manager, Enterprise Edition (AAMEE). munki attempts to work around some of the outstanding issues with AAMEE 1.0-generated packages.
 
-###Summary
+### Summary
 
 To deploy an Adobe CS5 or CS5.5 product with Munki, package the product using AAMEE 2.1, available [here](http://www.adobe.com/devnet/creativesuite/enterprisedeployment.html). You should not need to disable Adobe Air components. Do not add any Adobe updates to the package.
 
@@ -10,7 +10,7 @@ Use munkiimport to import the generated CS5Product_Install.pkg. You do not need 
 
 Adobe CS5/5.5 updates downloaded from adobe.com can be directly imported into Munki -- do not repackage them with AAMEE.
 
-###Details
+### Details
 
 With the release of the Adobe CS5 products, Adobe has also introduced a new Enterprise Deployment Toolkit, which they've named "AAMEE" (Adobe Application Manager, Enterprise Edition). This new toolkit allows administrators to create Apple package installers from Adobe CS5 media. While this works, and the resulting packages can be used with munki, there are a few outstanding issues:
 
