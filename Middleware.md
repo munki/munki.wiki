@@ -87,9 +87,11 @@ def process_request_options(options):
     return options
 ```
 In the example above we are joining the URL from Munki and query string together.
-######Before:   
+
+###### Before:   
 `http://munki.example.com/catalogs/production`
-######After:
+
+###### After:
 `http://munki.example.com/catalogs/production?username=apiuser&password=secret+password`
   
 
@@ -110,8 +112,10 @@ def process_request_options(options):
     return options
 ```
 Since the 'additional_headers' key is a dictionary it is easy for us to update retaining the `User-Agent` and `Authorization` headers.
+
 ###### Before: 
 `{u'Authorization': u'Basic bXVua2k6WUhuUXhWWFFh==', 'User-Agent': u'managedsoftwareupdate/2.6.1 Darwin/15.4.0'}`  
+
 ###### After: 
 `{'api_secret': 'SECRETKEY', 'api_key': '123_IAM_A_KEY', u'Authorization': u'Basic bXVua2k6WUhuUXhWWFFh==', 'User-Agent': u'managedsoftwareupdate/2.6.1 Darwin/15.4.0'}`
 
@@ -130,7 +134,7 @@ These are all the options that can be changed with the middleware. Most of the t
 | cache_data | NSObject | _**Don't touch this._ ||
 | logging_function | Function | The logging function in use.  _**You should probably leave this alone._ ||
 
-###Middleware modules
+### Middleware modules
 
 Here are some middleware modules to try:
 
