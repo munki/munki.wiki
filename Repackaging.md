@@ -59,7 +59,7 @@ Pros: Easy to use. Good documentation.
 
 Cons: It's not free. Composer's special package features work only with other tools in the Casper Suite.
 
-###Commandments of (re)packaging
+### Commandments of (re)packaging
 
 These are old, but still hold some relevance if you do need to re-package someones software, or indeed for Vendors learning how to package their tools for macOS:
 
