@@ -62,14 +62,14 @@ Here's a sample /Library/Preferences/ManagedInstalls.plist:
 | ClientKeyPath | string | (empty) | Absolute path to a client private key.|
 | AdditionalHttpHeaders | array | (empty) | This key provides the ability to specify custom HTTP headers to be sent with all curl() HTTP requests. AdditionalHttpHeaders must be an array of strings with valid HTTP header format.|
 | PackageVerificationMode | string | hash | Controls how munki verifies the integrity of downloaded packages. Possible values are: *none*: No integrity check is performed. *hash*: Integrity check is performed if package info contains checksum information. *hash_strict*: Integrity check is performed, and fails if package info does not contain checksum information.|
-| SuppressUserNotification | boolean | false | If true, Managed Software Update will never notify the user of available updates. Managed Software Update can still be manually invoked to discover and install updates.|
+| SuppressUserNotification | boolean | false | If true, Managed Software Center will never notify the user of available updates. Managed Software Center can still be manually invoked to discover and install updates.|
 | SuppressAutoInstall | boolean | false | If true, munki will not automatically install or remove items.|
 | SuppressLoginwindowInstall | boolean | false | Added in version 0.8.4.1696.0. If true, Munki will not install items while idle at the loginwindow except for those marked for unattended_install or unattended_uninstall. |
-| SuppressStopButtonOnInstall | boolean | false | If true, Managed Software Update will hide the stop button while installing or removing software, preventing users from interrupting the install.|
-| InstallRequiresLogout | boolean | false | If true, Managed Software Update will require a logout for all installs or removals.|
-| ShowRemovalDetail | boolean | false | If true, Managed Software Update will display detail for scheduled removals.|
+| SuppressStopButtonOnInstall | boolean | false | If true, Managed Software Center will hide the stop button while installing or removing software, preventing users from interrupting the install.|
+| InstallRequiresLogout | boolean | false | If true, Managed Software Center will require a logout for all installs or removals.|
+| ShowRemovalDetail | boolean | false | If true, Managed Software Center will display detail for scheduled removals.|
 | MSULogEnabled | boolean | false | Log user actions in the GUI. See [MSU-Logging] |
-| MSUDebugLogEnabled | boolean | false | Debug logging for Managed Software Update/Managed Software Center. See [MSU-Logging] |
+| MSUDebugLogEnabled | boolean | false | Debug logging for Managed Software Center. See [MSU-Logging] |
 | LocalOnlyManifest | string | (empty) | Defines the name of your LocalOnlyManifest. Setting this activates the feature. Unsetting it means Munki will remove the file on the next run. See [LocalOnlyManifest](#localonlymanifest) |
 | FollowHTTPRedirects | string | none | Defines whether Munki will follow all, some or no redirects from the web server. See [FollowHTTPRedirects](#followhttpredirects) |
 | IgnoreSystemProxies | boolean | false | If true, HTTP and/or HTTPS proxies set system-wide will be ignored, connections will be made directly.|
