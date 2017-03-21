@@ -45,7 +45,7 @@ Here's a sample /Library/Preferences/ManagedInstalls.plist:
 | CatalogURL | string | `<SoftwareRepoURL>`/catalogs | Base URL for munki catalogs. Useful if your catalogs are served from a different server than your packages or manifests.|
 | ManifestURL | string | `<SoftwareRepoURL>`/manifests | Base URL for munki manifests. Useful if your manifests are served from a different server than your catalogs or manifests.|
 | IconURL | string | `<SoftwareRepoURL>`/icons | (*New for Munki 2*) Base URL for product icons. Useful if your icons are served from a different server or different directory than the default.|
-| ClientResourceURL | string | `<SoftwareRepoURL>`/client_resources | (*New for Munki 2*) Base URL for custom client resources for Managed Software Update. Useful if your resources are served from a different server or different directory than the default.|
+| ClientResourceURL | string | `<SoftwareRepoURL>`/client_resources | (*New for Munki 2*) Base URL for custom client resources for Managed Software Center. Useful if your resources are served from a different server or different directory than the default.|
 | ClientResourcesFilename | string | manifest name.zip or site_default.zip | (*New for Munki 2*) Specific filename to use when requesting custom client resources.|
 | HelpURL | string | none | (*New for Munki 2*) If defined, a URL to open/display when the user selects "Managed Software Center Help" from Managed Software Center's Help menu.|
 | ClientIdentifier | string |  | Identifier for munki client. Usually is the same as a manifest name on the munki server. If this is empty or undefined, Munki will attempt the following identifiers, in order: fully-qualified hostname, "short" hostname, serial number and finally, "site_default" |
@@ -53,7 +53,7 @@ Here's a sample /Library/Preferences/ManagedInstalls.plist:
 | LogFile | string | /Library/Managed Installs/Logs/ManagedSoftwareUpdate.log | Primary log is written to this file. Other logs are written into the same directory as this file.|
 | LogToSyslog | boolean | false | If true, log to {{{/var/log/system.log}}} in addition to ManagedSoftwareUpdate.log.|
 | LoggingLevel | integer | 1 | Higher values cause more detail to be written to the primary log.|
-| DaysBetweenNotifications | integer | 1 | Number of days between user notifications from Managed Software Update. Set to 0 to have Managed Software Update notify every time a background check runs if there are available updates.|
+| DaysBetweenNotifications | integer | 1 | Number of days between user notifications from Managed Software Center. Set to 0 to have Managed Software Center notify every time a background check runs if there are available updates.|
 | UseClientCertificate | boolean | false | If true, use an SSL client certificate when communicating with the munki server. Requires an https:// URL for the munki repo. See ClientCertificatePath for details.|
 | UseClientCertificateCNAsClientIdentifier | boolean | false | If true, use the CN of the client certificate as the Client Identifier.Used in combination with the UseClientCertificate key.|
 | SoftwareRepoCAPath | string | (empty) | Path to the directory that stores your CA certificate(s). See the curl man page for more details on this parameter.|
@@ -112,7 +112,7 @@ By default, Managed Software Update.app suppresses detail on what will be remove
 
 ##### InstallRequiresLogout
 
-Managed Software Update.app enforces a logout before it installs or removes software only if one or more items to be installed/removed requires a logout or restart. You can force a logout for all updates by setting InstallRequiresLogout to True. This key has no effect on running /usr/local/munki/managedsoftwareupdate from the command-line.
+Managed Software Center.app enforces a logout before it installs or removes software only if one or more items to be installed/removed requires a logout or restart. You can force a logout for all updates by setting InstallRequiresLogout to True. This key has no effect on running /usr/local/munki/managedsoftwareupdate from the command-line.
 
 ##### AdditionalHttpHeaders
 
@@ -185,7 +185,7 @@ Non-admin users of machines managed by Munki will not be able to access or read 
 
 **Note**: preferences defined in `/var/root/Library/Preferences/ManagedInstalls.plist` have a higher precedence than those defined `/Library/Preferences/ManagedInstalls.plist`, so any preferences set here will override preferences defined in `/Library/Preferences/ManagedInstalls.plist`! This might confuse you or other admins who think only to look in `/Library/Preferences/ManagedInstalls.plist` and forget that some preferences are also defined in `/private/var/root/Library/Preferences/ManagedInstalls.plist`.
 
-**VERY IMPORTANT NOTE**: the following preferences are **required** to be defined in `/Library/Preferences/ManagedInstalls.plist` (or set via MCX), as the GUI portion of Munki runs as the logged in user, not root. **Do not** place them in `/var/root/Library/Preferences/ManagedInstalls.plist`, or you may encounter unexpected behavior from Managed Software Update.app/Managed Software Center.app, since it can't read the contents of `/var/root/Library/Preferences/ManagedInstalls.plist`:
+**VERY IMPORTANT NOTE**: the following preferences are **required** to be defined in `/Library/Preferences/ManagedInstalls.plist` (or set via MCX), as the GUI portion of Munki runs as the logged in user, not root. **Do not** place them in `/var/root/Library/Preferences/ManagedInstalls.plist`, or you may encounter unexpected behavior from Managed Software Center.app, since it can't read the contents of `/var/root/Library/Preferences/ManagedInstalls.plist`:
 
 - ManagedInstallDir
 - InstallAppleSoftwareUpdates
