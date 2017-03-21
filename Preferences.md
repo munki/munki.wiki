@@ -32,7 +32,7 @@ Here's a sample /Library/Preferences/ManagedInstalls.plist:
 
 #### Supported ManagedInstalls Keys
 
-(Scroll the table to see all columns -- GitHub's default view tends to hide the last column, which contains a description of the key.)
+_(Scroll the table to see all columns -- GitHub's default view tends to hide the last column, which contains a description of the key.)_
 
 | Key | Type | Default | Description |
 | --- | -------- | ------- | ----------- |
