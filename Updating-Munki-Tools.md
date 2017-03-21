@@ -69,7 +69,7 @@ You can create pkginfo items for munki-core, munki-admin, munki-app, munki-launc
   <tr><td>munki-launchd</td><td>RestartAction: RequireRestart</td><td></td></tr>
 </table>
 
-If a managed_installs in a manifest specified only "munki-app", munki-app, munki-core, and munki-launchd would be installed. For future updates, as long as munki-launchd hasn't changed, the updates would happen as unattended installs.  If a future update included an updated munki-launchd, the unattended_install would be invalidated, and a reboot would be needed, meaning the update would either wait until all users were logged out, or for a user to initiate the update via Managed Software Update.
+If a managed_installs in a manifest specified only "munki-app", munki-app, munki-core, and munki-launchd would be installed. For future updates, as long as munki-launchd hasn't changed, the updates would happen as unattended installs.  If a future update included an updated munki-launchd, the unattended_install would be invalidated, and a reboot would be needed, meaning the update would either wait until all users were logged out, or for a user to initiate the update via Managed Software Center.
 
 Extracting the component packages from the distribution package might look like:
 
