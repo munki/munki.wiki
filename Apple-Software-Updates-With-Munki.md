@@ -61,6 +61,8 @@ Due to changes in how the `/usr/sbin/softwareupdate` tool works in OS X 10.11, i
 
 With the 2.8.0 release of the Munki tools, the SoftwareUpdateServerURL, if set, will be _ignored_ under 10.11+.
 
+Unlike with earlier versions of macOS/OS X, under El Capitan and Sierra, due to the changed implementation, it's fine to manage com.apple.SoftwareUpdate's CatalogURL using a configuration profile (or MCX!).
+
 #### Apple Update Metadata
 
 Munki supports admin-provided additional metadata for Apple updates, which allows admins to better control the timing and conditions of Apple updates.  **Adding metadata information for an Apple update cannot cause Munki to offer any update Apple Software Update will not offer.** It can only change *how* the update, if available from Apple Software Update, is installed. It can allow Munki to install an Apple update in an unattended manner; it can require a logout or restart even if the update normally would not require these, or it can be force installed after a certain date. Again, if Software Update is not offering the item to the client, Apple Update Metadata cannot force it to do so.
