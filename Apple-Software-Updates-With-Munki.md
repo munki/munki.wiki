@@ -49,7 +49,7 @@ In order to prevent such a blackout the admin has two options:
 
 For additional notes on the `apple_item` key see [this section](https://github.com/munki/munki/wiki/Installing-OS-X#pkginfo-notes) of the Munki wiki.
 
-#### Mavericks+ notes
+#### Mavericks and Yosemite notes
 
 Due to changes in how the `/usr/sbin/softwareupdate` tool works in OS X 10.9 and 10.10, you may have unexpected/undesirable results if you use MCX or configuration profiles to manage the `CatalogURL` in `com.apple.SoftwareUpdate`. See this discussion: https://groups.google.com/d/topic/munki-dev/fxnOkoweSIo/discussion
 
