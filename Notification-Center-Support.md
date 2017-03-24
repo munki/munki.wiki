@@ -41,6 +41,8 @@ Notifications have been (possibly poorly) localized into all the languages suppo
 
 There are currently only five strings to be localized. Some of these phrases were already localized for MSC.app, so I borrowed those. "Details" is commonly localized in several apps, so I borrowed those localizations. ""Software updates available" went through Google Translate, so I would not be shocked if some of those localizations are not great.
 
+#### Examples:
+English:
 ```
 /* Multiple Updates message */
 "%@ pending updates" = "%@ pending updates";
@@ -56,4 +58,22 @@ There are currently only five strings to be localized. Some of these phrases wer
 
 /* Software updates available message */
 "Software updates available" = "Software updates available";
+```
+
+Swedish:
+```
+/* Multiple Update message */
+"%@ pending updates" = "%@ uppdateringar väntar";
+
+/* One Update message */
+"1 pending update" = "1 uppdatering väntar";
+
+/* Details label */
+"Details" = "Detaljer";
+
+/* Forced Install Date summary */
+"One or more items must be installed by %@" = "Ett eller flera objekt måste installeras senast %@";
+
+/* Software updates available message */
+"Software updates available" = "Programuppdateringar finns";
 ```
