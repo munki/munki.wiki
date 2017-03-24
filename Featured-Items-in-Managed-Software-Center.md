@@ -30,3 +30,22 @@ Featured items must be available via optional_installs; in other words, adding a
 ### Localization notes
 
 The "Featured items" label and "Featured" category label will need to be localized into the languages supported by Managed Software Center. ("Featured items" could also be "Featured software" if that translates more clearly.)
+
+#### Examples
+English:
+```
+/* FeaturedLabel */
+"Featured" = "Featured";
+
+/* FeaturedItemsHeaderText */
+"Featured items" = "Featured items";
+```
+
+Swedish:
+```
+/* FeaturedLabel */
+"Featured" = "I blickfånget";
+
+/* FeaturedItemsHeaderText */
+"Featured items" = "I blickfånget";
+```
