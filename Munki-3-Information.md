@@ -15,8 +15,8 @@ All the new features listed under [Munki 3 new features](#munki-3-new-features) 
 * Support for authorized restarts. See [[Authorized Restarts]].
 
 * Repo plugin support contributed by Centrify.
-  Allows the creation of plugins to enable the Munki command-line tools to work with cloud-based repos, or repos not available via traditional file paths.
-One sample/demonstration plugin is the GitFileRepo plugin for better integration with Git repos.  
+  Allows the creation of plugins to enable the Munki command-line tools to work with cloud-based repos, or repos not available via traditional file paths, or to add additional capabilities/actions when working with a file-based repo.
+There are a couple of sample/demonstration plugins included: a GitFileRepo plugin for better integration with Git repos, and a MWA2APIPlugin as an example of working with a repo that doesn't have direct filesystem access.  
 See [[Repo Plugins]].
 
 * Auto-removal of optionally-installed applications that have not been used in an admin-specified time period.  
