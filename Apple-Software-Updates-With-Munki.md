@@ -5,7 +5,7 @@ Munki can be configured to install available Apple Software Updates, with the be
 
 ### Details
 
-To install Apple Software Updates with Munki, set InstallAppleSoftwareUpdates to True in [[Munki's preferences][Preferences]]:
+To install Apple Software Updates with Munki, set InstallAppleSoftwareUpdates to True in [[Munki's preferences|Preferences]]:
 
 ```xml
 <key>InstallAppleSoftwareUpdates</key>
