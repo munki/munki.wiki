@@ -20,7 +20,7 @@ defaults write /Library/Preferences/ManagedInstalls InstallAppleSoftwareUpdates 
 
 or via equivalent configuration profile.
 
-You may also direct Munki to use a different Apple Software Update server (for example, one you host internally) by setting the SoftwareUpdateServerURL key in Muni's preferences to the appropriate CatalogURL:
+For OS X versions prior to 10.11, you may also direct Munki to use a different Apple Software Update server (for example, one you host internally) by setting the SoftwareUpdateServerURL key in Muni's preferences to the appropriate CatalogURL:
 
 ```xml
 <key>SoftwareUpdateServerURL</key>
