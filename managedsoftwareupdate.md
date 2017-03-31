@@ -16,7 +16,7 @@ This is the main client tool. It functions in a similar manner to Apple's `softw
 | short | the&nbsp;long&nbsp;command&nbsp;&nbsp;&nbsp;| description |
 --- | ----------- | :--- |
 | -h | --help  | Show a help message and exit |
-| -a | --auto | Used by launchd LaunchAgent for scheduled runs. No user feedback or intervention. All other options ignored. |
+| -a | --auto | Used by launchd LaunchAgent for scheduled runs. No user feedback or intervention. Not tested or supported with other options. |
 | -l | --logoutinstall | Used by launchd LaunchAgent when running at the loginwindow. |
 | | --installwithnologout | Used by Managed Software Update.app when user triggers an install without logging out. |
 | | --manualcheck  | Used by launchd LaunchAgent when checking manually. |
