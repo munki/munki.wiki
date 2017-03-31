@@ -12,6 +12,10 @@ I recommend using a VM for early testing and using snapshots to quickly roll bac
 
 Use git to checkout the Munki3_macosinstall branch. Use `sudo -s` to operate as root, and `cd` to the `munki/code/client` directory in the cloned Git repo.
 
+#### 10.12.4 upgrade success
+
+Here is a successful test of starting an upgrade from 10.11.6 to 10.12.4. This was run in an active user session:
+
 ```
 # python
 >>> from munkilib import osinstaller
@@ -27,11 +31,29 @@ Starting macOS 10.12.4 install...
 True
 ```
 
-The above documents a successful test of starting an upgrade from 10.11.6 to 10.12.4.
+#### 10.12.4 upgrade failure
+
+This time, I logged out, leaving the VM at the login window, then SSH'd into the VM and tried to start the upgrade:
+
+```
+>>> from munkilib import osinstaller
+>>> osinstaller.startosinstall("/Volumes/VMware Shared Folders/Shared/macOS_10.12.4.dmg")
+    Mounting disk image /Volumes/VMware Shared Folders/Shared/macOS_10.12.4.dmg
+Starting macOS 10.12.4 install...
+    Error: could not get authorization...
+    Starting macOS install failed with return code 7...
+ERROR: ------------------------------------------------------------------------------
+ERROR: By using the agreetolicense option, you are agreeing that you have run this tool with the license only option and have read and agreed to the terms.
+ERROR: If you do not agree, press CTRL-C and cancel this process immediately.
+ERROR: Error: could not get authorization...
+ERROR: ------------------------------------------------------------------------------
+ERROR: Error starting macOS install: startosinstall failed with return code 7
+False
+```
 
 #### 10.12.3 upgrade failure
 
-The same code currently fails to start an upgrade to 10.12.3, at least in my testing:
+The same code currently fails to start an upgrade to 10.12.3, even in an active user session, at least in my testing:
 
 ```
 >>> from munkilib import osinstaller
