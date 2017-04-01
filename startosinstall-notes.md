@@ -31,26 +31,6 @@ Starting macOS 10.12.4 install...
 True
 ```
 
-#### 10.12.4 upgrade failure
-
-This time, I logged out, leaving the VM at the login window, then SSH'd into the VM and tried to start the upgrade:
-
-```
->>> from munkilib import osinstaller
->>> osinstaller.startosinstall("/Volumes/VMware Shared Folders/Shared/macOS_10.12.4.dmg")
-    Mounting disk image /Volumes/VMware Shared Folders/Shared/macOS_10.12.4.dmg
-Starting macOS 10.12.4 install...
-    Error: could not get authorization...
-    Starting macOS install failed with return code 7...
-ERROR: ------------------------------------------------------------------------------
-ERROR: By using the agreetolicense option, you are agreeing that you have run this tool with the license only option and have read and agreed to the terms.
-ERROR: If you do not agree, press CTRL-C and cancel this process immediately.
-ERROR: Error: could not get authorization...
-ERROR: ------------------------------------------------------------------------------
-ERROR: Error starting macOS install: startosinstall failed with return code 7
-False
-```
-
 #### 10.12.3 upgrade failure
 
 The same code currently fails to start an upgrade to 10.12.3, even in an active user session, at least in my testing:
