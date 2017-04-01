@@ -541,13 +541,13 @@ Below is an example of the unattended pkginfo keys, where the install would not 
 
 Using an additional key in the pkginfo file, admins can designate installs/updates to forcefully logout and/or restart a machine in order to install a package requiring such.  Given that this feature has the potential to forcefully restart a machine while a user is performing work or has unsaved work open, it should be used wisely and and admins should provide sufficient notice to their users. We recommend setting force datetimes at least 2 weeks in the future.
 
-**Package Info Key**
+#### Package Info Key
 
 The pkginfo key, **force_install_after_date**, is a date value expressed in the following format: yyyy-mm-ddThh:mm:ssZ. For example, August 3rd 2011 at 1PM is the following: {{{ <date>2011-08-03T13:00:00Z</date> }}}  The date specified here is evaluated in local time, so all timezone specific information is stripped and ignored.  In the example above, clients will forcefully logout and perform the install at 1PM based on whatever the local time of the client machine is.
 
 If you need an install/update requiring a logout/reboot to be forced as soon as possible, specify a date in the past. Do note that this may be highly disruptive to your users, though.
 
-**Notifications**
+#### Notifications
 
 Packages that have a **force_install_after_date** set will show up with an exclamation point in the Managed Software Update GUI.  When highlighting the application in the list, the description is appended with more detail about the force install.
 
@@ -555,7 +555,7 @@ Starting at 72 hours before the force datetime, when Later is clicked in the MSU
 
 Starting at 240 minutes (4 hours) before the force datetime, the MSU GUI will be displayed with a more intrusive warning notification.  This notification will be displayed at 240, 180, 120, 90, 60, 45, 30, 15, 10, and 5 minutes.  A final notification will also be displayed roughly 1 minute before force logout/restart.
 
-**Minimum Notification**
+#### Minimum Notification
 
 If a machine is powered off or asleep while a force install is due to take place, it will start at 60 minutes worth of notifications.  If the machine then is put asleep until that new 60 minute counter has been  started, the machine will perform the force install within minutes of waking up.
 
