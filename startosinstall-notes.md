@@ -1,6 +1,14 @@
 ### What is this?
 
-These are development notes for work on adding "native" support for using `startosinstall` to install macOS upgrades.
+These are development notes for work on adding "native" support for using the `startosinstall` tool included inside some macOS installer applications to install macOS upgrades.
+
+### Rationale
+
+10.12.4 dealt a serious blow to the `createosxinstallpkg` toolset: Apple changes make it now impossible to include additional packages as part of the install. Additionally, they changed the location and functionality of `brtool`, a tool used to set up the macOS install boot on CoreStorage volumes. It's possible that with time and effort, we'll get `createosxinstallpkg` working again under 10.12.4, but it appears that the ability to add additional packages is lost forever.
+
+In addition, if one examines the contents of the `/macOS Install Data` folder after a `createosxinstallpkg` package completes preparation for a macOS install, and compares that to the contents of the `/macOS Install Data` folder after `startosinstall` completes preparation for a macOS install, it's clear that `createosxinstallpkg` does not set things up the same way -- that over time, Apple has changed details of the set up process, and `createosxinstallpkg` has not kept pace.
+
+Given the breakage and the pace of change, it seems prudent to focus efforts on a mechanism that is at least somewhat-Apple supported, even if it provides less flexibility and functionality than `createosxinstallpkg` did.
 
 ### Code location
 
