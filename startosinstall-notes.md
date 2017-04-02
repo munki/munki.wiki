@@ -40,6 +40,9 @@ Before the reboot, however, Munki will create the `/Users/Shared/.com.googlecode
 
 Nothing prevents you from defining other Munki items as 'update_for' a `startosinstall` item, but such items will _not_ be installed during the same session in which the macOS upgrade is started; instead they will be evaluated (and possibly installed) during the "bootstrapping mode" after the OS upgrade is complete.
 
+
+Currently, `startosinstall` is called using some options that were added for the Sierra installer (`-rebootdelay` and `-pidtosignal`), so this will likely fail when used with a version of "Install OS X El Capitan.app" or "Install OS X Yosemite.app". Additional work will need to be done to attempt to support installers for pre-10.12 versions of the OS installer app.
+
 #### Implementation alternatives
 
 I'd given some thought to a two-step option: You'd define a "normal" `copy_from_dmg` item that simply copied the "Install macOS Foo.app' application to /Applications. A second item, which would require the first, did the actual running of `startosinstall`.
