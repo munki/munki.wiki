@@ -59,10 +59,14 @@ If this two-step implementation sounds useful, please start a discussion on munk
 
 ### Things we don't know yet
 
-- What OS versions are supported for running `startosinstall` -- the suspicion is that a machine needs to be running at least some version of Yosemite,
-- Which "Install macOS/OS X" applications actually work with this implementation, especially at the loginwindow (with no active user session). Again, the suspicion is that this is limited to the 10.12 and later installers.
+- What OS versions are supported for running `startosinstall`?  
+  Eric Holtam has done some testing and has been generally successful updating to 10.12.4 from OS X 10.8, 10.9, 10.10, and 10.11. See https://docs.google.com/spreadsheets/d/19PmHyriABFeJZ2NluIDPh9BTlwJYmy_fUAI5p4P2bb0/
+
+- Which "Install macOS/OS X" applications actually work with this implementation, especially at the loginwindow (with no active user session). Again, the suspicion is that this is limited to the 10.12 and later installers. Right now the code will almost certainly fail for macOS Installer applications earlier than Sierra -- can it be updated to work with older versions?   
+  (`startosinstall` for Sierra added several options that the code makes use of -- it's not clear if we can get a reasonably useful set of behaviors with older versions of the OS X installer/startosinstall tool.)
+
 - How we might handle FileVault authenticate restarts (since `startosinstall` triggers the reboot, it looks difficult to trigger an auth restart, even if we had access to the correct credentials).
 
 ### Other work to be done
 
-- Localization of the new messages that appear when installing macOS
+- Localization of the new messages that appear when installing macOS.
