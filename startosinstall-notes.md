@@ -2,6 +2,8 @@
 
 These are development notes for work on adding "native" support for using the `startosinstall` tool included inside some macOS installer applications to install macOS upgrades.
 
+This feature might or might not be added to Munki 3 depending on the results of testing and feedback.
+
 ### Rationale
 
 10.12.4 dealt a serious blow to the `createosxinstallpkg` toolset: Apple changes make it now impossible to include additional packages as part of the install. Additionally, they changed the location and functionality of `brtool`, a tool used to set up the macOS install boot on CoreStorage volumes. It's possible that with time and effort, we'll get `createosxinstallpkg` working again under 10.12.4, but it appears that the ability to add additional packages is lost forever.
