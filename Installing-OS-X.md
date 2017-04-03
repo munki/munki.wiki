@@ -33,7 +33,7 @@ To prevent Apple softwareupdates from being offered in the same Munki install se
 
 to the pkginfo for your OS X upgrade package.
  
-####receipts
+#### receipts
 The receipt left behind by a `createOSXinstallPkg`-generated package may not be useful if you also want to detect that the OS has been upgraded/installed by other means.
 
 (In other words: if you were to add an "InstallMountainLion" package to the managed_installs for a certain machine, but that machine already had Mountain Lion, installed some other way, Munki would fail to find the receipt and attempt to install Mountain Lion anyway.)
@@ -48,7 +48,7 @@ pkgutil --pkg-info com.apple.pkg.BaseSystemBinaries
 
 Here are examples of what I've been using successfully:
 
-**Lion:**
+#### Lion:
 
 ```xml    
 <key>receipts</key>
@@ -62,7 +62,7 @@ Here are examples of what I've been using successfully:
 </array>
 ```
 
-**Mountain Lion:**
+#### Mountain Lion:
 
 ```xml    
 <key>receipts</key>
@@ -76,7 +76,7 @@ Here are examples of what I've been using successfully:
 </array>
 ```
 
-**Mavericks:**
+#### Mavericks:
 
 ```xml    
 <key>receipts</key> 
@@ -90,7 +90,7 @@ Here are examples of what I've been using successfully:
 </array>
 ```
 
-**Yosemite:**
+#### Yosemite:
 
 ```xml
 <key>receipts</key>
@@ -104,7 +104,7 @@ Here are examples of what I've been using successfully:
 </array>
 ```
 
-**El Capitan**
+#### El Capitan
 
 Beginning with El Capitan, `com.apple.pkg.BaseSystemBinaries` is not part of the install. Instead of modifying the receipts array, I recommend adding an installs array instead. (You could also do this with older versions of OS X.)
 ```xml
@@ -123,7 +123,7 @@ Beginning with El Capitan, `com.apple.pkg.BaseSystemBinaries` is not part of the
 	</array>
 ```
 
-**Sierra**
+#### Sierra
 
 Sierra would have a similar installs array to El Capitan.
 ```xml
