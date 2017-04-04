@@ -59,7 +59,7 @@ If this two-step implementation sounds useful, please start a discussion on munk
 ### Topics of investigation
 
 - What OS versions are supported for running `startosinstall`?  
-  Testing by Eric Holtam, Clayton Burlison and myself seems to indicate that we should be able to successfully update to 10.12.x from 10.8-10.11. ee https://docs.google.com/spreadsheets/d/19PmHyriABFeJZ2NluIDPh9BTlwJYmy_fUAI5p4P2bb0/
+  Testing by Eric Holtam, Clayton Burlison and myself seems to indicate that we should be able to successfully update to 10.12.x from 10.8-10.11. See https://docs.google.com/spreadsheets/d/19PmHyriABFeJZ2NluIDPh9BTlwJYmy_fUAI5p4P2bb0/
 
 - Which "Install macOS/OS X" applications actually work with this implementation, especially at the loginwindow (with no active user session)?  
   The decision has been made to support only "Install macOS Sierra.app" at this time, with the hope that the 10.13 installer will work as well (or better). "Install OS X El Capitan.app" will not be supported.
