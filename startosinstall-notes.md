@@ -1,6 +1,6 @@
 ### What is this?
 
-These are development notes for work on adding "native" support for using the `startosinstall` tool included inside some macOS installer applications to install macOS upgrades.
+These are development notes for work on adding "native" support for using the `startosinstall` tool – included inside the macOS installer application since 10.11 – to install macOS upgrades.
 
 This feature might or might not be added to Munki 3 depending on the results of testing and feedback.
 
@@ -25,8 +25,8 @@ Install a Munki3_macosinstall package on the testing VM.
 
 #### Importing a macOS installer
 
-`munkiimport`, `makepkginfo`, and `iconimporter` now support "Install macOS" applications.  
-`munkiimport /Applications/Install macOS Sierra.app` to wrap the installer in a disk image and import it into your Munki repo.
+`munkiimport`, `makepkginfo`, and `iconimporter` now support "Install macOS" applications containing the `startosinstall` tool.  
+Use `munkiimport /Applications/Install macOS Sierra.app` to wrap the installer in a disk image and import it into your Munki repo.
 
 Add the item to a manifest as you would any other Munki item.
 
@@ -42,10 +42,9 @@ As with other Munki items that require a restart after install, Managed Software
 
 Before the reboot, however, Munki will create the `/Users/Shared/.com.googlecode.munki.checkandinstallatstartup` file, which will cause Munki to enter "bootstrapping mode" after the OS upgrade is complete.
 
-Nothing prevents you from defining other Munki items as 'update_for' a `startosinstall` item, but such items will _not_ be installed during the same session in which the macOS upgrade is started; instead they will be evaluated (and possibly installed) during the "bootstrapping mode" after the OS upgrade is complete.
+Nothing prevents you from defining other Munki items as 'update_for' a `startosinstall` item, but such items will _not_ be installed during the same session in which the macOS upgrade is started; instead they will be re-evaluated (and possibly installed) during the "bootstrapping mode" after the OS upgrade is complete.
 
-
-Currently, `startosinstall` is called using some options that were added for the Sierra installer (`-rebootdelay` and `-pidtosignal`), so this will likely fail when used with a version of "Install OS X El Capitan.app" or "Install OS X Yosemite.app". Additional work will need to be done to attempt to support installers for pre-10.12 versions of the OS installer app. There might be other issues with using the pre-10.12 `startosinstall` tools with Munki.
+The current plan is to support only Sierra installers; `startosinstall` was added in El Capitan, but the syntax and behavior is different and early testing showed that quite a lot of additional code would need to be written to attempt to get a acceptable experience and success rate with El Capitan installs. Using `createosxinstallpkg` will continue to be the recommendation for El Capitan and earlier OS installs.
 
 #### Implementation alternatives
 
@@ -57,13 +56,13 @@ Some downsides of this approach: more complexity for the initial import and setu
 
 If this two-step implementation sounds useful, please start a discussion on munki-dev.
 
-### Things we don't know yet
+### Topics of investigation
 
 - What OS versions are supported for running `startosinstall`?  
-  Eric Holtam has done some testing and has been generally successful updating to 10.12.4 from OS X 10.8, 10.9, 10.10, and 10.11. See https://docs.google.com/spreadsheets/d/19PmHyriABFeJZ2NluIDPh9BTlwJYmy_fUAI5p4P2bb0/
+  Testing by Eric Holtam, Clayton Burlison and myself seems to indicate that we should be able to successfully update to 10.12.x from 10.8-10.11. ee https://docs.google.com/spreadsheets/d/19PmHyriABFeJZ2NluIDPh9BTlwJYmy_fUAI5p4P2bb0/
 
-- Which "Install macOS/OS X" applications actually work with this implementation, especially at the loginwindow (with no active user session). Again, the suspicion is that this is limited to the 10.12 and later installers. Right now the code will almost certainly fail for macOS Installer applications earlier than Sierra -- can it be updated to work with older versions?   
-  (`startosinstall` for Sierra added several options that the code makes use of -- it's not clear if we can get a reasonably useful set of behaviors with older versions of the OS X installer/startosinstall tool.)
+- Which "Install macOS/OS X" applications actually work with this implementation, especially at the loginwindow (with no active user session)?
+  The decision has been made to support only "Install macOS Sierra.app" at this time, with the hope that the 10.13 installer will work as well (or better). "Install OS X El Capitan.app" will not be supported.
 
 - How we might handle FileVault authenticate restarts (since `startosinstall` triggers the reboot, it looks difficult to trigger an auth restart, even if we had access to the correct credentials).
 
