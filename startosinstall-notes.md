@@ -25,7 +25,7 @@ Install a Munki3_macosinstall package on the testing VM.
 
 #### Importing a macOS installer
 
-`munkiimport`, 'makepkginfo`, and `iconimporter` now support "Install macOS" applications.  
+`munkiimport`, `makepkginfo`, and `iconimporter` now support "Install macOS" applications.  
 `munkiimport /Applications/Install macOS Sierra.app` to wrap the installer in a disk image and import it into your Munki repo.
 
 Add the item to a manifest as you would any other Munki item.
