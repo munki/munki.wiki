@@ -47,16 +47,6 @@ Nothing prevents you from defining other Munki items as 'update_for' a `startosi
 
 The current plan is to support only Sierra installers; `startosinstall` was added in El Capitan, but the syntax and behavior is different and early testing showed that quite a lot of additional code would need to be written to attempt to get a acceptable experience and success rate with El Capitan installs. Using `createosxinstallpkg` will continue to be the recommendation for El Capitan and earlier OS installs.
 
-#### Implementation alternatives
-
-I'd given some thought to a two-step option: You'd define a "normal" `copy_from_dmg` item that simply copied the "Install macOS Foo.app' application to /Applications. A second item, which would require the first, did the actual running of `startosinstall`.
-
-This would allow admins to "prestage" the installer: you could add the first `copy_from_dmg` to managed_installs as an unattended_install and the installer would be staged on machines in the background. You could then either add the item that started the actual install to optional_installs or add it to managed_installs at a later date. If the first item had already been installed, it would eliminate the lengthy wait for the installer to download first when a user chose to kick off the install.
-
-Some downsides of this approach: more complexity for the initial import and setup in the repo; consuming 5GB of space on machine's startup volume for possibly a very long time before the install is triggered; over-writing an existing "Install macOS Foo.app" the user might have downloaded themselves (and possibly a different version that was there for a specific reason).
-
-If this two-step implementation sounds useful, please start a discussion on munki-dev.
-
 ### Topics of investigation
 
 - What OS versions are supported for running `startosinstall`?  
@@ -70,3 +60,30 @@ If this two-step implementation sounds useful, please start a discussion on munk
 ### Other work to be done
 
 - Localization of the new messages that appear when installing macOS.
+
+### Addendum: Implementation alternative
+
+I'd given some thought to a two-stage option: You'd define a "normal" `copy_from_dmg` item that simply copied the "Install macOS Foo.app' application to /Applications. A second item, which would require the first, did the actual running of `startosinstall`.
+
+This would allow admins to "prestage" the installer: you could add the first `copy_from_dmg` to managed_installs as an unattended_install and the installer would be staged on machines in the background. You could then either add the item that started the actual install to optional_installs or add it to managed_installs at a later date. If the first item had already been installed, it would eliminate the lengthy wait for the installer to download first when a user chose to kick off the install.
+
+Some downsides of this approach:  
+- more complexity for the initial import and setup in the repo
+- consuming 5GB of space on machine's startup volume for possibly a very long time before the install is triggered
+- over-writing an existing "Install macOS Foo.app" the user might have downloaded themselves (and possibly a different version that was there for a specific reason).
+
+Other issues to solve:  
+
+- After installing macOS, the installer removes "Install macOS Sierra.app" from /Applications. When Munki next runs, if the `copy_from_dmg` item was still listed in managed_installs, Munki would re-download and re-install it. One could work around that with a custom installcheck_script, but that's additional work and complexity for the Munki admin.
+- How to make an understandable workflow using `munkiimport` to help the admin create a functional two-stage (two item) OS install.
+
+If you want to play with the idea:
+
+- Ensure /Applications/Install macOS Sierra.app exists on the admin machine.
+- Use the munkiimport in the Munki3 branch to import it into your repo.
+- Use an earlier version of Munki to create and import a "normal" copy_from_dmg item from that Install macOS Sierra.app.
+- Make a dmg containing a symlink pointing to /Applications/Install macOS Sierra.app.
+- Replace the dmg imported in step 2 with this symlink-containing-dmg.
+- Edit the corresponding pkginfo: update the installer_item_hash and installer_size, and add a requires array with a single item pointing to the "normal" copy_from_dmg item containing Install macOS Sierra.app.
+
+If this two-stage implementation sounds useful, please start a discussion on munki-dev.
