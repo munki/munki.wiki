@@ -2,7 +2,7 @@
 
 These are development notes for work on adding "native" support for using the `startosinstall` tool – included inside the macOS installer application since 10.11 – to install macOS upgrades.
 
-This feature might or might not be added to Munki 3 depending on the results of testing and feedback.
+This feature is slated to be part of Munki 3 depending on the results of testing and feedback.
 
 ### Rationale
 
@@ -14,19 +14,20 @@ Given the breakage and the pace of change, it seems prudent to focus efforts on 
 
 ### Code location
 
-Code is in the Munki3_macosinstall branch.  
-`./code/tools/make_munki_mpkg_from_git.sh -b Munki3_macosinstall` to build an installer package.  
-Pre-built packages may be found here: https://munkibuilds.org/_branches/Munki3_macosinstall/
+Code is in the Munki3 branch.  
+`./code/tools/make_munki_mpkg_from_git.sh -b Munki3` to build an installer package.  
+Pre-built packages may be found here: https://munkibuilds.org/_branches/Munki3/
 
 ### How to test
 
 I recommend using a VM for early testing and using snapshots to quickly roll back to pre-testing state.
-Install a Munki3_macosinstall package on the testing VM.
+Install a Munki3 package on the testing VM.
 
 #### Importing a macOS installer
 
-`munkiimport`, `makepkginfo`, and `iconimporter` now support "Install macOS" applications containing the `startosinstall` tool.  
-Use `munkiimport /Applications/Install macOS Sierra.app` to wrap the installer in a disk image and import it into your Munki repo.
+`munkiimport`, `makepkginfo`, and `iconimporter` now have support for macOS installers.
+
+Use `munkiimport /Applications/Install macOS Sierra.app` to wrap the installer in a disk image and import it into your Munki repo. You may also import an existing diskimage containing a copy of "Install macOS Sierra.app".
 
 Add the item to a manifest as you would any other Munki item.
 
@@ -59,12 +60,12 @@ If this two-step implementation sounds useful, please start a discussion on munk
 ### Topics of investigation
 
 - What OS versions are supported for running `startosinstall`?  
-  Testing by Eric Holtam, Clayton Burlison and myself seems to indicate that we should be able to successfully update to 10.12.x from 10.8-10.11. See https://docs.google.com/spreadsheets/d/19PmHyriABFeJZ2NluIDPh9BTlwJYmy_fUAI5p4P2bb0/
+   - Testing by Eric Holtam, Clayton Burlison and myself seems to indicate that we should be able to successfully update to 10.12.x from 10.8-10.11. See https://docs.google.com/spreadsheets/d/19PmHyriABFeJZ2NluIDPh9BTlwJYmy_fUAI5p4P2bb0/
 
 - Which "Install macOS/OS X" applications actually work with this implementation, especially at the loginwindow (with no active user session)?  
-  The decision has been made to support only "Install macOS Sierra.app" at this time, with the hope that the 10.13 installer will work as well (or better). "Install OS X El Capitan.app" will not be supported.
+  - The decision has been made to support only "Install macOS Sierra.app" at this time, with the hope that the 10.13 installer will work as well (or better). "Install OS X El Capitan.app" will not be supported.
 
-- How we might handle FileVault authenticate restarts (since `startosinstall` triggers the reboot, it looks difficult to trigger an auth restart, even if we had access to the correct credentials).
+- How we might handle FileVault authenticate restarts (since `startosinstall` triggers the reboot, it looks difficult to trigger an auth restart, even if we had access to the correct credentials)?
 
 ### Other work to be done
 
