@@ -12,6 +12,8 @@ All the new features listed under [Munki 3 new features](#munki-3-new-features) 
 
 ### Munki 3 new features:
 
+* "Native" support for macOS installation applications (Like "Install macOS Sierra.app"). See https://github.com/munki/munki/wiki/startosinstall-notes
+
 * Support for authorized restarts. See [[Authorized Restarts]].
 
 * Repo plugin support contributed by Centrify.
@@ -38,8 +40,6 @@ See [Featured Items](Featured-Items-in-Managed-Software-Center).
 
 
 ### Other possible changes:
-
-* "Native" support for macOS installation applications (Like "Install macOS Sierra.app"). See https://github.com/munki/munki/wiki/startosinstall-notes
 
 * Merging in the functionality of [munki-facts](https://github.com/munki/munki-facts)
 
