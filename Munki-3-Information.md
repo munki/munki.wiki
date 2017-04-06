@@ -46,10 +46,6 @@ See [[Repo Plugins]].
 
 * Merging in the functionality of [munki-facts](https://github.com/munki/munki-facts)
 
-* Moving the bulk of Munki code out of /usr/local/munki and to some other location, likely under /Library. This definitely will require launchd changes that will require a restart. If this happens, it's likely the /usr/local/munki directory will still exist, but will be populated with symlinks pointing to the new home for the tools. This will mitigate against having virtually all the existing documentation becoming very wrong and will also help third-party scripts and tools that expect the Munki tools and libs to be under /usr/local/munki.  
-So why even do this? The Homebrew installer stomps on everything under /usr/local, changing ownership (and mode?) It's unfortunate that a single vendor's badly-behaved product is having us contemplate such a disruptive change.  
-_(Update: it appears Homebrew has addressed this behavior in their installer. This makes this move less needed.)_
-
 ### Not planned at this time:
 
 - Removing support for http
@@ -59,3 +55,4 @@ _(Update: it appears Homebrew has addressed this behavior in their installer. Th
 - Certificate pinning
 - Changing identifiers from com.googlecode.munki.* to anything else
 - Bundling Python and PyObjC
+- Moving the bulk of Munki code out of /usr/local/munki and to some other location. This was considered to avoid bad behavior by the Homebrew installer -- it stomped on everything under /usr/local, changing ownership (and mode?). Homebrew has addressed this behavior in their installer.
