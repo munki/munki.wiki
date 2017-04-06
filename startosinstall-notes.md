@@ -1,3 +1,9 @@
+_Built-in support for the import and use of macOS Installer applications to perform macOS upgrades_
+
+>Note: This page documents functionality that will be included in a future release of Munki. To use/experiment with this functionality you may need to build and install Munki from source code.
+>
+>This functionality is a work-in-progress and may change dramatically before release. Do not use this in production yet.
+
 ### What is this?
 
 These are development notes for work on adding "native" support for using the `startosinstall` tool – included inside the macOS installer application since 10.11 – to install macOS upgrades.
