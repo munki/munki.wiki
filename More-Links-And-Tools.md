@@ -9,6 +9,7 @@ Here you'll find additional links and tools of interest to Munki admins.
 <table>
   <tr><td>[[Munki Auto-Builds|https://munkibuilds.org]]</td><td>Automatically-generated package builds of current Munki git repo</td></tr>
   <tr><td>[[AutoPkg|https://autopkg.github.io/autopkg/]]</td><td>Recipes for downloading and preparing updates for your Munki repo</td></tr>
+  <tr><td>[[AutoPkgr|https://github.com/lindegroup/autopkgr]]</td><td>AutoPkgr is a free Mac app that makes it easy to install and configure AutoPkg.</td></tr>
   <tr><td>[[Reposado|https://github.com/wdas/reposado]]</td><td>Replacement for Apple's Software Update service; runs on virtually any host OS or hardware</td></tr>
   <tr><td>[[MunkiAdmin|https://github.com/hjuutilainen/munkiadmin]]</td><td>Cocoa GUI app for managing a Munki repo</td></tr>
   <tr><td>[[munki-in-a-box|https://github.com/tbridge/munki-in-a-box]]</td><td>Script to quickly setup a Munki server, complete with AutoPkg and MunkiAdmin on OS X Server</td></tr>
