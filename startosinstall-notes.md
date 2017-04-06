@@ -2,7 +2,7 @@
 
 These are development notes for work on adding "native" support for using the `startosinstall` tool – included inside the macOS installer application since 10.11 – to install macOS upgrades.
 
-This feature is slated to be part of Munki 3 depending on the results of testing and feedback.
+This feature is planned to be part of Munki 3 depending on the results of testing and feedback.
 
 ### Rationale
 
