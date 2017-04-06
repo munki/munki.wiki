@@ -1,3 +1,9 @@
+_Admin tool plug-in support for different types of Munki repos_
+
+>Note: This page documents functionality that will be included in a future release of Munki. To use/experiment with this functionality you may need to build and install Munki from source code.
+>
+>This functionality is a work-in-progress and may change dramatically before release. Do not use this in production yet.
+
 ### Introduction
 Munki 3 has planned support for repo plugins: adapters that allow the Munki command-line admin tools to work with repos that aren't local file-based repos, or to add extra capabilities to the tools.
 
