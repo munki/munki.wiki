@@ -6,15 +6,15 @@ This feature is planned to be part of Munki 3 depending on the results of testin
 
 ### Rationale
 
-10.12.4 dealt a serious blow to the `createosxinstallpkg` toolset: Apple changes make it now impossible to include additional packages as part of the install. Additionally, they changed the location and functionality of `brtool`, a tool used to set up the macOS install boot on CoreStorage volumes. It's possible that with time and effort, we'll get `createosxinstallpkg` working again under 10.12.4, but it appears that the ability to add additional packages is lost forever.
+10.12.4 dealt a serious blow to the [`createOSXinstallPkg` toolset](https://github.com/munki/createOSXinstallPkg): Apple changes make it now impossible to include additional packages as part of the install. Additionally, they changed the location and functionality of `brtool`, a tool used to set up the macOS install boot on CoreStorage volumes. It's possible that with time and effort, we'll get `createosxinstallpkg` working again under 10.12.4, but it appears that the ability to add additional packages is lost forever.
 
-In addition, if one examines the contents of the `/macOS Install Data` folder after a `createosxinstallpkg` package completes preparation for a macOS install, and compares that to the contents of the `/macOS Install Data` folder after `startosinstall` completes preparation for a macOS install, it's clear that `createosxinstallpkg` does not set things up the same way -- that over time, Apple has changed details of the set up process, and `createosxinstallpkg` has not kept pace.
+In addition, if one examines the contents of the `/macOS Install Data` folder after a `createOSXinstallPkg` package completes preparation for a macOS install, and compares that to the contents of the `/macOS Install Data` folder after `startosinstall` completes preparation for a macOS install, it's clear that `createOSXinstallPkg` does not set things up the same way -- that over time, Apple has changed details of the set up process, and `createOSXinstallPkg` has not kept pace.
 
-Given the breakage and the pace of change, it seems prudent to focus efforts on a mechanism that is at least somewhat-Apple supported, even if it provides less flexibility and functionality than `createosxinstallpkg` did.
+Given the breakage and the pace of change, it seems prudent to focus efforts on a mechanism that is at least somewhat-Apple supported, even if it provides less flexibility and functionality than `createOSXinstallPkg` did.
 
 ### Code location
 
-Code is in the [Munki3 branch](https://github.com/munki/munki/tree/Munki3).  
+Code with `startosinstall` support is in the [Munki3 branch](https://github.com/munki/munki/tree/Munki3).  
 `./code/tools/make_munki_mpkg_from_git.sh -b Munki3` to build an installer package.  
 Pre-built packages may be found here: https://munkibuilds.org/_branches/Munki3/
 
