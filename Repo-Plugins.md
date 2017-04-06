@@ -16,7 +16,7 @@ repo plugins are written in Python and installed the the munkilib/munkirepo dire
 
 * **MWA2APIRepo** - a proof-of-concept/demonstration plugin that talks to a remote repo via the [MWA2 API](https://github.com/munki/mwa2/wiki/API-notes). It requires the [latest MWA2 code from GitHub](https://github.com/munki/mwa2).
 
-Additional repo plugins are welcome however we currently wish to have those maintained outside of the core munki code. If you have created a plugin and would like to make it more visibile please add it to the following section, [Community Plugins](#community-plugins).
+Additional repo plugins are welcome however we currently wish to have those maintained outside of the core munki code. If you have created a plugin and would like to make it more visible please add it to the following section, [Community Plugins](#community-plugins).
 
 ### Command-line tools
 These command-line admin tools have been updated to use the new-style repo plugins:
