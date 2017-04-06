@@ -16,6 +16,7 @@
 * [[Authorized Restarts]]
 * [[Repo Plugins]]
 * [masOS Installer Application support](startosinstall-notes)
+* [[Allowing Untrusted Packages]]
 
 ### New in Munki 2
 - [Introduction](Munki2-Introduction)
