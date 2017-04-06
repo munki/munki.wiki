@@ -1,3 +1,9 @@
+_Support for authorized restarts of FileVault 2 volumes_
+
+> Note:
+> This page documents functionality that will be included in a future release
+> of Munki. To use/experiment with this functionality you may need to build
+> and install Munki from source code.
 >### Important note
 >
 >This is a new feature added [here.](https://github.com/munki/munki/commit/5ae397eee4e7ce3023deccc9452ec4969984cd26) -- It is not yet in an official release.
