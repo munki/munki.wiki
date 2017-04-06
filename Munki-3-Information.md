@@ -14,6 +14,10 @@ There are no server-side/repo-side changes in Munki 3. You can test Munki 3 clie
 
 You probably should exercise a bit more caution when testing the command-line admin tools in Munki 3: like any tool that can create, edit and delete data, they have the potential of making undesirable changes to the contents of your Munki repo(s). Make sure you have good backups of your Munki repo(s) (which is good advice in any case).
 
+#### Self-contained testing with virtual machines
+
+It's possible to set up a local Munki repo on a testing machine (or even your daily driver) using the [Demo Setup](https://github.com/munki/munki/wiki/Demonstration-Setup). You can then use one or more macOS virtual machines (maybe even via the new "free" Parallels Desktop Lite on the Mac App Store) and point them to the host machine as the Munki server. (I suppose you could even set up a VM as the Munki server if you wished.) This testing method is very convenient and powerful, since you can take advantage of VM snapshots to quickly revert machines to a prior state to repeat certain tests.
+
 ### Munki 3 new features:
 
 * "Native" support for macOS installation applications (Like "Install macOS Sierra.app"). See https://github.com/munki/munki/wiki/startosinstall-notes
