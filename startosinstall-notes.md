@@ -6,7 +6,7 @@ This feature is planned to be part of Munki 3 depending on the results of testin
 
 ### Rationale
 
-10.12.4 dealt a serious blow to the [`createOSXinstallPkg` toolset](https://github.com/munki/createOSXinstallPkg): Apple changes make it now impossible to include additional packages as part of the install. Additionally, they changed the location and functionality of `brtool`, a tool used to set up the macOS install boot on CoreStorage volumes. It's possible that with time and effort, we'll get `createosxinstallpkg` working again under 10.12.4, but it appears that the ability to add additional packages is lost forever.
+10.12.4 dealt a serious blow to the [`createOSXinstallPkg` toolset](https://github.com/munki/createOSXinstallPkg): Apple changes make it now impossible to include additional packages as part of the install. Additionally, they changed the location and functionality of `brtool`, a tool used to set up the macOS install boot on CoreStorage volumes. It's possible that with time and effort, we'll get `createOSXinstallPkg` working again under 10.12.4, but it appears that the ability to add additional packages is lost forever.
 
 In addition, if one examines the contents of the `/macOS Install Data` folder after a `createOSXinstallPkg` package completes preparation for a macOS install, and compares that to the contents of the `/macOS Install Data` folder after `startosinstall` completes preparation for a macOS install, it's clear that `createOSXinstallPkg` does not set things up the same way -- that over time, Apple has changed details of the set up process, and `createOSXinstallPkg` has not kept pace.
 
