@@ -67,6 +67,8 @@ The current plan is to support only Sierra installers; `startosinstall` was adde
 
 - Localization of the new messages that appear when installing macOS.
 
+----
+
 ### Addendum: Implementation alternative
 
 I'd given some thought to a two-stage option: You'd define a "normal" `copy_from_dmg` item that simply copied the "Install macOS Foo.app' application to /Applications. A second item, which would require the first, did the actual running of `startosinstall`.
