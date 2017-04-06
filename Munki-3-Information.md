@@ -10,6 +10,8 @@ Prebuilt packages _may_ be found at: https://munkibuilds.org/_branches/Munki3/
 
 All the new features listed under [Munki 3 new features](#munki-3-new-features) are ready for testing. The more testing and feedback they get, the faster Munki 3 will be released.
 
+There are no server-side/repo-side changes in Munki 3. You can test Munki 3 clients in an environment containing Munki 2 clients. In most cases, Munki 2 clients will ignore the new features in Munki 3. The major exception here is `startosinstall`/Install macOS Sierra support. Munki 2 clients will not attempt to install these, but won't exactly ignore them, either: they will report errors for these items if they are in their managed_installs.
+
 ### Munki 3 new features:
 
 * "Native" support for macOS installation applications (Like "Install macOS Sierra.app"). See https://github.com/munki/munki/wiki/startosinstall-notes
