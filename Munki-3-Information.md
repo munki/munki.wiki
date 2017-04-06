@@ -29,7 +29,10 @@ See [[Repo Plugins]].
   See [[Notification Center Support]].
 
 * Support for a new "Featured" psuedo-category to be used with Managed Software Center. If there are optional installs that are marked as "Featured", the display of All optional installs in MSC app will be replaced by a display of Featured items.  
-See [Featured Items](Featured-Items-in-Managed-Software-Center).
+  See [Featured Items](Featured-Items-in-Managed-Software-Center).
+
+* Support for allowing the install of packages signed with untrusted or expired certificates.  
+  See [[Allowing Untrusted Packages]].
 
 * A major refactoring of the code base, which should make it easier to add additional features in the future.
 
