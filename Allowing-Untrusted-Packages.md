@@ -56,8 +56,8 @@ Munki 3 will support an optional key added to the pkginfo for Apple package inst
 ```
 Adding `allow_untrusted` = True to a pkginfo for an Apple package installer item will cause Munki to add the `-allowUntrusted` option when using `/usr/sbin/installer` to install a package. From `man installer`:
 ```
-     -allowUntrusted
-             Allow install of a package signed by an untrusted (or expired) certificate.
+-allowUntrusted
+       Allow install of a package signed by an untrusted (or expired) certificate.
 ```
 
 With this new feature, and with the proper key and value added to the pkginfo for Lightroom 5.7, the `managedsoftwareupdate` session now looks like this:
