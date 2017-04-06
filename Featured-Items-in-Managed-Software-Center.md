@@ -1,3 +1,5 @@
+_Support for displaying "Featured Items" in Managed Software Center_
+
 > Note:
 > This page documents functionality that will be included in a future release
 > of Munki. To use/experiment with this functionality you may need to build
