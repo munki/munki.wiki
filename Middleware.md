@@ -139,4 +139,5 @@ These are all the options that can be changed with the middleware. Most of the t
 Here are some middleware modules to try:
 
 Munki repo on S3 storage: https://github.com/waderobson/s3-auth  
-Munki repo on Google Cloud Storage: https://github.com/waderobson/gcs-auth
+Munki repo on Google Cloud storage: https://github.com/waderobson/gcs-auth  
+Munki repo on CloudFront storage: https://github.com/AaronBurchfield/CloudFront-Middleware
