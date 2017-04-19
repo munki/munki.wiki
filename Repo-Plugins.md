@@ -187,4 +187,4 @@ Doing git commit: gneagle created 'manifests/yet_another_manifest' via manifestu
 ### Community Plugins
 If you experience issues with a plugin please make sure to send that issue to the correct repo. 
 
-* Example Repo Plugin: https://some/path/on/the/internet
+* s3Repo: https://github.com/clburlison/Munki-s3Repo-Plugin
