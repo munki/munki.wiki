@@ -15,7 +15,7 @@
 * [Featured Items](Featured-Items-in-Managed-Software-Center)
 * [[Authorized Restarts]]
 * [[Repo Plugins]]
-* [masOS Installer Application support](startosinstall-notes)
+* [macOS Installer Application support](startosinstall-notes)
 * [[Allowing Untrusted Packages]]
 
 ### New in Munki 2
