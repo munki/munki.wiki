@@ -19,7 +19,7 @@ All the requirements listed here must be met. If even one is not met Munki will 
 
 ### Munki
 
-In order for Munki to perform an authorized restart it needs to have the following [preferences] (https://github.com/munki/munki/wiki/Preferences) configured.
+In order for Munki to perform an authorized restart it needs to have the following [[Preferences]] configured.
 
 #### PerformAuthRestarts (boolean)
 
