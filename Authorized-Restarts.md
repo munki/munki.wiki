@@ -11,15 +11,15 @@ _Support for authorized restarts of FileVault 2 volumes_
 
 ## Introduction
 
-As of munki tools version 2.8.2.2878, munki has the ability to perform a Filevault 2 Authorized Restart. If all the below requirements are met munki will attempt to perform an authrestart instead of a normal restart. This restarts the system, bypassing the initial unlock. This is useful for when doing full OS upgrades, it allows munki to mimic the workflow similar to that of Apple's Install macOS.app.
+Munki 3 will add the ability to perform a Filevault 2 Authorized Restart. If all the below requirements are met Munki will attempt to perform an authrestart instead of a normal restart. This restarts the system, bypassing the initial unlock. This is useful for when doing full OS upgrades, it allows Munki to mimic the workflow similar to that of Apple's Install macOS.app.
 
 ## Requirements
 
-All the requirements listed here must be met. If even one is not met munki will perform a normal restart. 
+All the requirements listed here must be met. If even one is not met Munki will perform a normal restart. 
 
-### munki
+### Munki
 
-In order for munki to perform an authorized restart it needs to have the following [preferences] (https://github.com/munki/munki/wiki/Preferences) configured.
+In order for Munki to perform an authorized restart it needs to have the following [preferences] (https://github.com/munki/munki/wiki/Preferences) configured.
 
 #### PerformAuthRestarts (boolean)
 
@@ -40,13 +40,13 @@ The `RecoveryKeyFile` preference key should be set to the path of a plist file o
 </plist>
 ```
 
-### system
+### OS/Hardware Requirements
 
-Not all versions of macOS and not all hardware types are capable of performing authrestarts. munki uses `fdesetup` to check to make sure the machine meets the necessary criteria as well as for the restart.
+Not all versions of macOS and not all hardware types are capable of performing authrestarts. Munki uses `fdesetup` to check to make sure the machine meets the necessary criteria as well as for the restart.
 
 ##### isactive
 
-munki will check to make sure filevault is active (on). If filevault isn't on you probably don't need to be performing an authorized restart. This is checked by running `/usr/bin/fdesetup isactive`
+munki will check to make sure FileVault is active (on). If FileVault isn't on you probably don't need to be performing an authorized restart. This is checked by running `/usr/bin/fdesetup isactive`
  
 ##### supportsauthrestart
 
