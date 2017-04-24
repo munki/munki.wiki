@@ -51,7 +51,7 @@ If you answer 'yes', the pkginfo is opened in your editor of choice.
 - The pkginfo is saved to a temp file before it is opened in the text editor, so don't be concerned about the strange path you might see.
 
 ### Other notes
-`makecatalogs` works with the MWA2APIRepo but is very slow due to all the web calls neeed to get every icon and pkginfo item. A future version of the code will allow a plugin to tell the repo to makecatalogs itself: so for the MWA2API, it would trigger the MWA2 code to do the catalog rebuild.
+`makecatalogs` works with the MWA2APIRepo but is very slow due to all the web calls need to get every icon and pkginfo item. A future version of the code will allow a plugin to tell the repo to makecatalogs itself: so for the MWA2API, it would trigger the MWA2 code to do the catalog rebuild.
 
 `iconimporter` has to download dmgs and pkgs from the repo in order to process them for possible icons. This is slower and uses more disk than the direct file access possible when only file-based repos were supported. Running `iconimporter` against an entire repo should be an infrequent operation, so it's not likely this is worth optimizing in any way.
 
