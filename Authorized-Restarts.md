@@ -61,10 +61,10 @@ If you decide to use a RecoveryKeyFile, note that leaving a recovery key or pass
 -----
 #### Implementation notes for auth restarts with user-provided password
 
-Munki 3 (as of https://github.com/munki/munki/commit/98a489298536e24048244ca51d72f4c8c0fdb084) adds a new authrestartd daemon. MSC.app uses UNIX/POSIX sockets to communicate with the daemon, which can run `fdesetup` commands as root, and allow MSC.app to tell if FileVault is on, if authrestart is supported, and if the current user is in the list of FileVault users. After asking for and getting a password from the user, MSC.app communicates again with the authrestartd daemon and sends it the password, which the daemon stores in memory. Soon after, MSC.app triggers a logout.
+Munki 3 (as of https://github.com/munki/munki/commit/98a489298536e24048244ca51d72f4c8c0fdb084) adds a new `authrestartd` daemon. MSC.app uses UNIX/POSIX sockets to communicate with the daemon, which can run `fdesetup` commands as root, and allow MSC.app to tell if FileVault is on, if authrestart is supported, and if the current user is in the list of FileVault users. After asking for and getting a password from the user, MSC.app communicates again with the `authrestartd` daemon and sends it the password, which the daemon stores in memory. Soon after, MSC.app triggers a logout.
 
-When the loginwindow loads, a launchd job causes /usr/local/munki/managedsoftwareupdate to run and install pending updates. After the install, if a restart is required, managedsoftware center uses UNIX/POSIX sockets to communicate with authrestartd and asks authrestartd to perform the restart.
+When the loginwindow loads, a launchd job causes `/usr/local/munki/managedsoftwareupdate` to run and install pending updates. After the install, if a restart is required, `managedsoftwareupdate` uses UNIX/POSIX sockets to communicate with `authrestartd` and asks authrestartd to perform the restart.
 
-authrestartd, running as root, uses the password it has in memory to perform an authrestart if possible, falling back to a normal restart.
+`authrestartd`, running as root, uses the password it has in memory to perform an authrestart if possible, falling back to a normal restart.
 
-The user password is never written to disk, and is only stored in memory by authrestartd. Authrestartd does not ever communicate the stored password to any process other than `fdesetup`.
+The user password is never written to disk, and is only stored in memory by `authrestartd`. `authrestartd` does not ever communicate the stored password to any process other than `fdesetup`.
