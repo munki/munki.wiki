@@ -11,11 +11,9 @@ _Support for authorized restarts of FileVault 2 volumes_
 
 ## Introduction
 
-Munki 3 will add the ability to perform a Filevault 2 Authorized Restart. If all the below requirements are met Munki will attempt to perform an authrestart instead of a normal restart. This restarts the system, bypassing the initial unlock. This is useful for when doing full OS upgrades, it allows Munki to mimic the workflow similar to that of Apple's Install macOS.app.
+Munki 3 will add the ability to perform Filevault 2 Authorized Restarts. If all the below requirements are met Munki will attempt to perform an authrestart instead of a normal restart. This restarts the system, bypassing the initial unlock. This is especially useful for when doing full OS upgrades, as the actual OS install does not happen until after an initial reboot.
 
-## Requirements
-
-All the requirements listed here must be met. If even one is not met Munki will perform a normal restart. 
+## Requirements 
 
 ### Munki
 
@@ -23,11 +21,11 @@ In order for Munki to perform an authorized restart it needs to have the followi
 
 #### PerformAuthRestarts (boolean)
 
-The `PerformAuthRestarts` preference key must be set to a boolean value of True.
+The `PerformAuthRestarts` preference key must be set to a boolean value of True. This key defaults to False -- Munki admins must opt into Authorized Restarts since there may be some security implications.
 
-#### RecoveryKeyFile (string)
+#### RecoveryKeyFile (string) (optional)
 
-The `RecoveryKeyFile` preference key should be set to the path of a plist file on the system that contains the credentials used to authenticate with filevault for the restart. e.g. `/var/root/restart.plist` This plist file should contain a key `RecoveryKey` with the value set to either a recovery key or the password of an authorized user enabled in filevault. An example of the file is below.
+The `RecoveryKeyFile` preference key may be set to the path of a plist file that contains the credentials used to perform an authrestart. e.g. `/var/root/restart.plist` This plist file should contain a key `RecoveryKey` with the value set to either a personal/individual recovery key or the password of an authorized user enabled in FileVault. An example of the file is below.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -40,13 +38,17 @@ The `RecoveryKeyFile` preference key should be set to the path of a plist file o
 </plist>
 ```
 
+If a RecoveryKeyFile is not specified, or is specified and the file does not exist or is in the wrong format, Managed Software Center will prompt for a password if:
+- Pending updates require a restart.
+- The current user is in the list of FileVault authorized users.
+
 ### OS/Hardware Requirements
 
 Not all versions of macOS and not all hardware types are capable of performing authrestarts. Munki uses `fdesetup` to check to make sure the machine meets the necessary criteria as well as for the restart.
 
 ##### isactive
 
-munki will check to make sure FileVault is active (on). If FileVault isn't on you probably don't need to be performing an authorized restart. This is checked by running `/usr/bin/fdesetup isactive`
+Munki will check to make sure FileVault is active (on). If FileVault isn't on you probably don't need to be performing an authorized restart. This is checked by running `/usr/bin/fdesetup isactive`
  
 ##### supportsauthrestart
 
@@ -54,4 +56,15 @@ The authorized restart ability works on 10.8(+) and must also have supported har
 
 ## WARNING!
 
-Leaving a recovery key or password on disk may pose an additional security risk. The use of this feature is up to the discretion of the admin.
+If you decide to use a RecoveryKeyFile, note that leaving a recovery key or password on disk may pose an additional security risk. The use of this feature is up to the discretion of the admin.
+
+-----
+#### Implementation notes for auth restarts with user-provided password
+
+Munki 3 adds a new authrestartd daemon. MSC.app uses UNIX/POSIX sockets to communicate with the daemon, which can run `fdesetup` commands as root, and allow MSC.app to tell if FileVault is on, if authrestart is supported, and if the current user is in the list of FileVault users. After asking for and getting a password from the user, MSC.app communicates again with the authrestartd daemon and sends it the password, which the daemon stores in memory. Soon after, MSC.app triggers a logout.
+
+When the loginwindow loads, a launchd job causes /usr/local/munki/managedsoftwareupdate to run and install pending updates. After the install, if a restart is required, managedsoftware center uses UNIX/POSIX sockets to communicate with authrestartd and asks authrestartd to perform the restart.
+
+authrestartd, running as root, uses the password it has in memory to perform an authrestart if possible, falling back to a normal restart.
+
+The user password is never written to disk, and is only stored in memory by authrestartd. Authrestartd does not ever communicate the stored password to any process other than `fdesetup`.
