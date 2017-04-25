@@ -61,7 +61,8 @@ The current plan is to support only Sierra installers; `startosinstall` was adde
 - Which "Install macOS/OS X" applications actually work with this implementation, especially at the loginwindow (with no active user session)?  
   - The decision has been made to support only "Install macOS Sierra.app" at this time, with the hope that the 10.13 installer will work as well (or better). "Install OS X El Capitan.app" will not be supported, and prior OS installers did not contain the `startosinstall` tool. Use the [`createOSXinstallPkg` tool](https://github.com/munki/createOSXinstallPkg) to create installer packages for older versions of OS X.
 
-- How we might handle FileVault authenticate restarts (since `startosinstall` triggers the reboot, it looks difficult to trigger an auth restart, even if we had access to the correct credentials)? **UPDATE**: Beta 5 adds support for auth restarts. See [[Authorized Restarts]]
+- How we might handle FileVault authenticate restarts (since `startosinstall` triggers the reboot, it looks difficult to trigger an auth restart, even if we had access to the correct credentials)?
+  - **UPDATE**: Beta 5 adds support for auth restarts. See [[Authorized Restarts]]
 
 ### Other work to be done
 
