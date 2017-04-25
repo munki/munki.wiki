@@ -1,6 +1,9 @@
 ### Managed Software Update Localizable.strings
 
 Password dialog for FileVault authorized restarts
+
+![](https://github.com/munki/munki/wiki/images/auth_restart_dialog.png)
+
 ```
     /* Password prompt title */
         en: Managed Software Center wants to unlock the startup disk after restarting to complete all pending updates.
