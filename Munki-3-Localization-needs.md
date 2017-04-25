@@ -1,0 +1,106 @@
+### Managed Software Update Localizable.strings
+
+Password dialog for FileVault authorized restarts
+```
+    /* Password prompt title */
+        en: Managed Software Center wants to unlock the startup disk after restarting to complete all pending updates.
+        da: 
+        de: 
+        es: 
+        fi: 
+        fr: 
+        it: 
+        ja: 
+        nb: 
+        nl: 
+        ru: 
+        sv: 
+        
+    /* Password explanation */
+        en: To allow this, enter your login password.
+        da: 
+        de: 
+        es: 
+        fi: 
+        fr: 
+        it: 
+        ja: 
+        nb: 
+        nl: 
+        ru: 
+        sv: 
+
+    /* Password label */ (jp and ru only)
+        en: Password:
+        jp: 
+        ru:
+        
+    /* Allow button text */ (jp and ru only)
+        en: Allow
+        jp: 
+        ru: 
+
+    /* Deny button text */ (jp and ru only)
+        en: Deny
+        jp: 
+        ru: 
+```
+other strings -- es and ru only:
+```
+/* System configuration problem alert title */ (es and ru only)
+    en: System configuration problem
+    es: 
+    ru: 
+    
+/* System configuration problem alert detail */ (es and ru only)
+    en: A systems configuration issue is preventing Managed Software Center from operating correctly. The reported issue is: 
+    es: 
+    ru: 
+```
+
+### MunkiStatus Localizable.strings
+
+Status messages for macOS upgrade installs
+```
+    /* managedsoftwareupdate message */
+        en: Starting macOS upgrade...
+        da: Starter macOS-opgradering...
+        de: macOS Upgrade wird gestartet...
+        es: 
+        fi: 
+        fr: 
+        it: 
+        ja: 
+        nb: 
+        nl: 
+        ru: 
+        sv: 
+
+    /* managedsoftwareupdate message */
+        en: Preparing to run macOS Installer...
+        da: 
+        de: 
+        es: 
+        fi: 
+        fr: 
+        it: 
+        ja: 
+        nb: 
+        nl: 
+        ru: 
+        sv: 
+
+    /* managedsoftwareupdate message */
+        en: System will restart and begin upgrade of macOS.
+        da: 
+        de: 
+        es: 
+        fi: 
+        fr: 
+        it: 
+        ja: 
+        nb: 
+        nl: 
+        ru: 
+        sv: 
+```
