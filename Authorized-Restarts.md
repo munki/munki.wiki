@@ -68,3 +68,6 @@ When the loginwindow loads, a launchd job causes `/usr/local/munki/managedsoftwa
 `authrestartd`, running as root, uses the password it has in memory to perform an authrestart if possible, falling back to a normal restart.
 
 The user password is never written to disk, and is only stored in memory by `authrestartd`. `authrestartd` does not ever communicate the stored password to any process other than `fdesetup`.
+
+#### Localization notes
+See https://github.com/munki/munki/wiki/Munki-3-Localization-needs
