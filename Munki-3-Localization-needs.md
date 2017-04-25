@@ -56,6 +56,17 @@ other strings -- es and ru only:
     en: A systems configuration issue is preventing Managed Software Center from operating correctly. The reported issue is: 
     es: 
     ru: 
+
+/* FeaturedLabel */
+    en: Featured
+    es: 
+    ru: 
+
+/* FeaturedItemsHeaderText */
+    en: Featured items
+    es: 
+    ru: 
+
 ```
 
 ### MunkiStatus Localizable.strings
