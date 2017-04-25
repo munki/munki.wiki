@@ -66,6 +66,7 @@ The current plan is to support only Sierra installers; `startosinstall` was adde
 ### Other work to be done
 
 - Localization of the new messages that appear when installing macOS.
+- See [[Munki 3 Localization needs]]
 
 ----
 
