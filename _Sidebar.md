@@ -17,6 +17,7 @@
 * [[Repo Plugins]]
 * [macOS Installer Application support](startosinstall-notes)
 * [[Allowing Untrusted Packages]]
+* [[Munki 3 Localization needs]]
 
 ### New in Munki 2
 - [Introduction](Munki2-Introduction)
