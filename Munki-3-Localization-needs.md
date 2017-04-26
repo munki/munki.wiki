@@ -8,7 +8,7 @@ Password dialog for FileVault authorized restarts
     /* Password prompt title */
         en: Managed Software Center wants to unlock the startup disk after restarting to complete all pending updates.
         da: 
-        de: Die geführte Softwareaktualisierung möchte nach dem Neustart die Startplatte entsperren um alle anstehenden Aktualisierungen abzuschließen
+        de: Die geführte Softwareaktualisierung möchte nach einem Neustart das Startvolume entsperren, um alle anstehenden Aktualisierungen abzuschließen.
         es: 
         fi: 
         fr: 
@@ -22,7 +22,7 @@ Password dialog for FileVault authorized restarts
     /* Password explanation */
         en: To allow this, enter your login password.
         da: 
-        de: Um dies zu ermöglichen bitte das Anmeldepasswort eingeben
+        de: Bitte geben Sie Ihr Anmeldekennwort ein, um dies zu ermöglichen.
         es: 
         fi: 
         fr: 
@@ -107,7 +107,7 @@ Status messages for macOS upgrade installs
     /* managedsoftwareupdate message */
         en: System will restart and begin upgrade of macOS.
         da: 
-        de: Das System wird neu gestartet und die Aktualisierung von macOS begonnen...
+        de: Das System wird neu gestartet und die Aktualisierung von macOS begonnen.
         es: 
         fi: 
         fr: 
