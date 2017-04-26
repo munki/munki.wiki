@@ -47,12 +47,7 @@ See [[Repo Plugins]].
 
 ### Features removed in Munki 3:
 
-* Support for 10.6 and 10.7. No intentional breakage just yet, but no testing will be done on these OS versions and no 10.6 and 10.7 specific fixes are likely. (Recent testing I've done has shown there are some issues with the current MSC.app under 10.6.8 that no-one has reported to me, so I'm inclined to suspect that very, very few people are still using 10.6.8 in any significant capacity.)
-
-
-### Other possible changes:
-
-* Merging in the functionality of [munki-facts](https://github.com/munki/munki-facts)
+* Support for 10.6 and 10.7. No intentional breakage just yet, but no testing will be done on these OS versions and no 10.6 and 10.7 specific fixes are likely. (Recent testing I've done has shown there are some issues with the current MSC.app under 10.6.8 that no-one has reported to me, so I'm inclined to suspect that very, very few people are still using Munki with 10.6.8 in any significant capacity.)
 
 ### Not planned at this time:
 
@@ -61,6 +56,7 @@ See [[Repo Plugins]].
 - Removing the 'http://munki' bootstrapping default
 - Support for code signing catalogs and manifests
 - Certificate pinning
-- Changing identifiers from com.googlecode.munki.* to anything else
+- Changing bundle and launchd identifiers from com.googlecode.munki.* to anything else
 - Bundling Python and PyObjC
+- Merging in the functionality of [munki-facts](https://github.com/munki/munki-facts)
 - Moving the bulk of Munki code out of /usr/local/munki and to some other location. This was considered to avoid bad behavior by the Homebrew installer -- it stomped on everything under /usr/local, changing ownership (and mode?). Homebrew has addressed this behavior in their installer.
