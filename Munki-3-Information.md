@@ -24,6 +24,10 @@ It's possible to set up a local Munki repo on a testing machine (or even your da
 
 * Support for authorized restarts. See [[Authorized Restarts]].
 
+* Notification Manager notification support.
+  This requires some launchd changes that will probably require a restart when upgrading from Munki 2.x to 3.x.  
+  See [[Notification Center Support]].
+
 * Repo plugin support contributed by Centrify.
   Allows the creation of plugins to enable the Munki command-line tools to work with cloud-based repos, or repos not available via traditional file paths, or to add additional capabilities/actions when working with a file-based repo.
 There are a couple of sample/demonstration plugins included: a GitFileRepo plugin for better integration with Git repos, and a MWA2APIPlugin as an example of working with a repo that doesn't have direct filesystem access.  
@@ -31,10 +35,6 @@ See [[Repo Plugins]].
 
 * Auto-removal of optionally-installed applications that have not been used in an admin-specified time period.  
   See [[Removal of Unused Software]].
-
-* Notification Manager notification support.
-  This requires some launchd changes that will probably require a restart when upgrading from Munki 2.x to 3.x.  
-  See [[Notification Center Support]].
 
 * Support for a new "Featured" psuedo-category to be used with Managed Software Center. If there are optional installs that are marked as "Featured", the display of All optional installs in MSC app will be replaced by a display of Featured items.  
   See [Featured Items](Featured-Items-in-Managed-Software-Center).
