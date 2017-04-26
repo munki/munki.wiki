@@ -15,7 +15,7 @@ Password dialog for FileVault authorized restarts
         it: 
         ja: 
         nb: 
-        nl: 
+        nl: Managed Software Center wil de opstartschijf ontgrendelen na herstart zodat alle nog wachtende updates uitgevoerd kunnen worden.
         ru: 
         sv: 
         
@@ -29,7 +29,7 @@ Password dialog for FileVault authorized restarts
         it: 
         ja: 
         nb: 
-        nl: 
+        nl: Om dit toe te staan, vul je loginwachtwoord in.
         ru: 
         sv: 
 
@@ -86,7 +86,7 @@ Status messages for macOS upgrade installs
         it: 
         ja: 
         nb: 
-        nl: 
+        nl: Beginnen met macOS upgrade...
         ru: 
         sv: 
 
@@ -100,7 +100,7 @@ Status messages for macOS upgrade installs
         it: 
         ja: 
         nb: 
-        nl: 
+        nl: MacOS installatieprogramma voorbereiden...
         ru: 
         sv: 
 
@@ -114,7 +114,7 @@ Status messages for macOS upgrade installs
         it: 
         ja: 
         nb: 
-        nl: 
+        nl: Systeem zal herstarten en de upgrade van macOS starten.
         ru: 
         sv: 
 ```
