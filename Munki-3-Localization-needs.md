@@ -22,7 +22,7 @@ Password dialog for FileVault authorized restarts
     /* Password explanation */
         en: To allow this, enter your login password.
         da: 
-        de: Um das zu ermöglichen bitte das Anmeldepasswort eingeben
+        de: Um dies zu ermöglichen bitte das Anmeldepasswort eingeben
         es: 
         fi: 
         fr: 
