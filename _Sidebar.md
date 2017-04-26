@@ -10,12 +10,12 @@
 
 ### Munki 3 Development
 * [[Munki 3 Information]]
-* [[Removal of Unused Software]]
-* [[Notification Center Support]]
-* [Featured Items](Featured-Items-in-Managed-Software-Center)
-* [[Authorized Restarts]]
-* [[Repo Plugins]]
 * [macOS Installer Application support](startosinstall-notes)
+* [[Authorized Restarts]]
+* [[Notification Center Support]]
+* [[Repo Plugins]]
+* [[Removal of Unused Software]]
+* [Featured Items](Featured-Items-in-Managed-Software-Center)
 * [[Allowing Untrusted Packages]]
 * [[Munki 3 Localization needs]]
 
