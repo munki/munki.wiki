@@ -36,7 +36,7 @@ Password dialog for FileVault authorized restarts
     /* Password label */ (jp and ru only)
         en: Password:
         jp: 
-        ru:
+        ru: Пароль:
         
     /* Allow button text */ (jp and ru only)
         en: Allow
@@ -63,12 +63,12 @@ other strings -- es and ru only:
 /* FeaturedLabel */
     en: Featured
     es: 
-    ru: 
+    ru: Подборка
 
 /* FeaturedItemsHeaderText */
     en: Featured items
     es: 
-    ru: 
+    ru: Подборка элементов
 
 ```
 
