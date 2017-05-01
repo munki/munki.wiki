@@ -16,7 +16,7 @@ Password dialog for FileVault authorized restarts
         ja: 
         nb: 
         nl: Managed Software Center wil de opstartschijf ontgrendelen na herstart zodat alle nog wachtende updates uitgevoerd kunnen worden.
-        ru: 
+        ru: Центр Управления ПО хочет разблокировать загрузочный диск после перезапуска, чтобы завершить все ожидающие обновления.
         sv: 
         
     /* Password explanation */
@@ -30,7 +30,7 @@ Password dialog for FileVault authorized restarts
         ja: 
         nb: 
         nl: Om dit toe te staan, vul je loginwachtwoord in.
-        ru: 
+        ru: Для разрешения  введите свой пароль для входа в систему.
         sv: 
 
     /* Password label */ (jp and ru only)
@@ -41,24 +41,24 @@ Password dialog for FileVault authorized restarts
     /* Allow button text */ (jp and ru only)
         en: Allow
         jp: 
-        ru: 
+        ru: Разрешить
 
     /* Deny button text */ (jp and ru only)
         en: Deny
         jp: 
-        ru: 
+        ru: Не разрешать
 ```
 other strings -- es and ru only:
 ```
 /* System configuration problem alert title */ (es and ru only)
     en: System configuration problem
     es: 
-    ru: 
+    ru: Проблема с конфигурацией системы
     
 /* System configuration problem alert detail */ (es and ru only)
     en: A systems configuration issue is preventing Managed Software Center from operating correctly. The reported issue is: 
     es: 
-    ru: 
+    ru: Проблема с конфигурацией системы не позволяет правильному функционированию Центра Управления ПО. Сообщаемая проблема: 
 
 /* FeaturedLabel */
     en: Featured
@@ -87,7 +87,7 @@ Status messages for macOS upgrade installs
         ja: 
         nb: 
         nl: Beginnen met macOS upgrade...
-        ru: 
+        ru: Запуск обновление для macOS...
         sv: 
 
     /* managedsoftwareupdate message */
@@ -101,7 +101,7 @@ Status messages for macOS upgrade installs
         ja: 
         nb: 
         nl: MacOS installatieprogramma voorbereiden...
-        ru: 
+        ru: Пoдготовка запуска Программы Установки macOS...
         sv: 
 
     /* managedsoftwareupdate message */
@@ -115,6 +115,6 @@ Status messages for macOS upgrade installs
         ja: 
         nb: 
         nl: Systeem zal herstarten en de upgrade van macOS starten.
-        ru: 
+        ru: Система перегрузится и начнет обновление macOS.
         sv: 
 ```
