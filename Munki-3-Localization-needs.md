@@ -48,29 +48,6 @@ Password dialog for FileVault authorized restarts
         jp: 
         ru: Не разрешать
 ```
-other strings -- es and ru only:
-```
-/* System configuration problem alert title */ (es and ru only)
-    en: System configuration problem
-    es: Problema en la configuración del sistema
-    ru: Проблема с конфигурацией системы
-    
-/* System configuration problem alert detail */ (es and ru only)
-    en: A systems configuration issue is preventing Managed Software Center from operating correctly. The reported issue is: 
-    es: Un fallo en la configuración del sistema ha provocado que Centro de Aplicaciones no funcione de forma correcta. El fallo reportado es:
-    ru: Проблема с конфигурацией системы не позволяет правильному функционированию Центра Управления ПО. Сообщаемая проблема: 
-
-/* FeaturedLabel */
-    en: Featured
-    es: Destacados
-    ru: Подборка
-
-/* FeaturedItemsHeaderText */
-    en: Featured items
-    es: Ítems destacados
-    ru: Подборка элементов
-
-```
 
 ### MunkiStatus Localizable.strings
 
