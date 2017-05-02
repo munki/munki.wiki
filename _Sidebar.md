@@ -20,7 +20,7 @@
 * [[Munki 3 Localization needs]]
 
 ### Managed Software Center features
-- [Introduction](Munki2-Introduction)
+- [Introduction](Managed-Software-Center-Introduction)
 - [[Munki Links]]
 - [[Product Icons|Product icons]]
 - [[Screenshots In Product Descriptions|Screenshots in Product Descriptions]]
