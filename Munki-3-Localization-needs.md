@@ -9,7 +9,7 @@ Password dialog for FileVault authorized restarts
         en: Managed Software Center wants to unlock the startup disk after restarting to complete all pending updates.
         da: 
         de: Die geführte Softwareaktualisierung möchte nach einem Neustart das Startvolume entsperren, um alle anstehenden Aktualisierungen abzuschließen.
-        es: 
+        es: Centro de Aplicaciones quiere desbloquear el disco de inicio tras el reinicio para completar todas las actualizaciones pendientes.
         fi: 
         fr: 
         it: 
@@ -23,7 +23,7 @@ Password dialog for FileVault authorized restarts
         en: To allow this, enter your login password.
         da: 
         de: Bitte geben Sie Ihr Anmeldekennwort ein, um dies zu ermöglichen.
-        es: 
+        es: Para permitir esto, introduzca su contraseña de usuario.
         fi: 
         fr: 
         it: 
@@ -52,22 +52,22 @@ other strings -- es and ru only:
 ```
 /* System configuration problem alert title */ (es and ru only)
     en: System configuration problem
-    es: 
+    es: Problema en la configuración del sistema
     ru: Проблема с конфигурацией системы
     
 /* System configuration problem alert detail */ (es and ru only)
     en: A systems configuration issue is preventing Managed Software Center from operating correctly. The reported issue is: 
-    es: 
+    es: Un fallo en la configuración del sistema ha provocado que Centro de Aplicaciones no funcione de forma correcta. El fallo reportado es:
     ru: Проблема с конфигурацией системы не позволяет правильному функционированию Центра Управления ПО. Сообщаемая проблема: 
 
 /* FeaturedLabel */
     en: Featured
-    es: 
+    es: Destacados
     ru: Подборка
 
 /* FeaturedItemsHeaderText */
     en: Featured items
-    es: 
+    es: Ítems destacados
     ru: Подборка элементов
 
 ```
@@ -80,7 +80,7 @@ Status messages for macOS upgrade installs
         en: Starting macOS upgrade...
         da: Starter macOS-opgradering...
         de: macOS Upgrade wird gestartet...
-        es: 
+        es: Comenzando actualización de macOS...
         fi: 
         fr: 
         it: 
@@ -94,7 +94,7 @@ Status messages for macOS upgrade installs
         en: Preparing to run macOS Installer...
         da: 
         de: Das Ausführen der macOS Installation wird vorbereitet...
-        es: 
+        es: Preparando la ejecución del instalador de macOS...
         fi: 
         fr: 
         it: 
@@ -108,7 +108,7 @@ Status messages for macOS upgrade installs
         en: System will restart and begin upgrade of macOS.
         da: 
         de: Das System wird neu gestartet und die Aktualisierung von macOS begonnen.
-        es: 
+        es: El sistema se reiniciará y comenzará la actualización de macOS.
         fi: 
         fr: 
         it: 
