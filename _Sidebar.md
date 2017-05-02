@@ -19,7 +19,7 @@
 * [[Allowing Untrusted Packages]]
 * [[Munki 3 Localization needs]]
 
-### Managed Software Center features
+### Managed Software Center
 - [Introduction](Managed-Software-Center-Introduction)
 - [[Munki Links]]
 - [[Product Icons|Product icons]]
@@ -28,7 +28,7 @@
 - [[Custom Help Content|Custom Help content]]
 - [Upgrading to Munki 2](Upgrading-To-Munki2)
 
-### Tools
+### Command-line Tools
 - [[makepkginfo]]
 - [[munkiimport]]
 - [[managedsoftwareupdate]]
