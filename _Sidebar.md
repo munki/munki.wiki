@@ -19,7 +19,7 @@
 * [[Allowing Untrusted Packages]]
 * [[Munki 3 Localization needs]]
 
-### New in Munki 2
+### Managed Software Center features
 - [Introduction](Munki2-Introduction)
 - [[Munki Links]]
 - [[Product Icons|Product icons]]
