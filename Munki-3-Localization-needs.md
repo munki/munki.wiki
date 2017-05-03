@@ -11,7 +11,7 @@ Password dialog for FileVault authorized restarts
         de: Die geführte Softwareaktualisierung möchte nach einem Neustart das Startvolume entsperren, um alle anstehenden Aktualisierungen abzuschließen.
         es: Centro de Aplicaciones quiere desbloquear el disco de inicio tras el reinicio para completar todas las actualizaciones pendientes.
         fi: 
-        fr: Le Centre de gestion des logiciels doit débloquer votre disque de démarrage au prochain redémarrage afin de terminer les mises à jour en attente.
+        fr: Le Centre de gestion des logiciels doit déverrouiller votre disque de démarrage au prochain redémarrage afin de terminer les mises à jour en attente.
         it: 
         ja: 
         nb: 
