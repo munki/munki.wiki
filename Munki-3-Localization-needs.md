@@ -11,7 +11,7 @@ Password dialog for FileVault authorized restarts
         de: Die geführte Softwareaktualisierung möchte nach einem Neustart das Startvolume entsperren, um alle anstehenden Aktualisierungen abzuschließen.
         es: Centro de Aplicaciones quiere desbloquear el disco de inicio tras el reinicio para completar todas las actualizaciones pendientes.
         fi: 
-        fr: 
+        fr: Le Centre de gestion des logiciels doit débloquer votre disque de démarrage au prochain redémarrage afin de terminer les mises à jour en attente.
         it: 
         ja: 
         nb: 
@@ -25,7 +25,7 @@ Password dialog for FileVault authorized restarts
         de: Bitte geben Sie Ihr Anmeldekennwort ein, um dies zu ermöglichen.
         es: Para permitir esto, introduzca su contraseña de usuario.
         fi: 
-        fr: 
+        fr: Pour autoriser cette opération, veuillez entrer votre mot de passe.
         it: 
         ja: 
         nb: 
@@ -59,7 +59,7 @@ Status messages for macOS upgrade installs
         de: macOS Upgrade wird gestartet...
         es: Comenzando actualización de macOS...
         fi: 
-        fr: 
+        fr: La mise à jour de macOS démarre...
         it: 
         ja: 
         nb: 
@@ -73,7 +73,7 @@ Status messages for macOS upgrade installs
         de: Das Ausführen der macOS Installation wird vorbereitet...
         es: Preparando la ejecución del instalador de macOS...
         fi: 
-        fr: 
+        fr: Installation de macOS en cours de préparation...
         it: 
         ja: 
         nb: 
@@ -87,7 +87,7 @@ Status messages for macOS upgrade installs
         de: Das System wird neu gestartet und die Aktualisierung von macOS begonnen.
         es: El sistema se reiniciará y comenzará la actualización de macOS.
         fi: 
-        fr: 
+        fr: Le système va redémarrer et commencer la mise à jour de macOS.
         it: 
         ja: 
         nb: 
