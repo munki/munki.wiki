@@ -33,19 +33,19 @@ Password dialog for FileVault authorized restarts
         ru: Для разрешения  введите свой пароль для входа в систему.
         sv: 
 
-    /* Password label */ (jp and ru only)
+    /* Password label */ (ja and ru only)
         en: Password:
-        jp: 
+        ja: 
         ru: Пароль:
         
-    /* Allow button text */ (jp and ru only)
+    /* Allow button text */ (ja and ru only)
         en: Allow
-        jp: 
+        ja: 
         ru: Разрешить
 
-    /* Deny button text */ (jp and ru only)
+    /* Deny button text */ (ja and ru only)
         en: Deny
-        jp: 
+        ja: 
         ru: Не разрешать
 ```
 
