@@ -26,7 +26,6 @@
 - [[Screenshots In Product Descriptions|Screenshots in Product Descriptions]]
 - [[Client Customization|Client customization]]
 - [[Custom Help Content|Custom Help content]]
-- [Upgrading to Munki 2](Upgrading-To-Munki2)
 
 ### Command-line Tools
 - [[makepkginfo]]
@@ -118,3 +117,4 @@
 
 ### Legacy Documentation
 - [Building Munki 1](Building-Munki)
+- [Upgrading to Munki 2](Upgrading-To-Munki2)
