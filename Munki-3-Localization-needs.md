@@ -17,7 +17,7 @@ Password dialog for FileVault authorized restarts
         nb: 
         nl: Managed Software Center wil de opstartschijf ontgrendelen na herstart zodat alle nog wachtende updates uitgevoerd kunnen worden.
         ru: Центр Управления ПО хочет разблокировать загрузочный диск после перезапуска, чтобы завершить все ожидающие обновления.
-        sv: 
+        sv: Managed Software Center behöver låsa upp startskivan efter omstart för att slutföra alla uppdateringar.
         
     /* Password explanation */
         en: To allow this, enter your login password.
@@ -31,7 +31,7 @@ Password dialog for FileVault authorized restarts
         nb: 
         nl: Om dit toe te staan, vul je loginwachtwoord in.
         ru: Для разрешения  введите свой пароль для входа в систему.
-        sv: 
+        sv: Ange ditt inloggningslösenord för att tillåta detta.
 
     /* Password label */ (ja and ru only)
         en: Password:
@@ -68,7 +68,7 @@ Status messages for macOS upgrade installs
         nb: 
         nl: Beginnen met macOS upgrade...
         ru: Запуск обновление для macOS...
-        sv: 
+        sv: Påbörjar macOS-uppgradering...
 
     /* managedsoftwareupdate message */
         en: Preparing to run macOS Installer...
@@ -82,7 +82,7 @@ Status messages for macOS upgrade installs
         nb: 
         nl: MacOS installatieprogramma voorbereiden...
         ru: Пoдготовка запуска Программы Установки macOS...
-        sv: 
+        sv: Förbereder macOS-installeraren...
 
     /* managedsoftwareupdate message */
         en: System will restart and begin upgrade of macOS.
@@ -96,5 +96,5 @@ Status messages for macOS upgrade installs
         nb: 
         nl: Systeem zal herstarten en de upgrade van macOS starten.
         ru: Система перегрузится и начнет обновление macOS.
-        sv: 
+        sv: Datorn kommer att starta om och börja uppgradera macOS.
 ```
