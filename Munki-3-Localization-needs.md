@@ -12,7 +12,7 @@ Password dialog for FileVault authorized restarts
         es: Centro de Aplicaciones quiere desbloquear el disco de inicio tras el reinicio para completar todas las actualizaciones pendientes.
         fi: 
         fr: Le Centre de gestion des logiciels doit déverrouiller votre disque de démarrage au prochain redémarrage afin de terminer les mises à jour en attente.
-        it: 
+        it: Centro Gestione Applicazioni vuole sbloccare il disco di avvio dopo il riavvio per completare gli aggiornamenti in sospeso.
         ja: 
         nb: 
         nl: Managed Software Center wil de opstartschijf ontgrendelen na herstart zodat alle nog wachtende updates uitgevoerd kunnen worden.
@@ -26,7 +26,7 @@ Password dialog for FileVault authorized restarts
         es: Para permitir esto, introduzca su contraseña de usuario.
         fi: 
         fr: Pour autoriser cette opération, veuillez entrer votre mot de passe.
-        it: 
+        it: Per permettere questo, inserire la password di login.
         ja: 
         nb: 
         nl: Om dit toe te staan, vul je loginwachtwoord in.
@@ -37,16 +37,19 @@ Password dialog for FileVault authorized restarts
         en: Password:
         ja: 
         ru: Пароль:
+        it: Password:
         
     /* Allow button text */ (ja and ru only)
         en: Allow
         ja: 
         ru: Разрешить
+        it: Consenti
 
     /* Deny button text */ (ja and ru only)
         en: Deny
         ja: 
         ru: Не разрешать
+        it: Rifiuta
 ```
 
 ### MunkiStatus Localizable.strings
@@ -60,7 +63,7 @@ Status messages for macOS upgrade installs
         es: Comenzando actualización de macOS...
         fi: 
         fr: La mise à jour de macOS démarre...
-        it: 
+        it: Inizio aggiornamento macOS...
         ja: 
         nb: 
         nl: Beginnen met macOS upgrade...
@@ -74,7 +77,7 @@ Status messages for macOS upgrade installs
         es: Preparando la ejecución del instalador de macOS...
         fi: 
         fr: Installation de macOS en cours de préparation...
-        it: 
+        it: Preparazione all'avvio di macOS Installer...
         ja: 
         nb: 
         nl: MacOS installatieprogramma voorbereiden...
@@ -88,7 +91,7 @@ Status messages for macOS upgrade installs
         es: El sistema se reiniciará y comenzará la actualización de macOS.
         fi: 
         fr: Le système va redémarrer et commencer la mise à jour de macOS.
-        it: 
+        it: Il sistema si riavvierà e inizierà l'aggiornamento di macOS.
         ja: 
         nb: 
         nl: Systeem zal herstarten en de upgrade van macOS starten.
