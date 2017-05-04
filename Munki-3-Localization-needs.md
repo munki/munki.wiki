@@ -7,7 +7,7 @@ Password dialog for FileVault authorized restarts
 ```
     /* Password prompt title */
         en: Managed Software Center wants to unlock the startup disk after restarting to complete all pending updates.
-        da: Managed Software Center skal låse stardisken op efter genstart for at færdiggøre alle ventende opdateringer.
+        da: Managed Software Center skal låse startdisken op efter genstart for at færdiggøre alle ventende opdateringer.
         de: Die geführte Softwareaktualisierung möchte nach einem Neustart das Startvolume entsperren, um alle anstehenden Aktualisierungen abzuschließen.
         es: Centro de Aplicaciones quiere desbloquear el disco de inicio tras el reinicio para completar todas las actualizaciones pendientes.
         fi: 
