@@ -10,7 +10,7 @@ Password dialog for FileVault authorized restarts
         da: Managed Software Center skal låse startdisken op efter genstart for at færdiggøre alle ventende opdateringer.
         de: Die geführte Softwareaktualisierung möchte nach einem Neustart das Startvolume entsperren, um alle anstehenden Aktualisierungen abzuschließen.
         es: Centro de Aplicaciones quiere desbloquear el disco de inicio tras el reinicio para completar todas las actualizaciones pendientes.
-        fi: 
+        fi: Managed Software Center haluaa avata käynnistyslevyn lukituksen seuraavalla käynnistyskerralla jatkaakseen päivitysten asentamista.
         fr: Le Centre de gestion des logiciels doit déverrouiller votre disque de démarrage au prochain redémarrage afin de terminer les mises à jour en attente.
         it: Centro Gestione Applicazioni vuole sbloccare il disco di avvio dopo il riavvio per completare gli aggiornamenti in sospeso.
         ja: 
@@ -24,7 +24,7 @@ Password dialog for FileVault authorized restarts
         da: For at tillade dette, skal du skrive din log ind-adgangskode.
         de: Bitte geben Sie Ihr Anmeldekennwort ein, um dies zu ermöglichen.
         es: Para permitir esto, introduzca su contraseña de usuario.
-        fi: 
+        fi: Salli lukituksen avaaminen syöttämällä salasana.
         fr: Pour autoriser cette opération, veuillez entrer votre mot de passe.
         it: Per permettere questo, inserire la password di login.
         ja: 
@@ -61,7 +61,7 @@ Status messages for macOS upgrade installs
         da: Starter macOS-opgradering...
         de: macOS Upgrade wird gestartet...
         es: Comenzando actualización de macOS...
-        fi: 
+        fi: Aloitetaan macOS-päivitystä...
         fr: La mise à jour de macOS démarre...
         it: Inizio aggiornamento macOS...
         ja: 
@@ -75,7 +75,7 @@ Status messages for macOS upgrade installs
         da: Forbereder afvikling af macOS-installeringsprogrammet...
         de: Das Ausführen der macOS Installation wird vorbereitet...
         es: Preparando la ejecución del instalador de macOS...
-        fi: 
+        fi: Valmistaudutaan käynnistämään macOS-asentaja...
         fr: Installation de macOS en cours de préparation...
         it: Preparazione all'avvio di macOS Installer...
         ja: 
@@ -89,7 +89,7 @@ Status messages for macOS upgrade installs
         da: Systemet vil genstarte og begynde opgradering af macOS.
         de: Das System wird neu gestartet und die Aktualisierung von macOS begonnen.
         es: El sistema se reiniciará y comenzará la actualización de macOS.
-        fi: 
+        fi: Tietokone käynnistyy uudelleen ja aloittaa macOS-päivityksen.
         fr: Le système va redémarrer et commencer la mise à jour de macOS.
         it: Il sistema si riavvierà e inizierà l'aggiornamento di macOS.
         ja: 
