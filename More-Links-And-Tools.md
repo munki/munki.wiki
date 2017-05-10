@@ -65,7 +65,7 @@ A few conferences are frequented by members of the Munki community
 Most of the Mac Admin conferences publish their sessions online. These sessions can be a great resource for learning Munki and other tools. 
 Below are a few relevant munki talks:
 <table>
-  <tr><td>[[Getting Started with Munki|http://macdevops.ca/MDO2015/greg/NewStandardPlayer.html?plugin=HTML5]]</td><td>Greg Neagle, MacDevOps:YVR 2015</td></tr>
+  <tr><td>[[Getting Started with Munki|http://cdn.macdevops.ca/MDO2015/greg/NewStandardPlayer.html?plugin=HTML5]]</td><td>Greg Neagle, MacDevOps:YVR 2015</td></tr>
   <tr><td>[[What's New with Munki|https://www.youtube.com/watch?v=kRmWO52i-4Q]]</td><td>Greg Neagle, Penn State MacAdmins 2015</td></tr>
   <tr><td>[[Going MAD: From closed-in-box to ready to rock, using Munki, AutoPkg and DeployStudio |https://www.youtube.com/watch?v=UG84nedo4ag&list=UUiRYn1OSRv2bvU3enNwoZxg]]</td><td> Steve Yuroff, Penn State MacAdmins 2013</td></tr>
   <tr><td>[[Thin OS X Deployment with Munki |http://youtu.be/uABzxX2KrVw]]</td><td> Matt Willmore & Clarence Helm, Penn State MacAdmins 2013</td></tr>
