@@ -10,6 +10,8 @@ Prebuilt packages _may_ be found at: https://munkibuilds.org/_branches/Munki3/
 
 All the new features listed under [Munki 3 new features](#munki-3-new-features) are ready for testing. The more testing and feedback they get, the faster Munki 3 will be released.
 
+You should test that existing clients work as expected when upgraded to Munki 3, but it's also important to test the newly-added features. Additionally, with the addition of plugin support for the command-line admin tools, be sure to test your admin workflows, as there is the chance of regressions.
+
 There are no server-side/repo-side changes in Munki 3. You can test Munki 3 clients in an environment containing Munki 2 clients. In most cases, Munki 2 clients will ignore the new features in Munki 3. The major exception here is `startosinstall`/"Install macOS Sierra.app" support. Munki 2 clients will not attempt to install these, but won't exactly ignore them, either: they will report errors for these items if they are in their managed_installs.
 
 You probably should exercise a bit more caution when testing the command-line admin tools in Munki 3: like any tool that can create, edit and delete data, they have the potential of making undesirable changes to the contents of your Munki repo(s). Make sure you have good backups of your Munki repo(s) (which is good advice in any case).
@@ -22,10 +24,11 @@ It's possible to set up a local Munki repo on a testing machine (or even your da
 
 * "Native" support for macOS installation applications (Like "Install macOS Sierra.app"). See https://github.com/munki/munki/wiki/startosinstall-notes
 
-* Support for authorized restarts. See [[Authorized Restarts]].
+* Support for authorized restarts. 
+  This requires some launchd changes that will require a restart when upgrading from Munki 2.x to 3.x. See [[Authorized Restarts]].
 
 * Notification Manager notification support.
-  This requires some launchd changes that will probably require a restart when upgrading from Munki 2.x to 3.x.  
+  This requires some launchd changes that will require a restart when upgrading from Munki 2.x to 3.x.  
   See [[Notification Center Support]].
 
 * Repo plugin support contributed by Centrify.
@@ -42,7 +45,7 @@ See [[Repo Plugins]].
 * Support for allowing the install of packages signed with untrusted or expired certificates.  
   See [[Allowing Untrusted Packages]].
 
-* A major refactoring of the code base, which should make it easier to add additional features in the future.
+* A major refactoring of the code base, which should make it easier to add additional features in the future, but also risks introducing some regressions.
 
 
 ### Features removed in Munki 3:
@@ -51,7 +54,7 @@ See [[Repo Plugins]].
 
 ### Not planned at this time:
 
-- Removing support for http
+- Removing support for http (and enforcing https only)
 - Enforcing Apple Transport Security by default
 - Removing the 'http://munki' bootstrapping default
 - Support for code signing catalogs and manifests
@@ -59,4 +62,4 @@ See [[Repo Plugins]].
 - Changing bundle and launchd identifiers from com.googlecode.munki.* to anything else
 - Bundling Python and PyObjC
 - Merging in the functionality of [munki-facts](https://github.com/munki/munki-facts)
-- Moving the bulk of Munki code out of /usr/local/munki and to some other location. This was considered to avoid bad behavior by the Homebrew installer -- it stomped on everything under /usr/local, changing ownership (and mode?). Homebrew has addressed this behavior in their installer.
+- Moving the Munki command-line tools out of /usr/local/munki and to some other location.
