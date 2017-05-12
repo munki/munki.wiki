@@ -15,12 +15,13 @@ See [[Demonstration Setup]] for a walk-through of setting up a functional Munki 
 * Munki 1.x and earlier support Mac OS X 10.5–10.9.x.
 * Munki 2.x supports Mac OS X 10.6 – 10.11.x
 * Munki 2.3.1 or higher is recommended for use with OS X 10.11 and macOS 10.12.
+* Munki 3.x (in beta) drops support for 10.6 and 10.7.
 
 #### Requirements:
 
 ##### Python
 
-Munki requires Python 2.5 or higher with Objective-C Python bindings, which is included by default in Mac OS X. Munki 1.x is supported on Leopard through Mavericks (10.5-10.9). Munki 2 drops support for Leopard, and supports Snow Leopard or higher (10.6+).
+Munki requires Python 2.5 or higher with Objective-C Python bindings, which is included by default in Mac OS X. Munki 1.x is supported on Leopard through Mavericks (10.5-10.9). Munki 2 drops support for Leopard, and supports Snow Leopard or higher (10.6+). Munki 3 will drop support for Snow Leopard and Lion, and support Mountain Lion or higher (10.8+).
 
 To see how to report cases where Python dependencies are broken, see [[Report Broken Client]].
 
@@ -28,13 +29,13 @@ To see how to report cases where Python dependencies are broken, see [[Report Br
 
 A basic Munki server is simply a web server. You do not need the Munki tools installed on the server.  You can set up a Munki server on any platform that supports a web server. You can use OS X client, OS X Server, Linux, Windows or even a NAS appliance as a Munki server.  You are simply setting up a filesystem on a web server for clients to access.
 
-##### A machine to administer your Munki server (Mac OS X 10.5+)
+##### A Mac to administer your Munki server
 
 This machine will use the Munki admin tools to create pkginfo files, catalogs and manifests.  This machine must be running Mac OS X and it needs the munkitools.mpkg installed.  You can also use your Munki server for this (if the server is running Mac OS X or Mac OS X Server) but it's not required.  Installing the munki tools prompts a reboot so maybe your server isn't the best choice depending what other services it hosts. Common choices for an admin machine: The Mac you do your day to day work on, a spare Mac, your Munki server (if it's running OS X).
 
 If your Munki server is on an OS X Server and you do decide to also use it as an admin station, consider installing only the admin tools. Installing the full package will also cause the server to be an unconfigured Munki client, which could lead to unwanted consequences ranging from unexpected software installs to security exploits by bad actors.
 
-##### User / Client Machines (Mac OS X 10.5+)
+##### User / Client Machines
 
 These are your users machines that you want to install updates and packages on via Munki. munkitools.mpkg must be installed on all client machines. munkitools.mpkg contains 4 sub packages: app, core, launchd and admin.  The admin package is not required for your clients, but it's much simpler to just install the whole package.
 
