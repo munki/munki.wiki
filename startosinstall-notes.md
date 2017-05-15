@@ -53,7 +53,7 @@ Nothing prevents you from defining other Munki items as 'update_for' a `startosi
 
 The current plan is to support only Sierra installers; `startosinstall` was added in El Capitan, but the syntax and behavior is different and early testing showed that quite a lot of additional code would need to be written to attempt to get a acceptable experience and success rate with El Capitan installs. Using `createosxinstallpkg` will continue to be the recommendation for El Capitan and earlier OS installs.
 
-The code that starts a macOS upgrade is run completely separately from all other installs. Preinstall and postinstall scripts are currently not supported.
+The code that starts a macOS upgrade is run completely separately from all other installs. Preinstall scripts will work, but postinstall scripts are not supported and are unlikely to since startosinstall wants to reboot the computer immediately. If you require postinstall first-boot behaviour, use something like outset.
 
 ### Topics of investigation
 
