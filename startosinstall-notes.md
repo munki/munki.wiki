@@ -53,7 +53,7 @@ Nothing prevents you from defining other Munki items as 'update_for' a `startosi
 
 Currently only Sierra installers are supported; `startosinstall` was added in El Capitan, but the syntax and behavior is different and early testing showed that quite a lot of additional code would need to be written to attempt to get a acceptable experience and success rate with El Capitan installs. Using `createosxinstallpkg` will continue to be the recommendation for El Capitan and earlier OS installs.
 
-### preinstall_script and postinstall_script
+#### preinstall_script and postinstall_script
 Preinstall and postinstall script support has been added as of [this commit](https://github.com/munki/munki/commit/1bfe546e9139e02b8a314da0251819cfcd3effc7) -- which is post-Beta-7. Note this support is currently untested. Note that a postinstall_script will actually run after the macOS upgrade is set up, but before the OS is actually installed/upgraded. If you need a script to run after the the OS is upgraded, you'll need to use "requires" to install the script as something that runs at boot (one time only perhaps) _before_ you start the macOS update. "outset" or a similar mechanism might be a good choice for this task.
 
 ### Topics of investigation
