@@ -51,9 +51,10 @@ Before the reboot, however, Munki will create the `/Users/Shared/.com.googlecode
 
 Nothing prevents you from defining other Munki items as 'update_for' a `startosinstall` item, but such items will _not_ be installed during the same session in which the macOS upgrade is started; instead they will be re-evaluated (and possibly installed) during the "bootstrapping mode" after the OS upgrade is complete.
 
-The current plan is to support only Sierra installers; `startosinstall` was added in El Capitan, but the syntax and behavior is different and early testing showed that quite a lot of additional code would need to be written to attempt to get a acceptable experience and success rate with El Capitan installs. Using `createosxinstallpkg` will continue to be the recommendation for El Capitan and earlier OS installs.
+Currently only Sierra installers are supported; `startosinstall` was added in El Capitan, but the syntax and behavior is different and early testing showed that quite a lot of additional code would need to be written to attempt to get a acceptable experience and success rate with El Capitan installs. Using `createosxinstallpkg` will continue to be the recommendation for El Capitan and earlier OS installs.
 
-The code that starts a macOS upgrade is run completely separately from all other installs. Preinstall scripts will work (as of [this commit](https://github.com/munki/munki/commit/9d1223a2b4e2c5574f112a7ad7781a2d525a7175) -- which is post-Beta-7), but postinstall scripts are not supported and are unlikely to be, since startosinstall wants to reboot the computer immediately. If you require postinstall first-boot behaviour, use something like outset.
+### preinstall_script and postinstall_script
+Preinstall and postinstall script support has been added as of [this commit](https://github.com/munki/munki/commit/1bfe546e9139e02b8a314da0251819cfcd3effc7) -- which is post-Beta-7. Note this support is currently untested. Note that a postinstall_script will actually run after the macOS upgrade is set up, but before the OS is actually installed/upgraded. If you need a script to run after the the OS is upgraded, you'll need to use "requires" to install the script as something that runs at boot (one time only perhaps) _before_ you start the macOS update. "outset" or a similar mechanism might be a good choice for this task.
 
 ### Topics of investigation
 
