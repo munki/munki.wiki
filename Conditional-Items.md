@@ -89,7 +89,7 @@ Comparisons are implemented via Cocoa's NSPredicate objects.
 Predicate syntax documented here:
 https://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/Predicates/Articles/pSyntax.html
 
-Remember you must escape the characters `&` and `<` to `&amp;` and `&lt;` if you are hand-editing the predicates.
+Important: since pkginfo files are XML, you must escape the characters `&` and `<` to `&amp;` and `&lt;` if you are hand-editing the predicates. (You may also escape `>` as `&gt;` but it is not necessary.)
 
 #### Literal types in comparisions
 
