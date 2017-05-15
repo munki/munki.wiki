@@ -89,6 +89,8 @@ Comparisons are implemented via Cocoa's NSPredicate objects.
 Predicate syntax documented here:
 https://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/Predicates/Articles/pSyntax.html
 
+Remember you must escape the XML entities & and < to &amp; and &lt; if you are hand-editing the predicates.
+
 #### Literal types in comparisions
 
   - Strings are delimited by either single or double-quotes: `os_vers BEGINSWITH "10.7"`
