@@ -8,7 +8,7 @@ By specifying additional metadata, admins can allow an Apple Software Update to 
 
 ### Details
 
-Read more about Munki's support for installing Apple software updates [here](Apple Software Updates With Munki).
+Read more about Munki's support for installing Apple software updates here: [Apple Software Updates With Munki](/munki/munki/wiki/Apple-Software-Updates-With-Munki)
 
 **This additional metadata does not and can not influence what updates are offered by Apple Software Update -- it can only provide additional information for Munki to use when displaying and installing available updates.**
 
