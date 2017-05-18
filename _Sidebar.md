@@ -17,7 +17,6 @@
 * [[Removal of Unused Software]]
 * [Featured Items](Featured-Items-in-Managed-Software-Center)
 * [[Allowing Untrusted Packages]]
-* [[Munki 3 Localization needs]]
 
 ### Managed Software Center
 - [Introduction](Managed-Software-Center-Introduction)
