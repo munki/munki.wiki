@@ -67,11 +67,6 @@ Preinstall and postinstall script support has been added as of [this commit](htt
 - How we might handle FileVault authenticate restarts (since `startosinstall` triggers the reboot, it looks difficult to trigger an auth restart, even if we had access to the correct credentials)?
   - **UPDATE**: Beta 5 adds support for auth restarts. See [[Authorized Restarts]]
 
-### Other work to be done
-
-- Localization of the new messages that appear when installing macOS.
-- See [[Munki 3 Localization needs]]
-
 ----
 
 ### Addendum: Implementation alternative
