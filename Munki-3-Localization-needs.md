@@ -16,7 +16,7 @@ Password dialog for FileVault authorized restarts
         ja: 
         nb: Managed Software Center vil låse startdisken opp etter omstart får å ferdigjøre alle ventende oppdateringer.
         nl: Managed Software Center wil de opstartschijf ontgrendelen na herstart zodat alle nog wachtende updates uitgevoerd kunnen worden.
-        pt-BR: Managed Software Center quer desbloquear o disco de início depois de reiniciar para completar todos as atualizações pendentes.
+        pt_BR: Centro de Aplicativos Gerenciado quer desbloquear o disco de início depois de reiniciar para completar todos as atualizações pendentes.
         ru: Центр Управления ПО хочет разблокировать загрузочный диск после перезапуска, чтобы завершить все ожидающие обновления.
         sv: Managed Software Center behöver låsa upp startskivan efter omstart för att slutföra alla uppdateringar.
         
@@ -31,7 +31,7 @@ Password dialog for FileVault authorized restarts
         ja: 
         nb: For å tillate dette, må du skrive inn ditt påloggingspassord.
         nl: Om dit toe te staan, vul je loginwachtwoord in.
-        pt-BR: Para permitir isso, insira sua senha de login.
+        pt_BR: Para permitir isso, insira sua senha de login.
         ru: Для разрешения  введите свой пароль для входа в систему.
         sv: Ange ditt inloggningslösenord för att tillåta detta.
 
@@ -39,21 +39,21 @@ Password dialog for FileVault authorized restarts
         en: Password:
         it: Password:
         ja: 
-        pt-BR: Senha:
+        pt_BR: Senha:
         ru: Пароль:
         
     /* Allow button text */ (ja and ru only)
         en: Allow
         it: Consenti
         ja: 
-        pt-BR: Permitir
+        pt_BR: Permitir
         ru: Разрешить
 
     /* Deny button text */ (ja and ru only)
         en: Deny
         it: Rifiuta
         ja: 
-        pt-BR: Rejeitar
+        pt_BR: Rejeitar
         ru: Не разрешать
 ```
 
@@ -72,7 +72,7 @@ Status messages for macOS upgrade installs
         ja: 
         nb: Starter macOS-oppgradering...
         nl: Beginnen met macOS upgrade...
-        pt-BR: Iniciando atualização do macOS...
+        pt_BR: Iniciando atualização do macOS...
         ru: Запуск обновление для macOS...
         sv: Påbörjar macOS-uppgradering...
 
@@ -87,7 +87,7 @@ Status messages for macOS upgrade installs
         ja: 
         nb: Forbereder å kjøre macOS-installeringsprogrammet...
         nl: MacOS installatieprogramma voorbereiden...
-        pt-BR: Preparando para executar a instalação do macOS...
+        pt_BR: Preparando para executar a instalação do macOS...
         ru: Пoдготовка запуска Программы Установки macOS...
         sv: Förbereder macOS-installeraren...
 
@@ -102,7 +102,7 @@ Status messages for macOS upgrade installs
         ja: 
         nb: Systemet vil gjøre en omstart og begynne oppgraderingen av macOS.
         nl: Systeem zal herstarten en de upgrade van macOS starten.
-        pt-BR: O sistema irá reiniciar e começar a atualização do macOS.
+        pt_BR: O sistema irá reiniciar e começar a atualização do macOS.
         ru: Система перегрузится и начнет обновление macOS.
         sv: Datorn kommer att starta om och börja uppgradera macOS.
 ```
