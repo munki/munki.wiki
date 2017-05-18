@@ -16,7 +16,7 @@ Password dialog for FileVault authorized restarts
         ja: 
         nb: Managed Software Center vil låse startdisken opp etter omstart får å ferdigjøre alle ventende oppdateringer.
         nl: Managed Software Center wil de opstartschijf ontgrendelen na herstart zodat alle nog wachtende updates uitgevoerd kunnen worden.
-        pt_BR: Centro de Aplicativos Gerenciado quer desbloquear o disco de início depois de reiniciar para completar todos as atualizações pendentes.
+        pt_BR: O Centro de Aplicativos Gerenciado quer desbloquear o disco de início depois de reiniciar para completar todos as atualizações pendentes.
         ru: Центр Управления ПО хочет разблокировать загрузочный диск после перезапуска, чтобы завершить все ожидающие обновления.
         sv: Managed Software Center behöver låsa upp startskivan efter omstart för att slutföra alla uppdateringar.
         
