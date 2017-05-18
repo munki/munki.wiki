@@ -13,7 +13,7 @@ Password dialog for FileVault authorized restarts
         fi: Managed Software Center haluaa avata käynnistyslevyn lukituksen seuraavalla käynnistyskerralla jatkaakseen päivitysten asentamista.
         fr: Le Centre de gestion des logiciels doit déverrouiller votre disque de démarrage au prochain redémarrage afin de terminer les mises à jour en attente.
         it: Centro Gestione Applicazioni vuole sbloccare il disco di avvio dopo il riavvio per completare gli aggiornamenti in sospeso.
-        ja: 
+        ja: Managed Software Centerは、すべての保留中のアップデートを完了させるため、再起動後、スタートアップディスクをアンロックします。
         nb: Managed Software Center vil låse startdisken opp etter omstart får å ferdigjøre alle ventende oppdateringer.
         nl: Managed Software Center wil de opstartschijf ontgrendelen na herstart zodat alle nog wachtende updates uitgevoerd kunnen worden.
         pt_BR: O Centro de Aplicativos Gerenciado quer desbloquear o disco de início depois de reiniciar para completar todos as atualizações pendentes.
@@ -28,7 +28,7 @@ Password dialog for FileVault authorized restarts
         fi: Salli lukituksen avaaminen syöttämällä salasana.
         fr: Pour autoriser cette opération, veuillez entrer votre mot de passe.
         it: Per permettere questo, inserire la password di login.
-        ja: 
+        ja: これを許可する為、ログインパスワードを入力して下さい。
         nb: For å tillate dette, må du skrive inn ditt påloggingspassord.
         nl: Om dit toe te staan, vul je loginwachtwoord in.
         pt_BR: Para permitir isso, insira sua senha de login.
@@ -38,21 +38,21 @@ Password dialog for FileVault authorized restarts
     /* Password label */ (ja and ru only)
         en: Password:
         it: Password:
-        ja: 
+        ja: パスワード:
         pt_BR: Senha:
         ru: Пароль:
         
     /* Allow button text */ (ja and ru only)
         en: Allow
         it: Consenti
-        ja: 
+        ja: 許可
         pt_BR: Permitir
         ru: Разрешить
 
     /* Deny button text */ (ja and ru only)
         en: Deny
         it: Rifiuta
-        ja: 
+        ja: 不許可
         pt_BR: Rejeitar
         ru: Не разрешать
 ```
@@ -69,7 +69,7 @@ Status messages for macOS upgrade installs
         fi: Aloitetaan macOS-päivitystä...
         fr: La mise à jour de macOS démarre...
         it: Inizio aggiornamento macOS...
-        ja: 
+        ja: macOSアップグレードの開始...
         nb: Starter macOS-oppgradering...
         nl: Beginnen met macOS upgrade...
         pt_BR: Iniciando atualização do macOS...
@@ -84,7 +84,7 @@ Status messages for macOS upgrade installs
         fi: Valmistaudutaan käynnistämään macOS-asentaja...
         fr: Installation de macOS en cours de préparation...
         it: Preparazione all'avvio di macOS Installer...
-        ja: 
+        ja: macOSインストーラーの実行を準備中...
         nb: Forbereder å kjøre macOS-installeringsprogrammet...
         nl: MacOS installatieprogramma voorbereiden...
         pt_BR: Preparando para executar a instalação do macOS...
@@ -99,7 +99,7 @@ Status messages for macOS upgrade installs
         fi: Tietokone käynnistyy uudelleen ja aloittaa macOS-päivityksen.
         fr: Le système va redémarrer et commencer la mise à jour de macOS.
         it: Il sistema si riavvierà e inizierà l'aggiornamento di macOS.
-        ja: 
+        ja: システムを再起動し、macOSアップグレードを開始します。
         nb: Systemet vil gjøre en omstart og begynne oppgraderingen av macOS.
         nl: Systeem zal herstarten en de upgrade van macOS starten.
         pt_BR: O sistema irá reiniciar e começar a atualização do macOS.
