@@ -18,6 +18,7 @@ Password dialog for FileVault authorized restarts
         nl: Managed Software Center wil de opstartschijf ontgrendelen na herstart zodat alle nog wachtende updates uitgevoerd kunnen worden.
         ru: Центр Управления ПО хочет разблокировать загрузочный диск после перезапуска, чтобы завершить все ожидающие обновления.
         sv: Managed Software Center behöver låsa upp startskivan efter omstart för att slutföra alla uppdateringar.
+        pt-BR: Managed Software Center quer desbloquear o disco de início depois de reiniciar para completar todos as atualizações pendentes.
         
     /* Password explanation */
         en: To allow this, enter your login password.
@@ -32,24 +33,28 @@ Password dialog for FileVault authorized restarts
         nl: Om dit toe te staan, vul je loginwachtwoord in.
         ru: Для разрешения  введите свой пароль для входа в систему.
         sv: Ange ditt inloggningslösenord för att tillåta detta.
+        pt-BR: Para permitir isso, insira sua senha de login.
 
     /* Password label */ (ja and ru only)
         en: Password:
         ja: 
         ru: Пароль:
         it: Password:
+        pt-BR: Senha:
         
     /* Allow button text */ (ja and ru only)
         en: Allow
         ja: 
         ru: Разрешить
         it: Consenti
+        pt-BR: Permitir
 
     /* Deny button text */ (ja and ru only)
         en: Deny
         ja: 
         ru: Не разрешать
         it: Rifiuta
+        pt-BR: Rejeitar
 ```
 
 ### MunkiStatus Localizable.strings
@@ -69,6 +74,7 @@ Status messages for macOS upgrade installs
         nl: Beginnen met macOS upgrade...
         ru: Запуск обновление для macOS...
         sv: Påbörjar macOS-uppgradering...
+        pt-BR: Iniciando atualização do macOS...
 
     /* managedsoftwareupdate message */
         en: Preparing to run macOS Installer...
@@ -83,6 +89,7 @@ Status messages for macOS upgrade installs
         nl: MacOS installatieprogramma voorbereiden...
         ru: Пoдготовка запуска Программы Установки macOS...
         sv: Förbereder macOS-installeraren...
+        pt-BR: Preparando para executar a instalação do macOS...
 
     /* managedsoftwareupdate message */
         en: System will restart and begin upgrade of macOS.
@@ -97,4 +104,5 @@ Status messages for macOS upgrade installs
         nl: Systeem zal herstarten en de upgrade van macOS starten.
         ru: Система перегрузится и начнет обновление macOS.
         sv: Datorn kommer att starta om och börja uppgradera macOS.
+        pt-BR: O sistema irá reiniciar e começar a atualização do macOS.
 ```
