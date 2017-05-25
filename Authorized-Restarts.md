@@ -16,14 +16,12 @@ You'll need a version of Munki that supports this feature. The current (preview)
 
 New Munki [[Preferences]] controlling authorized restart behavior:
 
-#### PerformAuthRestarts (boolean)
+| Key | Type | Default | Description |
+| --- | -------- | ------- | ----------- |
+| PerformAuthRestarts | boolean | false | Set this to true to configure Munki to attempt authrestarts. Munki admins must opt into Authorized Restarts since there may be some security implications. |
+| RecoveryKeyFile | string | | (Optional) The path of a plist file that contains the credentials used to perform an authrestart. e.g. `/var/root/restart.plist` This plist file should contain a key `RecoveryKey` with the value set to either a personal/individual recovery key or the password of an authorized user enabled in FileVault. An example of the file is below. |
 
-The `PerformAuthRestarts` preference key must be set to a boolean value of True. This key defaults to False -- Munki admins must opt into Authorized Restarts since there may be some security implications.
-
-#### RecoveryKeyFile (string) (optional)
-
-The optional `RecoveryKeyFile` preference key may be set to the path of a plist file that contains the credentials used to perform an authrestart. e.g. `/var/root/restart.plist` This plist file should contain a key `RecoveryKey` with the value set to either a personal/individual recovery key or the password of an authorized user enabled in FileVault. An example of the file is below.
-
+#### Recovery Key File plist example
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -46,11 +44,11 @@ If Munki cannot obtain the required password or recovery key (either through the
 
 Not all versions of macOS and not all hardware types are capable of performing authrestarts. Munki uses `fdesetup` to check to make sure the machine meets the necessary criteria as well as for the restart.
 
-##### isactive
+##### `fdesetup isactive`
 
 Munki will check to make sure FileVault is active (on). If FileVault isn't on you probably don't need to be performing an authorized restart. This is checked by running `/usr/bin/fdesetup isactive`
  
-##### supportsauthrestart
+##### `fdesetup supportsauthrestart`
 
 The authorized restart ability works on 10.8(+) and must also have supported hardware. This is checked by running `/usr/bin/fdesetup supportsauthrestart`.
 
