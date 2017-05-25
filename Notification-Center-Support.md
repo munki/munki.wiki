@@ -13,7 +13,7 @@ Notification Center is a new feature in Munki 3.
 
 If you've been using Munki for some time, you might be wondering about this:
 
->https://github.com/munki/munki/wiki/FAQ#q-does-munki-support-notification-center-notifications
+>https://github.com/munki/munki/wiki/FAQ#q-does-munki-support-notification-center-notifications  
 Q: Does Munki support Notification Center notifications?
 
 >A: No. Much work was done to add Notification Center support, until we discovered a fundamental issue: Notification Center notifications are completely under user control, and users can turn them off. Worse, the software posting the notifications doesn't even know/can't find out that the user has turned them off. One assumes that you, the admin, think it is important to notify users of pending updates and would like to ensure your users are notified. If so, Notification Center notifications are not a good mechanism to accomplish that. So rather than have two notification methods (Notification Center, which we can't rely upon, and Munki's current method of launching/activating Managed Software Center) we decided to just have the one, reasonably reliable notification method.
