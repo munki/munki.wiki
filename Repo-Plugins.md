@@ -1,14 +1,13 @@
 _Admin tool plug-in support for different types of Munki repos_
 
 >Note: This page documents functionality that will be included in a future release of Munki. To use/experiment with this functionality you may need to build and install Munki from source code.
->
->This functionality is a work-in-progress and may change dramatically before release. Do not use this in production yet.
+
 
 ### Introduction
-Munki 3 has planned support for repo plugins: adapters that allow the Munki command-line admin tools to work with repos that aren't local file-based repos, or to add extra capabilities to the tools.
+Munki 3 will support repo plugins: adapters that allow the Munki command-line admin tools to work with repos that aren't local file-based repos, or to add extra capabilities to the tools.
 
 ### Repo plugins
-repo plugins are written in Python and installed the the munkilib/munkirepo directory. Currently munki ships with:
+repo plugins are written in Python and installed the the munkilib/munkirepo directory. Currently Munki ships with these repo plugins:
 
 * **FileRepo** - the default plugin and handles both local file repos and repos hosted on fileshares.
 
@@ -16,7 +15,7 @@ repo plugins are written in Python and installed the the munkilib/munkirepo dire
 
 * **MWA2APIRepo** - a proof-of-concept/demonstration plugin that talks to a remote repo via the [MWA2 API](https://github.com/munki/mwa2/wiki/API-notes). It requires the [latest MWA2 code from GitHub](https://github.com/munki/mwa2).
 
-Additional repo plugins are welcome however we currently wish to have those maintained outside of the core munki code. If you have created a plugin and would like to make it more visible please add it to the following section, [Community Plugins](#community-plugins).
+Additional repo plugins are welcome, however, we currently wish to have those maintained outside of the core Munki code. If you have created a plugin and would like to make it more visible please add it to the following section, [Community Plugins](#community-plugins).
 
 ### Command-line tools
 These command-line admin tools have been updated to use the new-style repo plugins:
@@ -51,7 +50,7 @@ If you answer 'yes', the pkginfo is opened in your editor of choice.
 - The pkginfo is saved to a temp file before it is opened in the text editor, so don't be concerned about the strange path you might see.
 
 ### Other notes
-`makecatalogs` works with the MWA2APIRepo but is very slow due to all the web calls need to get every icon and pkginfo item. A future version of the code will allow a plugin to tell the repo to makecatalogs itself: so for the MWA2API, it would trigger the MWA2 code to do the catalog rebuild.
+`makecatalogs` works with the MWA2APIRepo but is very slow due to all the web calls need to get every icon and pkginfo item. A future version of the code may allow a plugin to tell the repo to makecatalogs itself: so for the MWA2API, it would trigger the MWA2 code to do the catalog rebuild.
 
 `iconimporter` has to download dmgs and pkgs from the repo in order to process them for possible icons. This is slower and uses more disk than the direct file access possible when only file-based repos were supported. Running `iconimporter` against an entire repo should be an infrequent operation, so it's not likely this is worth optimizing in any way.
 
@@ -185,6 +184,7 @@ Doing git commit: gneagle created 'manifests/yet_another_manifest' via manifestu
 ```
 
 ### Community Plugins
+These are Munki repo plugins developed by third parties and are not part of Munki core. (which is one of the _points_ of supporting repo plugins!)  
 If you experience issues with a plugin please make sure to send that issue to the correct repo. 
 
 * s3Repo: https://github.com/clburlison/Munki-s3Repo-Plugin
