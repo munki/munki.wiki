@@ -4,9 +4,6 @@ _Support for Notification Center notifications of pending software updates_
 > This page documents functionality that will be included in a future release
 > of Munki. To use/experiment with this functionality you may need to build
 > and install Munki from source code.
->
-> This functionality is a work-in-progress and may change dramatically before
-> release. Do not use this in production yet.
 
 ## About Notification Center Support
 
@@ -14,7 +11,7 @@ Notification Center is a new feature in Munki 3.
 
 ### Background/History
 
-You might be wondering about this:
+If you've been using Munki for some time, you might be wondering about this:
 
 >https://github.com/munki/munki/wiki/FAQ#q-does-munki-support-notification-center-notifications
 Q: Does Munki support Notification Center notifications?
@@ -23,13 +20,13 @@ Q: Does Munki support Notification Center notifications?
 
 So what changed?
 
-It occurred to me that if Munki started tracking the dates updates first became available, that we could change the notification behavior if one or more updates had been pending for "too long".  We could use Notification Manager to notify about pending updates, but if the user had turned off notifications or is ignoring the notifications, after a few days we can "escalate" the notification by returning to the previous behavior of launching Managed Software Center.app.
+It occurred to me that if Munki started tracking the dates updates first became available, that we could change the notification behavior if one or more updates had been pending for "too long".  We could use Notification Center to notify about pending updates, but if the user had turned off notifications or is ignoring the notifications, after a few days we can "escalate" the notification by returning to the previous behavior of launching Managed Software Center.app.
 
 ### Implemented behavior
 
 When Munki decides to notify the user of pending updates, instead of launching Managed Software Center.app, it launches munki-notifier.app, a new Cocoa application you can find inside MSC.app/Contents/Resources. This app then either posts a Notification Center notification or launches MSC.app as appropriate.
 
-The default "escalation period" is three days. IOW, if any pending update has been available for over three days, munki-notifier will skip posting a Notification Center notification, and will instead launch MSC.app. Admins can customize this grace period by setting the ManagedInstalls preference "UseNotificationCenterDays" to the number of days Notification Center notifications should be attempted before switching to launching MSC.app.
+The default "escalation period" is three days. In other words, if any pending update has been available for over three days, munki-notifier will skip posting a Notification Center notification, and will instead launch MSC.app. Admins can customize this grace period by setting the ManagedInstalls preference "UseNotificationCenterDays" to the number of days Notification Center notifications should be attempted before switching to launching MSC.app.
 
 ### ManagedInstalls preferences
 
