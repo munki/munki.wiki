@@ -10,7 +10,7 @@
 
 ### Munki 3 Development
 * [[Munki 3 Information]]
-* [macOS Installer Application support](startosinstall-notes)
+* [[macOS Installer Application support]]
 * [[Authorized Restarts]]
 * [[Notification Center Support]]
 * [[Repo Plugins]]
