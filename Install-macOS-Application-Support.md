@@ -1,14 +1,13 @@
 _Built-in support for the import and use of macOS Installer applications to perform macOS upgrades_
 
 >Note: This page documents functionality that will be included in a future release of Munki. To use/experiment with this functionality you may need to build and install Munki from source code.
->
->This functionality is a work-in-progress and may change dramatically before release. Do not use this in production yet.
+
 
 ### What is this?
 
 These are development notes for work on adding "native" support for using the `startosinstall` tool – included inside the macOS installer application since 10.11 – to install macOS upgrades.
 
-This feature is planned to be part of Munki 3 depending on the results of testing and feedback.
+This feature will be part of Munki 3.
 
 ### Rationale
 
@@ -49,23 +48,20 @@ As with other Munki items that require a restart after install, Managed Software
 
 Before the reboot, however, Munki will create the `/Users/Shared/.com.googlecode.munki.checkandinstallatstartup` file, which will cause Munki to enter "bootstrapping mode" after the OS upgrade is complete.
 
-Nothing prevents you from defining other Munki items as 'update_for' a `startosinstall` item, but such items will _not_ be installed during the same session in which the macOS upgrade is started; instead they will be re-evaluated (and possibly installed) during the "bootstrapping mode" after the OS upgrade is complete.
+Nothing prevents you from defining other Munki items as 'update_for' a `startosinstall` item, but such items will _not_ be installed during the same session in which the macOS upgrade is started; instead they will be re-evaluated (and possibly installed) during the "bootstrapping mode" after the OS upgrade is complete. (If your item that installs Sierra is conditionally offered only to machines running < 10.12, though, it will no longer be in managed_installs after the OS upgrade is complete, and "update_for" items will not be processed at all.)
 
 Currently only Sierra installers are supported; `startosinstall` was added in El Capitan, but the syntax and behavior is different and early testing showed that quite a lot of additional code would need to be written to attempt to get a acceptable experience and success rate with El Capitan installs. Using `createosxinstallpkg` will continue to be the recommendation for El Capitan and earlier OS installs.
 
 #### preinstall_script and postinstall_script
-Preinstall and postinstall script support has been added as of [this commit](https://github.com/munki/munki/commit/1bfe546e9139e02b8a314da0251819cfcd3effc7) -- which is post-Beta-7. Note this support is currently untested. Note that a postinstall_script will actually run after the macOS upgrade is set up, but before the OS is actually installed/upgraded. If you need a script to run after the the OS is upgraded, you'll need to use "requires" to install the script as something that runs at boot (one time only perhaps) _before_ you start the macOS update. "outset" or a similar mechanism might be a good choice for this task.
+Preinstall and postinstall script support is present, but currently untested. Note that a postinstall_script will actually run after the macOS upgrade is set up, but before the OS is actually installed/upgraded. If you need a script to run after the the OS is upgraded, you'll need to use "requires" to install the script as something that runs at boot (one time only perhaps) _before_ you start the macOS update. The "outset" tool or a similar mechanism might be a good choice for this task.
 
-### Topics of investigation
+### More questions and answers
 
 - What OS versions are supported for running `startosinstall`?  
    - Testing by Eric Holtam, Clayton Burlison and myself seems to indicate that we should be able to successfully update to 10.12.x from 10.8-10.11. See https://docs.google.com/spreadsheets/d/19PmHyriABFeJZ2NluIDPh9BTlwJYmy_fUAI5p4P2bb0/
 
 - Which "Install macOS/OS X" applications actually work with this implementation, especially at the loginwindow (with no active user session)?  
   - The decision has been made to support only "Install macOS Sierra.app" at this time, with the hope that the 10.13 installer will work as well (or better). "Install OS X El Capitan.app" will not be supported, and prior OS installers did not contain the `startosinstall` tool. Use the [`createOSXinstallPkg` tool](https://github.com/munki/createOSXinstallPkg) to create installer packages for older versions of OS X.
-
-- How we might handle FileVault authenticate restarts (since `startosinstall` triggers the reboot, it looks difficult to trigger an auth restart, even if we had access to the correct credentials)?
-  - **UPDATE**: Beta 5 adds support for auth restarts. See [[Authorized Restarts]]
 
 ----
 
