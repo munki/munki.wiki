@@ -39,7 +39,7 @@ See [[Repo Plugins]].
 * Auto-removal of optionally-installed applications that have not been used in an admin-specified time period.  
   See [[Removal of Unused Software]].
 
-* Support for a new "Featured" psuedo-category to be used with Managed Software Center. If there are optional installs that are marked as "Featured", the display of All optional installs in MSC app will be replaced by a display of Featured items.  
+* Support for a new "Featured" psuedo-category to be used with Managed Software Center. Items can be added to a list of "featured\_items" in a manifest. If there are optional installs that are also in the list of "featured\_items", the display of All optional installs in MSC app will be replaced by a display of Featured items.  
   See [Featured Items](Featured-Items-in-Managed-Software-Center).
 
 * Support for allowing the install of packages signed with untrusted or expired certificates.  
