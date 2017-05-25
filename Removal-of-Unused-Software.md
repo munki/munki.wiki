@@ -4,9 +4,6 @@ _Automatic removal of unused/underused optional\_installs_
 > This page documents functionality that will be included in a future release
 > of Munki. To use/experiment with this functionality you may need to build
 > and install Munki from source code.
->
-> This functionality is a work-in-progress and may change dramatically before
-> release. Do not use this in production yet.
 
 ### Introduction
 
@@ -62,7 +59,7 @@ Since this feature works by checking the usage of _applications_, it cannot be u
 
 Items must have a functional uninstall method.
 
-Items need not be in the current SelfServeManifest managed\_installs to be considered for removal; they need only be in optional_installs in any applicable manifest.
+Items need not be in the current SelfServeManifest managed\_installs to be considered for removal; they need only be in optional_installs in any applicable manifest (and not in managed_installs in any server-based manifest that is applied to the current machine).
 
 `unused_software_removal_info` is stored in pkginfo items. If you add this information to ExpensiveSoftware-1.0 and later import ExpensiveSoftware-1.1, be sure to copy the `unused_software_removal_info` to the new pkginfo.
 
