@@ -57,7 +57,7 @@ Munki uses the ProductKey as the "name" of the update.
 Both `makepkginfo` and `munkiimport` can use a new option: `--apple-update`, which is intended to accept an Apple update `productKey`.  Let's use the recent iTunes 11.0.2 update as an example:
 
 ```bash
-% ./makepkginfo --apple-update zzzz041-9597 --unattended_install --catalog=testing
+$ makepkginfo --apple-update zzzz041-9597 --unattended_install --catalog=testing
 ```
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
