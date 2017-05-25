@@ -1,23 +1,20 @@
 _Support for authorized restarts of FileVault 2 volumes_
 
-> Note:
-> This page documents functionality that will be included in a future release
-> of Munki. To use/experiment with this functionality you may need to build
-> and install Munki from source code.
 >### Important note
 >
->This is a new feature added [here.](https://github.com/munki/munki/commit/5ae397eee4e7ce3023deccc9452ec4969984cd26) -- It is not yet in an official release.
-> It is likely that the first official release containing this functionality will be Munki 3.
+>This is new feature in Munki 3.
 
 ## Introduction
 
-Munki 3 will add the ability to perform Filevault 2 Authorized Restarts. If all the below requirements are met Munki will attempt to perform an authrestart instead of a normal restart. This restarts the system, bypassing the initial unlock. This is especially useful for when doing full OS upgrades, as the actual OS install does not happen until after an initial reboot.
+Munki 3 will add the ability to perform FileVault 2 Authorized Restarts. If the needed requirements are met Munki will attempt to perform an authrestart instead of a normal restart. This restarts the system, bypassing the initial unlock. This is especially useful for when doing full OS upgrades, as the actual OS install does not happen until after an initial reboot.
 
 ## Requirements 
 
 ### Munki
 
-In order for Munki to perform an authorized restart it needs to have the following [[Preferences]] configured.
+You'll need a version of Munki that supports this feature. The current (preview) release of Munki 3 is recommended.
+
+New Munki [[Preferences]] controlling authorized restart behavior:
 
 #### PerformAuthRestarts (boolean)
 
@@ -25,7 +22,7 @@ The `PerformAuthRestarts` preference key must be set to a boolean value of True.
 
 #### RecoveryKeyFile (string) (optional)
 
-The `RecoveryKeyFile` preference key may be set to the path of a plist file that contains the credentials used to perform an authrestart. e.g. `/var/root/restart.plist` This plist file should contain a key `RecoveryKey` with the value set to either a personal/individual recovery key or the password of an authorized user enabled in FileVault. An example of the file is below.
+The optional `RecoveryKeyFile` preference key may be set to the path of a plist file that contains the credentials used to perform an authrestart. e.g. `/var/root/restart.plist` This plist file should contain a key `RecoveryKey` with the value set to either a personal/individual recovery key or the password of an authorized user enabled in FileVault. An example of the file is below.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -33,14 +30,17 @@ The `RecoveryKeyFile` preference key may be set to the path of a plist file that
 <plist version="1.0">
 <dict>
 	<key>RecoveryKey</key>
-	<string>password</string>
+	<string>super-secret-password-or-recovery-key</string>
 </dict>
 </plist>
 ```
 
 If a RecoveryKeyFile is not specified, or is specified and the file does not exist or is in the wrong format, Managed Software Center will prompt for a password if:
 - Pending updates require a restart.
-- The current user is in the list of FileVault authorized users.
+- A user is logged in to the GUI.
+- The current GUI user is in the list of FileVault authorized users.
+
+If Munki cannot obtain the required password or recovery key (either through the RecoveryKeyFile, or by prompting for a password), no auth restart will be attempted, and it will fall back to a normal restart.
 
 ### OS/Hardware Requirements
 
@@ -63,9 +63,9 @@ If you decide to use a RecoveryKeyFile, note that leaving a recovery key or pass
 
 ![](https://github.com/munki/munki/wiki/images/auth_restart_dialog.png)
 
-Munki 3 (as of the Beta 5 release) adds a new `authrestartd` daemon. MSC.app uses UNIX/POSIX sockets to communicate with the daemon, which can run `fdesetup` commands as root, and allow MSC.app to tell if FileVault is on, if authrestart is supported, and if the current user is in the list of FileVault users. After asking for and getting a password from the user, MSC.app communicates again with the `authrestartd` daemon and sends it the password, which the daemon stores in memory. Soon after, MSC.app triggers a logout.
+Munki 3 adds a new `authrestartd` daemon. Managed Software Center.app uses UNIX/POSIX sockets to communicate with the daemon, which can run `fdesetup` commands as root, and allow Managed Software Center.app to tell if FileVault is on, if authrestart is supported, and if the current user is in the list of FileVault users. After asking for and getting a password from the user, Managed Software Center.app communicates again with the `authrestartd` daemon and sends it the password, which the daemon stores in memory. Soon after, Managed Software Center.app triggers a logout.
 
-When the loginwindow loads, a launchd job causes `/usr/local/munki/managedsoftwareupdate` to run and install pending updates. After the install, if a restart is required, `managedsoftwareupdate` uses UNIX/POSIX sockets to communicate with `authrestartd` and asks authrestartd to perform the restart.
+When the loginwindow loads, a launchd job causes `/usr/local/munki/managedsoftwareupdate` to run and install pending updates. After the install, if a restart is required, `managedsoftwareupdate` uses UNIX/POSIX sockets to communicate with `authrestartd` and asks `authrestartd` to perform the restart.
 
 `authrestartd`, running as root, uses the password it has in memory to perform an authrestart if possible, falling back to a normal restart.
 
