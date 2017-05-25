@@ -187,4 +187,6 @@ Doing git commit: gneagle created 'manifests/yet_another_manifest' via manifestu
 These are Munki repo plugins developed by third parties and are not part of Munki core. (which is one of the _points_ of supporting repo plugins!)  
 If you experience issues with a plugin please make sure to send that issue to the correct repo. 
 
-* s3Repo: https://github.com/clburlison/Munki-s3Repo-Plugin
+| Name | URL | Description |
+| ---- | --- | ----------- |
+| s3Repo | https://github.com/clburlison/Munki-s3Repo-Plugin | This plugin allows administrators to interact with their Munki repo hosted in a S3 compatible bucket. |
