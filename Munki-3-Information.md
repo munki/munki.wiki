@@ -48,11 +48,11 @@ See [[Repo Plugins]].
 * A major refactoring of the code base, which should make it easier to add additional features in the future, but also risks introducing some regressions.
 
 
-### Features removed in Munki 3:
+### Removed in Munki 3:
 
 * Support for 10.6 and 10.7. No intentional breakage just yet, but no testing will be done on these OS versions and no 10.6 and 10.7 specific fixes are likely. (Recent testing I've done has shown there are some issues with the current MSC.app under 10.6.8 that no-one has reported to me, so I'm inclined to suspect that very, very few people are still using Munki with 10.6.8 in any significant capacity.)
 
-### Not planned at this time:
+### Not currently planned:
 
 - Removing support for http (and enforcing https only)
 - Enforcing Apple Transport Security by default
