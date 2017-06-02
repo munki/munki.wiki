@@ -43,7 +43,7 @@ Example #2:
   <array>
     <dict>
       <key>condition</key>
-      <string>date > CAST("2016-03-02T00:00:00Z", "NSDate")</string>
+      <string>date &gt; CAST("2016-03-02T00:00:00Z", "NSDate")</string>
       <key>managed_installs</key>
       <array>
         <string>AdobePhotoshopCC2015</string>
