@@ -2,11 +2,11 @@ _Support for authorized restarts of FileVault 2 volumes_
 
 >### Important note
 >
->This is new feature in Munki 3.
+>This is a new feature in Munki 3.
 
 ## Introduction
 
-Munki 3 will add the ability to perform FileVault 2 Authorized Restarts. If the needed requirements are met Munki will attempt to perform an authrestart instead of a normal restart. This restarts the system, bypassing the initial unlock. This is especially useful for when doing full OS upgrades, as the actual OS install does not happen until after an initial reboot.
+Munki 3 adds the ability to perform FileVault 2 Authorized Restarts. If the needed requirements are met Munki will attempt to perform an authrestart instead of a normal restart. This restarts the system, bypassing the initial unlock. This is especially useful for when doing full OS upgrades, as the actual OS install does not happen until after an initial reboot.
 
 ## Requirements 
 
