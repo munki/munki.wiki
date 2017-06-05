@@ -1,12 +1,7 @@
 _Allowing the installation of packages signed with untrusted or expired certificates_
 
-> Note:
-> This page documents functionality that will be included in a future release
-> of Munki. To use/experiment with this functionality you may need to build
-> and install Munki from source code.
-
 ### Introduction
-Munki 3 will support optionally allowing the installation of packages signed with untrusted or expired certificates.
+Munki 3 supports optionally allowing the installation of packages signed with untrusted or expired certificates.
 
 ### Background
 Apple installer packages can be (and often are) signed by their creator, to ensure that the contents have not been tampered with. Apple's `installer` by default will refuse to install packages with invalid or untrusted signatures. A package that was signed without the use of a trusted timestamp will also refuse to validate if any of the certificates in the signing chain have expired. This can mean that a package Munki would happily install this week will now fail to install because a cert has expired.
