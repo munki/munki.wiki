@@ -1,13 +1,8 @@
 _Automatic removal of unused/underused optional\_installs_
 
-> Note:
-> This page documents functionality that will be included in a future release
-> of Munki. To use/experiment with this functionality you may need to build
-> and install Munki from source code.
-
 ### Introduction
 
-New for Munki 3: Munki will track application usage and can use this information to automatically remove optional_installs items that have not been used for a period of time.
+New for Munki 3: Munki can track application usage and can use this information to automatically remove optional_installs items that have not been used for a period of time.
 
 This can be used to automatically remove expensive software from machines where it is not being actively used.
 
