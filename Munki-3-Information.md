@@ -1,6 +1,6 @@
 ## Munki 3
 
-Munki 3 is currently under development. A release is currently expected in Summer 2017.
+Munki 3 is currently under development. A release is currently expected in June 2017.
 
 Code branch is available at https://github.com/munki/munki/tree/Munki3  
 Run `./code/tools/make_munki_mpkg.sh` from the Munki3 branch to build an installer package from the current code.  
