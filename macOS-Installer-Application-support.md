@@ -1,13 +1,11 @@
 _Built-in support for the import and use of macOS Installer applications to perform macOS upgrades_
 
->Note: This page documents functionality that will be included in a future release of Munki. To use/experiment with this functionality you may need to build and install Munki from source code.
-
 
 ### What is this?
 
-These are development notes for work on adding "native" support for using the `startosinstall` tool – included inside the macOS installer application since 10.11 – to install macOS upgrades.
+These are notes on the new "native" support for using the `startosinstall` tool – included inside the macOS installer application since 10.11 – to install macOS upgrades.
 
-This feature will be part of Munki 3.
+This feature is new in Munki 3.
 
 ### Rationale
 
@@ -81,7 +79,7 @@ Other issues to solve:
 - After installing macOS, the installer removes "Install macOS Sierra.app" from /Applications. When Munki next runs, if the `copy_from_dmg` item was still listed in managed_installs, Munki would re-download and re-install it. One could work around that with a custom installcheck_script, but that's additional work and complexity for the Munki admin.
 - How to make an understandable workflow using `munkiimport` to help the admin create a functional two-stage (two item) OS install.
 
-If you want to play with the idea:
+If you want to play with this "two-stage upgrade" idea:
 
 - Ensure /Applications/Install macOS Sierra.app exists on the admin machine.
 - Use the munkiimport in the Munki3 branch to import it into your repo.
