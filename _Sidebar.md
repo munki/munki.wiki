@@ -8,8 +8,8 @@
 * [[Contributing to Munki]]
 * [[Release Notes]]
 
-### Munki 3 Development
-* [[Munki 3 Information]]
+### Munki 3
+* [Introduction](Munki-3-Information)
 * [[macOS Installer Application support]]
 * [[Authorized Restarts]]
 * [[Notification Center Support]]
