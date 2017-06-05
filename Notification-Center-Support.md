@@ -1,10 +1,5 @@
 _Support for Notification Center notifications of pending software updates_
 
-> Note:
-> This page documents functionality that will be included in a future release
-> of Munki. To use/experiment with this functionality you may need to build
-> and install Munki from source code.
-
 ## About Notification Center Support
 
 Notification Center is a new feature in Munki 3.
