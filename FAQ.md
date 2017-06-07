@@ -78,7 +78,9 @@ Munki does _not_ directly support other third-party installer formats like Insta
 
 #### Q:  How is a user notified of available updates?
 
-**A**: An application named "Managed Software Center", which looks very much like Apple's App Store application, will open and display available updates. Like with Apple's App Store, the user can then choose to install the updates now, or wait until later. Unlike with Apple's App Store, the user cannot pick and choose among the updates. Those are managed by the Munki administrator. If any update requires a logout or restart, Managed Software Center triggers a logout before proceeding. Otherwise, the user can choose to update immediately.
+**A**: In Munki 2, an application named "Managed Software Center", which looks very much like Apple's App Store application, will open and display available updates. Like with Apple's App Store, the user can then choose to install the updates now, or wait until later. Unlike with Apple's App Store, the user cannot pick and choose among the updates. Those are managed by the Munki administrator. If any update requires a logout or restart, Managed Software Center triggers a logout before proceeding. Otherwise, the user can choose to update immediately.
+
+In Munki 3, Munki uses Notification Center notifications to notify users of pending updates. If a user ignores pending updates for too long (default 3 days), notifications revert to Munki 2's behavior.
 
 #### Q: Does Munki support Notification Center notifications?
 
