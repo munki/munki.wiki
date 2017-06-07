@@ -19,6 +19,7 @@ To set up our Munki "server" (in this case, a web server running on the same mac
 cd /Users/Shared/
 mkdir munki_repo
 mkdir munki_repo/catalogs
+mkdir munki_repo/icons
 mkdir munki_repo/manifests
 mkdir munki_repo/pkgs
 mkdir munki_repo/pkgsinfo
