@@ -73,22 +73,22 @@ The tool we will use to import packages into the munki repo is called `munkiimpo
 
 ```bash
 bash-3.2$ /usr/local/munki/munkiimport --configure
-Path to munki repo (example: /Volumes/repo): /Users/Shared/munki_repo   
-Repo fileshare URL (example: afp://munki.example.com/repo): <just hit return>
+Repo URL (example: afp://munki.example.com/repo): file:///Users/Shared/munki_repo
 pkginfo extension (Example: .plist): <just hit return>
 pkginfo editor (examples: /usr/bin/vi or TextMate.app): TextMate.app <substitute your favorite text editor>
 Default catalog to use (example: testing): testing
+Repo access plugin (defaults to FileRepo): <just hit return>
 ```
 
-We are first asked for the path to the Munki repo, and since we set one up at `/Users/Shared/munki_repo`, that’s what we enter. 
-
-Next, we are asked for a repo fileshare URL. This is used when the repo is hosted on a remote file server, and this would typically be an afp:// or smb:// URL specifying the share. Since we’re hosting the repo on the local machine, we’ll leave this blank.
+We are first asked for the path to the Munki repo, and since we set one up at `/Users/Shared/munki_repo`, that’s what we enter with the `file://` prefix. If you were hosting a repo remotely, this would typically be an afp:// or smb:// URL specifying the share.
 
 We are then asked to specify an extension to append to the name of pkginfo files. Some admins prefer “.plist”, some prefer “.pkginfo”. Personally, I just leave it blank – Munki doesn’t care. 
 
 Next, you are asked for an editor to use for the pkginfo files. If you like command-line editors, you can specify `/usr/bin/vi` or `/usr/bin/emacs` for example. If you, like me, prefer GUI text editors, you can specify a GUI text editor application by name (but be sure to include the “.app” extension). I picked TextMate.app, but you could choose TextWrangler.app, BBEdit.app, or even TextEdit.app.
 
-Finally, you are asked for the default catalog new packages/pkginfo should be added to. We'll use a "testing" catalog for this.
+Next, you are asked for the default catalog new packages/pkginfo should be added to. We'll use a "testing" catalog for this.
+
+Finally, you'll be asked what Repo access plugin to use. Leave this blank, since we'll be using FileRepo.
 
 Next, let’s get a package to import. Firefox is a good example package, and you can download it from http://www.mozilla.com/. As of this writing, the current version is 33.0.2, and when I download it using Safari, a disk image named “Firefox 33.0.2.dmg” is downloaded to my Downloads folder.
 
