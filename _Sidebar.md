@@ -25,6 +25,7 @@
 - [[Screenshots In Product Descriptions|Screenshots in Product Descriptions]]
 - [[Client Customization|Client customization]]
 - [[Custom Help Content|Custom Help content]]
+- [Featured Items](Featured-Items-in-Managed-Software-Center)
 
 ### Command-line Tools
 - [[makepkginfo]]
