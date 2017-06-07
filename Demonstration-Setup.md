@@ -90,30 +90,23 @@ Next, you are asked for the default catalog new packages/pkginfo should be added
 
 Finally, you'll be asked what Repo access plugin to use. Leave this blank, since we'll be using FileRepo.
 
-Next, let’s get a package to import. Firefox is a good example package, and you can download it from http://www.mozilla.com/. As of this writing, the current version is 33.0.2, and when I download it using Safari, a disk image named “Firefox 33.0.2.dmg” is downloaded to my Downloads folder.
+Next, let’s get a package to import. Firefox is a good example package, and you can download it from http://www.mozilla.com/. As of this writing, the current version is 53.0.3, and when I download it using Safari, a disk image named “Firefox 53.0.3.dmg” is downloaded to my Downloads folder.
 
 We’ll return to the command line to import the Firefox package.
 
 #### Importing Firefox
 
 ```bash
-bash-3.2$ /usr/local/munki/munkiimport ~/Downloads/Firefox\ 33.0.2.dmg 
-      Item name [Firefox]: 
-   Display name []: Mozilla Firefox
-    Description []: Web browser from Mozilla
-        Version [33.0.2]: 
-       Category: Internet
-      Developer: Mozilla
-       Catalogs [testing]: 
-    
-      Item name: Firefox
-   Display name: Mozilla Firefox
-    Description: Web browser from Mozilla
-        Version: 33.0.2
-       Category: Internet
-      Developer: Mozilla
-       Catalogs: testing
-    
+bash-3.2$ /usr/local/munki/munkiimport ~/Downloads/Firefox\ 53.0.3.dmg 
+           Item name: Firefox 
+        Display name: Mozilla Firefox
+         Description: Web browser from Mozilla
+             Version: 53.0.3 
+            Category: Internet
+           Developer: Mozilla
+  Unattended install: False
+Unattended uninstall: False
+            Catalogs: testing    
 Import this item? [y/n] y
 Upload item to subdirectory path []: apps/mozilla
 Path /Users/Shared/munki_repo/pkgs/apps/mozilla doesn't exist. Create it? [y/n] y
@@ -133,7 +126,7 @@ We run the `munkiimport` tool and provide it a path to our downloaded disk image
 
 `munkiimport` looks for an existing uploaded icon for Firefox and doesn't find one, so it offers to create one for us. We agree.
 
-Finally, `munkiimport` copies the Firefox package to `/Users/Shared/munki_repo/pkgs/apps/mozilla/` and saves the pkginfo to `/Users/Shared/munki_repo/pkgsinfo/apps/mozilla/Firefox-33.0.2`.
+Finally, `munkiimport` copies the Firefox package to `/Users/Shared/munki_repo/pkgs/apps/mozilla/` and saves the pkginfo to `/Users/Shared/munki_repo/pkgsinfo/apps/mozilla/Firefox-53.0.3`.
 
 Since I chose TextMate.app as my editor when I configured `munkiimport` earlier, `munkiimport` next opens the newly created pkginfo file in TextMate. No matter which editor you choose, you'll see a standard Apple property list file (plist) describing the package you just imported.
 
