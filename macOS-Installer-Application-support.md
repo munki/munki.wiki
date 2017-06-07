@@ -9,22 +9,11 @@ This feature is new in Munki 3.
 
 ### Rationale
 
-10.12.4 dealt a serious blow to the [`createOSXinstallPkg` toolset](https://github.com/munki/createOSXinstallPkg): Apple changes make it now impossible to include additional packages as part of the install. Additionally, they changed the location and functionality of `brtool`, a tool used to set up the macOS install boot on CoreStorage volumes. It's possible that with time and effort, we'll get `createOSXinstallPkg` working again under 10.12.4, but it appears that the ability to add additional packages is lost forever.
+10.12.4 dealt a serious blow to the [`createOSXinstallPkg` toolset](https://github.com/munki/createOSXinstallPkg): Apple changes make it now impossible to include additional packages as part of the install. Additionally, they changed the location and functionality of `brtool`, a tool used to set up the macOS install boot on CoreStorage volumes. With some effort, basic functionality `createOSXinstallPkg` is working again under 10.12.4 (and later), but it appears that the ability to add additional packages is lost forever due to new security measures by Apple.
 
-In addition, if one examines the contents of the `/macOS Install Data` folder after a `createOSXinstallPkg` package completes preparation for a macOS install, and compares that to the contents of the `/macOS Install Data` folder after `startosinstall` completes preparation for a macOS install, it's clear that `createOSXinstallPkg` does not set things up the same way -- that over time, Apple has changed details of the set up process, and `createOSXinstallPkg` has not kept pace.
+In addition, if one examines the contents of the `/macOS Install Data` folder after a 10.12 `createOSXinstallPkg` package completes preparation for a macOS install, and compares that to the contents of the `/macOS Install Data` folder after `startosinstall` completes preparation for a macOS install, it's clear that `createOSXinstallPkg` does not set things up the same way -- that over time, Apple has changed details of the set up process, and `createOSXinstallPkg` has not kept pace.
 
 Given the breakage and the pace of change, it seems prudent to focus efforts on a mechanism that is at least somewhat-Apple supported, even if it provides less flexibility and functionality than `createOSXinstallPkg` did.
-
-### Code location
-
-Code with `startosinstall` support is in the [Munki3 branch](https://github.com/munki/munki/tree/Munki3).  
-`./code/tools/make_munki_mpkg_from_git.sh -b Munki3` to build an installer package.  
-Pre-built packages may be found here: https://munkibuilds.org/_branches/Munki3/
-
-### How to test
-
-I recommend using a VM for early testing and using snapshots to quickly roll back to pre-testing state.
-Install a Munki3 package on the testing VM.
 
 #### Importing a macOS installer
 
@@ -46,9 +35,12 @@ As with other Munki items that require a restart after install, Managed Software
 
 Before the reboot, however, Munki will create the `/Users/Shared/.com.googlecode.munki.checkandinstallatstartup` file, which will cause Munki to enter "bootstrapping mode" after the OS upgrade is complete.
 
+#### Marking other items as `update_for` a macOS install
 Nothing prevents you from defining other Munki items as 'update_for' a `startosinstall` item, but such items will _not_ be installed during the same session in which the macOS upgrade is started; instead they will be re-evaluated (and possibly installed) during the "bootstrapping mode" after the OS upgrade is complete. (If your item that installs Sierra is conditionally offered only to machines running < 10.12, though, it will no longer be in managed_installs after the OS upgrade is complete, and "update_for" items will not be processed at all.)
 
-Currently only Sierra installers are supported; `startosinstall` was added in El Capitan, but the syntax and behavior is different and early testing showed that quite a lot of additional code would need to be written to attempt to get a acceptable experience and success rate with El Capitan installs. Using `createosxinstallpkg` will continue to be the recommendation for El Capitan and earlier OS installs.
+#### Supported versions
+Currently only Sierra installers are supported; `startosinstall` was added in El Capitan, but the syntax and behavior is different and testing showed that quite a lot of additional code would need to be written to attempt to get a acceptable experience and success rate with El Capitan installs. Using `createosxinstallpkg` will continue to be the recommendation for El Capitan and earlier OS installs.  
+Initial testing with the 10.13 installer has been promising.
 
 #### preinstall_script and postinstall_script
 Preinstall and postinstall script support is present, but currently untested. Note that a postinstall_script will actually run after the macOS upgrade is set up, but before the OS is actually installed/upgraded. If you need a script to run after the the OS is upgraded, you'll need to use "requires" to install the script as something that runs at boot (one time only perhaps) _before_ you start the macOS update. The "outset" tool or a similar mechanism might be a good choice for this task.
@@ -56,7 +48,7 @@ Preinstall and postinstall script support is present, but currently untested. No
 ### More questions and answers
 
 - What OS versions are supported for running `startosinstall`?  
-   - Testing by Eric Holtam, Clayton Burlison and myself seems to indicate that we should be able to successfully update to 10.12.x from 10.8-10.11. See https://docs.google.com/spreadsheets/d/19PmHyriABFeJZ2NluIDPh9BTlwJYmy_fUAI5p4P2bb0/
+   - Testing by Eric Holtam, Clayton Burlison and myself seems to indicate that we should be able to successfully update to 10.12.x from 10.8-10.11. See https://docs.google.com/spreadsheets/d/19PmHyriABFeJZ2NluIDPh9BTlwJYmy_fUAI5p4P2bb0/  
 
 - Which "Install macOS/OS X" applications actually work with this implementation, especially at the loginwindow (with no active user session)?  
   - The decision has been made to support only "Install macOS Sierra.app" at this time, with the hope that the 10.13 installer will work as well (or better). "Install OS X El Capitan.app" will not be supported, and prior OS installers did not contain the `startosinstall` tool. Use the [`createOSXinstallPkg` tool](https://github.com/munki/createOSXinstallPkg) to create installer packages for older versions of OS X.
@@ -75,11 +67,10 @@ Some downsides of this approach:
 - over-writing an existing "Install macOS Foo.app" the user might have downloaded themselves (and possibly a different version that was there for a specific reason).
 
 Other issues to solve:  
-
 - After installing macOS, the installer removes "Install macOS Sierra.app" from /Applications. When Munki next runs, if the `copy_from_dmg` item was still listed in managed_installs, Munki would re-download and re-install it. One could work around that with a custom installcheck_script, but that's additional work and complexity for the Munki admin.
 - How to make an understandable workflow using `munkiimport` to help the admin create a functional two-stage (two item) OS install.
 
-If you want to play with this "two-stage upgrade" idea:
+If you want to experiment with this "two-stage upgrade" idea:
 
 - Ensure /Applications/Install macOS Sierra.app exists on the admin machine.
 - Use the munkiimport in the Munki3 branch to import it into your repo.
