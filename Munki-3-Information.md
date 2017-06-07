@@ -1,25 +1,5 @@
 ## Munki 3
 
-Munki 3 is currently under development. A release is currently expected in June 2017.
-
-Code branch is available at https://github.com/munki/munki/tree/Munki3  
-Run `./code/tools/make_munki_mpkg.sh` from the Munki3 branch to build an installer package from the current code.  
-Prebuilt packages _may_ be found at: https://munkibuilds.org/_branches/Munki3/ 
-
-### Testing
-
-All the new features listed under [Munki 3 new features](#munki-3-new-features) are ready for testing. The more testing and feedback they get, the faster Munki 3 will be released.
-
-You should test that existing clients work as expected when upgraded to Munki 3, but it's also important to test the newly-added features. Additionally, with the addition of plugin support for the command-line admin tools, be sure to test your admin workflows, as there is the chance of regressions.
-
-There are no server-side/repo-side changes in Munki 3. You can test Munki 3 clients in an environment containing Munki 2 clients. In most cases, Munki 2 clients will ignore the new features in Munki 3. The major exception here is `startosinstall`/"Install macOS Sierra.app" support. Munki 2 clients will not attempt to install these, but won't exactly ignore them, either: they will report errors for these items if they are in their managed_installs.
-
-You probably should exercise a bit more caution when testing the command-line admin tools in Munki 3: like any tool that can create, edit and delete data, they have the potential of making undesirable changes to the contents of your Munki repo(s). Make sure you have good backups of your Munki repo(s) (which is good advice in any case).
-
-#### Self-contained testing with virtual machines
-
-It's possible to set up a local Munki repo on a testing machine (or even your daily driver) using the [Demo Setup](https://github.com/munki/munki/wiki/Demonstration-Setup). You can then use one or more macOS virtual machines (maybe even via the new "free" Parallels Desktop Lite on the Mac App Store) and point them to the host machine as the Munki server. (I suppose you could even set up a VM as the Munki server if you wished.) This testing method is very convenient and powerful, since you can take advantage of VM snapshots to quickly revert machines to a prior state to repeat certain tests.
-
 ### Munki 3 new features:
 
 * "Native" support for macOS installation applications (Like "Install macOS Sierra.app"). See https://github.com/munki/munki/wiki/startosinstall-notes
