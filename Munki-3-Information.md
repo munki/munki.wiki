@@ -2,7 +2,7 @@
 
 ### Munki 3 new features:
 
-* "Native" support for macOS installation applications (Like "Install macOS Sierra.app"). See https://github.com/munki/munki/wiki/startosinstall-notes
+* "Native" support for macOS installation applications (Like "Install macOS Sierra.app"). See [[macOS Installer Application support]].
 
 * Support for authorized restarts. 
   This requires some launchd changes that will require a restart when upgrading from Munki 2.x to 3.x. See [[Authorized Restarts]].
