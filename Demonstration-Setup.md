@@ -114,8 +114,8 @@ No existing product icon found.
 Attempt to create a product icon? [y/n] y
 Attempting to extract and upload icon...
 Created icon: /Users/Shared/munki_repo/icons/Firefox.png
-Copying Firefox 33.0.2.dmg to /Users/Shared/munki_repo/pkgs/apps/mozilla/Firefox 33.0.2.dmg...
-Saving pkginfo to /Users/Shared/munki_repo/pkgsinfo/apps/mozilla/Firefox-33.0.2...
+Copying Firefox 53.0.3.dmg to /Users/Shared/munki_repo/pkgs/apps/mozilla/Firefox 53.0.3.dmg...
+Saving pkginfo to /Users/Shared/munki_repo/pkgsinfo/apps/mozilla/Firefox-53.0.3...
 ```
 
 We run the `munkiimport` tool and provide it a path to our downloaded disk image. 
@@ -140,7 +140,7 @@ Remember that munki clients don’t use the individual pkginfo files; instead th
 
 ```
 Rebuild catalogs? [y/n] y
-Adding apps/mozilla/Firefox-33.0.2 to testing...
+Adding apps/mozilla/Firefox-53.0.3 to testing...
 ```
 
 Since we only have one package (and its corresponding pkginfo) in our munki repo, we see a single item has been added to the testing catalog.
@@ -220,17 +220,17 @@ Managed Software Update Tool
 Copyright 2010-2014 The Munki Project
 https://github.com/munki/munki
     
-Downloading Firefox 33.0.2.dmg...
+Downloading Firefox 53.0.3.dmg...
     0..20..40..60..80..100
 Verifying package integrity...
 The following items will be installed or upgraded:
-    + Firefox-33.0.2
+    + Firefox-53.0.3
         Web browser from Mozilla
     
 Run managedsoftwareupdate --installonly to install the downloaded updates.
 ```
 
-Success! Munki saw that we needed Firefox 33.0.2 and downloaded it. (It did not yet install it – we’ll get to that in a bit.) 
+Success! Munki saw that we needed Firefox 53.0.3 and downloaded it. (It did not yet install it – we’ll get to that in a bit.) 
 
 But what if instead when you run `managedsoftwareupdate` you see this:
 
@@ -243,7 +243,7 @@ https://github.com/munki/munki
 No changes to managed software are available.
 ```
 
-The most likely reason you see this is because you already have Firefox 33.0.2 (or later) installed. If you really want to test Munki, delete your copy of Firefox:
+The most likely reason you see this is because you already have Firefox 53.0.3 (or later) installed. If you really want to test Munki, delete your copy of Firefox:
 
 ```bash
 sudo rm –r /Applications/Firefox.app
@@ -255,7 +255,7 @@ Then run `/usr/local/munki/managedsoftwareupdate` again – you should see it be
 
 We ran `managedsoftwareupdate` from the command line and verified that the munki client tools could talk to our munki server and download the Firefox package. But, as we’ve noted, `managedsoftwareupdate` did not actually install Firefox. We could call `managedsoftwareupdate` again, this time passing it the `-–installonly` flag to make it install what it just downloaded. But instead, we’re going to introduce another tool – the one “regular” users would interact with – Managed Software Center.app. You’ll find it in the `/Applications` folder. Double-click it to launch it. 
 
-Managed Software Center will check for updates with the Munki server, and should shortly display a window (closely resembling Apple's App Store application's main window) displaying Firefox 33.0.2.
+Managed Software Center will check for updates with the Munki server, and should shortly display a window (closely resembling Apple's App Store application's main window) displaying Firefox 53.0.3.
 
 If you click on **Update**, Firefox will be installed.
 
