@@ -82,34 +82,16 @@ Munki does _not_ directly support other third-party installer formats like Insta
 
 #### Q: Does Munki support Notification Center notifications?
 
-**A**: No. Much work was done to add Notification Center support, until we discovered a fundamental issue: Notification Center notifications are completely under user control, and users can turn them off. Worse, the software posting the notifications doesn't even know/can't find out that the user has turned them off. One assumes that you, the admin, think it is important to notify users of pending updates and would like to ensure your users are notified. If so, Notification Center notifications are not a good mechanism to accomplish that. So rather than have two notification methods (Notification Center, which we can't rely upon, and Munki's current method of launching/activating Managed Software Center) we decided to just have the one, reasonably reliable notification method. (If, on the other hand, you do not care/do not want to notify users of pending updates, they can be disabled in Munki's preferences. See the SuppressUserNotification preference.)
+**A**: Munki 3 adds support for Notification Center. See [[Notification Center Support]]. Earlier versions of Munki do not support Notification Center notifications.
 
 #### Q: Will Munki pop up notifications if a user is doing a presentation in front of an audience?
 
 **A**: Sadly, yes, it might.  
 There is no reliable way to detect that a user is "doing a presentation", so Munki can't automagically not notify when a presentation is happening. There are many, many possible presentation applications. Here are a few: Keynote, PowerPoint, Preview, Prezi, Acrobat, Acrobat Reader, Safari, Chrome, Firefox -- even the Finder by using the full-screen slideshow feature. There are multiple ways for an app to display content full-screen, and not all of them are "detectable" by other apps.
 
-Apple provides a promising mechanism: Notification Center's "Do Not Disturb" setting. It is designed to temporarily suppress all Notification Center notifications. Unfortunately, Munki really cannot rely upon Notification Center (see here for why: [[FAQ#q-does-munki-support-notification-center-notifications]]) and Apple provides no reliable method for determining if Do Not Disturb is currently in effect, so Munki cannot check that before deciding to notify.
+Apple provides a mechanism: Notification Center's "Do Not Disturb" setting. It is designed to temporarily suppress all Notification Center notifications. Munki 3 uses Notification Center and respects Do Not Disturb. But your users must remember to activate it.
 
-There are a few third-party attempts to solve this problem: 
-
-- https://grahamgilbert.com/blog/2015/07/07/munki-dnd/ 
-- http://grahampugh.github.io/2015/07/03/do-not-disturb.html 
-- https://www.youtube.com/watch?v=kRmWO52i-4Q (starting at around 40:30)
-
-But there are two fundamental problems with all of these approaches:
-
-1. The user must discover how to temporarily disable notifications, and 
-2. He or she would need to remember to disable notifications before every presentation.
-
-This would make the failure rate pretty high. But since there are few other alternatives, you might consider implementing one of these solutions.
-
-Other things you as an admin can do to minimize this issue if it affects you or your users:
-
-- Mark as many updates as possible as eligible for ["unattended_install"](Pkginfo-Files#unattended-installs-and-uninstalls).
-- Release new updates that require user action only once a week (Tuesdays seem like a common choice).
-- Encourage your users to apply all pending updates before presentation time.
-- Consider changing Munki's DaysBetweenNotifications preferences.
+Do note that if a user ignores pending updates for too long (default: 3 days; admin-configurable), Munki 3 stops posting Notification Center notifications and instead launches Managed Software Center to display the list of available updates, and this could well happen during a "presentation".
 
 #### Q:  What happens if the user chooses to update without logging out, but some of the updates are for applications that are currently open?
 
