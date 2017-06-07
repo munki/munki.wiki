@@ -115,6 +115,7 @@ Attempt to create a product icon? [y/n] y
 Attempting to extract and upload icon...
 Created icon: /Users/Shared/munki_repo/icons/Firefox.png
 Copying Firefox 53.0.3.dmg to /Users/Shared/munki_repo/pkgs/apps/mozilla/Firefox 53.0.3.dmg...
+Edit pkginfo before upload? [y/n]: y
 Saving pkginfo to /Users/Shared/munki_repo/pkgsinfo/apps/mozilla/Firefox-53.0.3...
 ```
 
@@ -128,9 +129,9 @@ We run the `munkiimport` tool and provide it a path to our downloaded disk image
 
 Finally, `munkiimport` copies the Firefox package to `/Users/Shared/munki_repo/pkgs/apps/mozilla/` and saves the pkginfo to `/Users/Shared/munki_repo/pkgsinfo/apps/mozilla/Firefox-53.0.3`.
 
-Since I chose TextMate.app as my editor when I configured `munkiimport` earlier, `munkiimport` next opens the newly created pkginfo file in TextMate. No matter which editor you choose, you'll see a standard Apple property list file (plist) describing the package you just imported.
+Since I chose TextMate.app as my editor when I configured `munkiimport` earlier, `munkiimport` next gives the option to open the newly created pkginfo file in TextMate. No matter which editor you choose--if you choose to edit the pkginfo at this time--you'll see a standard Apple property list file (plist) describing the package you just imported.
 
-This gives you another opportunity to edit the pkginfo using your favorite text editor. We don’t need to make any changes, though, so we can just close it. If we return our attention to the terminal window we used to run `munkiimport`, we’ll see it’s prompting us for one more bit of information:
+This gives you another opportunity to edit the pkginfo using your favorite text editor. In this case, we don’t need to make any changes, though, so we can just close it. If we return our attention to the terminal window we used to run `munkiimport`, we’ll see it’s prompting us for one more bit of information:
 
 ```
 Rebuild catalogs? [y/n] 
