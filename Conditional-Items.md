@@ -51,7 +51,7 @@ Example #2:
       <key>managed_uninstalls</key>
       <array>
         <string>AdobePhotoshopCS6</string>
-      </array<
+      </array>
     </dict>
   </array>
 ```
