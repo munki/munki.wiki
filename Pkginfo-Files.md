@@ -543,7 +543,14 @@ Using an additional key in the pkginfo file, admins can designate installs/updat
 
 #### Package Info Key
 
-The pkginfo key, **force_install_after_date**, is a date value expressed in the following format: yyyy-mm-ddThh:mm:ssZ. For example, August 3rd 2011 at 1PM is the following: {{{ <date>2011-08-03T13:00:00Z</date> }}}  The date specified here is evaluated in local time, so all timezone specific information is stripped and ignored.  In the example above, clients will forcefully logout and perform the install at 1PM based on whatever the local time of the client machine is.
+The pkginfo key, **force_install_after_date**, is a date value expressed in the following format: `yyyy-mm-ddThh:mm:ssZ`. For example, August 3rd 2011 at 1PM would be set like this:
+
+```plist
+<key>force_install_after_date</key>
+<date>2011-08-03T13:00:00Z</date>
+```
+
+The date specified here is evaluated in local time, so all timezone specific information is stripped and ignored.  In the example above, clients will forcefully logout and perform the install at 1PM based on whatever the local time of the client machine is.
 
 If you need an install/update requiring a logout/reboot to be forced as soon as possible, specify a date in the past. Do note that this may be highly disruptive to your users, though.
 
@@ -551,7 +558,7 @@ If you need an install/update requiring a logout/reboot to be forced as soon as 
 
 Packages that have a **force_install_after_date** set will show up with an exclamation point in the Managed Software Update GUI.  When highlighting the application in the list, the description is appended with more detail about the force install.
 
-Starting at 72 hours before the force datetime, when Later is clicked in the MSU update window, a message will be presented warning the user of the impending force install.  The MSU GUI will still only display based on the ManagedInstalls::DaysBetweenNotifications setting, which defaults to once per day.
+Starting at 72 hours before the force datetime, when Later is clicked in the MSU update window, a message will be presented warning the user of the impending force install.  The MSU GUI will still only display based on the ManagedInstalls `DaysBetweenNotifications` setting, which defaults to once per day.
 
 Starting at 240 minutes (4 hours) before the force datetime, the MSU GUI will be displayed with a more intrusive warning notification.  This notification will be displayed at 240, 180, 120, 90, 60, 45, 30, 15, 10, and 5 minutes.  A final notification will also be displayed roughly 1 minute before force logout/restart.
 
