@@ -5,7 +5,7 @@ _Packaging the OS X installer for use with Munki_
 It is possible to package up OS X installers in order to install (or more accurately, upgrade to) Lion, Mountain Lion, Mavericks, Yosemite, El Capitan or Sierra using Munki. Once you've packaged the OS X installer in this way, you may use Munki to install Lion, Mountain Lion, Mavericks, Yosemite, El Capitan, or Sierra in the same way you install, say, Microsoft Office. And you would likely want to name each major macOS upgrade installer item differently, the same way you would name Office2011 and Office2016 differently.
 
 #### Munki 3 note
-Munki 3 will provide an additional "native" option: see [[macOS Installer Application support]].
+Munki 3 provides an additional "native" option: see [[macOS Installer Application support]].
 
 ### Details
 
