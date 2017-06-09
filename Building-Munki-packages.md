@@ -38,7 +38,7 @@ You can also build other versions of Munki using the `make_munki_mpkg_from_git.s
 
 `./code/tools/make_munki_mpkg_from_git.sh -b Munki2` will build the latest (now final) Munki 2 package.
 
-`./code/tools/make_munki_mpkg_from_git.sh -b Munki1` will build the latest (now final) Munki 1 package.
+`./code/tools/make_munki_mpkg_from_git.sh -b Munki1` will build the latest (now final) Munki 1 package. You may need an older version of Xcode to successfully build the applications, or access to older OS X SDKs. Almost certainly this is not worth the effort and you should stick with a pre-built package.
 
 `./code/tools/make_munki_mpkg_from_git.sh -b BRANCHNAME` will build Munki based on the code in BRANCHNAME.
 
