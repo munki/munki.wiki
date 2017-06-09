@@ -78,6 +78,8 @@ See [[Demonstration Setup]] for a walkthrough of setting up a demo Munki server 
 
 #### Where to go for more info and help
 
-If, after working through the [[Demonstration Setup]], and reading the documentation here, and checking out the MacTech "Introduction to Munki" articles ([Part 1](http://www.mactech.com/articles/mactech/Vol.26/26.10/2610MacEnterprise-ManagingSoftwareInstallswithMunki/index.html), [Part 2](http://www.mactech.com/articles/mactech/Vol.26/26.11/2611MacEnterprise-ManagingSoftwareInstallswithMunki-Part2/index.html), [Part 3](http://www.mactech.com/articles/mactech/Vol.26/26.12/2612MacEnterprise-ManagingSoftwareInstallswithMunki-Part3/index.html), [Part 4](http://www.mactech.com/articles/mactech/Vol.27/27.01/2701MacEnterprise-ManagingSoftwareInstallswithMunki-Part4/index.html)) you are still perplexed and need some help, post a a question on the [munki-discuss Google Group](https://groups.google.com/group/munki-discuss).
+If, after working through the [[Demonstration Setup]] -- and reading the other documentation here -- you are still perplexed and need some help, post a a question on the [munki-discuss Google Group](https://groups.google.com/group/munki-discuss).
+
+There is also a #munki channel on the MacAdmins Slack group. Join here: https://macadmins.herokuapp.com
 
 If you are looking for professional support or a managed solution, start here: [Professional Support](Professional-Support)
