@@ -24,4 +24,4 @@ You can remove all the Munki tools and Munki's configuration and cached data lik
     sudo pkgutil --forget com.googlecode.munki.app
     sudo pkgutil --forget com.googlecode.munki.core
     sudo pkgutil --forget com.googlecode.munki.launchd
-    
+    sudo pkgutil --forget com.googlecode.munki.app_usage
