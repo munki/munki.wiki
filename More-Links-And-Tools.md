@@ -31,7 +31,7 @@ Here you'll find additional links and tools of interest to Munki admins.
   <tr><td>[[MunkiServer|https://github.com/munkiserver/munkiserver]]</td><td>Ruby-on-Rails Server for Munki</td></tr>
 </table>
 
-### Discussion Groups/Maillists/IRC
+### Discussion Groups/Maillists/IRC/Slack
 
 <table>
   <tr><td>[[munki-dev|https://groups.google.com/forum/#!forum/munki-dev]]</td></tr>
@@ -41,6 +41,7 @@ Here you'll find additional links and tools of interest to Munki admins.
   <tr><td>[[MacEnterprise|http://lists.psu.edu/archives/macenterprise.html]]</td></tr>
   <tr><td>[[MacEnterprise|https://groups.google.com/forum/#!forum/macenterprise]] (read-only archives)</td></tr>
   <tr><td>[[##osx-server|http://webchat.freenode.net/?randomnick=1&channels=%23%23osx-server]]</td></tr>
+  <tr><td>[[#munki on MacAdmins Slack|https://macadmins.herokuapp.com]]</td></tr>
 </table>
 
 ### Additional documentation
