@@ -51,7 +51,7 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 | ClientIdentifier | string |  | Identifier for munki client. Usually is the same as a manifest name on the munki server. If this is empty or undefined, Munki will attempt the following identifiers, in order: fully-qualified hostname, "short" hostname, serial number and finally, "site_default" |
 | ManagedInstallDir | string | /Library/Managed Installs | Folder where munki keeps its data on the client.|
 | LogFile | string | /Library/Managed Installs/Logs/ManagedSoftwareUpdate.log | Primary log is written to this file. Other logs are written into the same directory as this file.|
-| LogToSyslog | boolean | false | If true, log to {{{/var/log/system.log}}} in addition to ManagedSoftwareUpdate.log.|
+| LogToSyslog | boolean | false | If true, log to syslog in addition to ManagedSoftwareUpdate.log.|
 | LoggingLevel | integer | 1 | Higher values cause more detail to be written to the primary log.|
 | DaysBetweenNotifications | integer | 1 | Number of days between user notifications from Managed Software Center. Set to 0 to have Managed Software Center notify every time a background check runs if there are available updates.|
 | UseNotificationCenterDays | integer | 3 | (New in Munki 3) Number of days Notification Center notifications should be used before switching to launching Managed Software Center. See [[Notification Center Support]].|
