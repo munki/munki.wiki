@@ -36,36 +36,36 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 
 | Key | Type | Default | Description |
 | --- | -------- | ------- | ----------- |
-| AppleSoftwareUpdatesOnly | boolean | false | If true, only install updates from an Apple Software Update server. No munki repository is needed or used.|
-| InstallAppleSoftwareUpdates | boolean | false | If true, install updates from an Apple Software Update server, in addition to "regular" munki updates.|
+| AppleSoftwareUpdatesOnly | boolean | false | If true, only install updates from an Apple Software Update server. No Munki repository is needed or used.|
+| InstallAppleSoftwareUpdates | boolean | false | If true, install updates from an Apple Software Update server, in addition to "regular" Munki updates.|
 | UnattendedAppleUpdates | boolean | false | If true, updates that declare no "must-close" applications, or have one or more "must-close" applications, none of which is running, and do not require a logout or restart will be installed as part of a normal periodic background run without notifying the user. (OS X 10.10+, Munki 2.5+)|
 | (SoftwareUpdateServerURL) [Deprecated](https://github.com/munki/munki/wiki/Apple-Software-Updates-With-Munki#el-capitan-notes)| string |  | Catalog URL for Apple Software Updates. If undefined or empty, Munki will use the same catalog that the OS uses when you run Apple's Software Update application or call /usr/sbin/softwareupdate. |
-| SoftwareRepoURL | string | http://munki/repo | Base URL for munki repository|
-| PackageURL | string | `<SoftwareRepoURL>`/pkgs | Base URL for munki pkgs. Useful if your packages are served from a different server than your catalogs or manifests.|
-| CatalogURL | string | `<SoftwareRepoURL>`/catalogs | Base URL for munki catalogs. Useful if your catalogs are served from a different server than your packages or manifests.|
-| ManifestURL | string | `<SoftwareRepoURL>`/manifests | Base URL for munki manifests. Useful if your manifests are served from a different server than your catalogs or manifests.|
-| IconURL | string | `<SoftwareRepoURL>`/icons | (*New for Munki 2*) Base URL for product icons. Useful if your icons are served from a different server or different directory than the default.|
-| ClientResourceURL | string | `<SoftwareRepoURL>`/client_resources | (*New for Munki 2*) Base URL for custom client resources for Managed Software Center. Useful if your resources are served from a different server or different directory than the default.|
-| ClientResourcesFilename | string | manifest name.zip or site_default.zip | (*New for Munki 2*) Specific filename to use when requesting custom client resources.|
-| HelpURL | string | none | (*New for Munki 2*) If defined, a URL to open/display when the user selects "Managed Software Center Help" from Managed Software Center's Help menu.|
-| ClientIdentifier | string |  | Identifier for munki client. Usually is the same as a manifest name on the munki server. If this is empty or undefined, Munki will attempt the following identifiers, in order: fully-qualified hostname, "short" hostname, serial number and finally, "site_default" |
-| ManagedInstallDir | string | /Library/Managed Installs | Folder where munki keeps its data on the client.|
+| SoftwareRepoURL | string | http://munki/repo | Base URL for Munki repository|
+| PackageURL | string | `<SoftwareRepoURL>`/pkgs | Base URL for Munki pkgs. Useful if your packages are served from a different server than your catalogs or manifests.|
+| CatalogURL | string | `<SoftwareRepoURL>`/catalogs | Base URL for Munki catalogs. Useful if your catalogs are served from a different server than your packages or manifests.|
+| ManifestURL | string | `<SoftwareRepoURL>`/manifests | Base URL for Munki manifests. Useful if your manifests are served from a different server than your catalogs or manifests.|
+| IconURL | string | `<SoftwareRepoURL>`/icons | Base URL for product icons. Useful if your icons are served from a different server or different directory than the default.|
+| ClientResourceURL | string | `<SoftwareRepoURL>`/client_resources | Base URL for custom client resources for Managed Software Center. Useful if your resources are served from a different server or different directory than the default.|
+| ClientResourcesFilename | string | manifest name.zip or site_default.zip | Specific filename to use when requesting custom client resources.|
+| HelpURL | string | none | If defined, a URL to open/display when the user selects "Managed Software Center Help" from Managed Software Center's Help menu.|
+| ClientIdentifier | string |  | Identifier for Munki client. Usually is the same as a manifest name on the Munki server. If this is empty or undefined, Munki will attempt the following identifiers, in order: fully-qualified hostname, "short" hostname, serial number and finally, "site_default" |
+| ManagedInstallDir | string | /Library/Managed Installs | Folder where Munki keeps its data on the client.|
 | LogFile | string | /Library/Managed Installs/Logs/ManagedSoftwareUpdate.log | Primary log is written to this file. Other logs are written into the same directory as this file.|
 | LogToSyslog | boolean | false | If true, log to syslog in addition to ManagedSoftwareUpdate.log.|
 | LoggingLevel | integer | 1 | Higher values cause more detail to be written to the primary log.|
 | DaysBetweenNotifications | integer | 1 | Number of days between user notifications from Managed Software Center. Set to 0 to have Managed Software Center notify every time a background check runs if there are available updates.|
 | UseNotificationCenterDays | integer | 3 | (New in Munki 3) Number of days Notification Center notifications should be used before switching to launching Managed Software Center. See [[Notification Center Support]].|
-| UseClientCertificate | boolean | false | If true, use an SSL client certificate when communicating with the munki server. Requires an https:// URL for the munki repo. See ClientCertificatePath for details.|
+| UseClientCertificate | boolean | false | If true, use an SSL client certificate when communicating with the Munki server. Requires an https:// URL for the Munki repo. See ClientCertificatePath for details.|
 | UseClientCertificateCNAsClientIdentifier | boolean | false | If true, use the CN of the client certificate as the Client Identifier.Used in combination with the UseClientCertificate key.|
 | SoftwareRepoCAPath | string | (empty) | Path to the directory that stores your CA certificate(s). See the curl man page for more details on this parameter.|
 | SoftwareRepoCACertificate | string | /Library/Managed Installs/certs/ca.pem | Absolute path to your CA Certificate.|
 | ClientCertificatePath | string | /Library/Managed Installs/certs/[munki.pem\|client.pem\|cert.pem] | Absolute path to a client certificate. There are 3 defaults for this key. Concatenated cert/key PEM file accepted.|
 | ClientKeyPath | string | (empty) | Absolute path to a client private key.|
 | AdditionalHttpHeaders | array | (empty) | This key provides the ability to specify custom HTTP headers to be sent with all curl() HTTP requests. AdditionalHttpHeaders must be an array of strings with valid HTTP header format.|
-| PackageVerificationMode | string | hash | Controls how munki verifies the integrity of downloaded packages. Possible values are: *none*: No integrity check is performed. *hash*: Integrity check is performed if package info contains checksum information. *hash_strict*: Integrity check is performed, and fails if package info does not contain checksum information.|
+| PackageVerificationMode | string | hash | Controls how Munki verifies the integrity of downloaded packages. Possible values are: *none*: No integrity check is performed. *hash*: Integrity check is performed if package info contains checksum information. *hash_strict*: Integrity check is performed, and fails if package info does not contain checksum information.|
 | SuppressUserNotification | boolean | false | If true, Managed Software Center will never notify the user of available updates. Managed Software Center can still be manually invoked to discover and install updates.|
-| SuppressAutoInstall | boolean | false | If true, munki will not automatically install or remove items.|
-| SuppressLoginwindowInstall | boolean | false | Added in version 0.8.4.1696.0. If true, Munki will not install items while idle at the loginwindow except for those marked for unattended_install or unattended_uninstall. |
+| SuppressAutoInstall | boolean | false | If true, Munki will not automatically install or remove items.|
+| SuppressLoginwindowInstall | boolean | false | If true, Munki will not install items while idle at the loginwindow except for those marked for unattended_install or unattended_uninstall. |
 | SuppressStopButtonOnInstall | boolean | false | If true, Managed Software Center will hide the stop button while installing or removing software, preventing users from interrupting the install.|
 | InstallRequiresLogout | boolean | false | If true, Managed Software Center will require a logout for all installs or removals.|
 | ShowRemovalDetail | boolean | false | If true, Managed Software Center will display detail for scheduled removals.|
@@ -74,14 +74,14 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 | LocalOnlyManifest | string | (empty) | Defines the name of your LocalOnlyManifest. Setting this activates the feature. Unsetting it means Munki will remove the file on the next run. See [LocalOnlyManifest](#localonlymanifest) |
 | FollowHTTPRedirects | string | none | Defines whether Munki will follow all, some or no redirects from the web server. See [FollowHTTPRedirects](#followhttpredirects) |
 | IgnoreSystemProxies | boolean | false | If true, HTTP and/or HTTPS proxies set system-wide will be ignored, connections will be made directly.|
-| PerformAuthRestarts | boolean | false | (New in Munki 3) If true, munki will attempt to perform a filevault auth restart. See [[Authorized-Restarts]].|
+| PerformAuthRestarts | boolean | false | (New in Munki 3) If true, Munki will attempt to perform a filevault auth restart. See [[Authorized-Restarts]].|
 | RecoveryKeyFile | string | none | (New in Munki 3) Absolute path to a plist file containing filevault credentials in key/value format. Used to perform auth restarts. See [[Authorized-Restarts]].|
 
 #### Additional Notes
 
 ##### LogFile
 
-munki normally writes its logs to /Library/Managed Installs/Logs/, with the main log written to ManagedSoftwareUpdate.log in that directory. Other logs are named "Install.log", "errors.log", and "warnings.log".  If you'd like the logs to be written somewhere else (for example /var/log or /Library/Logs), set LogFile to the desired pathname of the main log:
+Munki normally writes its logs to /Library/Managed Installs/Logs/, with the main log written to ManagedSoftwareUpdate.log in that directory. Other logs are named "Install.log", "errors.log", and "warnings.log".  If you'd like the logs to be written somewhere else (for example /var/log or /Library/Logs), set LogFile to the desired pathname of the main log:
 
 `sudo defaults write /Library/Preferences/ManagedInstalls LogFile "/var/log/munki/managedsoftwareupdate.log"`
 
@@ -89,7 +89,7 @@ The other logs will be written to the same directory.
 
 ##### InstallAppleSoftwareUpdates
 
-If this key is present and set to True, munki will call softwareupdate and attempt to install Apple Software Updates.
+If this key is present and set to True, Munki will call softwareupdate and attempt to install Apple Software Updates.
 
 ##### SoftwareUpdateServerURL
 
@@ -97,11 +97,11 @@ This key can be used to point to an internal Apple Software Update server.
 
 ##### SuppressUserNotification
 
-This key (when present and value is set to True) causes munki to never notify users of available updates. This might be useful in a lab environment, where you'd like updates to be applied only when no-one is logged in and the machine is at the login window.
+This key (when present and value is set to True) causes Munki to never notify users of available updates. This might be useful in a lab environment, where you'd like updates to be applied only when no-one is logged in and the machine is at the login window.
 
 ##### SuppressAutoInstall
 
-Normally, munki automatically installs and removes software if there are changes needed and that machine is at the loginwindow with no users logged in. If you have a need to do updates always and only with the consent of the user, setting SuppressAutoInstall to True prevents munki from automatically installing updates (and processing removals).
+Normally, Munki automatically installs and removes software if there are changes needed and that machine is at the loginwindow with no users logged in. If you have a need to do updates always and only with the consent of the user, setting SuppressAutoInstall to True prevents Munki from automatically installing updates (and processing removals).
 
 ##### SuppressLoginwindowInstall
 
