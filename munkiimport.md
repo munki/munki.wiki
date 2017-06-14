@@ -1,8 +1,8 @@
-_Tool for importing packages into your munki repository_
+_Tool for importing packages into your Munki repository_
 
 ### Introduction
 
-`munkiimport` is a command-line-based assistant for importing pkgs, disk images and apps into your munki repo. It creates a pkginfo file for the installer item, wraps the pkg or app into a disk image if needed, and uploads the disk image or flat package to the repo, optionally under a subdirectory of your choosing. If the pkg/dmg upload is successful, `munkiimport` then uploads the pkginfo and opens it in your preferred editor.
+`munkiimport` is a command-line-based assistant for importing pkgs, disk images and apps into your Munki repo. It creates a pkginfo file for the installer item, wraps the pkg or app into a disk image if needed, and uploads the disk image or flat package to the repo, optionally under a subdirectory of your choosing. If the pkg/dmg upload is successful, `munkiimport` then uploads the pkginfo and opens it in your preferred editor.
 
 ### Details
 
