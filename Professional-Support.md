@@ -37,7 +37,8 @@ Sweden:
 
 UK:
 * [pebble.it](http://pebbleit.com) (also: http://salsoftware.com)
-* [Amsys](http:www.amsys.co.uk)
+* [Amsys](http:www.amsys.co.uk)  
+    See also http://www.amsys.co.uk/amsys-training-courses/coursebooker/munki-101/
 * [dataJAR](https://www.datajar.co.uk)
 
 USA:
