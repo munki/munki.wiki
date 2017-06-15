@@ -117,10 +117,6 @@ def main():
     
         body = body + "A full report is attached.\n"
         attachments = [report]
-        primary_manifest = os.path.join(managed_installs_dir, 
-                                        "manifests/client_manifest.plist")
-        if os.path.exists(primary_manifest):
-            attachments.append(primary_manifest)
     
         send_mail(mail_from, 
                   mail_to, 
