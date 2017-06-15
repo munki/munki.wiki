@@ -37,7 +37,8 @@ This is the main client tool. It functions in a similar manner to Apple's `softw
 
 #### Operation overview
 
-Client asks for a main manifest.  It's retrieved.  Main manifest contains some metadata and a list of managed installs. On the client, it's named client_manifest.plist, though on the server it may have any name.
+Client asks for a main manifest.  It's retrieved and stored locally.  Main manifest contains some metadata and a list of managed installs. On the client, it's named client_manifest.plist in Munki 2 and earlier, though on the server it may have any name. Under Munki 3, the local copy of the main manifest is saved under the same name it has on the server (or technically the resource name in the GET request).
+
 `managedsoftwareupdate` requests a manifest via one of three values:
 
 1) if you pass --id=arbitrarystring at the command line, it uses 'arbitrarystring' as the request:
