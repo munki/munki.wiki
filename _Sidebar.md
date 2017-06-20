@@ -17,6 +17,7 @@
 * [[Removal of Unused Software]]
 * [Featured Items](Featured-Items-in-Managed-Software-Center)
 * [[Allowing Untrusted Packages]]
+* [[Upgrading to Munki 3]]
 
 ### Managed Software Center
 - [Introduction](Managed-Software-Center-Introduction)
