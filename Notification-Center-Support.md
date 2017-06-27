@@ -31,7 +31,8 @@ The default "escalation period" is three days. In other words, if any pending up
 
 ### Localized notifications
 
-Notifications have been (possibly poorly) localized into all the languages supported by Managed Software Center.app. If you notice a poor localization, let me know or (better) file a PR. Localized strings are in the *.lproj folders here: https://github.com/munki/munki/tree/Munki3/code/apps/munki-notifier/munki-notifier
+Notifications have been (possibly poorly) localized into all the languages supported by Managed Software Center.app. If you notice a poor localization, let me know or (better) file a PR. Localized strings are in the *.lproj folders here: 
+https://github.com/munki/munki/tree/master/code/apps/munki-notifier/munki-notifier
 
 There are currently only five strings to be localized. Some of these phrases were already localized for MSC.app, so I borrowed those. "Details" is commonly localized in several apps, so I borrowed those localizations. ""Software updates available" went through Google Translate, so I would not be shocked if some of those localizations are not great.
 
