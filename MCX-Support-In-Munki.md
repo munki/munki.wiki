@@ -9,10 +9,14 @@ The Munki tools support MCX (or configuration profile) management of the Munki c
 Since Munki preferences are not user-level preferences, it probably makes the most sense to manage these at the Computer or ComputerGroup level. (Or as a Device Profile when using Configuration Profiles.)
 
 **Do not** manage the following preferences, or you may see unexpected/undesired behavior:
+- InstalledApplePackagesChecksum
+- LastAppleSoftwareUpdateCheck
 - LastCheckDate
 - LastCheckResult
 - LastNotifiedDate
+- OldestUpdateDays
+- PendingUpdateCount
 
 ManagedInstalls keys defined in MCX take precedence over the same key defined in /var/root/Library/Preferences/ManagedInstalls.plist and /Library/Preferences/ManagedInstalls.plist.
 
-Managed Software Update.app (Munki 1 only) contains an MCX manifest ready for import by Workgroup Manager. This is not included in Munki 2, but the MCX manifest can be downloaded from [ManagedInstalls.manifest](https://github.com/munki/munki/blob/Munki1/code/Managed%20Software%20Update/ManagedInstalls.manifest) on Munki1 branch of the repository.
+Managed Software Update.app (Munki 1 only) contains an MCX manifest ready for import by Workgroup Manager. This is not included in Munki 2 or 3, but the MCX manifest can be downloaded from [ManagedInstalls.manifest](https://github.com/munki/munki/blob/Munki1/code/Managed%20Software%20Update/ManagedInstalls.manifest) on Munki1 branch of the repository.
