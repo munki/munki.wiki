@@ -53,6 +53,6 @@ which installs at the loginwindow after a user logs out, again without checking 
 
 ---
 ##### `/Library/LaunchAgents/com.googlecode.munki.MunkiStatus.plist`
-And finally, what actually display status over the loginwindow and provides feedback to users so they know to hold off on logging in is an app that covers the login window while actions are being performed. It is called MunkiStatus, and is nested in Managed Software Center.app in `Contents/Resources`. The job that triggers it uses the same three paths as the previous `com.googlecode.munki.managedsoftwareupdate-loginwindow.plist`, but also with a dedicated 
+And finally, what actually displays status over the loginwindow and provides feedback to users so they know to hold off on logging in is an app that covers the login window while actions are being performed. It is called MunkiStatus, and is nested in Managed Software Center.app in `Contents/Resources`. The job that triggers it uses the same three paths as the previous `com.googlecode.munki.managedsoftwareupdate-loginwindow.plist`, but also with a dedicated 
 
 - `/var/run/com.googlecode.munki.MunkiStatus` trigger file.
