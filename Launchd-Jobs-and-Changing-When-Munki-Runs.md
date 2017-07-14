@@ -12,7 +12,7 @@ A general thing to note is that the naming of the files and their associated job
 # LaunchDaemons
 
 ##### `/Library/LaunchDaemons/com.googlecode.munki.managedsoftwareupdate-check.plist`
-This job controls the ongoing schedule of background checks that Munki makes, and uses the bundled [`supervisor`](https://github.com/munki/munki/blob/master/code/client/supervisor) utility to perform two functions: First, it makes sure that if the Munki check somehow does not exit, or otherwise hangs indefinitely, it will be cleanly killed after 12 hours(43200 seconds). Second, it adds a delay of up to 3600 seconds(or 60 minutes) before actually triggering an 'auto' run of the managedsoftwareupdate tool. 
+This job controls the ongoing schedule of background checks that Munki makes, and uses the bundled [`supervisor`](https://github.com/munki/munki/blob/master/code/client/supervisor) utility to perform two functions: First, it makes sure that if the Munki check somehow does not exit, or otherwise hangs indefinitely, it will be cleanly killed after 12 hours (43200 seconds). Second, it adds a delay of up to 3600 seconds (or 60 minutes) before actually triggering an 'auto' run of the managedsoftwareupdate tool. 
 
 To explain and describe what that auto run actually performs, it would check for changes to the catalogs for any manifests that the client in question consults, and performs downloads if new actions are deemed necessary. It can also subsequently perform installations if items are designated as unattended (and no [blocking applications](https://github.com/munki/munki/wiki/Blocking-Applications) are encountered), and also could optionally check for Apple updates as well.
 
