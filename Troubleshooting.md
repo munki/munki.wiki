@@ -17,8 +17,13 @@ Run `/usr/local/munki/managedsoftwareupdate -vvv` to get more verbose output.
 
 By default, logs are written to /Library/Managed Installs/Logs/
 
-ManagedSoftwareUpdate.log is the main log; errors and warnings from the most recent run are in errors.log and warnings.log, respectively. The Managed Software Center application runs as the user, and uses a different path, described here:
+ManagedSoftwareUpdate.log is the main log; errors and warnings from the most recent run are in errors.log and warnings.log, respectively. 
+
+You can increase the amount of detail in ManagedSoftwareUpdate.log with `sudo defaults write /Library/Preferences/ManagedInstalls LoggingLevel -int 2` (higher integers for even more detail).
+
+The Managed Software Center application runs as the user, and uses a different path, described here:
 https://github.com/munki/munki/wiki/MSU-Logging
+
 
 When installing Apple Installer packages, Munki calls the command-line `/usr/sbin/installer` tool. That tool logs to /var/log/install.log.
 
