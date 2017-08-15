@@ -55,6 +55,10 @@ USA:
 Russia:
 * [Forward Media Group](http://www.forwardmg.ru)
 
+Spain:
+
+* [Rossellimac] (http://www.rossellimac.es)
+
 Switzerland:
 * [Amaris](http://www.amaris.com)
 
