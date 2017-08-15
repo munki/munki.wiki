@@ -57,7 +57,7 @@ Russia:
 
 Spain:
 
-* [Rossellimac] (http://www.rossellimac.es)
+* [Rossellimac](http://www.rossellimac.es)
 
 Switzerland:
 * [Amaris](http://www.amaris.com)
