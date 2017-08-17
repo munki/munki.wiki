@@ -1,6 +1,6 @@
 ### Introduction
 
-Munki 2's new Managed Software Center can be (and probably should be!) customized for your organization. Further, you can customize it per site, workgroup, or even user. Customization requires some familiarity with basic web development tools and techniques.
+Managed Software Center can be customized for your organization. Further, you can customize it per site, workgroup, or even user. Customization requires some familiarity with basic web development tools and techniques.
 
 ### Details
 
