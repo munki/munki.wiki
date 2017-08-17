@@ -179,26 +179,6 @@ The following strings need to be localized for the Munki 3.1 release:
 "macOS update required" = "macOS update required";
 ```
 
-#### Managed Software Center/nl.lproj/Localizable.strings
-```
-/* Long Not Enough Disk Space For Update display text */
-"An older version is currently installed. There is not enough disk space to download and install this update." = "Een oudere versie is op dit moment geïnstalleerd. Er is onvoldoende schijfruimte om deze update te downloaden en installeren.";
-
-/* Long update requires a higher OS version text */
-"An older version is currently installed. You must upgrade to macOS version %s or higher to be able to install this update." = "Een oudere versie is op dit moment geïnstalleerd. Upgrade eerst naar macOS versie %s of hoger zodat de update geïnstalleerd kan worden.";
-
-/* Problem Updates label */
-"Problem updates" = "Problematische updates";
-
-/* Long Not Enough Disk Space display text */
-"There is not enough disk space to download and install this item." = "Er is onvoldoende schijfruimte om dit onderdeel te downloaden en installeren.";
-
-/* Long item requires a higher OS version text */
-"You must upgrade to macOS version %s to be able to install this item." = "Upgrade eerst naar macOS versie %s of hoger zodat dit onderdeel geïnstalleerd kan worden.";
-
-/* macOS update required text */
-"macOS update required" = "macOS update vereist";
-```
 
 #### Managed Software Center/ru.lproj/Localizable.strings
 ```
@@ -240,4 +220,27 @@ The following strings need to be localized for the Munki 3.1 release:
 
 /* macOS update required text */
 "macOS update required" = "macOS update required";
+```
+
+### Completed
+
+#### Managed Software Center/nl.lproj/Localizable.strings
+```
+/* Long Not Enough Disk Space For Update display text */
+"An older version is currently installed. There is not enough disk space to download and install this update." = "Een oudere versie is op dit moment geïnstalleerd. Er is onvoldoende schijfruimte om deze update te downloaden en installeren.";
+
+/* Long update requires a higher OS version text */
+"An older version is currently installed. You must upgrade to macOS version %s or higher to be able to install this update." = "Een oudere versie is op dit moment geïnstalleerd. Upgrade eerst naar macOS versie %s of hoger zodat de update geïnstalleerd kan worden.";
+
+/* Problem Updates label */
+"Problem updates" = "Problematische updates";
+
+/* Long Not Enough Disk Space display text */
+"There is not enough disk space to download and install this item." = "Er is onvoldoende schijfruimte om dit onderdeel te downloaden en installeren.";
+
+/* Long item requires a higher OS version text */
+"You must upgrade to macOS version %s to be able to install this item." = "Upgrade eerst naar macOS versie %s of hoger zodat dit onderdeel geïnstalleerd kan worden.";
+
+/* macOS update required text */
+"macOS update required" = "macOS update vereist";
 ```
