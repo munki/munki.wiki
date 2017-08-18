@@ -54,7 +54,7 @@ The following strings need to be localized for the Munki 3.1 release:
 %s ou plus pour pouvoir installer cette mise à jour.";
 
 /* Problm Updates label */
-"Problem updates" = "Problem updates";
+"Problem updates" = "mises à jour problématiques";
 
 /* Long Not Enough Disk Space display text */
 "There is not enough disk space to download and install this item." = "Il n'y a pas assez d'espace disque pour télécharger et installer cet élément.";
