@@ -1,27 +1,5 @@
 The following strings need to be localized for the Munki 3.1 release:
 
-#### Managed Software Center/da.lproj/Localizable.strings
-```
-/* Long Not Enough Disk Space For Update display text */
-"An older version is currently installed. There is not enough disk space to download and install this update." = "An older version is currently installed. There is not enough disk space to download and install this update.";
-
-/* Long update requires a higher OS version text */
-"An older version is currently installed. You must upgrade to macOS version %s or higher to be able to install this update." = "An older version is currently installed. You must upgrade to macOS version %s or higher to be able to install this update.";
-
-/* Problm Updates label */
-"Problem updates" = "Problem updates";
-
-/* Long Not Enough Disk Space display text */
-"There is not enough disk space to download and install this item." = "There is not enough disk space to download and install this item.";
-
-/* Long item requires a higher OS version text */
-"You must upgrade to macOS version %s to be able to install this item." = "You must upgrade to macOS version %s to be able to install this item.";
-
-/* macOS update required text */
-"macOS update required" = "macOS update required";
-```
-
-
 #### Managed Software Center/es.lproj/Localizable.strings
 ```
 /* Long Not Enough Disk Space For Update display text */
@@ -44,28 +22,6 @@ The following strings need to be localized for the Munki 3.1 release:
 ```
 
 
-#### Managed Software Center/fr.lproj/Localizable.strings
-```
-/* Long Not Enough Disk Space For Update display text */
-"An older version is currently installed. There is not enough disk space to download and install this update." = "Une ancienne version est actuellement installée. Il n'y a pas assez d'espace disque pour télécharger et installer cette mise à jour.";
-
-/* Long update requires a higher OS version text */
-"An older version is currently installed. You must upgrade to macOS version %s or higher to be able to install this update." = "Une ancienne version est actuellement installée. Vous devez mettre à jour vers une version macOS
-%s ou plus pour pouvoir installer cette mise à jour.";
-
-/* Problm Updates label */
-"Problem updates" = "mises à jour problématiques";
-
-/* Long Not Enough Disk Space display text */
-"There is not enough disk space to download and install this item." = "Il n'y a pas assez d'espace disque pour télécharger et installer cet élément.";
-
-/* Long item requires a higher OS version text */
-"You must upgrade to macOS version %s to be able to install this item." = "Vous devez mettre à jour vers une version macOS %s pour pouvoir installer cet élément.";
-
-/* macOS update required text */
-"macOS update required" = "Mise à jour MacOS requise";
-```
-
 #### Managed Software Center/it.lproj/Localizable.strings
 ```
 /* Long Not Enough Disk Space For Update display text */
@@ -87,6 +43,7 @@ The following strings need to be localized for the Munki 3.1 release:
 "macOS update required" = "macOS update required";
 ```
 
+
 #### Managed Software Center/ja.lproj/Localizable.strings
 ```
 /* Long Not Enough Disk Space For Update display text */
@@ -107,6 +64,7 @@ The following strings need to be localized for the Munki 3.1 release:
 /* macOS update required text */
 "macOS update required" = "macOS update required";
 ```
+
 
 #### Managed Software Center/nb.lproj/Localizable.strings
 ```
@@ -151,6 +109,7 @@ The following strings need to be localized for the Munki 3.1 release:
 "macOS update required" = "macOS update required";
 ```
 
+
 #### Managed Software Center/sv.lproj/Localizable.strings
 ```
 /* Long Not Enough Disk Space For Update display text */
@@ -173,6 +132,28 @@ The following strings need to be localized for the Munki 3.1 release:
 ```
 
 ### Completed
+
+#### Managed Software Center/da.lproj/Localizable.strings
+```
+/* Long Not Enough Disk Space For Update display text */
+"An older version is currently installed. There is not enough disk space to download and install this update." = "En ældre version er installeret. Der er ikke nok ledig plads på disken til at downloade og installere denne opdatering.";
+ 
+/* Long update requires a higher OS version text */
+"An older version is currently installed. You must upgrade to macOS version %s or higher to be able to install this update." = "En ældre version er installeret. Du skal opgradere til macOS version %s eller nyere for at installere denne opdatering.";
+ 
+/* Problm Updates label */
+"Problem updates" = "Problematiske opdateringer";
+ 
+/* Long Not Enough Disk Space display text */
+"There is not enough disk space to download and install this item." = "Der er ikke nok ledig plads på disken til at downloade og installere dette emne.";
+ 
+/* Long item requires a higher OS version text */
+"You must upgrade to macOS version %s to be able to install this item." = "Du skal opgradere til macOS version %s for at installere dette emne.";
+ 
+/* macOS update required text */
+"macOS update required" = "Kræver macOS-opdatering";
+```
+
 
 #### Managed Software Center/de.lproj/Localizable.strings
 ```
@@ -224,6 +205,29 @@ The following strings need to be localized for the Munki 3.1 release:
 /* macOS update required text */
 "macOS update required" = "macOS-päivitys vaaditaan";
 ```
+
+#### Managed Software Center/fr.lproj/Localizable.strings
+```
+/* Long Not Enough Disk Space For Update display text */
+"An older version is currently installed. There is not enough disk space to download and install this update." = "Une ancienne version est actuellement installée. Il n'y a pas assez d'espace disque pour télécharger et installer cette mise à jour.";
+
+/* Long update requires a higher OS version text */
+"An older version is currently installed. You must upgrade to macOS version %s or higher to be able to install this update." = "Une ancienne version est actuellement installée. Vous devez mettre à jour vers une version macOS
+%s ou plus pour pouvoir installer cette mise à jour.";
+
+/* Problm Updates label */
+"Problem updates" = "mises à jour problématiques";
+
+/* Long Not Enough Disk Space display text */
+"There is not enough disk space to download and install this item." = "Il n'y a pas assez d'espace disque pour télécharger et installer cet élément.";
+
+/* Long item requires a higher OS version text */
+"You must upgrade to macOS version %s to be able to install this item." = "Vous devez mettre à jour vers une version macOS %s pour pouvoir installer cet élément.";
+
+/* macOS update required text */
+"macOS update required" = "Mise à jour MacOS requise";
+```
+
 
 #### Managed Software Center/nl.lproj/Localizable.strings
 ```
