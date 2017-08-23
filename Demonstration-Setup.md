@@ -156,18 +156,18 @@ We'll use the `manifestutil` tool to create our manifest.
 ```bash
 % /usr/local/munki/manifestutil 
 Entering interactive mode... (type "help" for commands)
-> new-manifest test_munki_client
-> add-catalog testing --manifest test_munki_client
-Added testing to catalogs of manifest test_munki_client.
-> add-pkg Firefox --manifest test_munki_client
-Added Firefox to section managed_installs of manifest test_munki_client.
+> new-manifest site_default
+> add-catalog testing --manifest site_default
+Added testing to catalogs of manifest site_default.
+> add-pkg Firefox --manifest site_default
+Added Firefox to section managed_installs of manifest site_default.
 > exit
 ```
 
-We've created a new manifest named "test_munki_client".
+We've created a new manifest named "site_default".
 We added "testing" to the list of catalogs to consult, and "Firefox" to the list of packages to install.
 
-If you examine the file at `/Users/Shared/munki_repo/manifests/test_munki_client`, it should look like this:
+If you examine the file at `/Users/Shared/munki_repo/manifests/site_default`, it should look like this:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -192,7 +192,7 @@ If you examine the file at `/Users/Shared/munki_repo/manifests/test_munki_client
 </plist>
 ```
 
-Again, you can check your work in your web browser by navigating to `http://localhost/munki_repo/manifests/test_munki_client`. You should see the file you just created displayed in your web browser.
+Again, you can check your work in your web browser by navigating to `http://localhost/munki_repo/manifests/site_default`. You should see the file you just created displayed in your web browser.
 
 #### Munki Client Configuration
 
@@ -200,16 +200,15 @@ We’re done (for now) with the server. Next, we need to configure the Munki cli
 
 ```bash
 sudo defaults write /Library/Preferences/ManagedInstalls SoftwareRepoURL "http://localhost/munki_repo"
-sudo defaults write /Library/Preferences/ManagedInstalls ClientIdentifier "test_munki_client"
 ```
 
-We’ve told the client tools the top-level URL for the munki repo -- `http://localhost/munki_repo`, and the name of the client manifest we’d like to use -- "test_munki_client". That’s it for the client configuration. If you'd like, check your work:
+We’ve told the client tools the top-level URL for the munki repo -- `http://localhost/munki_repo`. That’s it for the client configuration. If you'd like, check your work:
 
 ```bash
 defaults read /Library/Preferences/ManagedInstalls
 ```
 
-Make sure the values of "SoftwareRepoURL" and "ClientIdentifier" are as expected.
+Make sure the value of "SoftwareRepoURL" is as expected.
 
 #### Testing the Munki client software
 
