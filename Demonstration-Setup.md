@@ -164,7 +164,7 @@ Added Firefox to section managed_installs of manifest site_default.
 > exit
 ```
 
-We've created a new manifest named "site_default".
+We've created a new manifest named "site_default".  "site_default" is one of the manifests a Munki client looks for by default if not configured to look for a specific manifest by name.
 We added "testing" to the list of catalogs to consult, and "Firefox" to the list of packages to install.
 
 If you examine the file at `/Users/Shared/munki_repo/manifests/site_default`, it should look like this:
