@@ -139,19 +139,19 @@ The following strings need to be localized for the Munki 3.1 release:
 "An older version is currently installed. There is not enough disk space to download and install this update." = "Eine ältere Version ist derzeit installiert. Es ist nicht genügend Speicherplatz vorhanden, um dieses Update herunterzuladen und zu installieren.";
 
 /* Long update requires a higher OS version text */
-"An older version is currently installed. You must upgrade to macOS version %s or higher to be able to install this update." = "Eine ältere Version ist derzeit installiert. Sie müssen auf macOS version %s oder höher aktualisieren, um dieses Update installieren zu können.";
+"An older version is currently installed. You must upgrade to macOS version %s or higher to be able to install this update." = "Derzeit ist eine ältere Version installiert. Sie müssen auf macOS %s oder neuer aktualisieren, um dieses Update installieren zu können.";
 
 /* Problm Updates label */
-"Problem updates" = "Problematische updates";
+"Problem updates" = "Problematische Updates";
 
 /* Long Not Enough Disk Space display text */
-"There is not enough disk space to download and install this item." = "Es ist nicht genügend Speicherplatz vorhanden, um dieses Update herunterzuladen und zu installieren.";
+"There is not enough disk space to download and install this item." = "Es ist nicht genügend Speicherplatz vorhanden, um dieses Update herunterzuladen und installieren zu können.";
 
 /* Long item requires a higher OS version text */
-"You must upgrade to macOS version %s to be able to install this item." = "Sie müssen auf macOS version %s oder höher aktualisieren, um dieses Update installieren zu können.";
+"You must upgrade to macOS version %s to be able to install this item." = "Sie müssen auf macOS %s oder neuer aktualisieren, um dieses Update installieren zu können.";
 
 /* macOS update required text */
-"macOS update required" = "macOS update erforderlich";
+"macOS update required" = "macOS Update erforderlich";
 ```
 
 #### MunkiStatus/de.lproj/Localizable.strings
