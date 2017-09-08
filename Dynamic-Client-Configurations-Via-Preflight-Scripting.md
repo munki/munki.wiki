@@ -15,7 +15,7 @@ The following script abuses that fact:
 ```python
 import sys
 import os
-from munkilib import updatecheck
+from munkilib import fetch
 from munkilib import FoundationPlist
 
 #Dynamic Config Munki Preflight Script by John Rozewicki
@@ -49,7 +49,7 @@ def MergePlists(FromPlist, ToPlist):
 if (sys.argv[1] != "logoutinstall") and (sys.argv[1] != "installwithnologout"):
     os.system("touch /Users/Shared/.com.googlecode.munki.checkandinstallatstartup")
     print "Checking for new %s" % (ServerConfigName)
-    if updatecheck.getResourceIfChangedAtomically(
+    if fetch.munki_resource(
             ServerConfigURL, ServerConfigPath):
         print "     Merging new server settings into configuration."
         MergePlists(ServerConfigPath, ConfigPath)
