@@ -76,7 +76,7 @@ import sys
 import os
 import socket
 import re
-from munkilib import updatecheck
+from munkilib import fetch
 from munkilib import FoundationPlist
 
 ## disturbing hack warning! (untested for < 10.11)
@@ -116,7 +116,7 @@ def UpdateClientIdentifier(ConfigPath, ManifestName):
 
 if (sys.argv[1] != "logoutinstall") and (sys.argv[1] != "installwithnologout"):
     print "Checking for new %s" % (HostsFileName)
-    if updatecheck.getResourceIfChangedAtomically(
+    if fetch.munki_resource(
             HostsFileURL, HostsFilePath)["http_result_code"] == "200":
         hostname = socket.gethostname()
         print "     Matching hostname to manifest."
@@ -131,4 +131,4 @@ if (sys.argv[1] != "logoutinstall") and (sys.argv[1] != "installwithnologout"):
 
 If this technique is used in conjunction with [Dynamic Client Configurations Via Preflight Scripting](Dynamic-Client-Configurations-Via-Preflight-Scripting) then we have an extremely dynamic configuration with global configuration options and client -> manifest linking all handled by just 2 extra files on the server with 1 preflight script on the client.
 
-Client configuration in this setup then becomes a simple matter of dropping a preflight script into the /usr/local/munki directory. As long as the preflight script is there, the client will always download the newest configuration from the server, and it will always link the right manifest to the client.
+Client configuration in this setup then becomes a simple matter of dropping a preflight script into the `/usr/local/munki` directory. As long as the preflight script is there, the client will always download the newest configuration from the server, and it will always link the right manifest to the client.
