@@ -8,7 +8,9 @@ This feature is new in Munki 3.
 
 ### Background
 
-10.12.4 dealt a serious blow to the [`createOSXinstallPkg` toolset](https://github.com/munki/createOSXinstallPkg): Apple changes make it now impossible to include additional packages as part of the install. Additionally, they changed the location and functionality of `brtool`, a tool used to set up the macOS install boot on CoreStorage volumes. With some effort, basic functionality `createOSXinstallPkg` is working again under 10.12.4 (and later), but it appears that the ability to add additional packages is lost forever due to new security measures by Apple.
+Prior to the release of Munki 3, the supported method of performing OS upgrades was to use the [`createOSXinstallPkg` toolset](https://github.com/munki/createOSXinstallPkg) to create an installer package from an "Install macOS Foo.app" application. You'd then import the installer package and manage it like any other package.
+
+10.12.4 dealt a serious blow to the [`createOSXinstallPkg` toolset](https://github.com/munki/createOSXinstallPkg): Apple changes made it now impossible to include additional packages as part of the install. Additionally, Apple changed the location and functionality of `brtool`, a tool used to set up the macOS install boot on CoreStorage volumes. With some effort, basic functionality of `createOSXinstallPkg` is working again under 10.12.4 (and later), but it appears that the ability to add additional packages is lost forever due to new security measures by Apple. (10.13 changes further break `createOSXinstallPkg` and there is no plan to address these changes.)
 
 In addition, if one examines the contents of the `/macOS Install Data` folder after a 10.12 `createOSXinstallPkg` package completes preparation for a macOS install, and compares that to the contents of the `/macOS Install Data` folder after `startosinstall` completes preparation for a macOS install, it's clear that `createOSXinstallPkg` does not set things up the same way -- that over time, Apple has changed details of the set up process, and `createOSXinstallPkg` has not kept pace.
 
