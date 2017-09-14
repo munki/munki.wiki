@@ -24,6 +24,10 @@ Use `munkiimport /Applications/Install macOS Sierra.app` to wrap the installer i
 
 Add the item to a manifest as you would any other Munki item.
 
+#### Avoiding Unsupported Hardware
+
+Munki will gladly offer the OS install on hardware that is not capable of running that particular release, if you add the item to managed_installs or optional_installs. You can use logic like the one found [here for Sierra](https://github.com/hjuutilainen/adminscripts/blob/master/check-10.12-sierra-compatibility.py) to do a [conditional item](https://github.com/munki/munki/wiki/Conditional-Items) and prevent this from looping at the worst, or polluting logs with errors and warnings at the least. An alternative implementation is here: https://github.com/munki/munki-facts/blob/master/facts/sierra_upgrade_supported.py
+
 ### Implementation notes
 
 You don't need to add installs items or receipts to the pkginfo item for an imported Install macOS Sierra.app. Munki knows how to tell if the target Mac already has the same major.minor (or a higher major.minor) version installed.
