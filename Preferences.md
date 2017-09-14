@@ -1,7 +1,5 @@
 _Details on Munki's preferences_
 
-> Munki 3.1 new feature <p/> `managedsoftwareupdate` has a new `--show-config` option, which will print Munki's configuration. This can be helpful when troubleshooting the potentially confusing interaction between different preference levels and managed preferences.
-
 ### Introduction
 
 Munki stores its configuration info in the "ManagedInstalls" preferences domain. By default, this info is stored in /Library/Preferences/ManagedInstalls.plist, but you can also use MCX, configuration profiles, or /private/var/root/Library/Preferences/ManagedInstalls.plist, or a combination of these locations with the normal defaults precedence:
@@ -10,6 +8,8 @@ Munki stores its configuration info in the "ManagedInstalls" preferences domain.
 - /private/var/root/Library/Preferences/ByHost/ManagedInstalls.XXXXXX.plist
 - /private/var/root/Library/Preferences/ManagedInstalls.plist
 - /Library/Preferences/ManagedInstalls.plist
+
+> Munki 3.1 new feature <p/> `managedsoftwareupdate` has a new `--show-config` option, which will print Munki's current configuration. This can be helpful when troubleshooting the potentially confusing interaction between different preference levels and managed preferences.
 
 ### Details
 
