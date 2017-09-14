@@ -28,6 +28,18 @@ Add the item to a manifest as you would any other Munki item.
 
 Munki will gladly offer the OS install on hardware that is not capable of running that particular release, if you add the item to managed_installs or optional_installs. You can use logic like the one found [here for Sierra](https://github.com/hjuutilainen/adminscripts/blob/master/check-10.12-sierra-compatibility.py) to do a [conditional item](https://github.com/munki/munki/wiki/Conditional-Items) and prevent this from looping at the worst, or polluting logs with errors and warnings at the least. An alternative implementation is here: https://github.com/munki/munki-facts/blob/master/facts/sierra_upgrade_supported.py
 
+#### Munki 3.1 changes
+
+`startosinstall` OS upgrade pkginfo items can now contain an additional array of strings, which are added as additional options to the startosinstall binary. For example:
+
+    <key>additional_startosinstall_options</key>
+    <array>
+        <string>--converttoapfs</string>
+        <string>NO</string>
+    </array>
+
+No guarantees that these additional options will actually _work_ or be supported by Apple in future releases; testing is your responsibility, bugs are Apple's.
+
 ### Implementation notes
 
 You don't need to add installs items or receipts to the pkginfo item for an imported Install macOS Sierra.app. Munki knows how to tell if the target Mac already has the same major.minor (or a higher major.minor) version installed.
