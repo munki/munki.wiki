@@ -27,3 +27,18 @@ When `/Users/Shared/.com.googlecode.munki.checkandinstallatstartup` exists, Munk
 
 1. Slower. Configuring a machine this way is much slower than block-copying a "pre-compiled" modular image built with AutoDMG, SIU or similar tools.
 1. Integration with other tools - it can be tricky at times to get integration correct. For example, DeployStudio now does some post-imaging tasks on the first reboot after installing an image. If Munki was set to run on the first reboot as well, the DeployStudio scripts could reboot the machine in the middle of a Munki run. The solution in this case is to make the creation of the `/Users/Shared/.com.googlecode.munki.checkandinstallatstartup` file one of the tasks DeployStudio performs after the first reboot. When DeployStudio reboots the machine again, Munki will run on the second reboot.
+
+### Munki 3.1 changes
+
+Munki 3.1 contains changes to improve the bootstrapping experience on machines encrypted with FileVault 2.
+
+`managedsoftwareupdate` has two new options: `--set-bootstrap-mode` and `--clear-bootstrap-mode`.
+`managedsoftwareupdate --set-bootstrap-mode` creates the needed `/Users/Shared/.com.googlecode.munki.checkandinstallatstartup` file, and also turns off FileVault auto login (this is the automatic login to the account of the user who unlocks the FV2-encrpyted disk at boot), by setting the com.apple.loginwindow DisableFDEAutoLogin preference to True. (See https://support.apple.com/en-us/HT202842)
+
+`managedsoftwareupdate --clear-bootstrap-mode` removes the `/Users/Shared/.com.googlecode.munki.checkandinstallatstartup` file and resets the com.apple.loginwindow DisableFDEAutoLogin preference to its previous value.
+
+When performing a macOS upgrade (using an Install macOS.app/startosinstall), Munki uses these new mechanisms in order to effectively re-bootstrap after an OS upgrade. 
+
+Previously, on a FileVault 2-encrypted machine, after the upgrade was complete, the user would need to unlock the startup disk in order to boot into the newly-upgraded OS. After unlocking the startup disk with the user's login password, the OS would normally continue logging into the user's account, bypassing the loginwindow. This resulted in the re-bootstrapping (Munki running to check for and install all needed updates for the new OS) not happening properly. With the changes in Munki 3.1, the automatic account login is temporarily suppressed, allowing Munki the opportunity to run over the loginwindow after the macOS upgrade is complete.
+
+You probably won't need to use/care about these changes when bootstrapping a brand-new machine, since it most likely will not have FileVault 2 turned on, but if for some reason you do, you can use `managedsoftwareupdate --set-bootstrap-mode` to set up bootstrapping mode.
