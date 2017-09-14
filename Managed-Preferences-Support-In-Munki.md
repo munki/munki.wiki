@@ -4,6 +4,8 @@ _Details on using Managed Preferences to configure munki clients._
 
 The Munki tools support configuration profile (or MCX) management of the Munki configuration. 
 
+> Munki 3.1 new feature <p/> `managedsoftwareupdate` has a new `--show-config` option, which will print Munki's current configuration. This can be helpful when troubleshooting the potentially confusing interaction between different preference levels and managed preferences.
+
 ### Details
 
 Since Munki preferences are not user-level preferences, it probably makes the most sense to manage these at the Computer or ComputerGroup level with MCX, or as a Device Profile when using Configuration Profiles.
