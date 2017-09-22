@@ -146,7 +146,7 @@ If a user chooses items to install or remove from the list of optional software,
 
 #### managed_updates
 
-The value for this key is in the same format as managed_installs. Items in managed_updates are each checked to see if **some** version of the item is already installed; if so, the item is processed just as if it was in the managed_installs list. You could use managed_updates to tell munki to update software that is not in a managed_installs list; for example, if you have machines that may or may not have Adobe Photoshop CS5 and you do not want to add Adobe Photoshop CS5 to a managed_installs list, but would still like munki to apply any applicable updates, you could add Adobe Photoshop CS5 to the managed_updates list.
+The value for this key is in the same format as managed_installs. Items in managed_updates are each checked to see if **some** version of the item is already installed; if so, the item is processed just as if it was in the managed_installs list. You could use managed_updates to tell Munki to update software that is not in a managed_installs list; for example, if you have machines that may or may not have Adobe Photoshop CS5 and you do not want to add Adobe Photoshop CS5 to a managed_installs list, but would still like Munki to apply any applicable updates, you could add Adobe Photoshop CS5 to the managed_updates list.
 
 An item in a managed_updates list that is scheduled for removal (because it appears in a managed_uninstalls list) will not be processed for updates.
 
