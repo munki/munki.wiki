@@ -1,8 +1,8 @@
-_Info about munki manifest files_
+_Info about Munki manifest files_
 
 ### Introduction
 
-Format of munki manifest files and supported keys
+Format of Munki manifest files and supported keys
 
 
 ### Details
@@ -172,7 +172,7 @@ For managed_installs, managed_uninstalls and optional_installs, items are typica
 
 In the above example, the catalog(s) will be searched for the latest version of MicrosoftOffice2008, version 3.0.9 of Firefox, and the latest version of Thunderbird. 
 
-Note that munki generally will not downgrade an existing install from a newer version to an older version, so specifying an older version in the managed_installs list will not downgrade existing installations.
+Note that Munki generally will not downgrade an existing install from a newer version to an older version, so specifying an older version in the managed_installs list will not downgrade existing installations.
 
 managed_updates should list the item only without a version number.
 
