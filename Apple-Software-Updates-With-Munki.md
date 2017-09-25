@@ -75,7 +75,7 @@ More info on Apple Update Metadata is [[Pkginfo For Apple Software Updates|Pkgin
 
 The most common use for Apple Update Metadata has been to mark updates as unattended so that Munki will install them in the background.
 
-With the 2.5.0 release of the Munki tools and on OS X Mavericks or later, setting UnattendedAppleUpdates to true, in munki Preferences, will cause Munki to automatically install all possible Apple updates in the background without notifying the user, such as iTunes, Safari, and Command Line Tools updates.  Updates requiring a reboot will be ignored by this setting, and blocking applications are automatically extracted from the update's distribution file.  This alleviates the need to create the metadata specified above unless there is a need for using `force_install_by_date`
+With the 2.5.0 release of the Munki tools (and on OS X Yosemite or later), setting UnattendedAppleUpdates to true in Munki's preferences will cause Munki to automatically install all possible Apple updates in the background without notifying the user, such as iTunes, Safari, and Command Line Tools updates.  Updates requiring a reboot will be ignored by this setting, and blocking applications are automatically extracted from the update's distribution file.  This generally alleviates the need to create the metadata specified above unless there is a need for using `force_install_by_date`
 
 ```xml
 <key>UnattendedAppleUpdates</key>
