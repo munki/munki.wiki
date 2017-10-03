@@ -18,7 +18,6 @@
 * [Featured Items](Featured-Items-in-Managed-Software-Center)
 * [[Allowing Untrusted Packages]]
 * [[Upgrading to Munki 3]]
-* [[Munki 3.1 localization needs]]
 
 ### Managed Software Center
 - [Introduction](Managed-Software-Center-Introduction)
