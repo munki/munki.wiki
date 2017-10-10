@@ -78,6 +78,7 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 | IgnoreSystemProxies | boolean | false | If true, HTTP and/or HTTPS proxies set system-wide will be ignored, connections will be made directly.|
 | PerformAuthRestarts | boolean | false | (New in Munki 3) If true, Munki will attempt to perform a filevault auth restart. See [[Authorized-Restarts]].|
 | RecoveryKeyFile | string | none | (New in Munki 3) Absolute path to a plist file containing filevault credentials in key/value format. Used to perform auth restarts. See [[Authorized-Restarts]].|
+| ShowOptionalInstallsForHigherOSVersions | boolean | false | (New in Munki 3.1) If true, Managed Software Center.app will show optional installs and updates that apply to macOS versions higher than the currently installed version.|
 
 #### Additional Notes
 
