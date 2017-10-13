@@ -620,3 +620,60 @@ Here's an example that specifies that a package requires a minimum OS X version 
     <key>installable_condition</key>
     <string>os_vers MATCHES '10\.(7\.[5-9]|8\.[2-9])'</string>
 ```
+
+
+# localized_strings
+
+This key adds support for localizing pkgsinfo files so the locale settings of the client machine will show the appropriate strings. The type is a dict of dicts. See the example below:
+
+```xml
+	<key>localized_strings</key>
+	<dict>
+		<key>nl</key>
+		<dict>
+			<key>category</key>
+			<string>Wetenschappelijke Software</string>
+			<key>description</key>
+			<string>Nederlandse beschrijving</string>
+			<key>display_name</key>
+			<string>Nederlandse naam</string>
+			<key>preinstall_alert</key>
+			<dict>
+				<key>alert_detail</key>
+				<string>Er kan wat gebeuren</string>
+				<key>alert_title</key>
+				<string>Let op</string>
+				<key>cancel_label</key>
+				<string>Stop</string>
+				<key>ok_label</key>
+				<string>Ga door</string>
+			</dict>
+		</dict>
+	</dict>
+```
+
+## Structure
+
+The key(s) of the outer dict should match the desired locale, for instance `nl` matches the Dutch locale.
+The inner dict should contain one or more of the following pkgsinfo keys: `category`,  `description` and `display_name`. The values should contain the localized strings.
+There's also support for these dictionaries: `preinstall_alert`,  `preuninstall_alert`, `preupgrade_alert`.
+
+## Language code
+
+To get a list of language codes, you can use the following python snippet:
+
+```python
+from Foundation import NSLocale
+print NSLocale.ISOLanguageCodes()
+```
+
+## Fallback language
+
+To indicate the default language that the strings in the pkgsinfo are in, you should add the `fallback_locale` key to the `localized_strings` dict.
+```xml
+	<key>localized_strings</key>
+	<dict>
+		<key>fallback_locale</key>
+		<string>en</string>
+	</dict>
+```
