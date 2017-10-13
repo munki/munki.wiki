@@ -624,7 +624,7 @@ Here's an example that specifies that a package requires a minimum OS X version 
 
 ## localized_strings
 
-This key, currently only available in development builds, adds support for localizing pkgsinfo files so the locale settings of the client machine will show the appropriate strings. The type is a dict of dicts. See the example below:
+This key -- currently only available in development builds, and expected to be included in the 3.2 release -- adds support for localizing pkgsinfo files so the locale settings of the client machine will show the appropriate strings. The type is a dict of dicts. See the example below:
 
 ```xml
 	<key>localized_strings</key>
