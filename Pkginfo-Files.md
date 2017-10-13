@@ -622,7 +622,7 @@ Here's an example that specifies that a package requires a minimum OS X version 
 ```
 
 
-# localized_strings
+## localized_strings
 
 This key adds support for localizing pkgsinfo files so the locale settings of the client machine will show the appropriate strings. The type is a dict of dicts. See the example below:
 
@@ -652,13 +652,13 @@ This key adds support for localizing pkgsinfo files so the locale settings of th
 	</dict>
 ```
 
-## Structure
+### Structure
 
 The key(s) of the outer dict should match the desired locale, for instance `nl` matches the Dutch locale.
 The inner dict should contain one or more of the following pkgsinfo keys: `category`,  `description` and `display_name`. The values should contain the localized strings.
 There's also support for these dictionaries: `preinstall_alert`,  `preuninstall_alert`, `preupgrade_alert`.
 
-## Language code
+### Language code
 
 To get a list of language codes, you can use the following python snippet:
 
@@ -667,7 +667,7 @@ from Foundation import NSLocale
 print NSLocale.ISOLanguageCodes()
 ```
 
-## Fallback language
+### Fallback language
 
 To indicate the default language that the strings in the pkgsinfo are in, you should add the `fallback_locale` key to the `localized_strings` dict.
 ```xml
