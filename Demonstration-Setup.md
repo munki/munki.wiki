@@ -65,7 +65,7 @@ We now have a working Munki repo – but it’s completely empty and not useful 
 
 We’re going to use some tools distributed with munki to import packages into our new Munki repo. Download the current munki installation package at https://github.com/munki/munki/releases/latest.
 
-Install the Munki tools by mounting the disk image and double-clicking the Installer package and installing like any other package. A restart is required after installation.
+Install the Munki tools by double-clicking the Installer package and installing like any other package. A restart is required after installation.
 
 The tools you’ll use as an administrator are available from the command-line, and are installed in `/usr/local/munki`. This location is not in the standard search path, so you’ll need to either add this directory to your search paths, or be sure to type the full path when invoking these tools.
 
