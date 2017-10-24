@@ -67,7 +67,7 @@ We’re going to use some tools distributed with munki to import packages into o
 
 Install the Munki tools by double-clicking the Installer package and installing like any other package. A restart is required after installation.
 
-The tools you’ll use as an administrator are available from the command-line, and are installed in `/usr/local/munki`. This location is not in the standard search path, so you’ll need to either add this directory to your search paths, or be sure to type the full path when invoking these tools.
+The tools you’ll use as an administrator are available from the command-line, and are installed in `/usr/local/munki`.
 
 The tool we will use to import packages into the munki repo is called `munkiimport`. We need to configure it before we can use it – telling it where to find our repo, among other things.
 
