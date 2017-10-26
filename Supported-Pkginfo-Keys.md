@@ -85,6 +85,7 @@ Not all keys appear in every entry. Use `makepkginfo -f /path/to/item` to genera
 |CFBundleIdentifier|string|Value for CFBundleIdentifier in a plist or application/bundle type.|
 |CFBundleName|string|Value for CFBundleName in a plist or application/bundle type.|
 |CFBundleShortVersionString|string|Value for CFBundleShortVersionString in a plist or application/bundle type.|
+|CFBundleVersion|string|Value for CFBundleVersion in a plist or application/bundle type.|
 |md5checksum|string|An MD5 checksum used for version comparison by the file type.|
 |minosversion|string|Minimum OS version required for an application type item. Derived automatically from the application bundle's Info.plist.|
 |path|string|Path to the item installed.|
