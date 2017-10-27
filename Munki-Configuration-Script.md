@@ -214,11 +214,11 @@ Below you will find a script to configure Munki. While this script can be used i
 ### Useful if your resources are served from a different server or different directory than the default.
 #### /usr/bin/defaults write /Library/Preferences/ManagedInstalls ClientResourceURL -string "http(s)://FDDQN/client_resources"
  
-# ClientResourceFilename
+# ClientResourcesFilename
 ## string
 ## default - "manifest name.zip or site_default.zip"
 ### Specific filename to use when requesting custom client resources.
-#### /usr/bin/defaults write /Library/Preferences/ManagedInstalls ClientResourceFileName -string "site_default.zip"
+#### /usr/bin/defaults write /Library/Preferences/ManagedInstalls ClientResourcesFilename -string "site_default.zip"
  
 # HelpURL
 ## string
