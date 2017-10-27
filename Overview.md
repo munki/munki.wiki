@@ -1,7 +1,7 @@
 ![](https://github.com/munki/munki/wiki/images/managed_software_center.png)
 ### What Munki Does
 
-Munki consists of client-side tools written largely in Python, and is available as open-source under the Apache 2 license. The client tools run on Leopard and above. They require a minimum Python 2.5, and so will not run on Tiger or earlier versions of Mac OS X. Munki 2 drops support for Leopard; it runs on Snow Leopard and above. Munki 3 supports OS X Mountain Lion and above.
+Munki consists of client-side tools written largely in Python, and is available as open-source under the Apache 2 license. Munki 3 supports OS X Mountain Lion and above. Munki 2 runs on Snow Leopard (10.6) through Sierra (10.12). Munki 1 and earlier runs on Leopard (Mac OS X 10.5) through Mavericks (OS X 10.9).
 
 On the server side, Munki can use any web server. You can use any available modern web server on any platform. (I say "modern" because some software packages can be over 2GB in size and older web servers have problems serving files of that size.) You do not need to install any Munki-specific software on the web server, but you must be able to create directories and files on the web server.
 
