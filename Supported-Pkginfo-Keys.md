@@ -43,6 +43,7 @@ This is a list of all the supported keys for pkginfo files.  See [[Pkginfo Files
 | postuninstall_script  | string           | A script to be executed after a successful uninstall.|
 | preinstall_alert      | dictionary       | An alert dialog to be shown to the user before an attempted install. [More info](https://github.com/munki/munki/wiki/Pkginfo-Files#preinstall_alertpreuninstall_alert)|
 | preuninstall_alert    | dictionary       | An alert dialog to be shown to the user before an attempted uninstall. [More info](https://github.com/munki/munki/wiki/Pkginfo-Files#preinstall_alertpreuninstall_alert)|
+| preupgrade_alert      | dictionary       | An alert dialog to be shown to the user before an attempted upgrade. [More info](https://github.com/munki/munki/wiki/Pkginfo-Files#preinstall_alertpreuninstall_alert)|
 | preinstall_script     | string           | A script to be executed before an attempted install.|
 | preuninstall_script   | string           | A script to be executed before an attempted uninstall.|
 | receipts              | array of dictionaries | A list of package receipts left by this item. See [Receipts](#receipts). |
