@@ -96,6 +96,7 @@ Notice that Adobe did something stupid, which is to put a series of extraneous s
 
 At least now there's a useful version number, which can replace the "1.0.0.0 - please edit me!" version that munkiimport tried to guess.
 
+**note: Creative Cloud Packager has now fixed Uninstalls for Acrobat DC since v17.0**
 Despite Creative Cloud Packager helpfully providing an uninstaller package, it doesn't actually function properly - it won't actually remove Acrobat Acrobat Pro DC.  However, Acrobat DC does install a number of receipts which list all of the files it brings along for the ride (all 10696 of them!).  You can see this using `pkgutil --pkgs | grep -i com.adobe.acrobat`.  These receipts can be put into a receipts array, which can be used for the "removepackages" uninstall method:
 ```
 	<key>receipts</key>
