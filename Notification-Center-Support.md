@@ -23,7 +23,7 @@ When Munki decides to notify the user of pending updates, instead of launching M
 
 The default "escalation period" is three days. In other words, if any pending update has been available for over three days, munki-notifier will skip posting a Notification Center notification, and will instead launch MSC.app. Admins can customize this grace period by setting the ManagedInstalls preference "UseNotificationCenterDays" to the number of days Notification Center notifications should be attempted before switching to launching MSC.app.
 
-If you would like to not use the Notification Center you can disable it by setting the value of `UseNotificationCenterDays` to `-1`.
+If you would like to not use the Notification Center, and only use MSC.app, you can disable it by setting the value of `UseNotificationCenterDays` to `-1`.
 
 ### ManagedInstalls preferences
 
