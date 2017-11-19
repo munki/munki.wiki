@@ -56,8 +56,7 @@ Before the reboot, however, Munki will create the `/Users/Shared/.com.googlecode
 Nothing prevents you from defining other Munki items as 'update_for' a `startosinstall` item, but such items will _not_ be installed during the same session in which the macOS upgrade is started; instead they will be re-evaluated (and possibly installed) during the "bootstrapping mode" after the OS upgrade is complete. (If your item that installs Sierra is conditionally offered only to machines running < 10.12, though, it will no longer be in managed_installs after the OS upgrade is complete, and "update_for" items will not be processed at all.)
 
 #### Supported versions
-Currently only Sierra installers are supported; `startosinstall` was added in El Capitan, but the syntax and behavior is different and testing showed that quite a lot of additional code would need to be written to attempt to get a acceptable experience and success rate with El Capitan installs. Using `createosxinstallpkg` will continue to be the recommendation for El Capitan and earlier OS installs.  
-High Sierra Beta installers have so far worked as expected; it's likely the High Sierra release will work as well -- Munki 3.1 or later will be recommended.
+Currently only Sierra & High Sierra installers are supported; `startosinstall` was added in El Capitan, but the syntax and behavior is different and testing showed that quite a lot of additional code would need to be written to attempt to get a acceptable experience and success rate with El Capitan installs. Using `createosxinstallpkg` will continue to be the recommendation for El Capitan and earlier OS installs.  
 
 #### preinstall_script and postinstall_script
 Preinstall and postinstall script support is present, but currently untested. Note that a postinstall_script will actually run after the macOS upgrade is set up, but before the OS is actually installed/upgraded. If you need a script to run after the the OS is upgraded, you'll need to use "requires" to install the script as something that runs at boot (one time only perhaps) _before_ you start the macOS update. The "outset" tool or a similar mechanism might be a good choice for this task.
@@ -65,7 +64,8 @@ Preinstall and postinstall script support is present, but currently untested. No
 ### More questions and answers
 
 - What OS versions are supported for running `startosinstall`?  
-   - Testing by Eric Holtam, Clayton Burlison and myself seems to indicate that we should be able to successfully update to 10.12.x from 10.8-10.11. See https://docs.google.com/spreadsheets/d/19PmHyriABFeJZ2NluIDPh9BTlwJYmy_fUAI5p4P2bb0/  
+   - Testing by Eric Holtam, Clayton Burlison and myself seems to indicate that we should be able to successfully update to 10.12.x from 10.8-10.11. See https://docs.google.com/spreadsheets/d/19PmHyriABFeJZ2NluIDPh9BTlwJYmy_fUAI5p4P2bb0/
+  - Testing by Ben Toms has shown that 10.13.x can be updated from 10.11-10.12, therefore older should work too.
 
 - Which "Install macOS/OS X" applications actually work with this implementation, especially at the loginwindow (with no active user session)?  
   - Only the Sierra installer is currently supported. High Sierra is expected to work as well. Use the [`createOSXinstallPkg` tool](https://github.com/munki/createOSXinstallPkg) to create installer packages for older versions of OS X.
