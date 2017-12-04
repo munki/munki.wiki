@@ -14,7 +14,7 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 
 ## Calgary Girls School
 2017
-[Tweet from CGS IT Services]‏(https://twitter.com/CGS_IT/status/903616375620460544)
+[Tweet from CGS IT Services](https://twitter.com/CGS_IT/status/903616375620460544)
 
 ## Centrify
 2017
