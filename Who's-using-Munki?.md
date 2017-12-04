@@ -12,9 +12,17 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 
 # The list!
 
+## Facebook
+2014-2015
+[How Facebook uses IT automation to manage 16,000 MacBooks](https://www.cio.com/article/2948759/macbook/how-facebook-uses-it-automation-to-manage-16-000-macbooks.html)
+
 ## Linde Group
 2016
 [Managing Munki: Intelligent Practices for Structuring, Maintaining, and Collaborating](http://macadmins.psu.edu/2016/04/21/psumac16-79/)
+
+## Pebble IT
+2014
+[Multi Tenanted Munki with Puppet and Sal](http://macadmins.psu.edu/2014/04/15/multi-tenanted-munki-with-puppet-and-sal/)
 
 ## Penn State University
 2014
@@ -28,10 +36,17 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2016
 [Munki & Docker (And why you’d want to-)](http://macadmins.psu.edu/2016/04/21/psumac16-25/)
 
+## Suffolk County Community College
+2016
+[Autopkg, Munki & You: Automating 3rd party application updates](http://macadmins.psu.edu/2016/04/21/psumac16-68/)
+
 ## Technolutionary LLC
 2013-2017
 [Munki Mistakes Made Right](http://macadmins.psu.edu/files/2017/07/psumac2017-155-Munki-Mistakes-Made-Right-1rgtg4i.pdf)
 
+## Walt Disney Animation Studios
+2015
+[What’s new with Munki](http://macadmins.psu.edu/2015/04/19/psumac2015-131/)
 ## University of Notre Dame
 2013
 [Case Study: Thin OS X Deployment with Munki – Matt Willmore & Clarence Helm](http://macadmins.psu.edu/2013/02/12/case-study-thin-os-x-deployment-with-munki-matt-willmore-clarence-helm/)
