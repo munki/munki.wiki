@@ -56,6 +56,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2013-2017
 [Munki Mistakes Made Right](http://macadmins.psu.edu/files/2017/07/psumac2017-155-Munki-Mistakes-Made-Right-1rgtg4i.pdf)
 
+## University of Jyväskylä
+2014
+[OS X in Educational Environment](http://docs.macsysadmin.se/2014/pdf/OS_X_in_Educational_Environment.pdf)
+
 ## Walt Disney Animation Studios
 2015
 [What’s new with Munki](http://macadmins.psu.edu/2015/04/19/psumac2015-131/)
