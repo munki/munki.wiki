@@ -1,5 +1,5 @@
 # What does it mean if an organization is included in this list?
-It means someone from the organization publicly at least once gave a presentation or made a blog post about using Munki in some capacity. Though probable, it doesn't necessarily mean the organization as a whole uses Munki or that Munki is used for entire fleet at that organization. It's certainly possible (though highly unlikely) that someone, representating her or his own organization at a conference, gave an in-depth presentation on Munki but uses only Munki personally at home and not in a work context at all.
+It means someone from the organization publicly at least once gave a presentation or made a blog post about using Munki in some capacity. Though probable, it doesn't necessarily mean the organization as a whole uses Munki or that Munki is used for entire fleet at that organization. It's certainly possible (though highly unlikely) that someone, representating her or his own organization at a conference, gave an in-depth presentation on Munki but uses Munki only personally at home and not in a work context at all.
 
 # Guidelines for adding to the list
 * Do not "out" an organization (company/school) you know is using Munki but who hasn't publicly disclosed they are using Munki
