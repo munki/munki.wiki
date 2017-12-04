@@ -36,6 +36,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2014
 [Performance Automation with Munki](http://macadmins.psu.edu/2014/04/11/performance-automation-with-munki/)
 
+## Pinterest
+2017
+[Macbrained SF Pinterest April 2017](https://youtu.be/nKgOWvC6p64?t=2723)
+
 ## St. Ignatius College Preparatory
 2015-2017
 [SI Technology Blog](https://technology.siprep.org/tag/munki/)
