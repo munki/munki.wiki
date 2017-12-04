@@ -16,6 +16,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2014-2015
 [How Facebook uses IT automation to manage 16,000 MacBooks](https://www.cio.com/article/2948759/macbook/how-facebook-uses-it-automation-to-manage-16-000-macbooks.html)
 
+## Google
+2011
+[Simian: Mac OS X package deployment via App Engine](https://opensource.googleblog.com/2011/01/simian-mac-os-x-package-deployment-via.html)
+
 ## Linde Group
 2016
 [Managing Munki: Intelligent Practices for Structuring, Maintaining, and Collaborating](http://macadmins.psu.edu/2016/04/21/psumac16-79/)
