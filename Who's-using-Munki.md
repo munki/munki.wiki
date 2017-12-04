@@ -73,5 +73,5 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 [Cheeky Munki](http://docs.macsysadmin.se/2015/pdf/Day2Session6.pdf)
 
 ## Walt Disney Animation Studios
-2015
-[What’s new with Munki](http://macadmins.psu.edu/2015/04/19/psumac2015-131/)
+2017
+[Introducing Munki 3](http://docs.macsysadmin.se/2017/pdf/Day2Session4.pdf)
