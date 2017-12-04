@@ -12,6 +12,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 
 # The list!
 
+## Centrify
+2017
+[Centrify Delivers Turnkey Solution for Mac Application Management with Munki](https://community.centrify.com/t5/TechBlog/Centrify-Delivers-Turnkey-Solution-for-Mac-Application/ba-p/27906)
+
 ## Facebook
 2014-2015
 [How Facebook uses IT automation to manage 16,000 MacBooks](https://www.cio.com/article/2948759/macbook/how-facebook-uses-it-automation-to-manage-16-000-macbooks.html)
