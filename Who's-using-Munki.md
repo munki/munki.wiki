@@ -12,6 +12,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 
 # The list!
 
+## Calgary Girls School
+2017
+[Tweet from CGS IT Services]‏(https://twitter.com/CGS_IT/status/903616375620460544)
+
 ## Centrify
 2017
 [Centrify Delivers Turnkey Solution for Mac Application Management with Munki](https://community.centrify.com/t5/TechBlog/Centrify-Delivers-Turnkey-Solution-for-Mac-Application/ba-p/27906)
