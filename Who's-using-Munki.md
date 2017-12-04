@@ -64,6 +64,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2014
 [OS X in Educational Environment](http://docs.macsysadmin.se/2014/pdf/OS_X_in_Educational_Environment.pdf)
 
+## University of Notre Dame
+2013
+[Case Study: Thin OS X Deployment with Munki – Matt Willmore & Clarence Helm](http://macadmins.psu.edu/2013/02/12/case-study-thin-os-x-deployment-with-munki-matt-willmore-clarence-helm/)
+
 ## University of Oxford
 2015
 [Cheeky Munki](http://docs.macsysadmin.se/2015/pdf/Day2Session6.pdf)
@@ -71,6 +75,3 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 ## Walt Disney Animation Studios
 2015
 [What’s new with Munki](http://macadmins.psu.edu/2015/04/19/psumac2015-131/)
-## University of Notre Dame
-2013
-[Case Study: Thin OS X Deployment with Munki – Matt Willmore & Clarence Helm](http://macadmins.psu.edu/2013/02/12/case-study-thin-os-x-deployment-with-munki-matt-willmore-clarence-helm/)
