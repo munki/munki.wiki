@@ -59,6 +59,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Macbrained SF Pinterest April 2017](https://youtu.be/nKgOWvC6p64?t=2723)
 
+## Potsdam State University of New York
+2017
+[Apple App Store & Managed Software Updates](https://www.potsdam.edu/cts/services/softhardware/Apple-App-Store-Updates)
+
 ## Real Life Church
 2015
 [Our path to Mac Management](http://www.mholt.tech/blog/2015/10/08/our-path-to-mac-management/)
