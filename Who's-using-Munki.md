@@ -56,6 +56,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Find the Software Center on a Managed Windows or Mac Workstation](http://technology.gsu.edu/2017/02/22/find-managed-software-center/)
 
+## Georgia Tech, School of Biology
+2017
+[Managed Software Center](http://bioit.biology.gatech.edu/content/managed-software-center)
+
 ## Google
 2017
 [Fleet Management at Scale: How Google manages a quarter million computers securely and efficiently](https://services.google.com/fh/files/misc/fleet_management_at_scale_white_paper.pdf)
