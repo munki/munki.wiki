@@ -64,6 +64,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2016
 [Munki & Docker (And why you’d want to-)](http://macadmins.psu.edu/2016/04/21/psumac16-25/)
 
+## SERRC - Alaska's Educational Resource Center
+2017
+[Tools We Use](http://serrc.org/operations/technology-operations/tools-we-use/)
+
 ## Suffolk County Community College
 2016
 [Autopkg, Munki & You: Automating 3rd party application updates](http://macadmins.psu.edu/2016/04/21/psumac16-68/)
