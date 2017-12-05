@@ -167,6 +167,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Managed Software Center (aka Munki) at Reed](https://www.reed.edu/cis/help/munki/index.html)
 
+## Ringwood Secondary College
+2017
+[Using the Managed Software Center on your Macbook](https://support.ringwoodsc.vic.edu.au/en/knowledgebase/article/using-the-managed-software-center-on-your-macbook)
+
 ## Rochester Institute of Technology
 2017
 [Managed Mac Computers](https://www.rit.edu/its/managed-mac-computers)
