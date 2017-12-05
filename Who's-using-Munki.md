@@ -119,6 +119,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Software Updates](http://www.lakeschools.org/district/technology-department/software-updates/)
 
+## Leiden University
+2017
+[Manage software on your Mac work place](http://media.leidenuniv.nl/legacy/mac-isscappstore-uk.pdf)
+
 ## Lincoln Public Schools
 2013
 [Managed Software Center: Install Software on Your LPS Macintosh](https://home.lps.org/cs/2013/10/30/managed-software-update-install-software-on-your-lps-macintosh/)
