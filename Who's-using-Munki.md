@@ -16,6 +16,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Tweet from CGS IT Services](https://twitter.com/CGS_IT/status/903616375620460544)
 
+## Cardiff University
+2017
+[Installing and Using Munki on Staff Machines](https://docs.cs.cf.ac.uk/notes/installing-munki/)
+
 ## Centrify
 2017
 [Centrify Delivers Turnkey Solution for Mac Application Management with Munki](https://community.centrify.com/t5/TechBlog/Centrify-Delivers-Turnkey-Solution-for-Mac-Application/ba-p/27906)
