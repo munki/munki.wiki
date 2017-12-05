@@ -99,6 +99,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2016
 [Managing Munki: Intelligent Practices for Structuring, Maintaining, and Collaborating](http://macadmins.psu.edu/2016/04/21/psumac16-79/)
 
+## Manheim Township School District
+2017
+[Managed Software Center](https://www2.mtwp.net/download?d=4812)
+
 ## Mirman School
 2014
 [Tech Content Filtering Policy](https://mirman.org/application/files/2014/6791/5664/Tech-ContentFilteringPolicy.pdf)
