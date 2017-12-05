@@ -99,6 +99,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2015
 [Our path to Mac Management](http://www.mholt.tech/blog/2015/10/08/our-path-to-mac-management/)
 
+## Reed College
+2017
+[Managed Software Center (aka Munki) at Reed](https://www.reed.edu/cis/help/munki/index.html)
+
 ## St. Andrews, Delaware
 2017
 [Munki for Students](https://standrews.helpspot.com/index.php?pg=kb.page&id=199)
