@@ -35,6 +35,7 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 ## Google
 2017
 [Fleet Management at Scale: How Google manages a quarter million computers securely and efficiently](https://services.google.com/fh/files/misc/fleet_management_at_scale_white_paper.pdf)
+
 2011
 [Simian: Mac OS X package deployment via App Engine](https://opensource.googleblog.com/2011/01/simian-mac-os-x-package-deployment-via.html)
 
