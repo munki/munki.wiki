@@ -48,6 +48,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Macbrained SF Pinterest April 2017](https://youtu.be/nKgOWvC6p64?t=2723)
 
+## Real Life Church
+2015
+[Our path to Mac Management](http://www.mholt.tech/blog/2015/10/08/our-path-to-mac-management/)
+
 ## St. Ignatius College Preparatory
 2015-2017
 [SI Technology Blog](https://technology.siprep.org/tag/munki/)
