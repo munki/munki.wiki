@@ -39,6 +39,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2011
 [Simian: Mac OS X package deployment via App Engine](https://opensource.googleblog.com/2011/01/simian-mac-os-x-package-deployment-via.html)
 
+## Gustavus Adolphus College
+2017
+[Managed Software Center](https://gustavus.edu/gts/Managed_Software_Center)
+
 ## Kolide
 2017
 [macOS on-boarding at Kolide](https://blog.kolide.com/macos-on-boarding-at-kolide-fab71345986e)
