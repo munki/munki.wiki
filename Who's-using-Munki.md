@@ -154,6 +154,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Can I install or uninstall additional software on my managed computer?](http://www.sussex.ac.uk/its/help/faq?faqid=2464)
 
+## University of Washington, Bothell
+2017
+[Use Managed Software Center to install or update existing software on UW Bothell Mac computer](https://www.uwb.edu/it/howdoi/articles/mac-software-update)
+
 ## University of Wisconsin, Oshkosh
 2017
 [Managed Software Center - MSC](https://kb.uwosh.edu/page.php?id=57029)
