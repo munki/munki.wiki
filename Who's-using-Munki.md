@@ -75,6 +75,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Managed Software Center](https://gustavus.edu/gts/Managed_Software_Center)
 
+## Keansburg School District
+2016
+[Installing Software Updates](https://keansburg.zendesk.com/hc/en-us/articles/220896127-Installing-Software-Updates)
+
 ## Kolide
 2017
 [macOS on-boarding at Kolide](https://blog.kolide.com/macos-on-boarding-at-kolide-fab71345986e)
