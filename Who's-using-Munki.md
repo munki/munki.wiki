@@ -71,6 +71,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2015-2017
 [SI Technology Blog](https://technology.siprep.org/tag/munki/)
 
+## Saint Joseph's University
+2017
+[Munki 101](https://phillymacadmins.com/wp-content/uploads/2017/04/Munki-101.key)
+
 ## Saturna Capital
 2016
 [Munki & Docker (And why you’d want to-)](http://macadmins.psu.edu/2016/04/21/psumac16-25/)
