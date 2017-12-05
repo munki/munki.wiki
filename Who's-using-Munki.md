@@ -162,6 +162,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 ## University of Rochester, Eastman School of Music
 [Install the VPN app using Managed Software Center](https://www.esm.rochester.edu/esmtmp/ecs/vpn/install-the-cisco-anyconnect-vpn-app-using-managed-software-center/)
 
+## University of Southern California, Dornsife
+2017
+[Using Managed Software Center for Mac](http://dtsdocs.usc.edu/using-managed-software-center-for-mac/)
+
 ## University of Sussex
 2017
 [Can I install or uninstall additional software on my managed computer?](http://www.sussex.ac.uk/its/help/faq?faqid=2464)
