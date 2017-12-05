@@ -12,6 +12,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 
 # The list!
 
+## Bowdoin College
+2017
+[Installing and Using Managed Software Center for MacOS](https://bowdoin.teamdynamix.com/TDClient/KB/ArticleDet?ID=24189)
+
 ## Calgary Girls School
 2017
 [Tweet from CGS IT Services](https://twitter.com/CGS_IT/status/903616375620460544)
