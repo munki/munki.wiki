@@ -75,6 +75,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [macOS on-boarding at Kolide](https://blog.kolide.com/macos-on-boarding-at-kolide-fab71345986e)
 
+## Lafayette College
+2017
+[Managed Software Center for Mac](https://help.lafayette.edu/ManagedSoftwareCenter)
+
 ## Lake Local Schools
 2017
 [Software Updates](http://www.lakeschools.org/district/technology-department/software-updates/)
