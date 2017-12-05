@@ -24,6 +24,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2014-2015
 [How Facebook uses IT automation to manage 16,000 MacBooks](https://www.cio.com/article/2948759/macbook/how-facebook-uses-it-automation-to-manage-16-000-macbooks.html)
 
+## Georgia State University
+2017
+[Find the Software Center on a Managed Windows or Mac Workstation](http://technology.gsu.edu/2017/02/22/find-managed-software-center/)
+
 ## Google
 2011
 [Simian: Mac OS X package deployment via App Engine](https://opensource.googleblog.com/2011/01/simian-mac-os-x-package-deployment-via.html)
