@@ -147,6 +147,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Managed Mac OSX workstations](https://www.ch.cam.ac.uk/computing/managed-mac-osx-workstations)
 
+## University of Helsinki
+2017
+[Installation of the university's Mac software](https://helpdesk.it.helsinki.fi/en/instructions/computer-and-printing/software/installation-universitys-mac-software)
+
 ## University of Illinois, College of Fine and Applied Arts
 2016
 [College of FAA, Services, Software, Managed Software Center - Munki](https://answers.uillinois.edu/illinois/page.php?id=63186)
