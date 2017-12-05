@@ -12,6 +12,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 
 # The list!
 
+## The Arctic University of Norway
+2017
+[Managed Software Center (Mac)](https://en.uit.no/om/orakelet/frag?p_document_id=410875)
+
 ## The American School in London
 2015
 [ASL creates software center](https://standard.asl.org/?p=7851)
