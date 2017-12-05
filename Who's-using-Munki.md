@@ -95,6 +95,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2014
 [OS X in Educational Environment](http://docs.macsysadmin.se/2014/pdf/OS_X_in_Educational_Environment.pdf)
 
+## University of Michigan
+2014
+[Beyond Thunderdome. Managing OS X without OS X. Pepijn Bruienne - MiWorkspace Mac Ops Lead - University of Michigan](http://macadmins.psu.edu/wp-content/uploads/sites/24696/2014/07/PSUMac2014-Beyond_Thunderdome.pdf)
+
 ## University of Notre Dame
 2013
 [Case Study: Thin OS X Deployment with Munki – Matt Willmore & Clarence Helm](http://macadmins.psu.edu/2013/02/12/case-study-thin-os-x-deployment-with-munki-matt-willmore-clarence-helm/)
