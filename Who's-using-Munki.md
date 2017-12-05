@@ -99,6 +99,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2016
 [Managing Munki: Intelligent Practices for Structuring, Maintaining, and Collaborating](http://macadmins.psu.edu/2016/04/21/psumac16-79/)
 
+## Lulea University of Technology
+2016
+[Installing software (LTU-administered)](https://www.ltu.se/ltu/it-support/IT-support-personal/Installation-av-programvara-LTU-administrerad-1.148708?l=en)
+
 ## Manheim Township School District
 2017
 [Managed Software Center](https://www2.mtwp.net/download?d=4812)
