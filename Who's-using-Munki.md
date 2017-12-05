@@ -123,9 +123,12 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2015
 [Cheeky Munki](http://docs.macsysadmin.se/2015/pdf/Day2Session6.pdf)
 
+## University of Rochester, Eastman School of Music
+[Install the VPN app using Managed Software Center](https://www.esm.rochester.edu/esmtmp/ecs/vpn/install-the-cisco-anyconnect-vpn-app-using-managed-software-center/)
+
 ## University of Sussex
 2017
-[Can I install or uninstall additional software on my managed computer? ](http://www.sussex.ac.uk/its/help/faq?faqid=2464)
+[Can I install or uninstall additional software on my managed computer?](http://www.sussex.ac.uk/its/help/faq?faqid=2464)
 
 ## Walt Disney Animation Studios
 2017
