@@ -145,3 +145,7 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 ## Walt Disney Animation Studios
 2017
 [Introducing Munki 3](http://docs.macsysadmin.se/2017/pdf/Day2Session4.pdf)
+
+## Wheaton College
+2017
+[Managed Software Center Available for College-Owned Macs](https://www.wheaton.edu/academics/services/academic-and-institutional-technology/about-us/new-and-changing/archive/2017/february/managed-software-center-available-for-college-owne/)
