@@ -16,6 +16,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Managed Software Center](https://handbook.18f.gov/managed-software-center/)
 
+## Aalto University
+2017
+[Panopto](https://wiki.aalto.fi/display/OPIT/Install+Panopto+Recorder+Aalto+for+Aalto+Managed+Software+center+for+Mac)
+
 ## Aarhus University
 2017
 [Managed Software Center](http://medarbejdere.au.dk/administration/it/mac/managed-software-center/)
