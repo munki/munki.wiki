@@ -139,6 +139,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Tools We Use](http://serrc.org/operations/technology-operations/tools-we-use/)
 
+## Suffield Academy
+2017
+[Technology Guide for New Students and Faculty](https://start.suffieldacademy.org/new/)
+
 ## Suffolk County Community College
 2016
 [Autopkg, Munki & You: Automating 3rd party application updates](http://macadmins.psu.edu/2016/04/21/psumac16-68/)
