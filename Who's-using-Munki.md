@@ -211,6 +211,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Managed Mac OSX workstations](https://www.ch.cam.ac.uk/computing/managed-mac-osx-workstations)
 
+## University of Georgia, Franklin College of Arts and Sciences
+2017
+[Available Software and Installation Procedures](https://kb.franklin.uga.edu/display/public/FOKFC/Available+Software+and+Installation+Procedures)
+
 ## University of Helsinki
 2017
 [Installation of the university's Mac software](https://helpdesk.it.helsinki.fi/en/instructions/computer-and-printing/software/installation-universitys-mac-software)
