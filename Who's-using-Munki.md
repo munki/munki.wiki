@@ -16,6 +16,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Managed Software Center](https://handbook.18f.gov/managed-software-center/)
 
+## Aarhus University
+2017
+[Managed Software Center](http://medarbejdere.au.dk/administration/it/mac/managed-software-center/)
+
 ## The Arctic University of Norway
 2017
 [Managed Software Center (Mac)](https://en.uit.no/om/orakelet/frag?p_document_id=410875)
