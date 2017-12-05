@@ -181,3 +181,7 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 ## Wheaton College
 2017
 [Managed Software Center Available for College-Owned Macs](https://www.wheaton.edu/academics/services/academic-and-institutional-technology/about-us/new-and-changing/archive/2017/february/managed-software-center-available-for-college-owne/)
+
+## William Paterson University
+2017
+[Mac OS Managed Software Center](https://itwiki.wpunj.edu/index.php/Mac_OS_Managed_Software_Center)
