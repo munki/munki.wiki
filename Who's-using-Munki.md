@@ -64,6 +64,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Managed Software Center](http://bioit.biology.gatech.edu/content/managed-software-center)
 
+## Glenbard Schools
+2016
+[Managed Software Updates](https://docs.glenbard.org/index.php/uncategorized/managed-software-updates/)
+
 ## Google
 2017
 [Fleet Management at Scale: How Google manages a quarter million computers securely and efficiently](https://services.google.com/fh/files/misc/fleet_management_at_scale_white_paper.pdf)
