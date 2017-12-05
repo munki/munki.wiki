@@ -182,6 +182,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Use Managed Software Center to install or update existing software on UW Bothell Mac computer](https://www.uwb.edu/it/howdoi/articles/mac-software-update)
 
+## University of Wisconsin, Center for Education Research
+2016
+[Managed Software Center (Mac)](https://kb.wisc.edu/wcer/page.php?id=54835)
+
 ## University of Wisconsin, Oshkosh
 2017
 [Managed Software Center - MSC](https://kb.uwosh.edu/page.php?id=57029)
