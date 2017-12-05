@@ -91,7 +91,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2013-2017
 [Munki Mistakes Made Right](http://macadmins.psu.edu/files/2017/07/psumac2017-155-Munki-Mistakes-Made-Right-1rgtg4i.pdf)
 
-## University of Illinois: College of Fine and Applied Arts
+## University of Cambridge, Department of Chemistry
+[Managed Mac OSX workstations](https://www.ch.cam.ac.uk/computing/managed-mac-osx-workstations)
+
+## University of Illinois, College of Fine and Applied Arts
 2016
 [College of FAA, Services, Software, Managed Software Center - Munki](https://answers.uillinois.edu/illinois/page.php?id=63186)
 
