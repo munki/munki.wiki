@@ -115,6 +115,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Managed Software Center](https://www2.mtwp.net/download?d=4812)
 
+## Metropolia University of Applied Sciences
+2015
+[Software Updates on managed Mac Computers](https://wiki.metropolia.fi/display/itservices/Software+Updates+on+managed+Mac+Computers)
+
 ## Mirman School
 2014
 [Tech Content Filtering Policy](https://mirman.org/application/files/2014/6791/5664/Tech-ContentFilteringPolicy.pdf)
