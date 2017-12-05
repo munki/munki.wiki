@@ -218,6 +218,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Managed Software Center - MSC](https://kb.uwosh.edu/page.php?id=57029)
 
+## Upper Merion Area School District
+2017
+[Managed Software Center (Not the APP Store!)](https://www.umasd.org/site/handlers/filedownload.ashx?moduleinstanceid=10724&dataid=23680&FileName=managed-software-center.pdf)
+
 ## Walt Disney Animation Studios
 2017
 [Introducing Munki 3](http://docs.macsysadmin.se/2017/pdf/Day2Session4.pdf)
