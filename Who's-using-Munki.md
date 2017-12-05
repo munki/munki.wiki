@@ -87,6 +87,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Managed Software Center](https://gustavus.edu/gts/Managed_Software_Center)
 
+## Harding Academy
+2016
+[Managed Software Center: Installing Additional Software](https://helpdesk.hardingacademy.org/support/solutions/articles/5000008295-managed-software-center-installing-additional-software-)
+
 ## Houston Independent School District
 2017
 [The Onliner Newsletter; March, 2017](http://www.houstonisd.org/cms/lib2/TX01001591/Centricity/domain/16084/online/The_Onliner_Newsletter_2017-03-01_March.pdf)
