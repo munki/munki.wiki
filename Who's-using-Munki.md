@@ -28,6 +28,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2011
 [Simian: Mac OS X package deployment via App Engine](https://opensource.googleblog.com/2011/01/simian-mac-os-x-package-deployment-via.html)
 
+## Kolide
+2017
+[macOS on-boarding at Kolide](https://blog.kolide.com/macos-on-boarding-at-kolide-fab71345986e)
+
 ## Linde Group
 2016
 [Managing Munki: Intelligent Practices for Structuring, Maintaining, and Collaborating](http://macadmins.psu.edu/2016/04/21/psumac16-79/)
