@@ -36,6 +36,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Managed Software Center](http://kb.danahall.org/managed-software-center/)
 
+## Dartmouth College, Thayer School of Engineering
+2017
+[Software for Faculty, Staff and Student Computers](http://kb.thayer.dartmouth.edu/article/300-software-for-student-and-faculty-computers)
+
 ## Facebook
 2014-2015
 [How Facebook uses IT automation to manage 16,000 MacBooks](https://www.cio.com/article/2948759/macbook/how-facebook-uses-it-automation-to-manage-16-000-macbooks.html)
