@@ -196,8 +196,11 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 [SI Technology Blog](https://technology.siprep.org/tag/munki/)
 
 ## Saint Joseph's University
+2015
+[Introduction to Munki](https://phillymacadmins.com/2015/11/13/october-meeting-slides-and-video/)
+
 2017
-[Munki 101](https://phillymacadmins.com/wp-content/uploads/2017/04/Munki-101.key)
+[Munki 101](https://phillymacadmins.com/2017/04/27/april-2017-meeting-summary/)
 
 ## St. Louis University High
 2016
