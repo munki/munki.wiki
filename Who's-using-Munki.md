@@ -107,6 +107,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [The Onliner Newsletter; March, 2017](http://www.houstonisd.org/cms/lib2/TX01001591/Centricity/domain/16084/online/The_Onliner_Newsletter_2017-03-01_March.pdf)
 
+## Juneau School District
+2017
+[Information Technology](http://www.juneauschools.org/information-technology-2d5fb67c)
+
 ## Keansburg School District
 2016
 [Installing Software Updates](https://keansburg.zendesk.com/hc/en-us/articles/220896127-Installing-Software-Updates)
