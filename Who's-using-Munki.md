@@ -222,6 +222,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Updating your Mac with Managed Software Center](https://wiki.geneseo.edu/display/cit/Updating+your+Mac+with+Managed+Software+Center)
 
+## Syracuse University, College of Arts and Sciences
+2013
+[Macintosh Management In the SU College of Arts and Sciences](http://www.iotopia.com/wp-content/uploads/2013/03/MunkiPresentation.pdf)
+
 ## Suffield Academy
 2017
 [Technology Guide for New Students and Faculty](https://start.suffieldacademy.org/new/)
