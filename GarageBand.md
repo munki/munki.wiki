@@ -30,7 +30,7 @@ As of January 2017 this is the best practices solution as it mimics how the Gara
 
 1. Import these packages and set them as an `update_for` to your GarageBand application. These 'essential' 33 packages can be mass imported with a something like [@aysiu](https://github.com/aysiu)'s [BulkMunkiImport.sh](https://github.com/aysiu/munkiscripts/blob/master/BulkMunkiImport.sh).
 
-
+**Note:** As of late 2017, the `appleLoops.py` tool added the capability to install the additional content without importing it into your munki repo. Refer to the [appleLoops Deployment wiki page](https://github.com/carlashley/appleLoops/wiki/Deployment) for more information.
 
 #### Method 2
 
