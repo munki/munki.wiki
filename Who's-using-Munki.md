@@ -127,6 +127,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2016
 [Installing Software Updates](https://keansburg.zendesk.com/hc/en-us/articles/220896127-Installing-Software-Updates)
 
+## Kennesaw State University
+2017
+[Updates from the Office of the CIO and Vice President for Information Technology (Page 3)](http://uits.kennesaw.edu/docs/newsletters/issue-5.pdf)
+
 ## Kolide
 2017
 [macOS on-boarding at Kolide](https://blog.kolide.com/macos-on-boarding-at-kolide-fab71345986e)
