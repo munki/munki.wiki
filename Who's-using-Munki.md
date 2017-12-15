@@ -76,6 +76,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [What is Managed Software Center?](http://helpdesk.fbcrogers.org/mmsc/what-is-managed-software-center)
 
+## Florida State University
+2016
+[Macintosh Software](http://www.its.fsu.edu/service-catalog/end-point-computing/computer-lab/macintosh-software)
+
 ## Fresh Tech, Ltd
 2017
 [Managed Software Center](https://helpdesk.fresh-tech.it/hc/en-us/articles/115002435623-Managed-Software-Center)
