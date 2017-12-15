@@ -187,6 +187,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2014
 [Tech Content Filtering Policy](https://mirman.org/application/files/2014/6791/5664/Tech-ContentFilteringPolicy.pdf)
 
+## National Ecological Observatory Network
+2016
+[Install Git, Bash Shell, R & RStudio](www.neonscience.org/setup-git-bash-rstudio)
+
 ## National Radio Astronomy Observatory
 2017
 [Basic Mac Printing, macOS 10.12+](https://info.nrao.edu/computing/guide/printing/mac-printing)
