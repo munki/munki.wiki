@@ -242,6 +242,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Tools We Use](http://serrc.org/operations/technology-operations/tools-we-use/)
 
+## Simon Fraser University
+2017
+[Optional Software](https://www.sfu.ca/itservices/technical/desktopsupport/managedmacs/OptionalSoftware.html)
+
 ## State University of New York, Geneseo
 2017
 [Updating your Mac with Managed Software Center](https://wiki.geneseo.edu/display/cit/Updating+your+Mac+with+Managed+Software+Center)
