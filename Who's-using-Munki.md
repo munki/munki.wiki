@@ -151,6 +151,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2016
 [Installing software (LTU-administered)](https://www.ltu.se/ltu/it-support/IT-support-personal/Installation-av-programvara-LTU-administrerad-1.148708?l=en)
 
+## Malmö University
+2017
+[Managed Software Center för mac](https://www.mah.se/mac)
+
 ## Manheim Township School District
 2017
 [Managed Software Center](https://www2.mtwp.net/download?d=4812)
