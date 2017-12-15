@@ -151,6 +151,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Manage software on your Mac work place](http://media.leidenuniv.nl/legacy/mac-isscappstore-uk.pdf)
 
+## Liberty University
+2017
+[How do I ensure my Liberty owned Mac is up to date?](https://liberty.service-now.com/kb_view.do?sys_kb_id=bb83ab666f9382804508e90d2c3ee48e&sysparm_nameofstack=&sysparm_kb_search_table=)
+
 ## Lincoln Public Schools
 2013
 [Managed Software Center: Install Software on Your LPS Macintosh](https://home.lps.org/cs/2013/10/30/managed-software-update-install-software-on-your-lps-macintosh/)
