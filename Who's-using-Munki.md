@@ -151,6 +151,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2016
 [Managing Munki: Intelligent Practices for Structuring, Maintaining, and Collaborating](http://macadmins.psu.edu/2016/04/21/psumac16-79/)
 
+## Lithium
+2015
+[Jabber/XMPP chat setup (Mac)](https://lithium.zendesk.com/hc/en-us/articles/210352773-Jabber-XMPP-chat-setup-Mac-)
+
 ## Lulea University of Technology
 2016
 [Installing software (LTU-administered)](https://www.ltu.se/ltu/it-support/IT-support-personal/Installation-av-programvara-LTU-administrerad-1.148708?l=en)
