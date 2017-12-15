@@ -360,3 +360,7 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 ## William Paterson University
 2017
 [Mac OS Managed Software Center](https://itwiki.wpunj.edu/index.php/Mac_OS_Managed_Software_Center)
+
+## Yale School of Medicine, Department of Pathology
+2017
+[Pathology ScopeCams](http://www.yalepath.org/scopecam/scopecams.htm)
