@@ -243,6 +243,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Managed Mac Computers](https://www.rit.edu/its/managed-mac-computers)
 
+## Rutgers
+2016
+[How can I install software on my Mac?](http://webcache.googleusercontent.com/search?q=cache%3Ahttps%3A%2F%2Fits62.its.rutgers.edu%2Fhow-can-i-install-software-my-mac&ie=utf-8&oe=utf-8&client=firefox-b-1-ab)
+
 ## St. Andrews, Delaware
 2017
 [Munki for Students](https://standrews.helpspot.com/index.php?pg=kb.page&id=199)
