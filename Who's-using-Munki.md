@@ -72,6 +72,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [What is Managed Software Center?](http://helpdesk.fbcrogers.org/mmsc/what-is-managed-software-center)
 
+## Fresh Tech, Ltd
+2017
+[Managed Software Center](https://helpdesk.fresh-tech.it/hc/en-us/articles/115002435623-Managed-Software-Center)
+
 ## Frostburg State University
 2016
 [Harry Fike Frostburg State University Office of Information Technology Technical Services](http://docplayer.net/15196068-Harry-fike-hefike-frostburg-edu-frostburg-state-university-office-of-information-technology-technical-services.html)
