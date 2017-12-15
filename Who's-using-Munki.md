@@ -357,6 +357,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Use Managed Software Center to install or update existing software on UW Bothell Mac computer](https://www.uwb.edu/it/howdoi/articles/mac-software-update)
 
+## University of Waterloo
+2017
+[Common Windows and Mac pop-ups](https://uwaterloo.ca/arts-computing/help-and-support/common-windows-and-mac-pop-ups)
+
 ## University of Wisconsin, Center for Education Research
 2016
 [Managed Software Center (Mac)](https://kb.wisc.edu/wcer/page.php?id=54835)
