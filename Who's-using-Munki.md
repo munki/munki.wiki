@@ -171,6 +171,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2016
 [Installing software (LTU-administered)](https://www.ltu.se/ltu/it-support/IT-support-personal/Installation-av-programvara-LTU-administrerad-1.148708?l=en)
 
+## MacEdge
+2017
+[Managed Software Center](https://www.macedge.com/edgeprevent/)
+
 ## MacinCloud
 2017
 [Managed Server Installing Own Software](https://support.macincloud.com/support/solutions/articles/8000054252-managed-server-installing-own-software)
