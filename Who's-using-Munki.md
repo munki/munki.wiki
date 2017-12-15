@@ -234,6 +234,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2016
 [Managed Software Center](https://support.sluh.org/msu)
 
+## St. Olaf College
+2017
+[Installing SPSS for Mac](https://wp.stolaf.edu/it/installing-spss-for-mac/)
+
 ## Saturna Capital
 2016
 [Munki & Docker (And why you’d want to-)](http://macadmins.psu.edu/2016/04/21/psumac16-25/)
