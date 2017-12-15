@@ -159,6 +159,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Basic Mac Printing, macOS 10.12+](https://info.nrao.edu/computing/guide/printing/mac-printing)
 
+## North Carolina State University, Math Department
+2017
+[Managed Software Center / Self Service](https://it.math.ncsu.edu/applications/munki)
+
 ## Pebble IT
 2014
 [Multi Tenanted Munki with Puppet and Sal](http://macadmins.psu.edu/2014/04/15/multi-tenanted-munki-with-puppet-and-sal/)
