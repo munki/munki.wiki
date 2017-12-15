@@ -64,6 +64,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [TECH Byte: MANAGED SOFTWARE CENTER](http://www.dlgsd.org/uploads/7/7/8/0/77807742/managed_software_center.pdf)
 
+## Eugene 4J School District
+2017
+[Accessing Other Resources](http://ns.lane.edu/?q=node/29)
+
 ## Facebook
 2014-2015
 [How Facebook uses IT automation to manage 16,000 MacBooks](https://www.cio.com/article/2948759/macbook/how-facebook-uses-it-automation-to-manage-16-000-macbooks.html)
