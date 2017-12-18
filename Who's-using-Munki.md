@@ -60,6 +60,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Centrify Delivers Turnkey Solution for Mac Application Management with Munki](https://community.centrify.com/t5/TechBlog/Centrify-Delivers-Turnkey-Solution-for-Mac-Application/ba-p/27906)
 
+## Chatham School District
+2016
+[BOARD OF EDUCATION MEETING BOARD PACKET, page 99](https://ak01001788.schoolwires.net/site/handlers/filedownload.ashx?moduleinstanceid=161&dataid=395&FileName=RSB%20Packet%202-9-16.pdf)
+
 ## Dana Hall School
 2017
 [Managed Software Center](http://kb.danahall.org/managed-software-center/)
