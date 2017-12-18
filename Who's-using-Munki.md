@@ -24,6 +24,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Managed Software Center](http://medarbejdere.au.dk/administration/it/mac/managed-software-center/)
 
+## Aoba-Japan International School
+2016
+[Managed Software Center](https://youtu.be/u3ZwC1BQDFA?t=54)
+
 ## The Arctic University of Norway
 2017
 [Managed Software Center (Mac)](https://en.uit.no/om/orakelet/frag?p_document_id=410875)
