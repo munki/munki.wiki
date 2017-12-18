@@ -32,6 +32,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2015
 [ASL creates software center](https://standard.asl.org/?p=7851)
 
+## Baraboo School District
+2015
+[Managed Software Center](https://youtu.be/L7WAc0RmemU?t=31)
+
 ## Bowdoin College
 2017
 [Installing and Using Managed Software Center for MacOS](https://bowdoin.teamdynamix.com/TDClient/KB/ArticleDet?ID=24189)
