@@ -93,6 +93,7 @@
 - [[Removing Munki|Removing Munki]]
 - [[More Links And Tools|More Links and Tools]]
 - [[Munki Configuration Script|Munki Configuration Script]]
+- [[Who's Using Munki]]
 
 ### Product-specific notes
 - [[App Store Apps]]
