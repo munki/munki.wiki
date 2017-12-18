@@ -219,6 +219,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Managed Software Center / Self Service](https://it.math.ncsu.edu/applications/munki)
 
+## Northmont City School District
+2016
+[Northmont & Deploy Studio/ Managed Software Center](https://youtu.be/JG8EPf0wD8A?t=49)
+
 ## Pebble IT
 2014
 [Multi Tenanted Munki with Puppet and Sal](http://macadmins.psu.edu/2014/04/15/multi-tenanted-munki-with-puppet-and-sal/)
