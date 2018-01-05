@@ -12,7 +12,6 @@ Run `munkiimport --configure` to tell the utility about your repo and preferred 
 
 ```bash
 munkiimport --configure
-Path to munki repo (example: /Volumes/repo): [Munki 3 no longer prompts for this]
 Repo URL (example: afp://munki.pretendco.com/repo): [This is normally a afp: or smb: URL for a repo on a remote server, or a file: URL for a local file path]
 pkginfo extension (Example: .plist): 
 pkginfo editor (examples: /usr/bin/vi or TextMate.app):
