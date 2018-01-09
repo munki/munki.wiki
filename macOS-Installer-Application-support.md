@@ -68,4 +68,4 @@ Preinstall and postinstall script support is present, but currently untested. No
   - Testing by Ben Toms has shown that 10.13.x can be updated from 10.11-10.12, therefore older should work too.
 
 - Which "Install macOS/OS X" applications actually work with this implementation, especially at the loginwindow (with no active user session)?  
-  - Only the Sierra installer is currently supported. High Sierra is expected to work as well. Use the [`createOSXinstallPkg` tool](https://github.com/munki/createOSXinstallPkg) to create installer packages for older versions of OS X.
+  - The Sierra (10.12.4-10.12.6) and High Sierra (10.13+) installers are known to work. Use the [`createOSXinstallPkg` tool](https://github.com/munki/createOSXinstallPkg) to create installer packages for older versions of macOS/OS X.
