@@ -550,6 +550,8 @@ Below is an example of the unattended pkginfo keys, where the install would not 
 
 **Note**: this is an optional key, setting it to false is the same as omitting the key altogether.
 
+You cannot use unattended_install or unattended_uninstall with items that require a logout or restart for what I hope are obvious reasons.
+
 ### Force Install After Date
 
 Using an additional key in the pkginfo file, admins can designate installs/updates to forcefully logout and/or restart a machine in order to install a package requiring such.  Given that this feature has the potential to forcefully restart a machine while a user is performing work or has unsaved work open, it should be used wisely and and admins should provide sufficient notice to their users. We recommend setting force datetimes at least 2 weeks in the future.
