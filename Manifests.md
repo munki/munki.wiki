@@ -159,7 +159,7 @@ Items can be added to a manifest conditionally. See [[Conditional Items]] for mo
 
 #### item names
 
-For managed_installs, managed_uninstalls and optional_installs, items are typically referred to by name only, but if you need to specify the install of a specific version, you can append the version number:
+For managed_installs, managed_uninstalls and optional_installs, items are typically referred to by name only, but  you can append the version number, which causes Munki to look for that specific version:
 
 ```xml
     <key>managed_installs</key>
@@ -173,6 +173,8 @@ For managed_installs, managed_uninstalls and optional_installs, items are typica
 In the above example, the catalog(s) will be searched for the latest version of MicrosoftOffice2008, version 3.0.9 of Firefox, and the latest version of Thunderbird. 
 
 Note that Munki generally will not downgrade an existing install from a newer version to an older version, so specifying an older version in the managed_installs list will not downgrade existing installations.
+
+NOTE: this is _not_ Munki's primary method for ensuring a specific version of a specific software is installed. The primary mechanism for that is [catalogs](Using-Munki-Catalogs). Avoid using this mechanism if at all possible as there are many untested/undocumented/undefined edge cases around this mechanism. It _is_ appropriate for "quick-and-dirty" testing, or for defining "update_for" and/or "requires" dependencies that are for specific software versions.
 
 managed_updates should list the item only without a version number.
 
