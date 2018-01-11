@@ -80,6 +80,8 @@ $ makepkginfo --apple-update zzzz041-9597 --unattended_install --catalog=testing
 </plist>
 ```
 
+If an update has 2 ProductKeys such as the 11.0.2 iTunes update, you should make a separate pkginfo file for each ProductKey.
+
 You may also use `munkiimport`; `munkiimport` will then upload the created pkginfo into your repo.
 
 Again, you should never add the name of an apple_update_metadata to any Munki manifest.
