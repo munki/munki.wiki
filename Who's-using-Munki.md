@@ -243,6 +243,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Apple App Store & Managed Software Updates](https://www.potsdam.edu/cts/services/softhardware/Apple-App-Store-Updates)
 
+## Puppet
+2018
+[Tweet from Director of Product for Enterprise](https://twitter.com/ryanycoleman/status/951847275705155584)
+
 ## Real Life Church
 2015
 [Our path to Mac Management](http://www.mholt.tech/blog/2015/10/08/our-path-to-mac-management/)
