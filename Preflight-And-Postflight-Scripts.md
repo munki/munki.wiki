@@ -33,7 +33,7 @@ The postflight script is an ideal place to parse the logs from the current `mana
 
 ### Reporting consoles
 
-Reporting consoles like [Sal](https://github.com/salopensource/sal) and [MunkiReport-PHP](http://munkireport.github.io/munkireport-php/) make use of `managedsoftwareupdate` preflight and postflight scripts to upload client data to their respective databases.
+Reporting consoles like [Sal](https://github.com/salopensource/sal) and [MunkiReport-PHP](https://github.com/munkireport/munkireport-php/) make use of `managedsoftwareupdate` preflight and postflight scripts to upload client data to their respective databases.
 
 ### Examples
 
