@@ -202,7 +202,7 @@ Here's is a receipts array for the Avid LE QuickTime codecs, version 2.3.4:
 
 If Munki is using the "receipts" array to determine installation status, it checks for the existence and the version of each receipt in the array. If any receipt is missing or has a lower version number than the version specified for that receipt in the "receipts" array, the item is considered not installed. Only if every receipt is present and all versions are the same as the ones in the pkginfo (or higher) is the item considered installed.
 
-If you are troubleshooting, you can use the `pkgutil` tool on Snow Leopard and Lion to examine the installed receipts:
+If you are troubleshooting, you can use the `pkgutil` tool to examine the installed receipts:
 
 ```sh
 # pkgutil --pkg-info com.avid.avidcodecsle
