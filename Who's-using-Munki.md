@@ -393,6 +393,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2017
 [Managed Software Center (Not the APP Store!)](https://www.umasd.org/site/handlers/filedownload.ashx?moduleinstanceid=10724&dataid=23680&FileName=managed-software-center.pdf)
 
+## VMware AirWatch
+2018
+[open_source_licenses.txt](https://www.air-watch.com/downloads/open_source_license_AW-MacOSX-MDMAgent_3.0_GA.txt)
+
 ## Walt Disney Animation Studios
 2017
 [Introducing Munki 3](http://docs.macsysadmin.se/2017/pdf/Day2Session4.pdf)
