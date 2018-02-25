@@ -240,7 +240,7 @@ The advantage to using the nopkg method is that all of your logic is being done 
 
 This solution offers a bit more flexibility than rebuilding packages, because there's no intermediate step between making changes and seeing results on end clients.  
 
-The disadvantage is that your printer installation is tethered to Munki compatibility only.  If you built standard Apple packages, you could optionally use any tool that supports package installation to install these printers - ARD, Casper, even a thumb drive and double clicking and going through Installer.app.  If you have a need to install printers without always being able to use Munki, consider building a package that runs the postinstall-script from above instead.
+The disadvantage is that your printer installation is tethered to Munki compatibility only.  If you built standard Apple packages, you could optionally use any tool that supports package installation to install these printers - ARD, Jamf Pro, even a thumb drive and double clicking and going through Installer.app.  If you have a need to install printers without always being able to use Munki, consider building a package that runs the postinstall-script from above instead.
 
 ##### An important note about printer drivers and `lpadmin`
 
