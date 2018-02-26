@@ -84,4 +84,4 @@ If an update has 2 ProductKeys such as the 11.0.2 iTunes update, you should make
 
 You may also use `munkiimport`; `munkiimport` will then upload the created pkginfo into your repo.
 
-Again, you should never add the name of an apple_update_metadata to any Munki manifest.
+Again, you should never add the name of an apple_update_metadata item to any Munki manifest.
