@@ -104,7 +104,7 @@ This key (when present and value is set to True) causes Munki to never notify us
 
 ##### SuppressAutoInstall
 
-Normally, Munki automatically installs and removes software if there are changes needed and that machine is at the loginwindow with no users logged in. If you have a need to do updates always and only with the consent of the user, setting SuppressAutoInstall to True prevents Munki from automatically installing updates (and processing removals).
+Normally, Munki automatically installs and removes software if there are changes needed and that machine is at the loginwindow with no users logged in. If you have a need to do updates always and only with the consent of the user, including packages configured with unattended_install and unattended_uninstall, setting SuppressAutoInstall to True prevents Munki from automatically installing updates and processing removals.
 
 ##### SuppressLoginwindowInstall
 
