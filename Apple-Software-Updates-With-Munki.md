@@ -20,20 +20,11 @@ defaults write /Library/Preferences/ManagedInstalls InstallAppleSoftwareUpdates 
 
 or via equivalent configuration profile.
 
-For OS X versions prior to 10.11, you may also direct Munki to use a different Apple Software Update server (for example, one you host internally) by setting the SoftwareUpdateServerURL key in Munki's preferences to the appropriate CatalogURL:
-
-```xml
-<key>SoftwareUpdateServerURL</key>
-<string>http://applesus.myorg.org:8088/index-leopard-snowleopard.merged-1.sucatalog</string>
-```
-
-or again with the defaults command:
+To set a custom CatalogURL for Apple Software Updates, you can use `defaults` or a configuration profile to manage `com.apple.SoftwareUpdate`:
 
 ```bash
-defaults write /Library/Preferences/ManagedInstalls SoftwareUpdateServerURL "http://applesus.myorg.org:8088/index-leopard-snowleopard.merged-1.sucatalog"
+defaults write /Library/Preferences/com.apple.SoftwareUpdate CatalogURL "http://applesus.myorg.org:8088/index-leopard-snowleopard.merged-1.sucatalog"
 ```
-
-(Beginning with OS X 10.11, setting this value is not currently recommended)
 
 #### Apple update behavior notes
 
@@ -50,6 +41,23 @@ In order to prevent such a blackout the admin has two options:
 - Set the `apple_item` key to `<false/>` in any Apple item's pkginfo file
 
 For additional notes on the `apple_item` key see [this section](https://github.com/munki/munki/wiki/Installing-OS-X#pkginfo-notes) of the Munki wiki.
+
+### Pre-10.11 notes (10.10 and below)
+
+For OS X versions prior to 10.11, you may also direct Munki to use a different Apple Software Update server (for example, one you host internally) by setting the SoftwareUpdateServerURL key in Munki's preferences to the appropriate CatalogURL:
+
+```xml
+<key>SoftwareUpdateServerURL</key>
+<string>http://applesus.myorg.org:8088/index-leopard-snowleopard.merged-1.sucatalog</string>
+```
+
+or again with the defaults command:
+
+```bash
+defaults write /Library/Preferences/ManagedInstalls SoftwareUpdateServerURL "http://applesus.myorg.org:8088/index-leopard-snowleopard.merged-1.sucatalog"
+```
+
+(Beginning with OS X 10.11, setting this value is not currently recommended)
 
 #### Mavericks and Yosemite notes
 
