@@ -1,4 +1,4 @@
-### Introduction issou
+### Introduction
 * [Getting Started](Home)
 * [[Overview]]
 * [[Discussion Group]]
