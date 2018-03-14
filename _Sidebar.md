@@ -90,6 +90,7 @@
 - [[Professional Support]]
 - [[Known Issues and Workarounds]]
 - [[Building Munki packages]]
+- [[Signing Munki packages]]
 - [[Removing Munki|Removing Munki]]
 - [[More Links And Tools|More Links and Tools]]
 - [[Munki Configuration Script|Munki Configuration Script]]
