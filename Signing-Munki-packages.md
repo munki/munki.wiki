@@ -1,0 +1,14 @@
+In some workflows it's helpful or even required to have signed packages. The official Munki packages are not signed. If you need them to be signed, you need to get a "Developer ID Installer" signing certificate from Apple and import it into a keychain.  
+You can then use that signing identity, together with the `productsign` tool, to sign the munkitools package:
+
+```
+% productsign --sign "Developer ID Installer: Some Developer (12ABCDE3FG)" ~/Downloads/munkitools-3.2.0.3476.pkg ~/Downloads/munkitools_signed-3.2.0.3476.pkg 
+productsign: using timestamp authority for signature
+productsign: signing product with identity "Developer ID Installer: Some Developer (12ABCDE3FG)" from keychain /Users/sdeveloper/Library/Keychains/login.keychain-db
+productsign: adding certificate "Developer ID Certification Authority"
+productsign: adding certificate "Apple Root CA"
+productsign: Wrote signed product archive to /Users/sdeveloper/Downloads/munkitools_signed-3.2.0.3476.pkg
+```
+
+Some information about Apple Developer IDs can be found here:  
+https://developer.apple.com/support/developer-id/
