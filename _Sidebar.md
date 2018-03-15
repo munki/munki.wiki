@@ -59,7 +59,7 @@
 - [[Managing Configuration Profiles]]
 - [[How Munki Decides What Needs To Be Installed]]
 
-### Advanced configuration
+### Advanced Munki
 - Securing the Munki repo
   - [Using SSL client certificates](Using-Munki-With-SSL-Client-Certificates)
   - [[Using Basic Authentication]]
@@ -75,6 +75,7 @@
 - [[LaunchD Jobs and Changing When Munki Runs]]
 - [Web Request Middleware](Middleware)
 - [[Authorized Restarts]]
+- [[Downgrading Software]]
 
 ### Related tasks
 - [[Repackaging]]
