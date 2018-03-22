@@ -23,7 +23,7 @@ Pkginfo items marked as `OnDemand` will always be installed.
 
 #### Install Check Script
 
-As of munkitools 0.8.3 Build 1581, support has been added for including an "installcheck_script" within a pkginfo file.  The purpose is to provide a method for determining if an item needs to be installed where providing "installs/receipts" is inadequate.  Command-line tools typically installed via `port` (macports) or Python modules installed using `easy_install` are prime examples as they provide no easy method for determining their installed version.
+A pkginfo item may optionally contain an "installcheck_script". Its purpose is to provide a method for determining if an item needs to be installed where providing "installs/receipts" is inadequate or impractical.  Command-line tools typically installed via `port` (macports) or Python modules installed using `easy_install` or `pip` are prime examples as they provide no easy method for determining their installed version.
 
 An "installcheck_script" should be crafted such that an exit code of 0 indicates that the item is currently **not** installed and should therefore be installed.  All non-zero exit codes indicate that the item in question is installed.
 
