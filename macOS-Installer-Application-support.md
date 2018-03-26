@@ -64,8 +64,8 @@ Preinstall and postinstall script support is present, but currently untested. No
 ### More questions and answers
 
 - What OS versions are supported for running `startosinstall`?  
-   - Testing by Eric Holtam, Clayton Burlison and myself seems to indicate that we should be able to successfully update to 10.12.x from 10.8-10.11. See https://docs.google.com/spreadsheets/d/19PmHyriABFeJZ2NluIDPh9BTlwJYmy_fUAI5p4P2bb0/
-  - Testing by Ben Toms has shown that 10.13.x can be updated from 10.11-10.12, therefore older should work too.
+   - Testing by Eric Holtam, Clayton Burlison and myself seems to indicate that we should be able to successfully upgrade to 10.12.x from 10.8-10.11. See https://docs.google.com/spreadsheets/d/19PmHyriABFeJZ2NluIDPh9BTlwJYmy_fUAI5p4P2bb0/
+  - In testing by Ben Toms, he could upgrade to 10.13.x from 10.11-10.12; it's likely upgrading from any older version of macOS that supports installing 10.13 will work as well.
 
 - Which "Install macOS/OS X" applications actually work with this implementation, especially at the loginwindow (with no active user session)?  
   - The Sierra (10.12.4-10.12.6) and High Sierra (10.13+) installers are known to work. Use the [`createOSXinstallPkg` tool](https://github.com/munki/createOSXinstallPkg) to create installer packages for older versions of macOS/OS X.
