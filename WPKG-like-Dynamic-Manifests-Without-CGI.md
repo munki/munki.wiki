@@ -78,6 +78,7 @@ import socket
 import re
 from munkilib import fetch
 from munkilib import FoundationPlist
+from munkilib import prefs
 
 ## disturbing hack warning! (untested for < 10.11)
 ## this works around an issue with App Transport Security on 10.11
@@ -109,15 +110,12 @@ ConfigPath = os.path.join(ConfigDir, ConfigName)
 HostsFileURL = os.path.join(RepoURL, HostsFileName)
 HostsFilePath = os.path.join(ConfigDir, HostsFileName)
 
-def UpdateClientIdentifier(ConfigPath, ManifestName):
-    config = FoundationPlist.readPlist(ConfigPath)
-    config["ClientIdentifier"] = ManifestName
-    FoundationPlist.writePlist(config, ConfigPath)
+def UpdateClientIdentifier(ManifestName):
+    prefs.set_pref( "ClientIdentifier", ManifestName )
 
 if (sys.argv[1] != "logoutinstall") and (sys.argv[1] != "installwithnologout"):
     print "Checking for new %s" % (HostsFileName)
-    if fetch.munki_resource(
-            HostsFileURL, HostsFilePath)["http_result_code"] == "200":
+    if fetch.munki_resource(url=HostsFileURL, destination=HostsFilePath):
         hostname = socket.gethostname()
         print "     Matching hostname to manifest."
         for host in FoundationPlist.readPlist(HostsFilePath)["hosts"]:
@@ -125,7 +123,7 @@ if (sys.argv[1] != "logoutinstall") and (sys.argv[1] != "installwithnologout"):
             manifest = host["manifest-id"].lower()
             if re.match(name, hostname):
                 print "     Setting ClientIdentifier to manifest name: %s." % (manifest)
-                UpdateClientIdentifier(ConfigPath, manifest)
+                UpdateClientIdentifier(manifest)
                 break
 ```
 
