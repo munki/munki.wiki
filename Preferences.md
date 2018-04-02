@@ -191,7 +191,9 @@ Non-admin users of machines managed by Munki will not be able to access or read 
 
 **Note**: preferences defined in `/var/root/Library/Preferences/ManagedInstalls.plist` have a higher precedence than those defined `/Library/Preferences/ManagedInstalls.plist`, so any preferences set here will override preferences defined in `/Library/Preferences/ManagedInstalls.plist`! This might confuse you or other admins who think only to look in `/Library/Preferences/ManagedInstalls.plist` and forget that some preferences are also defined in `/private/var/root/Library/Preferences/ManagedInstalls.plist`.
 
-**VERY IMPORTANT NOTE**: the following preferences are **required** to be defined in `/Library/Preferences/ManagedInstalls.plist` (or set via MCX), as the GUI portion of Munki runs as the logged in user, not root. **Do not** place them in `/var/root/Library/Preferences/ManagedInstalls.plist`, or you may encounter unexpected behavior from Managed Software Center.app, since it can't read the contents of `/var/root/Library/Preferences/ManagedInstalls.plist`:
+With Munki 3.1 or later you can use `sudo managedsoftwareupdate --show-config` to show the effective preferences configuration, no matter where the preferences are defined (/Library/Preferences/ManagedPreferences.plist, /private/var/root/Library/Preferences/ManagedInstalls.plist, or managed preferences).
+
+**VERY IMPORTANT NOTE**: the following preferences are **required** to be defined in `/Library/Preferences/ManagedInstalls.plist` (or set via MCX or configuration profile), as the GUI portion of Munki runs as the logged in user, not root. **Do not** place them in `/var/root/Library/Preferences/ManagedInstalls.plist`, or you may encounter unexpected behavior from Managed Software Center.app, since it can't read the contents of `/var/root/Library/Preferences/ManagedInstalls.plist`:
 
 - ManagedInstallDir
 - InstallAppleSoftwareUpdates
