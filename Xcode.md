@@ -4,7 +4,7 @@
 
 Nothing appears to have changed between Xcode 8 and 9 for deployment. As before, strongly recommended you download the package from the developer site and not use the AppStore version. The previous install script that was used for Xcode 5 still works fine. Use `munkiimport` to import the Xcode.app you have downloaded from the developer site and then for postinstall scripts use the script detailed in the Xcode 5 section. 
 
-This has been tested on Xcode 9.2 and no issues found as yet with repeated requests to install packages or accept EULA.
+This has been tested on Xcode 9.3 and no issues found as yet with repeated requests to install packages or accept EULA.
 
 #### Xcode 8
 Nothing seems to have changed between Xcode 7 and 8 for deployment. The previous postinstall scripts continue to work as expected.
