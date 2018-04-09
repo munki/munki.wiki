@@ -16,7 +16,6 @@ Repo URL (example: afp://munki.pretendco.com/repo): [This is normally a afp: or 
 pkginfo extension (Example: .plist): 
 pkginfo editor (examples: /usr/bin/vi or TextMate.app):
 ```
-
 Now import a pkg, or disk image:
 
 ```bash
@@ -52,3 +51,11 @@ Most of the time you'll answer 'y' to rebuild the catalogs after you've made cha
 By default the pkginfo file is opened with the defined pkginfo editor. If you wish to avoid this you can set the pkginfo editor to an empty string (or delete the preference from com.googlecode.munki.munkiimport). If this preference is empty or undefined the pkginfo is not opened in an editor.
 
 Preferences set by `--configure` are stored in the OS X preferences domain "com.googlecode.munki.munkiimport", which is has file storage for the current user account in `~/Library/Preferences/com.googlecode.munki.munkiimport.plist`
+
+Example Repo URLs:
+
+| URL Scheme | Example |
+|---|---|
+| SMB | smb://server.domain.org/ShareNamePath/Share |
+| AFP | afp://server.domain.org/ShareNamePath/Share |
+| File (Local Repo)  | file:///Library/Server/Web/Data/Sites/Default/munki_repo  |
