@@ -1,9 +1,11 @@
-Discussion group for the development of Munki is here: http://groups.google.com/group/munki-dev
+General discussion and support of Munki: http://groups.google.com/group/munki-discuss
 
-Other related discussion groups:<br/>
-General Munki discussion: https://groups.google.com/forum/#!forum/munki-discuss<br/>
-MunkiAdmin: https://groups.google.com/forum/#!forum/munkiadmin-dev<br/>
-MunkiReport: https://groups.google.com/forum/#!forum/munkireport<br/>
-MunkiWebAdmin: https://groups.google.com/forum/#!forum/munki-web-admin<br/>
-Sal: https://groups.google.com/forum/#!forum/sal-discuss<br/>
-Simian: https://groups.google.com/forum/#!forum/simian-discuss<br/>
+Discussion group for the development of Munki: http://groups.google.com/group/munki-dev   
+Please direct general discussions and queries to munki-discuss.
+
+Other related discussion groups:   
+MunkiAdmin: https://groups.google.com/forum/#!forum/munkiadmin-dev   
+MunkiReport: https://groups.google.com/forum/#!forum/munkireport   
+MunkiWebAdmin: https://groups.google.com/forum/#!forum/munki-web-admin   
+Sal: https://groups.google.com/forum/#!forum/sal-discuss   
+Simian: https://groups.google.com/forum/#!forum/simian-discuss   
