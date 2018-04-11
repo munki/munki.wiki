@@ -63,6 +63,7 @@ Switzerland:
 * [Amaris](http://www.amaris.com)
 
 Worldwide:
+* [AirWatch](https://www.air-watch.com) AirWatch is set of cross-platform client management tools. AirWatch's Mac software management is powered by Munki: https://support.air-watch.com/articles/360000721788
 * [Amaris](http://www.amaris.com)
 * [Abelionni](https://www.abelionni.com)
 * [Centrify](https://www.centrify.com)  
