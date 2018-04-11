@@ -34,8 +34,8 @@ Here you'll find additional links and tools of interest to Munki admins.
 ### Discussion Groups/Maillists/IRC/Slack
 
 <table>
-  <tr><td>[[munki-dev|https://groups.google.com/forum/#!forum/munki-dev]]</td></tr>
   <tr><td>[[munki-discuss|https://groups.google.com/forum/#!forum/munki-discuss]]</td></tr>
+  <tr><td>[[munki-dev|https://groups.google.com/forum/#!forum/munki-dev]]</td></tr>
   <tr><td>[[MunkiWebAdmin|https://groups.google.com/forum/#!forum/munki-web-admin]]</td></tr>
   <tr><td>[[autopkg-discuss|https://groups.google.com/forum/#!forum/autopkg-discuss]]</td></tr>
   <tr><td>[[MacEnterprise|http://lists.psu.edu/archives/macenterprise.html]]</td></tr>
