@@ -69,4 +69,4 @@ Worldwide:
 * [Abelionni](https://www.abelionni.com)
 * [Centrify](https://www.centrify.com)  
     Centrify is a vendor of management products for Mac, Windows, and Linux. Centrify offers and supports "Application Management Powered by Munki". This is a commercially-supported Munki implementation.  
-Visit https://www.centrify.com/products/identity-service/mac-management/application-management/ for more info.
+Visit https://www.centrify.com/solutions/mac-and-mobile/ for more info.
