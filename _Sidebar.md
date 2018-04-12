@@ -55,6 +55,7 @@
 - [[Blocking Applications]]
 - [[ChoiceChangesXML]]
 - [[CopyFromDMG]]
+- [nopkg items](nopkgs)
 - [[Pkginfo For Apple Software Updates]]
 - [[Managing Configuration Profiles]]
 - [[How Munki Decides What Needs To Be Installed]]
