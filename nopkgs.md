@@ -23,8 +23,10 @@ You can then copy that .pkginfo into your Munki repo's pkgsinfo directory and ru
 Yes. Munki will use [its normal logic to determine whether an item is installed or not](https://github.com/munki/munki/wiki/How-Munki-Decides-What-Needs-To-Be-Installed), and that logic could be an installcheck_script or an installs array.
 
 ## What are some examples of uses for a nopkg?
-If you just want a quick look at what a nopkg looks like, here are a couple of examples:
+Here are a few examples:
 
 [PrinterGenerator](https://github.com/nmcspadden/PrinterGenerator/blob/master/AddPrinter-Template.plist)
 
 [Timed SuppressUserNotification](https://github.com/aysiu/munkiscripts/blob/master/nopkg/SuppressUserNotification.pkginfo)
+
+[Controlling SSH Access](https://scriptingosx.com/2014/12/control-ssh-access-with-munki-nopkg-scripts/)
