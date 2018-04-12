@@ -8,7 +8,14 @@ A nopkg, with every Munki run on the client, will keep checking to see if the "i
 
 ## How do you make a nopkg?
 One way to make one is to create an installcheck_script, a postinstall_script, and an uninstall_script, and then run this command:
-`makepkginfo --nopkg --name=NAMEOFYOURNOPKG --pkgvers=1.0 --installcheck_script=/PATH/TO/installcheck_script --postinstall_script=/PATH/TO/postinstall_script --uninstall_script=/PATH/TO/uninstall_script --unattended_install > NAMEOFYOURNOPKG.pkginfo`
+
+```bash
+makepkginfo --nopkg --name=NAMEOFYOURNOPKG \
+--pkgvers=1.0 --installcheck_script=/PATH/TO/installcheck_script \
+--postinstall_script=/PATH/TO/postinstall_script \
+--uninstall_script=/PATH/TO/uninstall_script \
+--unattended_install > NAMEOFYOURNOPKG.pkginfo
+````
 
 You can then copy that .pkginfo into your Munki repo's pkgsinfo directory and run `makecatalogs`.
 
