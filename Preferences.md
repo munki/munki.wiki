@@ -202,6 +202,14 @@ With Munki 3.1 or later you can use `sudo managedsoftwareupdate --show-config` t
 - InstallRequiresLogout
 - HelpURL
 
+### Editing Munki's preferences
+
+Do not use a text editor or plist editor to edit preferences located at /Library/Preferences/ManagedInstalls.plist or the equivalent files in /var/root/Library/Preferences.  Editing macOS preferences in this way is likely to lead to unexpected or unwanted results, as your changes may be ignored by macOS's preference caching. Instead, if you must manually change the values of one or more Munki preference, use the `defaults` command. This is not unique to Munki -- the same recommendations apply to changing any macOS preference.
+
+If you script the setting of Munki preferences, do not use `PlistBuddy` or any tool designed to manipulate plists, for the same reasons as above. Instead use the `defaults` tool or call the CFPreferences methods in CoreFoundation. (https://developer.apple.com/documentation/corefoundation/preferences_utilities?language=objc)
+
+The other supported way to set and manage Munki's preferences is to use configuration profiles. Be aware that Munki preferences managed via configuration profiles do not result in the values stored in /Library/Preferences/ManagedInstalls.plist or the equivalent files in /var/root/Library/Preferences changing. This is normal, expected behavior for macOS managed preferences.
+
 #### Using the `defaults` command
 
 If you use the `/usr/bin/defaults` command to set values for keys in ManagedInstalls.plist, remember that values default to the "string" type. If you are writing a boolean, integer, or array value, be sure to add the appropriate type flag. For example:
