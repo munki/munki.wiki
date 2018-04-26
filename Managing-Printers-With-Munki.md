@@ -8,12 +8,12 @@ One major issue with managing printer lists with MCX or Profiles is if the drive
 
 ### Automated Scripts Method
 
-Graham Gilbert has created a script to automate this for the Munki administrator. printer-pkginfo can be [found here](https://github.com/grahamgilbert/printer-pkginfo).
+Graham Gilbert has created a script to automate this for the Munki administrator. The original version of printer-pkginfo can be [found here](https://github.com/grahamgilbert/printer-pkginfo), but is no longer being maintained. An updated version is being maintained by Hilary B. Bisenieks [here](https://github.com/HBBisenieks/printer-pkginfo).
 
-1. Download the zip file, and uncompress it.
-2. Modify example .plist file to include your version number, name, queue name, display name, path to driver file, cosmetic location, address, and any required pkgs for Munki to install prior to the printers.
-3. In Terminal navigate to the directory housing the python script `./printer-pkginfo --plist /PATH/TO/example-hp4100.plist -> PATH/TO/example_pkginfo-1.0.plist`.
-4. Run `makecatalogs`.
+1. The new printer-pkginfo can be used with an XML plist file as input or run interactively.
+2. Use the script interactively to generate .pkginfo files `./printer-pkginfo -i -o /PATH/TO/printer.pkginfo`
+3. Copy the .pkginfo file to your Munki repo's `pkgsinfo/` directory.
+4. Run `makecatalogs`
 
 Nick McSpadden has also created a similar script, [PrinterGenerator](https://github.com/nmcspadden/PrinterGenerator), that leverages the "nopkg" method described below.
 
