@@ -49,6 +49,7 @@ USA:
 * [Simply Mac](http://simplymac.com/)
 * [Technology Revealed, LLC.](http://www.technologyrevealed.com)
 * [Technolutionary](http://www.technolutionary.com)
+* [Third Vantage](http://thirdvantage.com)
 * [Valiant Technology](http://valiant-ny.com)
 * [VirtuaComputers](http://virtuacomputers.com)
 
