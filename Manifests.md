@@ -37,17 +37,17 @@ The key 'catalogs' defines which catalogs to search for the given items. The cat
 
 ```xml
     <dict>
-    	<key>catalogs</key>
+        <key>catalogs</key>
         <array>
-    	    <string>testing</string>
-    	    <string>production</string>
-    	</array>
-    	<key>managed_installs</key>
-    	<array>
-    		<string>ServerAdminTools</string>
-    		<string>TextWrangler</string>
-    		<string>Silverlight</string>
-    	</array>
+            <string>testing</string>
+            <string>production</string>
+        </array>
+        <key>managed_installs</key>
+        <array>
+            <string>ServerAdminTools</string>
+            <string>TextWrangler</string>
+            <string>Silverlight</string>
+        </array>
     </dict>
 ```
 
@@ -57,19 +57,19 @@ Manifests support references to other manifests (nested manifests):
 
 ```xml
     <dict>
-    	<key>catalogs</key>
+        <key>catalogs</key>
         <array>
-    	    <string>testing</string>
-    	    <string>production</string>
-    	</array>
-    	<key>included_manifests</key>
-    	<array>
-    		<string>standard_apps</string>
-    	</array>
-    	<key>managed_installs</key>
-    	<array>
-    		<string>TextWrangler</string>
-    	</array>
+            <string>testing</string>
+            <string>production</string>
+        </array>
+        <key>included_manifests</key>
+        <array>
+            <string>standard_apps</string>
+        </array>
+        <key>managed_installs</key>
+        <array>
+            <string>TextWrangler</string>
+        </array>
     </dict>
 ```
 
@@ -80,8 +80,8 @@ Where there is a manifest "standard_apps" that contains some, well, standard app
         <key>managed_installs</key>
         <array>
             <string>MicrosoftOffice2008</string>
-    	    <string>Firefox</string>
-    	    <string>Thunderbird</string>
+            <string>Firefox</string>
+            <string>Thunderbird</string>
         </array>
     </dict>
 ```
@@ -96,12 +96,12 @@ managed_installs contains a list of items you would like to ensure are installed
     <key>managed_installs</key>
     <array>
         <string>MicrosoftOffice2008</string>
-    	<string>Firefox</string>
-    	<string>Thunderbird</string>
+        <string>Firefox</string>
+        <string>Thunderbird</string>
     </array>
 ```
 
-The names here (and for managed_uninstalls, managed_updates and optional_installs) correspond to the values for the "name" key of a pkginfo item. They are case-sensitive.
+The names here (and for managed_uninstalls, managed_updates, optional_installs, and featured_items) correspond to the values for the "name" key of a pkginfo item. They are case-sensitive.
 
 Think of this list as meaning "These items must be installed and must be kept up-to-date".
 
@@ -144,6 +144,23 @@ managed_installs and managed_uninstalls have higher precedence than optional_ins
 
 If a user chooses items to install or remove from the list of optional software, the choices are recorded in a locally-generated manifest: "/Library/Managed Installs/manifests/SelfServeManifest". This manifest inherits its catalogs from the primary manifest (the one pointed to by the ClientIdentifier) and is processed like any other manifest after all of the server-provided manifests have been processed.
 
+#### featured_items
+
+Manifests may also have a "featured_items" key:
+
+```xml
+    <key>featured_items</key>
+    <array>
+        <string>Office2016</string>
+        <string>Slack</string>
+        <string>SuperSolitaire2017</string>
+    </array>
+```
+
+Featured items are a new feature in Munki 3. The list of featured items will replace the "All Items" view in Managed Software Center, if featured_items is present. In order for items to be featured, they must be also included in the optional_installs list.
+
+For more information on featured items, see [[Featured Items in Managed Software Center]].
+
 #### managed_updates
 
 The value for this key is in the same format as managed_installs. Items in managed_updates are each checked to see if **some** version of the item is already installed; if so, the item is processed just as if it was in the managed_installs list. You could use managed_updates to tell Munki to update software that is not in a managed_installs list; for example, if you have machines that may or may not have Adobe Photoshop CS5 and you do not want to add Adobe Photoshop CS5 to a managed_installs list, but would still like Munki to apply any applicable updates, you could add Adobe Photoshop CS5 to the managed_updates list.
@@ -165,8 +182,8 @@ For managed_installs, managed_uninstalls and optional_installs, items are typica
     <key>managed_installs</key>
     <array>
         <string>MicrosoftOffice2008</string>
-    	<string>Firefox-3.0.9</string>
-    	<string>Thunderbird</string>
+        <string>Firefox-3.0.9</string>
+        <string>Thunderbird</string>
     </array>
 ```
 
