@@ -3,7 +3,6 @@ _(These are not recommendations or endorsements, but merely a starting point for
 
 Australia:
 * [Automatica Pty Ltd](http://automatica.com.au)
-* [Error-free IT](http://errorfreeit.com.au)
 * [eWhizz](http://eWhizz.net)
 
 Canada:
