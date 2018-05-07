@@ -20,6 +20,7 @@ France:
 * [Abelionni](https://www.abelionni.com)
 
 Germany:
+* [AgenturAdmin](https://www.agenturadmin.de)
 * [Creative IT Service GmbH](http://www.creative-it-service.de)
 * [wycomco](http://www.wycomco.de)
 
