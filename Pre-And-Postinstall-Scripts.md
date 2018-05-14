@@ -93,9 +93,9 @@ exit 0
 Since these scripts are embedded in XML, you must escape certain characters that are special to the XML parser.
 Specifically, the following characters and their corresponding XML entities:
 
-* `&` is replaced with `&amp`;
-* `<` is replaced with `&lt`
-* `>` is replaced with `&gt`
+* `&` is replaced with `&amp;`
+* `<` is replaced with `&lt;`
+* `>` is replaced with `&gt;`
 
 You may want to use `makepkginfo` to do the escaping for you.
 
@@ -105,6 +105,8 @@ If your pre- or postinstall_script is in a file, you can generate the embedded v
 makepkginfo --postinstall_script /path/to/a/script
 makepkginfo --preinstall_script /path/to/a/script
 ```
+
+Additionally, GUI editing tools like MunkiAdmin, MunkiWebAdmin, and the like don't require this escaping if you aren't editing raw plists, as they do the escaping when converting a string into XML.
 
 Failure of the preinstall_script will abort the installation attempt. 
 Failure of the postinstall_script will log errors, but the install will be considered complete.
