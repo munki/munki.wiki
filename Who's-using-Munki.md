@@ -304,9 +304,9 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 
 ## Synapse Product Development Inc.
 
-## Syracuse University, College of Arts and Sciences
-2013
-[Macintosh Management In the SU College of Arts and Sciences](http://www.iotopia.com/wp-content/uploads/2013/03/MunkiPresentation.pdf)
+## Syracuse University
+2018
+[MacAdmins Presentation: Enrollment, Bootstrapping, and the Munki Barrel. A University-wide approach.](https://psumac2018.sched.com/event/EgHB/enrollment-bootstrapping-and-the-munki-barrel-a-university-wide-approach)
 
 ## Suffield Academy
 2017
