@@ -26,12 +26,9 @@ If for some reason you wish to store your icons under an alternative URL, you ca
 
 ##### iconimporter
 
-There is a rough tool available to assist with the process of generating product icons for an existing repo. It is not available in any of the Munki tools packages, but can be found in the [Git repo](https://github.com/munki/munki) in the Munki2 branch at `code/client/iconimporter`.
+There is a tool available to assist with the process of generating product icons for an existing repo. 
 
-Direct link: https://github.com/munki/munki/blob/master/code/client/iconimporter
-(If you download this tool separately, you must copy it into /usr/local/munki in order for it to work)
-
-    ./iconimporter /path/to/repo_root
+`/usr/local/munki/iconimporter /path/to/repo_root`
 
 Will find the latest versions of every item in your Munki repo and attempt to extract application icons from each item, convert the icons to png files and save them under `repo_root/icons` as `name.png`, where 'name' is the value of the name key in the relevant pkginfo.
 
@@ -39,7 +36,7 @@ Some packages will contain multiple application icons. In this case, `iconimport
 
 `iconimporter` only attempts to extract icons from `copy_from_dmg` installers and Apple pkg installers.
 
-There are almost certainly rough edges here. This probably won't always be a standalone tool. But it should be useful while testing to get a large number of product icons into your repo.
+`iconimporter --help` for a full usage message.
 
 #### munkiimport
 
