@@ -1,4 +1,4 @@
-_Basic info on product icons for Munki 2_
+_Basic info on product icons for Munki 2 and 3_
 
 ### Introduction
 
