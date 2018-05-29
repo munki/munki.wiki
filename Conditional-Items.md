@@ -72,8 +72,8 @@ Currently available built-in attributes for conditional comparison:
 | os_vers_major | integer | Major OS Version e.g. '10' | os_vers_major == 10 |
 | os_vers_minor | integer | Minor OS Version e.g. '7' | os_vers_minor == 7 |
 | os_vers_patch | integer | Point release version e.g. '2' | os_vers_patch >= 2 |
-| os_build_number | string |  Full build number e.g. '17E202' | os_build_number == "17E202" |
-| os_build_last_component | integer | Last component of the full build number for easy comparison e.g. '202' | os_build_last_component < 202 |
+| os_build_number | string |  _Added in v3.3._ Full build number e.g. '17E202' | os_build_number == "17E202" |
+| os_build_last_component | integer | _Added in v3.3._ Last component of the full build number for easy comparison e.g. '202' | os_build_last_component < 202 |
 | machine_model | string | 'Macmini1,1', 'iMac4,1', 'MacBookPro8,2' | machine_model == "iMac4,1" |
 | machine_type | string | 'laptop' or 'desktop' | machine_type == "laptop" |
 | catalogs | array of strings |  This contains the current catalog list for the manifest being processed. | catalogs CONTAINS "testing" |
