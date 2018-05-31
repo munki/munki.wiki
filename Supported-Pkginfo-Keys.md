@@ -28,7 +28,9 @@ This is a list of all the supported keys for pkginfo files.  See [[Pkginfo Files
 | installer_item_size   | integer          | Size of the installer item in kbytes. Typically auto generated.|
 | installer_type        | string           | This key may be absent, in which case an installer item type of Apple package is assumed. Possible values include `AdobeSetup`, `AdobeUberInstaller`, `AdobeAcrobatUpdater`, `AdobeCS5AAMEEPackage`, `AdobeCS5PatchInstaller`, `AdobeCCPInstaller`, `copy_from_dmg`, `nopkg`, `profile`, `startosinstall`, and `appdmg` (deprecated). This key is typically auto-generated.|
 | installs              | array of dictionaries | A list of files/bundles/applications installed by this item. See [Installs](#installs). |
-| items_to_copy         | array of dictionaries | A list of items to copied from a disk image. See [items_to_copy](#items_to_copy).
+| items_to_copy         | array of dictionaries | A list of items to copied from a disk image. See [items_to_copy](#items_to_copy). |
+| installer_choices_xml | array of dictionaries | See [installer_choices_xml](#installer_choices_xml). |
+| installer_environment | dictionary | See [installer_environment](#installer_environment). |
 | localized_strings     | dictionary       | Optional key to localize pkgsinfo strings, available in 3.2.0. see [localized_strings](https://github.com/munki/munki/wiki/Pkginfo-Files#localized_strings)   
 | minimum_munki_version | string           | Lowest version of the Munki tools that must be running before attempting to install this item. |
 | minimum_os_version    | string           | Lowest OS version with which this item is compatible. Defaults to 10.4.0 for bundle packages and 10.5.0 for flat packages |
