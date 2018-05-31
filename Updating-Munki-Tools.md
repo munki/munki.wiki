@@ -2,7 +2,7 @@ _Options for updating Munki tools on client machines_
 
 ### tl;dr:
 
-Use AutoPkg and run the munkitools2.munki recipe.
+Use AutoPkg and run the munkitools3.munki recipe.
 
 ### Details
 
@@ -99,10 +99,10 @@ The easiest approach is to use AutoPkg: https://github.com/autopkg/autopkg
 Once you've installed the Munkitools recipes (hint: `autopkg repo-add recipes`) you can simply do
 
 ```
-autopkg run munkitools2.munki
+autopkg run munkitools3.munki
 ```
 
-to import the Munki 2 tools into your Munki repo.
+to import the Munki 3 tools into your Munki repo.
 
 ### Conclusion
 
