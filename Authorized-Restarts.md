@@ -18,6 +18,9 @@ New Munki [[Preferences]] controlling authorized restart behavior:
 | RecoveryKeyFile | string | | (Optional) The path of a plist file that contains the credentials used to perform an authrestart. e.g. `/var/root/restart.plist` This plist file should contain a key `RecoveryKey` with the value set to either a personal/individual recovery key or the password of an authorized user enabled in FileVault. An example of the file is below. |
 
 #### Recovery Key File plist example
+
+> NOTE: It appears High Sierra (or APFS volumes) have dropped support for using a Personal Recovery Key to authorize an Authorized Restart.
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
