@@ -4,7 +4,7 @@
 
 See [here](Overview) for a basic overview of what Munki does and does not do.
 
-### Search
+### Searching the wiki
 To search this wiki use the "Search" field in the GitHub navigation bar above. Then on the search results page select the "Wiki" option or [click here](https://github.com/munki/munki/search?q=&type=Wikis&utf8=%E2%9C%93).
 
 ### Details
