@@ -70,6 +70,7 @@ Below are a few relevant munki talks:
   <tr><td>[[What's New with Munki|https://www.youtube.com/watch?v=kRmWO52i-4Q]]</td><td>Greg Neagle, Penn State MacAdmins 2015</td></tr>
   <tr><td>[[Going MAD: From closed-in-box to ready to rock, using Munki, AutoPkg and DeployStudio |https://www.youtube.com/watch?v=UG84nedo4ag&list=UUiRYn1OSRv2bvU3enNwoZxg]]</td><td> Steve Yuroff, Penn State MacAdmins 2013</td></tr>
   <tr><td>[[Thin OS X Deployment with Munki |http://youtu.be/uABzxX2KrVw]]</td><td> Matt Willmore & Clarence Helm, Penn State MacAdmins 2013</td></tr>
+  <tr><td>[[Managing Munki: Intelligent Practices for Structuring, Maintaining, and Collaborating |https://www.youtube.com/watch?v=ftLBpNZsM04]]</td><td> Elliot Jordan & Shea Craig, Penn State MacAdmins 2016</td></tr>
 
 </table>
 
