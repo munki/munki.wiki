@@ -43,25 +43,25 @@ Client asks for a main manifest.  It's retrieved and stored locally.  Main manif
 
 1) if you pass --id=arbitrarystring at the command line, it uses 'arbitrarystring' as the request:
 
-> http://webserver/repo/manifests/**arbitrarystring**
+> http://webserver/repo/manifests/arbitrarystring
 
 2) If no --id option is passed, it looks for a ClientIdentifier value in /Library/Preferences/ManagedInstalls.plist and uses that.
 
 3) If no ClientIdentifier is available, it uses the fully-qualified hostname of the machine:
 
-> http://webserver/repo/manifests/**hostname.mycompany.com**
+> http://webserver/repo/manifests/hostname.mycompany.com
 
 If that fails, it tries the short hostname:
 
-> http://webserver/repo/manifests/**hostname**
+> http://webserver/repo/manifests/hostname
 
-If that fails, it tries the machine serial number:
+If that fails, it tries the machine serial number. If the serial number is "AABBCCDDEEFF"; the request looks like:
 
-> http://webserver/repo/manifests/**AABBCCDDEEFF**
+> http://webserver/repo/manifests/AABBCCDDEEFF
 
-If that fails, it tries to retrieve a manifest named "site_default":
+If that fails, it tries to retrieve a manifest named, literally, "site_default":
 
-> http://webserver/repo/manifests/**site_default**
+> http://webserver/repo/manifests/site_default
 
 Note that if the ManifestURL takes the form of a CGI invocation (http://webserver/cgi-bin/getmanifest?), the final URLs look like:
 
