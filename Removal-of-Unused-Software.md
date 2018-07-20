@@ -14,7 +14,7 @@ To use this feature, you can add a new key and dictionary to a pkginfo item. An 
 ```xml
 <key>unused_software_removal_info</key>
 <dict>
-    <key>bundleids</key>
+    <key>bundle_ids</key>
     <array>
         <string>com.foo.app1</string>
         <string>com.foo.app2</string>
@@ -26,8 +26,8 @@ To use this feature, you can add a new key and dictionary to a pkginfo item. An 
 
 The `unused_software_removal_info` dictionary can contain two keys:
 
-* `bundleids` This is optional, and must contain a list of strings. Each string is the bundleid of an application that will be checked to see if it was activated in the past `removal_days` days. If it doesn't exist, bundledids will be extracted from applications in the `installs` array if it exists.
-* `removal_days` This is required, and is an integer. If no application in the list of bundleids has been activated in the past `removal_days` days, and the item has not been installed in the past `removal_days` days, the item will be added to the list of things to be removed, and if the item is in the SelfServeManifest list of managed_installs, it will be removed from that list.
+* `bundle_ids` This is optional, and must contain a list of strings. Each string is the bundle id of an application that will be checked to see if it was activated in the past `removal_days` days. If it doesn't exist, bundle_ids will be extracted from applications in the `installs` array if it exists.
+* `removal_days` This is required, and is an integer. If no application in the list of bundle_ids has been activated in the past `removal_days` days, and the item has not been installed in the past `removal_days` days, the item will be added to the list of things to be removed, and if the item is in the SelfServeManifest list of managed_installs, it will be removed from that list.
 
 
 ### How it works
@@ -42,7 +42,7 @@ During a managedsoftwareupdate run, Munki processes optional\_installs from the 
 
 * Is there application usage data at least as far back as `removal_days`?
 * If so, was there an install request for this item in the past `removal_days`?
-* If not, get a list of bundleids of applications to check.
+* If not, get a list of bundle_ids of applications to check.
 * Loop through each bundleid; if no application is currently running and has not been activated in the past `removal_days`, then add this item to the removal list and remove it from the SelfServeManifest's managed_installs (if it's there)
 
 
