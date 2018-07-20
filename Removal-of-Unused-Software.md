@@ -43,7 +43,7 @@ During a managedsoftwareupdate run, Munki processes optional\_installs from the 
 * Is there application usage data at least as far back as `removal_days`?
 * If so, was there an install request for this item in the past `removal_days`?
 * If not, get a list of bundle_ids of applications to check.
-* Loop through each bundleid; if no application is currently running and has not been activated in the past `removal_days`, then add this item to the removal list and remove it from the SelfServeManifest's managed_installs (if it's there)
+* Loop through each bundle_id; if no application is currently running and has not been activated in the past `removal_days`, then add this item to the removal list and remove it from the SelfServeManifest's managed_installs (if it's there)
 
 
 ### Considerations
