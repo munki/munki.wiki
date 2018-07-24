@@ -4,7 +4,7 @@ _Troubleshooting tips_
 
 Where to start troubleshooting when things aren't working as you expect.
 
-See also the [[FAQ]].
+See also the [[FAQ]], and especially the section on troubleshooting: [[FAQ#troubleshooting]].
 
 
 ### Details
