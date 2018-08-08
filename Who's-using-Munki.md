@@ -153,7 +153,7 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 
 ## Lafayette College
 2017
-[Managed Software Center for Mac](https://help.lafayette.edu/ManagedSoftwareCenter)
+[Managed Software Center for Mac](https://help.lafayette.edu/managed-software-center-for-mac/)
 
 ## Lake Local Schools
 2017
