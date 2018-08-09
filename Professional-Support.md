@@ -58,7 +58,7 @@ Russia:
 
 Spain:
 
-* [Rossellimac](http://www.rossellimac.es)
+* [@LcTrKiD](info@macadmin.ninja)
 
 Switzerland:
 * [Amaris](http://www.amaris.com)
