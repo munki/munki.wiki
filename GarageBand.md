@@ -25,7 +25,7 @@ As of January 2017 this is the best practices solution as it mimics how the Gara
 1. Download the mandatory apple loops packages.
 
     ```bash
-    $ ./appleLoops.py --package-set garageband --mandatory-only --destination ~/Desktop/loops
+    $ ./appleLoops.py --apps garageband --mandatory-only --destination ~/Desktop/loops
     ```
 
 1. Import these packages and set them as an `update_for` to your GarageBand application. These 'essential' 33 packages can be mass imported with a something like [@aysiu](https://github.com/aysiu)'s [BulkMunkiImport.sh](https://github.com/aysiu/munkiscripts/blob/master/BulkMunkiImport.sh).
