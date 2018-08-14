@@ -4,7 +4,7 @@ _Admin tool plug-in support for different types of Munki repos_
 Munki 3 supports repo plugins: adapters that allow the Munki command-line admin tools to work with repos that aren't local file-based repos, or to add extra capabilities to the tools.
 
 ### Repo plugins
-repo plugins are written in Python and installed the the munkilib/munkirepo directory. Currently Munki ships with these repo plugins:
+repo plugins are written in Python and installed to the munkilib/munkirepo directory. Currently Munki ships with these repo plugins:
 
 * **FileRepo** - the default plugin and handles both local file repos and repos hosted on fileshares.
 
