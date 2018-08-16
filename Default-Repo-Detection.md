@@ -15,7 +15,7 @@ http://munki/repo
 Upon a successful connection (defined by successfully retrieving the contents of catalogs/all), the Munki client will record the detected Munki repo URL in /Library/Preferences/ManagedInstalls.plist under the SoftwareRepoURL key.
 
 ### Discussion
-This capability is most useful for bootstrapping a Munki client. Using this feature along with the default manifest resolution when ClientIdentifier is not defined can allow you to install the Munki tools and make use of them without specific up-front configuration.
+This capability is most useful for bootstrapping a Munki client. Using this feature along with the [default manifest resolution](Default-Manifest-Resolution) when ClientIdentifier is not defined can allow you to install the Munki tools and make use of them without specific up-front configuration.
 
 
 
