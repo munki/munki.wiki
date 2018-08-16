@@ -37,6 +37,7 @@
 
 ### Munki configuration
 - [[Preferences]]
+- [[Default Repo Detection]]
 - [[Managed Preferences Support In Munki]]
 - [[Apple Software Updates With Munki]]
 
