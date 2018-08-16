@@ -38,6 +38,7 @@
 ### Munki configuration
 - [[Preferences]]
 - [[Default Repo Detection]]
+- [[Default Manifest Resolution]]
 - [[Managed Preferences Support In Munki]]
 - [[Apple Software Updates With Munki]]
 
