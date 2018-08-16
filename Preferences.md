@@ -42,7 +42,7 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 | InstallAppleSoftwareUpdates | boolean | false | If true, install updates from an Apple Software Update server, in addition to "regular" Munki updates.|
 | UnattendedAppleUpdates | boolean | false | If true, updates that declare no "must-close" applications, or have one or more "must-close" applications, none of which is running, and do not require a logout or restart will be installed as part of a normal periodic background run without notifying the user. (OS X 10.10+, Munki 2.5+)|
 | (SoftwareUpdateServerURL) [Deprecated](https://github.com/munki/munki/wiki/Apple-Software-Updates-With-Munki#el-capitan-notes)| string |  | Catalog URL for Apple Software Updates. If undefined or empty, Munki will use the same catalog that the OS uses when you run Apple's Software Update application or call /usr/sbin/softwareupdate. |
-| SoftwareRepoURL | string | http://munki/repo | Base URL for Munki repository|
+| SoftwareRepoURL | string | See [[Default Repo Detection]] | Base URL for Munki repository|
 | PackageURL | string | `<SoftwareRepoURL>`/pkgs | Base URL for Munki pkgs. Useful if your packages are served from a different server than your catalogs or manifests.|
 | CatalogURL | string | `<SoftwareRepoURL>`/catalogs | Base URL for Munki catalogs. Useful if your catalogs are served from a different server than your packages or manifests.|
 | ManifestURL | string | `<SoftwareRepoURL>`/manifests | Base URL for Munki manifests. Useful if your manifests are served from a different server than your catalogs or manifests.|
