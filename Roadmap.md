@@ -12,5 +12,5 @@ This release would be based on code currently in the Munki3dev branch: https://g
 
 #### 3.5
 Late 2018/Early 2019  
-Managed Software Center and MunkiStatus rewritten in Swift. Drop support for 10.8 and possibly 10.9.  
+Managed Software Center and MunkiStatus rewritten in Swift. Drop support for 10.8 and possibly 10.9 due to Swift dependencies.  
 Swift versions of these apps are available in the swift apps branch: https://github.com/munki/munki/tree/swiftapps
