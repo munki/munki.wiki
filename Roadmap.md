@@ -2,7 +2,7 @@ _Info about planned future releases._
 
 #### 3.3.2
 September 2018  
-Mojave compatibility release. Dark Mode support is unlikely for this release.  
+Mojave compatibility release.  
 This release would be based on code currently in the master branch: https://github.com/munki/munki/tree/master
 
 #### 3.4
