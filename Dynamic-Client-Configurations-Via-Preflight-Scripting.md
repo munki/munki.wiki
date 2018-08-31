@@ -17,6 +17,7 @@ import sys
 import os
 from munkilib import fetch
 from munkilib import FoundationPlist
+from munkilib import prefs
 
 #Dynamic Config Munki Preflight Script by John Rozewicki
 #2010-12-08
@@ -41,10 +42,9 @@ ServerConfigPath = os.path.join(ConfigDir, ServerConfigName)
 
 def MergePlists(FromPlist, ToPlist):
     FromPlistData = FoundationPlist.readPlist(FromPlist)
-    ToPlistData = FoundationPlist.readPlist(ToPlist)
     for item in FromPlistData:
-        ToPlistData[item] = FromPlistData[item]
-    FoundationPlist.writePlist(ToPlistData, ToPlist)
+        prefs.set_pref(item, FromPlistData[item])
+
 
 if (sys.argv[1] != "logoutinstall") and (sys.argv[1] != "installwithnologout"):
     os.system("touch /Users/Shared/.com.googlecode.munki.checkandinstallatstartup")
