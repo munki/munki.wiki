@@ -10,6 +10,10 @@ Nick McSpadden has published some notes on setting up a Munki repo on Yosemite S
 
 ### Details
 
+#### Assumptions and requirements
+
+This walk-through assumes the use of a single Mac running macOS 10.10 Yosemite or later. It also assumes you have administrative access, and that Server.app is _not_ installed. It is certainly possible to use Munki on Macs running versions of macOS earlier than 10.10, and to set up a Munki server on a Mac with Server.app, but this guide does not attempt to address those variations.
+
 #### Building a "server" repository
 
 To set up our Munki "server" (in this case, a web server running on the same machine that is also our demonstration client), we’re going to create a directory structure in `/Users/Shared`, and then configure Apache2 to serve it via HTTP. You can do the next few steps via the Finder or via the Terminal, but it’s easier to write them out as Terminal commands:
@@ -35,13 +39,11 @@ Next, we need to tell Apache2 to serve the `munki_repo` directory via HTTP. You 
 ```bash
 sudo ln -s /Users/Shared/munki_repo /Library/WebServer/Documents/
 ```
-This creates a symlink inside `/Library/WebServer/Documents/` that points to our new `munki_repo` directory. By default on Mac OS X, `/Library/WebServer/Documents/` is Apache 2 ‘s DocumentRoot, so it will serve anything in that directory via HTTP.  However, by default on MacOS Server the web server's DocumentRoot is located in `/Library/Server/Web/Data/Sites/Default`.
+This creates a symlink inside `/Library/WebServer/Documents/` that points to our new `munki_repo` directory. By default on macOS, `/Library/WebServer/Documents/` is Apache 2 ‘s DocumentRoot, so it will serve anything in that directory via HTTP. (Again, if you've installed Server.app, this changes the Apache config in ways not described here.)
 
 #### Activate Apache
 
-If you are running Lion or earlier, turn on Web Sharing in the Sharing preferences pane. 
-
-If you are running Mountain Lion or later, you can turn on Apache 2 like so:
+Turn on Apache 2 like so:
 
 ```bash
 sudo apachectl start
@@ -53,10 +55,6 @@ sudo apachectl start
 ```bash
 sudo apachectl stop
 ```
-
-If you are using Mavericks or earlier for this demonstration setup, now that Apache is running, you can test your work so far. You can use your favorite web browser and navigate to `http://localhost/munki_repo`. If you’ve done things correctly to this point, you should see a directory listing, showing the catalogs, manifests, pkgsinfo, and pkgs directories. If you don't see a directory listing, and instead get a 403 error: "Forbidden You don't have permission to access /munki_repo/ on this server." see the following note.
-
-  NOTE: On OS X Mavericks and earlier, Apache 2 serves directory listings by default. This has the helpful effect of making it easier for us to see what is going on. (More commonly, and specifically in OS X Server and in 10.10+, Apache is configured to NOT list directory contents.) In production use, you will almost certainly want to disable directory listings, as they'd allow people to easily discover the contents of your pkgs directory and perhaps then "help themselves" to software they are not entitled to. Munki does not require directory listings to operate. If directory listings are not turned on for your configuration of Apache, you can safely ignore the 403 error and continue on.
 
 #### Populating the repo
 
@@ -89,18 +87,18 @@ Next, you are asked for the default catalog new packages/pkginfo should be added
 
 Finally, you'll be asked what Repo access plugin to use. Leave this blank, since we'll be using FileRepo.
 
-Next, let’s get a package to import. Firefox is a good example package, and you can download it from http://www.mozilla.com/. As of this writing, the current version is 59.0, and when I download it using Safari, a disk image named “Firefox 59.0.dmg” is downloaded to my Downloads folder.
+Next, let’s get a package to import. Firefox is a good example package, and you can download it from http://www.mozilla.com/. As of this writing, the current version is 61.0.2, and when I download it using Safari, a disk image named “Firefox 61.0.2.dmg” is downloaded to my Downloads folder.
 
 We’ll return to the command line to import the Firefox package.
 
 #### Importing Firefox
 
 ```bash
-bash-3.2$ /usr/local/munki/munkiimport ~/Downloads/Firefox\ 59.0.dmg 
+bash-3.2$ /usr/local/munki/munkiimport ~/Downloads/Firefox\ 61.0.2.dmg 
            Item name: Firefox 
         Display name: Mozilla Firefox
          Description: Web browser from Mozilla
-             Version: 59.0
+             Version: 61.0.2
             Category: Internet
            Developer: Mozilla
   Unattended install: False
@@ -113,9 +111,9 @@ No existing product icon found.
 Attempt to create a product icon? [y/n] y
 Attempting to extract and upload icon...
 Created icon: /Users/Shared/munki_repo/icons/Firefox.png
-Copying Firefox 59.0.dmg to /Users/Shared/munki_repo/pkgs/apps/mozilla/Firefox 59.0.dmg...
+Copying Firefox 61.0.2.dmg to /Users/Shared/munki_repo/pkgs/apps/mozilla/Firefox 61.0.2.dmg...
 Edit pkginfo before upload? [y/n]: y
-Saving pkginfo to /Users/Shared/munki_repo/pkgsinfo/apps/mozilla/Firefox-59.0...
+Saving pkginfo to /Users/Shared/munki_repo/pkgsinfo/apps/mozilla/Firefox-61.0.2...
 ```
 
 We run the `munkiimport` tool and provide it a path to our downloaded disk image. 
@@ -126,7 +124,7 @@ We run the `munkiimport` tool and provide it a path to our downloaded disk image
 
 `munkiimport` looks for an existing uploaded icon for Firefox and doesn't find one, so it offers to create one for us. We agree.
 
-Finally, `munkiimport` copies the Firefox package to `/Users/Shared/munki_repo/pkgs/apps/mozilla/` and saves the pkginfo to `/Users/Shared/munki_repo/pkgsinfo/apps/mozilla/Firefox-59.0`.
+Finally, `munkiimport` copies the Firefox package to `/Users/Shared/munki_repo/pkgs/apps/mozilla/` and saves the pkginfo to `/Users/Shared/munki_repo/pkgsinfo/apps/mozilla/Firefox-61.0.2`.
 
 Since I chose TextMate.app as my editor when I configured `munkiimport` earlier, `munkiimport` next gives the option to open the newly created pkginfo file in TextMate. No matter which editor you choose--if you choose to edit the pkginfo at this time--you'll see a standard Apple property list file (plist) describing the package you just imported.
 
@@ -136,14 +134,14 @@ This gives you another opportunity to edit the pkginfo using your favorite text 
 Rebuild catalogs? [y/n] 
 ```
 
-Remember that munki clients don’t use the individual pkginfo files; instead they download and consult munki catalogs to find available software. So to actually make use of the pkginfo we just generated, we need to build new versions of all the defined catalogs. Answering “y” to this prompt causes munkiimport to rebuild the munki catalogs.
+Remember that Munki clients don’t use the individual pkginfo files; instead they download and consult Munki catalogs to find available software. So to actually make use of the pkginfo we just generated, we need to build new versions of all the defined catalogs. Answering “y” to this prompt causes munkiimport to rebuild the Munki catalogs.
 
 ```
 Rebuild catalogs? [y/n] y
-Adding apps/mozilla/Firefox-59.0 to testing...
+Adding apps/mozilla/Firefox-61.0.2 to testing...
 ```
 
-Since we only have one package (and its corresponding pkginfo) in our munki repo, we see a single item has been added to the testing catalog.
+Since we only have one package (and its corresponding pkginfo) in our Munki repo, we see a single item has been added to the testing catalog.
 Again we can check our work so far. In your web browser, navigate to` http://localhost/munki_repo/catalogs/testing`. You should see a property list which contains the pkginfo for Firefox.
 
 #### Creating a client manifest
@@ -209,6 +207,8 @@ defaults read /Library/Preferences/ManagedInstalls
 
 Make sure the value of "SoftwareRepoURL" is as expected.
 
+> `localhost` is a special name that means "this machine that I am on". It works for the demo because the client and server are on the same machine. When you later set up a "real" Munki server, you need to configure your clients to talk to that server via DNS name (preferred) or IP address. In other words, you'd set the SoftwareRepoURL preference on your client machines to something like "http://munki.sample.org/repo".
+
 #### Testing the Munki client software
 
 Now the moment of truth: let’s run the Munki client from the command line.
@@ -219,17 +219,17 @@ Managed Software Update Tool
 Copyright 2010-2014 The Munki Project
 https://github.com/munki/munki
     
-Downloading Firefox 59.0.dmg...
+Downloading Firefox 61.0.2.dmg...
     0..20..40..60..80..100
 Verifying package integrity...
 The following items will be installed or upgraded:
-    + Firefox-59.0
+    + Firefox-61.0.2
         Web browser from Mozilla
     
 Run managedsoftwareupdate --installonly to install the downloaded updates.
 ```
 
-Success! Munki saw that we needed Firefox 59.0 and downloaded it. (It did not yet install it – we’ll get to that in a bit.) 
+Success! Munki saw that we needed Firefox 61.0.2 and downloaded it. (It did not yet install it – we’ll get to that in a bit.) 
 
 But what if instead when you run `managedsoftwareupdate` you see this:
 
@@ -242,7 +242,7 @@ https://github.com/munki/munki
 No changes to managed software are available.
 ```
 
-The most likely reason you see this is because you already have Firefox 59.0 (or later) installed. If you really want to test Munki, delete your copy of Firefox:
+The most likely reason you see this is because you already have Firefox 61.0.2 (or later) installed. If you really want to test Munki, delete your copy of Firefox:
 
 ```bash
 sudo rm –r /Applications/Firefox.app
@@ -252,9 +252,9 @@ Then run `/usr/local/munki/managedsoftwareupdate` again – you should see it be
 
 #### Demonstrating Managed Software Center.app
 
-We ran `managedsoftwareupdate` from the command line and verified that the munki client tools could talk to our munki server and download the Firefox package. But, as we’ve noted, `managedsoftwareupdate` did not actually install Firefox. We could call `managedsoftwareupdate` again, this time passing it the `-–installonly` flag to make it install what it just downloaded. But instead, we’re going to introduce another tool – the one “regular” users would interact with – Managed Software Center.app. You’ll find it in the `/Applications` folder. Double-click it to launch it. 
+We ran `managedsoftwareupdate` from the command line and verified that the munki client tools could talk to our Munki server and download the Firefox package. But, as we’ve noted, `managedsoftwareupdate` did not actually install Firefox. We could call `managedsoftwareupdate` again, this time passing it the `-–installonly` flag to make it install what it just downloaded. But instead, we’re going to introduce another tool – the one “regular” users would interact with – Managed Software Center.app. You’ll find it in the `/Applications` folder. Double-click it to launch it. 
 
-Managed Software Center will check for updates with the Munki server, and should shortly display a window (closely resembling Apple's App Store application's main window) displaying Firefox 59.0.
+Managed Software Center will check for updates with the Munki server, and should shortly display a window (closely resembling Apple's App Store application's main window) displaying Firefox 61.0.2.
 
 If you click on **Update**, Firefox will be installed.
 
@@ -262,9 +262,14 @@ If you click on **Update**, Firefox will be installed.
 
 You've set up a demonstration of Munki's server and client components. Please be sure to also read [Munki's Frequently Asked Questions](https://github.com/munki/munki/wiki/FAQ#q-munki-successfully-installed-some-software-but-now-each-time-munki-runs-it-wants-to-install-the-software-again-why-is-this)
 
-For a more in-depth introduction to Munki, see these MacTech articles:
+#### Addendum: cleaning up
 
-[Managing Software Installs with Munki -- Part 1](http://www.mactech.com/articles/mactech/Vol.26/26.10/2610MacEnterprise-ManagingSoftwareInstallswithMunki/index.html)  
-[Managing Software Installs with Munki -- Part 2](http://www.mactech.com/articles/mactech/Vol.26/26.11/2611MacEnterprise-ManagingSoftwareInstallswithMunki-Part2/index.html)  
-[Managing Software Installs with Munki -- Part 3](http://www.mactech.com/articles/mactech/Vol.26/26.12/2612MacEnterprise-ManagingSoftwareInstallswithMunki-Part3/index.html)  
-[Managing Software Installs with Munki -- Part 4](http://www.mactech.com/articles/mactech/Vol.27/27.01/2701MacEnterprise-ManagingSoftwareInstallswithMunki-Part4/index.html)  
+If you want to remove and clean up the temporary local Munki server you've created:
+
+```bash
+sudo apachectl stop
+sudo rm /Library/WebServer/Documents/munki_repo
+sudo rm -r /Users/Shared/munki_repo
+```
+
+If you also want to remove the local install of the Munki client and its data, see [[Removing Munki]].
