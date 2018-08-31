@@ -1,4 +1,4 @@
-_Details on using Managed Preferences to configure munki clients._
+_Details on using Managed Preferences to configure Munki clients._
 
 ### Introduction
 
@@ -18,6 +18,8 @@ Since Munki preferences are not user-level preferences, it probably makes the mo
 - LastNotifiedDate
 - OldestUpdateDays
 - PendingUpdateCount
+
+(Note this is not guaranteed to be an exhaustive list. The safest approach always is to manage only those preferences you absolutely need to manage.)
 
 ManagedInstalls keys defined as Managed Preferences take precedence over the same key defined in /var/root/Library/Preferences/ManagedInstalls.plist and /Library/Preferences/ManagedInstalls.plist.
 
