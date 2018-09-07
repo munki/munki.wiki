@@ -207,7 +207,7 @@ defaults read /Library/Preferences/ManagedInstalls
 
 Make sure the value of "SoftwareRepoURL" is as expected.
 
-> `localhost` is a special name that means "this machine that I am on". It works for the demo because the client and server are on the same machine. When you later set up a "real" Munki server, you need to configure your clients to talk to that server via DNS name (preferred) or IP address. In other words, you'd set the SoftwareRepoURL preference on your client machines to something like "http://munki.sample.org/repo".
+> `localhost` is a special name that means "this machine that I am on". It works for the demo because the client and server are on the same machine. When you later set up a "real" Munki server, you need to configure your clients to talk to that server via DNS name (preferred) or IP address. In other words, you'd set the SoftwareRepoURL preference on your client machines to something like "https://munki.sample.org/repo".
 
 #### Testing the Munki client software
 
