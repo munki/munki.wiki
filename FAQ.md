@@ -88,7 +88,7 @@ In Munki 3, Munki uses Notification Center notifications to notify users of pend
 
 #### Q: Will Munki pop up notifications if a user is doing a presentation in front of an audience?
 
-**A**: Sadly, yes, it might.  
+**A**: Yes, it might.  
 There is no reliable way to detect that a user is "doing a presentation", so Munki can't automagically not notify when a presentation is happening. There are many, many possible presentation applications. Here are a few: Keynote, PowerPoint, Preview, Prezi, Acrobat, Acrobat Reader, Safari, Chrome, Firefox -- even the Finder by using the full-screen slideshow feature. There are multiple ways for an app to display content full-screen, and not all of them are "detectable" by other apps.
 
 Apple provides a mechanism: Notification Center's "Do Not Disturb" setting. It is designed to temporarily suppress all Notification Center notifications. Munki 3 uses Notification Center and respects Do Not Disturb. But your users must remember to activate it.
