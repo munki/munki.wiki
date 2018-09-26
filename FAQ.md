@@ -51,7 +51,7 @@ Munki does _not_ directly support other third-party installer formats like Insta
 
 #### Q: Can I deploy Configuration Profiles using Munki?
 
-**A**: Yes. Munki can install Device profiles (but not User profiles). See [[Managing Configuration Profiles|Managing-Configuration-Profiles]]
+**A**: Yes. Munki can install Device profiles (but not User profiles or Enrollment profiles). See [[Managing Configuration Profiles|Managing-Configuration-Profiles]]
 
 #### Q: Can I manage printers using Munki?
 
