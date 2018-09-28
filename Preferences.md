@@ -138,7 +138,7 @@ Defines the name of a locally-installed manifest, typically managed/created/inst
 
 This feature is designed for integrating Munki with a configuration management system like Chef or Puppet, and can be safely ignored by most Munki admins.
 
-Creating a `LocalOnlyManifest` enables administrators to specify additional `managed_installs` or `managed_uninstalls` in a local file that augments those defined on the Munki server. 
+Creating a `LocalOnlyManifest` enables administrators to specify additional `managed_installs`,  `managed_uninstalls` or `optional_installs` in a local file that augments those defined on the Munki server. 
 
 For example, if your Munki client is inheriting the `site_default` manifest and you wanted to add a managed_install without editing that server-side manifest, you could define a `LocalOnlyManifest` and populate it with the selected package ...
 
