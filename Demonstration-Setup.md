@@ -34,7 +34,7 @@ You might be wondering what that last directory is. The `pkgsinfo` directory hol
 chmod -R a+rX munki_repo
 ```
 
-Next, we need to tell Apache2 to serve the `munki_repo` directory via HTTP. You could edit the `/etc/apache2/http.conf` file, or one of the other .conf files used by Apache2, but there’s a much easier method for this demonstration.
+Next, we need to tell Apache2 to serve the `munki_repo` directory via HTTP. You could edit the `/etc/apache2/httpd.conf` file, or one of the other .conf files used by Apache2, but there’s a much easier method for this demonstration.
 
 ```bash
 sudo ln -s /Users/Shared/munki_repo /Library/WebServer/Documents/
