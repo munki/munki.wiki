@@ -146,4 +146,4 @@ Sierra would have a similar installs array to El Capitan.
 
 #### Avoiding Unsupported Hardware
 
-Munki will gladly offer (and allow the built-in checks to make it fail) the OS install on hardware that is not capable of running that particular release. You can use logic like the one found [here for Sierra](https://github.com/hjuutilainen/adminscripts/blob/master/check-10.12-sierra-compatibility.py) to do a [conditional item](https://github.com/munki/munki/wiki/Conditional-Items) and prevent this from looping at the worst, or polluting logs with errors and warnings at the least.
+Munki will gladly offer (and allow the built-in checks to make it fail) the OS install on hardware that is not capable of running that particular release. You can use logic like the one found [here for Mojave](https://github.com/hjuutilainen/adminscripts/blob/master/check-10.14-mojave-compatibility.py) to do a [conditional item](https://github.com/munki/munki/wiki/Conditional-Items) and prevent this from looping at the worst, or polluting logs with errors and warnings at the least.
