@@ -9,4 +9,4 @@
 - German - originally by Martin R. Hufsky; recent updates by Steve Kueng
 - Norwegian - originally by Frank Paul Silye
 - Russian - Rostislav Soldatenko
-- Spanish - Noel Alonso, Erik Gomez
+- Spanish - Noel Alonso, Erik Gomez, Joaquín Cabrerizo
