@@ -20,6 +20,9 @@ Opens Managed Software Center to a page listing all the items with developer "Go
 
 ![](https://github.com/munki/munki/wiki/images/developer_google.png)
 
+`munki://myitems`
+
+Opens Managed Software Center to the My Items view.
 
 `munki://updates`
 
