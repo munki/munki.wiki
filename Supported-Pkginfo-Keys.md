@@ -8,6 +8,7 @@ This is a list of all the supported keys for pkginfo files.  See [[Pkginfo Files
 
 | Key                   | Type             | Notes                                   |
 | ----------------------|------------------|-----------------------------------------|
+| additional_startosinstall_options | array of strings | For macOS installers only. Uses the `startosinstall` binary in the macOS installer application to specify additional options, like `--eraseinstall`. More details [here](https://github.com/munki/munki/wiki/macOS-Installer-Application-support#munki-31-changes). |
 | apple_item            | boolean          | Should this item be considered as an Apple update item? See [Apple-Software-Updates-With-Munki](Apple-Software-Updates-With-Munki#apple-update-behavior-notes) Defaults to false. |
 | autoremove            | boolean          | See [Munki and AutoRemove](https://github.com/munki/munki/wiki/Munki-and-AutoRemove). Defaults to false. | 
 | blocking_applications | array of strings | See [Blocking Applications](https://github.com/munki/munki/wiki/Blocking-Applications) |
