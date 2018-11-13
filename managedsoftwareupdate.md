@@ -16,19 +16,22 @@ This is the main client tool. It functions in a similar manner to Apple's `softw
 | short | the&nbsp;long&nbsp;command&nbsp;&nbsp;&nbsp;| description |
 --- | ----------- | :--- |
 | -h | --help  | Show a help message and exit |
-| -a | --auto | Used by launchd LaunchAgent for scheduled runs. No user feedback or intervention. Not tested or supported with other options. |
-| -l | --logoutinstall | Used by launchd LaunchAgent when running at the loginwindow. |
-| | --installwithnologout | Used by Managed Software Update.app when user triggers an install without logging out. |
-| | --manualcheck  | Used by launchd LaunchAgent when checking manually. |
-| -m | --munkistatusoutput | Provides GUI progress feedback when installing. |
-| | --id=ID | Alternate identifier for manifest retrieval |
-| -q | --quiet | Quiet mode. Logs messages, but nothing to stdout. --verbose is ignored if --quiet is used. |
-| -v | --verbose | More verbose output. May be specified multiple times. |
-| | --checkonly | Check for updates, but don't install them. This is the default behavior. |
-| | --installonly | Skip checking and install any pending updates. |
-| | --applesuspkgsonly  |  When checking for updates, check only for Apple SUS packages, skip Munki packages. |
-| | --munkipkgsonly | When checking for updates, check only for Munki packages, skip Apple SUS. |
 | -V | --version | Print the version of the munki tools and exit. |
+| -v | --verbose | More verbose output. May be specified multiple times. |
+| | --checkonly | Check for updates, but don't install them. This is the default behavior when no other options are specified. |
+| | --installonly | Skip checking and install any pending updates. No safety checks. |
+| | --applesuspkgsonly  |  When checking for updates, check only for Apple SUS packages and skip Munki packages. |
+| | --munkipkgsonly | When checking for updates, check only for Munki packages and skip Apple SUS. |
+| | --show-config | Print the current configuration and exit. |
+| | --id=ID | Use ID string as ClientIdentifer for this run only. |
+| | --set-bootstrap-mode | Set up 'bootstrapping' mode for managedsoftwareupdate and exit. See [Bootstrapping with Munki](https://github.com/munki/munki/wiki/Bootstrapping-With-Munki) for more details. |
+| | --clear-bootstrap-mode | Clear 'bootstrapping' mode for managedsoftwareupdate and exit. |
+| -a | --auto | Used by launchd LaunchDaemon for scheduled/background runs. No user feedback or intervention. Not tested or supported with other options. Safer than `--installonly` to install pending updates since only unattended updates are installed if there is an active user. No progress feedback at the command-line. |
+| -l | --logoutinstall | Used by launchd LaunchAgent when running at the loginwindow. Not for general use. |
+| | --installwithnologout | Used by Managed Software Update.app when user triggers an install without logging out. Not for general use. |
+| | --manualcheck  | Used by launchd LaunchAgent when checking manually. Not for general use. |
+| -m | --munkistatusoutput | Uses MunkiStatus.app for progress feedback when installing. Not for general use. |
+| -q | --quiet | Quiet mode. Logs messages, but nothing to stdout. --verbose is ignored if --quiet is used. |
 
 #### Commonly used options
 
