@@ -81,7 +81,7 @@ We are first asked for the path to the Munki repo, and since we set one up at `/
 
 We are then asked to specify an extension to append to the name of pkginfo files. Some admins prefer “.plist”, some prefer “.pkginfo”. Personally, I just leave it blank – Munki doesn’t care. 
 
-Next, you are asked for an editor to use for the pkginfo files. If you like command-line editors, you can specify `/usr/bin/vi` or `/usr/bin/emacs` for example. If you, like me, prefer GUI text editors, you can specify a GUI text editor application by name (but be sure to include the “.app” extension). I picked TextMate.app, but you could choose TextWrangler.app, BBEdit.app, or even TextEdit.app.
+Next, you are asked for an editor to use for the pkginfo files. If you like command-line editors, you can specify `/usr/bin/vi` or `/usr/bin/emacs` for example. If you, like me, prefer GUI text editors, you can specify a GUI text editor application by name (but be sure to include the “.app” extension). I picked TextMate.app, but you could choose any suitable text editor like BBEdit.app, Atom.app, or even TextEdit.app.
 
 Next, you are asked for the default catalog new packages/pkginfo should be added to. We'll use a "testing" catalog for this.
 
