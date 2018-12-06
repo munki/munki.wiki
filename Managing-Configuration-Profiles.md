@@ -10,7 +10,7 @@ For configuration profiles not supported by Munki, consider wrapping them in a p
 ### Details
 Use `munkiimport /path/to/some.mobileconfig` to import a .mobileconfig file into your Munki repo. Like a package, munkiimport will create a pkginfo file, add it to your pkginfo directory, and import the .mobileconfig file into the pkgs directory.
 
-Configuration profiles should use the pkginfo key `install_type` with value `profile` to specify that Munki should use the `/usr/bin/profiles` command to install the profile. Likewise, an `uninstall_method` of `remove_profile` specifies that Munki should use `profiles` to remove the profile as well.
+Configuration profiles should use the pkginfo key `installer_type` with value `profile` to specify that Munki should use the `/usr/bin/profiles` command to install the profile. Likewise, an `uninstall_method` of `remove_profile` specifies that Munki should use `profiles` to remove the profile as well.
 
 Upon installing a configuration profile, Munki writes a receipt to the client's Managed Installs directory. Note, this is not the same as the OS X installer package receipts database. When removing a profile, Munki will remove this receipt.
 
