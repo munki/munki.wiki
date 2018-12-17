@@ -94,17 +94,50 @@ Copied Skype-8.33.0.41.dmg to pkgs/apps/Skype/Skype-8.33.0.41-8.33.dmg.
 
 Notice that because `8.33` was provided to `munkiimport`, the filename becomes `Skype-8.33.0.41-8.33.dmg` with `8.33` appended.
 
+### Importing with Drag-n-Drop Options
+By default, if you run `munkiimport` on a .dmg that contains a single .app bundle that should be dragged and dropped to the /Applications folder or a single .pkg that should be installed, `munkiimport` will create a pkginfo for, respectively, copying the .app to the /Applications folder and creating an appropriate installs array for the bundle, or installing the .pkg.
+
+But there may be other special cases, which you can address with some additional command options.
+
+#### Import a .dmg that has a folder inside
+If, instead of a single .app bundle or a single .pkg, you have a .dmg with a single folder you want copied to the /Applications folder (or even another folder), you can add the `--itemname` and `--destinationpath` options.
+
+```
+munkiimport --itemname ArKaos\ GrandVJ\ 2.6.2 --destinationpath /Applications Downloads/ArKaos_GrandVJ_2_6_2.dmg
+```
+
+### Importing without Interactive Prompts
+`munkiimport` by default prompts you with options to fill in our questions to answer.
+
+Sometimes, you may just want to do a `munkiimport` without any prompting, because you know the options you want ahead of time (or you want to automate `munkiimport` in a script).
+
+Here's an example of how you could do that:
+```
+munkiimport MAContent10_AssetPack_0025_AlchemyDrumsBeatBoxVelocity-2.0.0.0.1.1452033143.pkg --nointeractive --unattended_install --category=Multimedia --developer=Apple
+```
+Since it's non interactive, you won't get a prompt to run `makecatalogs` at the end, so you'll want to run it manually afterwards (or include it at the end of your script, if you're using `--nointeractive` in a script).
+```
+makecatalogs
+```
 
 ### Additional notes
 
+#### pkginfo Editor
 By default the pkginfo file is opened with the defined pkginfo editor. If you wish to avoid this you can set the pkginfo editor to an empty string (or delete the preference from com.googlecode.munki.munkiimport). If this preference is empty or undefined the pkginfo is not opened in an editor.
 
+#### Preferences
 Preferences set by `--configure` are stored in the OS X preferences domain "com.googlecode.munki.munkiimport", which is has file storage for the current user account in `~/Library/Preferences/com.googlecode.munki.munkiimport.plist`
 
-Example Repo URLs:
+#### Example Repo URLs:
 
 | URL Scheme | Example |
 |---|---|
 | SMB | smb://server.domain.org/ShareNamePath/Share |
 | AFP | afp://server.domain.org/ShareNamePath/Share |
 | File (Local Repo)  | file:///Library/Server/Web/Data/Sites/Default/munki_repo  |
+
+#### Other Options
+Apart from the ones mentioned in this page, there are other options for `munkiimport` that you might find helpful. You can find those by running
+```
+munkiimport --help
+```
