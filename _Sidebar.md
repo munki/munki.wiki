@@ -30,6 +30,7 @@
 - [Featured Items](Featured-Items-in-Managed-Software-Center)
 
 ### Command-line Tools
+- [[Introduction]]
 - [[makepkginfo]]
 - [[munkiimport]]
 - [[managedsoftwareupdate]]
