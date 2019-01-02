@@ -59,12 +59,19 @@ function showNextSlide(){
 }
 
 function stageClicked() {
-    slide = slides()[currentSlide];
-    target = slide.getAttribute('target');
+    var slide = slides()[currentSlide];
+    var target = slide.getAttribute('target');
+    var link = slide.getAttribute('href')
     if (target == '_blank') {
-        window.AppController.openExternalLink_(slide.getAttribute('href'));
+        if ('AppController' in window) {
+            // MSC < version 5 with WebView
+            window.AppController.openExternalLink_(link);
+        } else {
+            // MSC version 5+ with WKWebView
+            window.webkit.messageHandlers.openExternalLink.postMessage(link);
+        }
     } else {
-        window.location.href = slide.getAttribute('href');
+        window.location.href = link;
     }
 }
 
