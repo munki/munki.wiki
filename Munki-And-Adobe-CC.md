@@ -44,7 +44,7 @@ Specifically, [Adobe Acrobat Pro DC](https://creative.adobe.com/products/acrobat
 Thus, these products need installs arrays.  These examples below may vary as version numbers are updated, but the process will generally be the same.
 
 **Acrobat Pro DC:**  
-Acrobat Pro DC installs two applications, "Adobe Acrobat.app" and "Acrobat Distiller.app" (and a shortcut to its uninstaller, contained inside the "Adobe Acrobat.app").  Use `makepkginfo -f /Applications/Adobe\ Acrobat\ DC/Adobe\ Acrobat.app` and `makepkginfo -f /Applications/Adobe\ Acrobat\ DC/Acrobat\ Distiller.app` to get the installs arrays and useful version number:
+Acrobat Pro DC installs two applications, "Adobe Acrobat.app" and "Acrobat Distiller.app" (and a shortcut to its uninstaller, contained inside the "Adobe Acrobat.app").  Use `makepkginfo -f /Applications/Adobe\ Acrobat\ DC/Adobe\ Acrobat.app -f /Applications/Adobe\ Acrobat\ DC/Acrobat\ Distiller.app` to generate an installs array and useful version number:
 ```
 	<key>installs</key>
 	<array>
@@ -66,13 +66,10 @@ Acrobat Pro DC installs two applications, "Adobe Acrobat.app" and "Acrobat Disti
 			<key>version_comparison_key</key>
 			<string>CFBundleShortVersionString</string>
 		</dict>
-	</array>
 ```
 
 Notice that Adobe did something stupid, which is to put a series of extraneous spaces inside the minosversion for the app bundle - "10 . 4 . 3."  Same thing happens with Acrobat Distiller.app:
 ```
-	<key>installs</key>
-	<array>
 		<dict>
 			<key>CFBundleIdentifier</key>
 			<string>com.adobe.distiller</string>
@@ -94,7 +91,7 @@ Notice that Adobe did something stupid, which is to put a series of extraneous s
 	</array>
 ```
 
-At least now there's a useful version number, which can replace the "1.0.0.0 - please edit me!" version that munkiimport tried to guess.
+At least now there's a useful version number (in this case "15.007.20033"), which can replace the "1.0.0.0 - please edit me!" version that munkiimport tried to guess.
 
 **note: Creative Cloud Packager has now fixed Uninstalls for Acrobat DC since v17.0**
 Despite Creative Cloud Packager helpfully providing an uninstaller package, it doesn't actually function properly - it won't actually remove Acrobat Acrobat Pro DC.  However, Acrobat DC does install a number of receipts which list all of the files it brings along for the ride (all 10696 of them!).  You can see this using `pkgutil --pkgs | grep -i com.adobe.acrobat`.  These receipts can be put into a receipts array, which can be used for the "removepackages" uninstall method:
