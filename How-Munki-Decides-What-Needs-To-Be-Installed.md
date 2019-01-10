@@ -89,33 +89,39 @@ This list is generated for you by `makepkginfo` or `munkiimport` for some types 
 
 This is the most flexible mechanism for determining installation status. The "installs" list can contain any number of items. These can be applications, Preference Panes, Frameworks, or other bundle-style items, Info.plists, or simple directories or files. The Munki admin can use any combination of items to help Munki determine if an item is installed or not.
 
-Here's an auto-generated "installs" list for Firefox 6.0:
+Here's an auto-generated "installs" list for Firefox 64.0.2:
 
 ```xml
-<key>installs</key>
-<array>
-    <dict>
-        <key>CFBundleIdentifier</key>
-        <string>org.mozilla.firefox</string>
-        <key>CFBundleName</key>
-        <string>Firefox</string>
-        <key>CFBundleShortVersionString</key>
-        <string>6.0</string>
-        <key>minosversion</key>
-        <string>10.5</string>
-        <key>path</key>
-        <string>/Applications/Firefox.app</string>
-        <key>type</key>
-        <string>application</string>
-    </dict>
-</array>
+	<key>installs</key>
+	<array>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>org.mozilla.firefox</string>
+			<key>CFBundleName</key>
+			<string>Firefox</string>
+			<key>CFBundleShortVersionString</key>
+			<string>64.0.2</string>
+			<key>CFBundleVersion</key>
+			<string>6419.1.8</string>
+			<key>minosversion</key>
+			<string>10.9.0</string>
+			<key>path</key>
+			<string>/Applications/Firefox.app</string>
+			<key>type</key>
+			<string>application</string>
+			<key>version_comparison_key</key>
+			<string>CFBundleShortVersionString</string>
+		</dict>
+	</array>
 ```
 
-To determine if Firefox 6 is installed, Munki looks for an application with a CFBundleIdentifier of "org.mozilla.firefox" and if found, verifies that its version ("CFBundleShortVersionString") is at least 6.0.
+To determine if Firefox 64.0.2 is installed, Munki first looks at the path of `/Applications/Firefox.app`, and then looks for an application with a _CFBundleIdentifier_ of `org.mozilla.firefox`, and, if found, verifies that its version (_CFBundleShortVersionString_) is at least `64.0.2`.
 
-If it can't find the application or its version is lower than 6.0, Munki considers Firefox-6.0 as *not* installed.
+If it can't find the application or if its version is lower than 64.0.2, Munki considers Firefox-64.0.2 as *not* installed.
 
 Installs lists can contain multiple items. If any item is missing or has an older version, the item will be considered not installed.
+
+**Note**: Because the path is checked before the bundle identifier is, you can have two separate items (e.g., _Firefox_ and _FirefoxESR_) have their own respective installs arrays with two separate paths (e.g., _/Applications/Firefox.app_ and _/Applications/FirefoxESR.app_) but share the same bundle identifier (e.g., _org.mozilla.firefox_), and Munki will not try to upgrade one to the other.
 
 You can manually generate items to add to an "installs" list using `makepkginfo`:
 
