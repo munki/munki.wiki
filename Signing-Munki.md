@@ -12,3 +12,7 @@ productsign: Wrote signed product archive to /Users/sdeveloper/Downloads/munkito
 
 Some information about Apple Developer IDs can be found here:  
 https://developer.apple.com/support/developer-id/
+
+## Signing Munki's Apps 
+
+Munki consists of Managed Software Center.app, MunkiStatus.app, and munki-notifier.app. When [building from source](https://github.com/munki/munki/wiki/Building-Munki-packages), as of [this commit](https://github.com/munki/munki/blob/11ec1535a15e4d42262c4a3aa14cd2053e311d59/code/tools/make_munki_mpkg.sh) you can use the `-s` flag to sign the installer, and/or if you also had a Developer ID Application certificate, the  `-S` flag signs each component app, which may factor into the behavior and reliability of notifications in recent operating systems.
