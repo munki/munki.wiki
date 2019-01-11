@@ -18,7 +18,10 @@ git (which you get for "free" when you install Xcode...)
 In a directory you can write to, run:
 
 `git clone https://github.com/munki/munki`
-This will create a new "munki" directory containing the latest git repo. Change into the directory:
+This will create a new "munki" directory containing the latest git repo. 
+**Do NOT download the zip or tar'd release, as that would not have the git directories that versioning logic is based on.**
+
+Change into the directory:
 
 `cd munki`
 
