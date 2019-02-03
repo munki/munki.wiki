@@ -59,7 +59,7 @@ A few conferences are frequented by members of the Munki community
   <tr><td>[[PSU MacAdmins|http://macadmins.psu.edu/]]</td><td>State College, PA</td></tr>
   <tr><td>[[MacTech Conference|http://www.mactech.com/conference/about]]</td><td>Los Angeles, CA</td></tr>
   <tr><td>[[MacSysAdmin.se|http://macsysadmin.se/]]</td><td>Göteborg, Sweden</td></tr>
-<tr><td>[[MacDevOps:YVR|https://mdoyvr.com/]]</td><td>Vancouver,Canada</td></tr>
+<tr><td>[[MacDevOps:YVR|https://mdoyvr.com/]]</td><td>Vancouver, Canada</td></tr>
   <tr><td>[[Mac Admins and Developers UK|http://www.macad.uk]]</td><td>London, England</td></tr>
 </table>
 
