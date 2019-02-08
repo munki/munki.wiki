@@ -38,3 +38,6 @@ Munki considers the following conditions, in this order:
 4. _Does the `ProfileInstallDate` from the profile's receipt match the `ProfileInstallDate` specified by `profiles -C`?_
 
    In the event that these dates differ, even thought the identifier and hash match, Munki will install the profile.
+
+### Related links
+[Preference Management with Profiles - Penn State MacAdmins 2016](https://www.youtube.com/watch?v=gTw3U-vxung&t=2s)
