@@ -260,7 +260,11 @@ If you click on **Update**, Firefox will be installed.
 
 ### Conclusion
 
-You've set up a demonstration of Munki's server and client components. Please be sure to also read [Munki's Frequently Asked Questions](https://github.com/munki/munki/wiki/FAQ#q-munki-successfully-installed-some-software-but-now-each-time-munki-runs-it-wants-to-install-the-software-again-why-is-this)
+You've set up a demonstration of Munki's server and client components. Please be sure to also read [Munki's Frequently Asked Questions](https://github.com/munki/munki/wiki/FAQ)
+
+### Next steps
+
+The demonstration setup involved setting up a Munki server on the same Mac you are using as a Munki client. For a "real" deployment, you'd want a "real" web server hosting your Munki repo. You'll have the easiest time configuring your Munki clients if you can set up that Munki repo so it is available at `http(s)://munki.yourdomain/repo`. This is not _required_, but allows your Munki clients to find your repo with no specific configuration. See [[Default Repo Detection]] for more information.
 
 #### Addendum: cleaning up
 
