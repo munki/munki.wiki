@@ -88,8 +88,8 @@ Dates in conditions: The date string must be written in UTC format, but is inter
   The condition `date > CAST("2013-01-02T00:00:00Z", "NSDate")` is True if the local time is after midnight local time on 02 Jan 2013.
 
 Comparisons are implemented via Cocoa's NSPredicate objects.
-Predicate syntax documented here:
-https://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/Predicates/Articles/pSyntax.html
+Predicate string syntax is documented here:
+https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/Predicates/Articles/pSyntax.html
 
 Important: since pkginfo files are XML, you must escape the characters `&` and `<` to `&amp;` and `&lt;` if you are hand-editing the predicates. (You may also escape `>` as `&gt;` but it is not necessary.)
 
