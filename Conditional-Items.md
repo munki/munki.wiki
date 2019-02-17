@@ -82,10 +82,7 @@ Currently available built-in attributes for conditional comparison:
 | serial_number | string | Machine serial number | serial_number == "W9999999U2P" |
 | date | UTC date string | Date and time. Note the special syntax required to cast a string into an NSDate object. | date > CAST("2013-01-02T00:00:00Z", "NSDate") |
 
-##### Notes
-
-Dates in conditions: The date string must be written in UTC format, but is interpreted as a local date/time.
-  The condition `date > CAST("2013-01-02T00:00:00Z", "NSDate")` is True if the local time is after midnight local time on 02 Jan 2013.
+#### Comparison string syntax
 
 Comparisons are implemented via Cocoa's NSPredicate objects.
 Predicate string syntax is documented here:
@@ -103,22 +100,27 @@ Important: since pkginfo files are XML, you must escape the characters `&` and `
 
   - Dates are possible, but you need to cast them from ISO 8601 strings: `date > CAST("2013-01-02T00:00:00Z", "NSDate")`
 
+#### Dates
+
+Dates in conditions: The date string must be written in UTC format, but is interpreted as a local date/time.
+  The condition `date > CAST("2013-01-02T00:00:00Z", "NSDate")` is True if the local time is after midnight local time on 02 Jan 2013.
+
 #### Admin Provided Conditions
 
 Administrators may create their own custom conditions (key/value pairs) by way of authoring condition scripts.  Condition scripts should be placed in `/usr/local/munki/conditions` and can be written in any language of your choosing (shell, python, perl, ruby, etc.) and are evaluated each time `managedsoftwareupdate` is executed (command-line or GUI).
 
 ##### Requirements
 
-To be able to provide a stable framework for admin provided conditions, the following guidelines should be followed:
+The following guidelines should be followed for admin-provided conditions:
 
 - Permissions for the conditions directory and its scripts should follow the same standards as preflight/postflight scripts (i.e. same permissions as `/usr/local/munki/managedsoftwareupdate`).
 - Each condition script must output to `ConditionalItems.plist` in the Managed Install directory, which is `/Library/Managed Installs` by default.  Note that no one script should be permitted to completely overwrite this plist as any conditions gathered by previously run script(s) would be lost.
 - Each "write" to `ConditionalItems.plist` must contain a key/value pair.  A value may also be an 'array' of values, similar to the built-in conditions 'ipv4_address' or 'catalogs'.
 - Items in `/usr/local/munki/conditions` that begin with a period or are directories will be ignored.
 
-##### Notes and Considerations (will be updated as seen necessary)
+##### Notes and Considerations
 
-Authoring condition scripts is a great way to extend your munki administrative capabilities in your environment.  There are however a few items to consider:
+Authoring condition scripts is a great way to extend your Munki administrative capabilities in your environment.  There are however a few items to consider:
 
 - A condition script's key/value output **will** overwrite another's previous output if the keys are the same.  This applies to both built-in conditions and admin provided conditions.  Example: "machine_type" is a built-in key, but a condition script has been instructed to use the same key but with a potentially *different* value or array of values.
 - There's more than one way to write out to `ConditionalItems.plist`, please see the examples for a jumping-off point
