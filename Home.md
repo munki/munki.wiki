@@ -42,7 +42,7 @@ These are your users machines that you want to install updates and packages on v
 The easiest way to start is by downloading the current packaged release here:
 https://github.com/munki/munki/releases
 
-The installer package installs the munki command-line tools in `/usr/local/munki/`, and the GUI Managed Software Center.app in `/Applications/` (alongside an Managed Software Update.app alias in `/Applications/Utilities/`).
+The installer package installs the munki command-line tools in `/usr/local/munki/`, and the GUI Managed Software Center.app in `/Applications/`.
 
 Then follow the walkthrough here: [[Demonstration Setup]] to setup a demo Munki server and client.
 
