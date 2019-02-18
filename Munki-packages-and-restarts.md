@@ -1,7 +1,7 @@
 A point of pain for some Munki admins is that the munkitools package requires a restart. Any package that requires a restart can be more difficult to install, as it is more disruptive and often requires end-user cooperation.
 
 #### Why a restart?
-The need for a restart was originally driven by the need for several LaunchDaemons and LaunchAgents for Munki to be able to do its job. On a restart, all previously existing LaunchDameons and LaunchAgents are stopped and unloaded, and all currently existing existing LaunchDameons and LaunchAgents are loaded and started. This is a clean and robust way to ensure the correct versions of the correct jobs are running, and works across all supported versions of macOS without the need for scripting.
+The need for a restart was originally driven by the need for several LaunchDaemons and LaunchAgents for Munki to be able to do its job. On a restart, all previously existing LaunchDameons and LaunchAgents are stopped and unloaded, and all currently existing LaunchDameons and LaunchAgents are loaded and started. This is a clean and robust way to ensure the correct versions of the correct jobs are running, and works across all supported versions of macOS without the need for scripting.
 
 #### Avoiding a restart(?)
 It is possible via package scripting (preinstall and postinstall scripts) to unload and load LaunchDaemons, and with very careful scripting, also unload and load user-level LaunchAgents, but there are some challenges here.
