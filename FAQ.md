@@ -147,6 +147,18 @@ See [[How Munki Decides What Needs To Be Installed|How-Munki-Decides-What-Needs-
 
 **A**: Add items to optional_installs in the relevant manifests. Items under "Software" or "Categories" can be installed or removed under the user's control: they aren't enforced as installed, updated, or removed. If there are no items in optional_installs, there's nothing for the user to choose to install (or remove.)
 
+#### Q: Managed Software Center is displaying an alert with the text "There is a configuration problem with the managed software installer. Could not start the process. Contact your systems administrator." What is wrong?
+
+**A**: Managed Software Center could not start `managedsoftwareupdate`. This is usually because the required LaunchDaemons are not loaded, which is most commonly caused by installing the Munki tools for the first time, but failing to restart. More information on the LaunchDaemons is [here](https://github.com/munki/munki/wiki/Launchd-Jobs-and-Changing-When-Munki-Runs#launchdaemons).
+
+#### Q: Managed Software Center is displaying an alert with the text "There is a configuration problem with the managed software installer. The process ended unexpectedly. Contact your systems administrator." What is wrong?
+
+**A**: `managedsoftwareupdate` is ending unexpectedly. This could mean it is crashing, or that some other process is killing it. Check the [log](https://github.com/munki/munki/wiki/Troubleshooting#logs) for details, or run `sudo managedsoftwareupdate -vvv` and/or `sudo managedsoftwareupdate --installonly -vvv` to see if you can replicate the issue.
+
+#### Q: Managed Software Center is displaying an alert with the text "Managed Software Center cannot check for updates now. Try again later. If this situation continues, contact your systems administrator." Why can't it check for updates now?
+
+**A**: A Munki preflight script has exited non-zero. This could be intentional on the admin's part: perhaps the preflight is checking for certain conditionals and exiting non-zero to prevent a Munki run. See [here](Preflight-And-Postflight-Scripts] for more information on Munki preflight scripts.
+
 ***
 ### More
 ***
