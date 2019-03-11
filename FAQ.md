@@ -163,6 +163,10 @@ See [[How Munki Decides What Needs To Be Installed|How-Munki-Decides-What-Needs-
 ### More
 ***
 
+#### Q: I really like Munki for managing software on macOS. Is there a Windows version?
+
+**A**: No. But check out [Gorilla](https://github.com/1dustindavis/gorilla).
+
 #### Q: I have a question that isn't answered here. Where do I go for help?
 
 **A**: Try these resources:
