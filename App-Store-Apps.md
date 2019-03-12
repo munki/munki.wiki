@@ -1,6 +1,6 @@
 ### Introduction
 
-An overview of deploying Mac App Store applications using Munki.
+An overview of deploying Mac App Store applications using Munki..
 
 ### Details
 
