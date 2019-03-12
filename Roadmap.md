@@ -10,5 +10,5 @@ Release candidates available here: https://github.com/munki/munki/releases
 Git branch: https://github.com/munki/munki/tree/Munki3dev
 
 #### 3.6.1
-Projected release: April 2019
+Projected release: April 2019  
 Bug fix release and enhancement release for 3.6; addressing minor issues or minor enhancements held back as not to affect the 3.6 release.
