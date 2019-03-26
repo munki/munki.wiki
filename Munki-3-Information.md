@@ -27,19 +27,11 @@ See [[Repo Plugins]].
 
 * A major refactoring of the code base, which should make it easier to add additional features in the future, but also risks introducing some regressions.
 
-
 ### Removed in Munki 3:
 
-* Support for 10.6 and 10.7.
+* Support for macOS 10.6 and 10.7.
 
-### Previously-discussed changes that are __not__ part of Munki 3:
+### Removed in Munki 3.6 (released March 2019):
 
-- Removing support for http (and enforcing https only)
-- Enforcing Apple Transport Security by default
-- Removing the 'http://munki' bootstrapping default
-- Support for code signing catalogs and manifests
-- Certificate pinning
-- Changing bundle and launchd identifiers from com.googlecode.munki.* to anything else
-- Bundling Python and PyObjC
-- Merging in the functionality of [munki-facts](https://github.com/munki/munki-facts)
-- Moving the Munki command-line tools out of /usr/local/munki and to some other location.
+* Support for macOS 10.8 and 10.9.
+
