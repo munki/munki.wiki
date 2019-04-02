@@ -47,6 +47,6 @@ You may need an older version of Xcode to successfully build the applications in
 
 `./code/tools/make_munki_mpkg_from_git.sh -b BRANCHNAME` will build Munki based on the code in BRANCHNAME.
 
-`./code/tools/make_munki_mpkg_from_git.sh -r GIT_REVISION_HASH` will build Munki based on the code in a particular Git commit (revision).
+`./code/tools/make_munki_mpkg_from_git.sh -b TAGNAME` will build Munki based on the code at TAGNAME.
 
-Similar to selecting a commit, running `git tag -l` from the root of the repo allows you to list all tagged releases. You can select from the tags before building a specific release with a command like `git checkout tags/v3.5.1 -b master`.
+`./code/tools/make_munki_mpkg_from_git.sh -r GIT_REVISION_HASH` will build Munki based on the code in a particular Git commit (revision).
