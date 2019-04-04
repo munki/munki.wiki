@@ -115,7 +115,7 @@ $ python -c 'import base64; print "Authorization: Basic %s" % base64.b64encode("
 Authorization: Basic VVNFUk5BTUU6UEFTU1dPUkQ=
 ```
 
-Substitute the username and password you created in the .htpasswd file in your repository. Add this line to [ManagedInstalls.plist](configuration):
+Substitute the username and password you created in the .htpasswd file in your repository. Add this line to [ManagedInstalls.plist](Preferences):
 
 ```xml
 <key>AdditionalHttpHeaders</key>
