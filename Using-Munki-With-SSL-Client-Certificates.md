@@ -1,5 +1,3 @@
-# Using Munki With SSL Client Certificates
-
 _Tips on securing a Munki data repository_
 
 ### USING MUNKI WITH SSL CLIENT CERTIFICATES
