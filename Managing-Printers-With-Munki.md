@@ -8,7 +8,7 @@ One major issue with managing printer lists with MCX or Profiles is if the drive
 
 ### Automated Scripts Method
 
-Graham Gilbert has created a script to automate this for the Munki administrator. The original version of printer-pkginfo can be [found here](https://github.com/grahamgilbert/printer-pkginfo), but is no longer being maintained. An updated version is being maintained by Hilary B. Bisenieks [here](https://github.com/HBBisenieks/printer-pkginfo).
+Graham Gilbert has created a script to automate this for the Munki administrator. The original version of printer-pkginfo can be [found here](https://github.com/grahamgilbert/printer-pkginfo), but is no longer being maintained. An updated version is being maintained by Hilary B. Brenum [here](https://github.com/HBBisenieks/printer-pkginfo).
 
 1. The new printer-pkginfo can be used with an XML plist file as input or run interactively.
 2. Use the script interactively to generate .pkginfo files `./printer-pkginfo -i -o /PATH/TO/printer.pkginfo`
