@@ -153,7 +153,7 @@ The (optional) *installs* key is interesting.  This must be created by the admin
 </dict>
 ```
 
-First, installcheck looks for the application at the specified path. If it doesn't find it there, system_profiler is used to look for an application matching the CFBundleName or CFBundleIdentifier. Once found, the application's version is compared to CFBundleShortVersionString.  All of these values can be found in an application's Contents/Info.plist.  
+Munki looks for the application at the specified path. If no path is specified, Munki will look for any installed application with a matching CFBundleName or CFBundleIdentifier. Once found, the application's version is compared to CFBundleShortVersionString.  All of these values (CFBundleName, CFBundleIdentifier, and CFBundleShortVersionString)  can be found in an application's Contents/Info.plist.  
 
 If (optional) *minimum_update_version* is supplied, only installed versions of the app of version # >= *minimum_update_version* will be matched.
 
