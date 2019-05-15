@@ -2,13 +2,13 @@
 
 #### Xcode 10
 
-Nothing appears to have changed between Xcode 9 and 10 for deployment. As before, strongly recommended you download the package from the developer site and not use the AppStore version. The previous install script that was used for Xcode 5 still works fine. Use `munkiimport` to import the Xcode.app you have downloaded from the developer site and then for postinstall scripts use the script detailed in the Xcode 5 section. 
+Nothing appears to have changed between Xcode 9 and 10 for deployment. As before, strongly recommended you download the package from the developer site and not use the AppStore version. The previous install script that was used for Xcode 5 still works fine. Use `munkiimport` to import the Xcode.app you have downloaded from the developer site and then for postinstall scripts use the [script](#postinstall_script) detailed in the Xcode 5 section. 
 
 This has been tested on Xcode 10.2 and 10.2.1 and no issues found as yet with repeated requests to install packages or accept EULA.
 
 #### Xcode 9
 
-Nothing appears to have changed between Xcode 8 and 9 for deployment. As before, strongly recommended you download the package from the developer site and not use the AppStore version. The previous install script that was used for Xcode 5 still works fine. Use `munkiimport` to import the Xcode.app you have downloaded from the developer site and then for postinstall scripts use the script detailed in the Xcode 5 section. 
+Nothing appears to have changed between Xcode 8 and 9 for deployment. As before, strongly recommended you download the package from the developer site and not use the AppStore version. The previous install script that was used for Xcode 5 still works fine. Use `munkiimport` to import the Xcode.app you have downloaded from the developer site and then for postinstall scripts use the [script](#postinstall_script) detailed in the Xcode 5 section. 
 
 This has been tested on Xcode 9.3 and no issues found as yet with repeated requests to install packages or accept EULA.
 
