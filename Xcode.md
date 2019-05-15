@@ -33,6 +33,7 @@ I recommend you get a Mac Developer membership and use the version of Xcode avai
 
 I've had good success with using `munkiimport` to import the Xcode 5 disk image, and then adding the following postinstall_script to the pkginfo:
 
+##### postinstall_script
 ```xml
 <key>postinstall_script</key>
 <string>#!/bin/sh
