@@ -199,13 +199,18 @@ We’re done (for now) with the server. Next, we need to configure the Munki cli
 sudo defaults write /Library/Preferences/ManagedInstalls SoftwareRepoURL "http://localhost/munki_repo"
 ```
 
-We’ve told the client tools the top-level URL for the munki repo -- `http://localhost/munki_repo`. That’s it for the client configuration. If you'd like, check your work:
+We’ve told the client tools the top-level URL for the munki repo -- `http://localhost/munki_repo`. That’s it for the client configuration. If you'd like, check your work with
 
 ```bash
 defaults read /Library/Preferences/ManagedInstalls
 ```
+which will should show the setting you just made, or
+```bash
+sudo /usr/local/munki/managedsoftwareupdate --show-config
+```
+which would show if a .mobileconfig profile were overriding your earlier `defaults write` command.
 
-Make sure the value of "SoftwareRepoURL" is as expected.
+Either way, make sure the value of "SoftwareRepoURL" is as expected.
 
 > `localhost` is a special name that means "this machine that I am on". It works for the demo because the client and server are on the same machine. When you later set up a "real" Munki server, you need to configure your clients to talk to that server via DNS name (preferred) or IP address. In other words, you'd set the SoftwareRepoURL preference on your client machines to something like "https://munki.sample.org/repo".
 
