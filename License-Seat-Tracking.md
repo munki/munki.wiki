@@ -26,7 +26,7 @@ For Sal this includes the long key string assigned to the machine group:
 
 ```bash
 % defaults read /Library/Preferences/ManagedInstalls LicenseInfoURL
-https://sal/licenses/available/yourreallyreallyreallyreallylongkey
+https://sal.example.com/licenses/available/yourreallyreallyreallyreallylongkey
 ```
 
 You must mark the pkginfo for any licensed item]to say "this one has licensed seat info on the server". Only uninstalled optional installs with this key will be checked for available licensed seats; if there is no response from the server, we act as though the number of available seats is zero. 
