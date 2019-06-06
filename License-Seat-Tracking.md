@@ -31,7 +31,7 @@ Once you have MWA functioning with license seat tracking, and you'd updated one 
 
 ```bash
 % defaults read /Library/Preferences/ManagedInstalls LicenseInfoURL
-http://mwa:8444/licenses/available/
+http://mwa.example.com:8444/licenses/available/
 ```
 
 ### Editting your packages
@@ -54,7 +54,7 @@ where LicenseInfoURL is the license info URL (for MunkiWebAdmin, that's somethin
 The server then looks up license seat info for ItemOne, ItemTwo and ItemThree and responds with a plist:
 
 ```bash
-% curl "http://mwa:8444/licenses/available/?name=MicrosoftOffice2008&name=MicrosoftOffice2011&name=FooBarBaz"
+% curl "http://mwa.example.com:8444/licenses/available/?name=MicrosoftOffice2008&name=MicrosoftOffice2011&name=FooBarBaz"
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
@@ -70,7 +70,7 @@ The server then looks up license seat info for ItemOne, ItemTwo and ItemThree an
 The returned plist should contain key/value pairs, where the key is the item name and the value is a boolean: true if there are available seats, false otherwise. If the server has no information for an item (as is the case for item "FooBarBaz") it is acceptable to return nothing. A request and response for only "FooBarBaz" looks like this:
 
 ```bash
-% curl "http://mwa:8444/licenses/available/?name=FooBarBaz"
+% curl "http://mwa.example.com:8444/licenses/available/?name=FooBarBaz"
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
