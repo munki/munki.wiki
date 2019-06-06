@@ -14,7 +14,7 @@ Beginning with the 0.9.1 builds of the munki tools, Munki can query a webserver 
 
 #### Using Sal
 
-Once you have MWA functioning with license seat tracking, and you'd updated one or more clients to 0.9.1.x, you'll need to tell the client(s) where to ask for license info. This is stored in Munki's preferences in LicenseInfoURL:
+Once you have Sal functioning with license seat tracking, and you've updated one or more clients to 0.9.1.x, you'll need to tell the client(s) where to ask for license info. This is stored in Munki's preferences in LicenseInfoURL:
 
 For Sal this includes the long key string assigned to the machine group:
 
