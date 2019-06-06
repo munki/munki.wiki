@@ -10,7 +10,19 @@ Beginning with the 0.9.1 builds of the munki tools, Munki can query a webserver 
 #### What's needed
 
 - Client running munkitools 0.9.1.x or later
-- Web service that is tracking available seats and that provides information in a specific format in response to queries. One such server is MunkiWebAdmin as of 16 July 2013 (excluding MunkiWebAdmin2)
+- Web service that is tracking available seats and that provides information in a specific format in response to queries. One such server is Sal (or the deprecated original MunkiWebAdmin *not* mwa2)
+
+#### Using Sal
+
+Once you have MWA functioning with license seat tracking, and you'd updated one or more clients to 0.9.1.x, you'll need to tell the client(s) where to ask for license info. This is stored in Munki's preferences in LicenseInfoURL:
+
+For Sal this includes the long key string assigned to the machine group:
+
+```bash
+% defaults read /Library/Preferences/ManagedInstalls LicenseInfoURL
+https://sal.example.com/licenses/available/yourreallyreallyreallyreallylongkey
+```
+#### Using MunkiWebAdmin
 
 If you have a running instance of MunkiWebAdmin, make sure you've updated to the latest code.
 See this post: https://groups.google.com/d/msg/munki-web-admin/rofv6CiYNto/MzwvP3CGEFIJ for basic info on entering license seat info in MunkiWebAdmin.
@@ -22,14 +34,9 @@ Once you have MWA functioning with license seat tracking, and you'd updated one 
 http://mwa:8444/licenses/available/
 ```
 
-For Sal this includes the long key string assigned to the machine group:
+### Editting your packages
 
-```bash
-% defaults read /Library/Preferences/ManagedInstalls LicenseInfoURL
-https://sal.example.com/licenses/available/yourreallyreallyreallyreallylongkey
-```
-
-You must mark the pkginfo for any licensed item]to say "this one has licensed seat info on the server". Only uninstalled optional installs with this key will be checked for available licensed seats; if there is no response from the server, we act as though the number of available seats is zero. 
+You must mark the pkginfo for any licensed item to say "this one has licensed seat info on the server". Only uninstalled optional installs with this key will be checked for available licensed seats; if there is no response from the server, we act as though the number of available seats is zero. 
 
 ```xml
 <key>licensed_seat_info_available</key>
