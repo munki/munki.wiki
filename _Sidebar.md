@@ -73,7 +73,7 @@
   - [[Dynamic Client Configurations Via Preflight Scripting]]
   - [[WPKG like Dynamic Manifests Without CGI]]
 - [[Report Broken Client]]
-- [[MSU Logging]]
+- [[MSC Logging]]
 - [[Munki With Git]]
 - [[Bootstrapping With Munki]]
 - [[License Seat Tracking]]
