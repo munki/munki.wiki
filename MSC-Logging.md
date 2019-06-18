@@ -1,8 +1,8 @@
-_Logging user actions in Managed Software Update GUI_
+_Logging user actions in Managed Software Center GUI_
 
 ### Introduction
 
-One can enable exact logging of user actions in the Managed Software Update (MSU) GUI app. This can help to verify that various events within the GUI are occuring, e.g. 
+One can enable exact logging of user actions in the Managed Software Center (MSC) GUI app. This can help to verify that various events within the GUI are occurring, e.g. 
 
 - When did a user last see a popup notification to update?
 - Did a user choose to install updates, or defer until later?
@@ -11,9 +11,9 @@ One can enable exact logging of user actions in the Managed Software Update (MSU
 
 With MSU logging the Munki admin can determine these facts.
 
-### Enable Logging
+### Enable GUI Logging
 
-By default logs are disabled. To enable MSU logging, set the key MSULogEnabled to True in [ManagedInstalls.plist](configuration) on Munki clients:
+By default logs regarding actions in the GUI are disabled. (The main GUI client used to be named Managed Software Update, so abbreviations in keys described hereafter retain the previous naming, similar to how launchd jobs use the original googlecode (RIP) hosting designation.) To enable GUI logging, set the key MSULogEnabled to True in [ManagedInstalls.plist](configuration) on Munki clients:
 
 ```
 sudo defaults write /Library/Preferences/ManagedInstalls MSULogEnabled -bool TRUE
@@ -40,7 +40,7 @@ The log file consists of one text representation of a log event after another, s
 e.g.
   `1300743459.788060 INFO user : @@MSU:appleupdates@@`
 
-Note that log files are opened, written to, and closed upon each single log event write, even during one MSU application instance. Therefore external third party tools to roll or process logs should not have much problem with dangling open files, etc.
+Note that log files are opened, written to, and closed upon each single log event write, even during one MSC application instance. Therefore external third party tools to roll or process logs should not have much problem with dangling open files, etc.
 
 ### Log Event Properties
 
@@ -74,6 +74,6 @@ The following table describes source/event pairs in more detail:
 
 ### Log Growth Behavior
 
-Once logs are enabled, the logs will be written to at any point where the MSU GUI generates an event. It is up to the Munki admin to process these logs in some way, and also to roll them away and/or clean them up. 
+Once logs are enabled, the logs will be written to at any point where the MSC GUI generates an event. It is up to the Munki admin to process these logs in some way, and also to roll them away and/or clean them up. 
 
 One potential place to perform log harvesting and cleanup would be in a preflight or postflight script.
