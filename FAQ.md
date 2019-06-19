@@ -157,7 +157,7 @@ See [[How Munki Decides What Needs To Be Installed|How-Munki-Decides-What-Needs-
 
 #### Q: Managed Software Center is displaying an alert with the text "Managed Software Center cannot check for updates now. Try again later. If this situation continues, contact your systems administrator." Why can't it check for updates now?
 
-**A**: A Munki preflight script has exited non-zero. This could be intentional on the admin's part: perhaps the preflight is checking for certain conditionals and exiting non-zero to prevent a Munki run. See [here](Preflight-And-Postflight-Scripts] for more information on Munki preflight scripts.
+**A**: A Munki preflight script has exited non-zero. This could be intentional on the admin's part: perhaps the preflight is checking for certain conditionals and exiting non-zero to prevent a Munki run. See [here](Preflight-And-Postflight-Scripts) for more information on Munki preflight scripts.
 
 ***
 ### More
