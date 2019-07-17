@@ -124,7 +124,9 @@ See also [[Troubleshooting|Troubleshooting]].
 
 #### Q: I keep getting 'Can't install Foo-1.0 because the integrity check failed.'
 
-**A**: Most likely the disk image containing Foo-1.0 is a read/write disk image. Possible solutions:
+**A**: "integrity check failed" means the SHA-256 hash of the downloaded item does not match the SHA-256 hash stored in the pkginfo under the "installer_item_hash" key.  
+This will happen if you replace or edit the installer item without updating the associated pkginfo (and rebuilding catalogs).  
+Another scenario that triggers this is when the disk image containing Foo-1.0 is a read/write disk image. Possible solutions:
 - Convert the disk image to read-only and reimport the item.
 - Recreate the disk image as read-only and reimport the item.
 - Configure Munki to not verify package checksums (not recommended). See the PackageVerificationMode key in https://github.com/munki/munki/wiki/Preferences.
