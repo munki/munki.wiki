@@ -126,9 +126,9 @@ See also [[Troubleshooting|Troubleshooting]].
 
 **A**: "integrity check failed" means the SHA-256 hash of the downloaded item does not match the SHA-256 hash stored in the pkginfo under the "installer_item_hash" key.  
 This will happen if you replace or edit the installer item without updating the associated pkginfo (and rebuilding catalogs).  
-Another scenario that triggers this is when the disk image containing Foo-1.0 is a read/write disk image. Possible solutions:
-- Convert the disk image to read-only and reimport the item.
-- Recreate the disk image as read-only and reimport the item.
+Another scenario that triggers this is when the disk image containing Foo-1.0 is a read/write disk image. Convert the disk image to read-only and reimport the item.  
+Other (not-recommended) methods of suppressing this error include:  
+- Deleting the "installer_item_hash" key from the pkginfo for that item. Munki will not verify the integrity hash.
 - Configure Munki to not verify package checksums (not recommended). See the PackageVerificationMode key in https://github.com/munki/munki/wiki/Preferences.
 
 #### Q: I keep seeing warnings like _WARNING: Could not process item Office2011_update-14.4.2 for update. No pkginfo found in catalogs: production_, yet there is definitely an item named "Office2011_update-14.4.2" in the production catalog. What is happening?
