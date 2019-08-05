@@ -100,6 +100,13 @@ Important: since pkginfo files are XML, you must escape the characters `&` and `
 
   - Dates are possible, but you need to cast them from ISO 8601 strings: `date > CAST("2013-01-02T00:00:00Z", "NSDate")`
 
+  - Array literals are written as a comma-separated series of other types, wrapped in curly braces: `{ 'C02D3ADB33F', 'C02D3ADB03UF' }`
+
+#### Aggregate Conditions
+It is possible to check for the membership of an attribute in an array of values using "aggregate operations". The most useful of these is probably `IN`. For example, to filter for specific serials: `serial_number IN { 'C02D3ADB33F', 'C02D3ADB03UF' }`.
+
+Note: To invert an `IN` condition, you need to use parentheses: `NOT (serial_number IN { 'C02D3ADB33F', 'C02D3ADB03UF' })`
+
 #### Dates
 
 Dates in conditions: The date string must be written in UTC format, but is interpreted as a local date/time.
