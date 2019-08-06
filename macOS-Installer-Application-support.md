@@ -68,7 +68,7 @@ Preinstall and postinstall script support is present, but currently untested. No
   - In testing by Ben Toms, he could upgrade to 10.13.x from 10.11-10.12; it's likely upgrading from any older version of macOS that supports installing 10.13 will work as well.
 
 - Which "Install macOS/OS X" applications actually work with this implementation, especially at the loginwindow (with no active user session)?  
-  - The Sierra (10.12.4-10.12.6) and High Sierra (10.13+) installers are known to work. Use the [`createOSXinstallPkg` tool](https://github.com/munki/createOSXinstallPkg) to create installer packages for older versions of macOS/OS X.
+  - The Sierra (10.12.4-10.12.6), High Sierra (10.13+), and Mojave (10.14+) installers are known to work. Use the [`createOSXinstallPkg` tool](https://github.com/munki/createOSXinstallPkg) to create installer packages for older versions of macOS/OS X.
 
 - Is there an easier way to get the Install macOS.app than using the App Store? I keep getting the "stub" or "shell" application that doesn't contain all the needed resources.
   - You might find this tool useful to get High Sierra and Mojave installers: https://github.com/munki/macadmin-scripts/blob/master/installinstallmacos.py 
