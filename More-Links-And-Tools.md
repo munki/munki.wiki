@@ -44,13 +44,15 @@ Here you'll find additional links and tools of interest to Munki admins.
   <tr><td>[[#munki on MacAdmins Slack|https://macadmins.herokuapp.com]]</td></tr>
 </table>
 
-### Additional documentation
+### Other guides/write ups
 
 <table>
-  <tr><td>[[Intro to Munki Part 1|http://www.mactech.com/articles/mactech/Vol.26/26.10/2610MacEnterprise-ManagingSoftwareInstallswithMunki/index.html]]</td></tr>
-  <tr><td>[[Intro to Munki Part 2|http://www.mactech.com/articles/mactech/Vol.26/26.11/2611MacEnterprise-ManagingSoftwareInstallswithMunki-Part2/index.html]]</td></tr>
-  <tr><td>[[Intro to Munki Part 3|http://www.mactech.com/articles/mactech/Vol.26/26.12/2612MacEnterprise-ManagingSoftwareInstallswithMunki-Part3/index.html]]</td></tr>
-  <tr><td>[[Intro to Munki Part 4|http://www.mactech.com/articles/mactech/Vol.27/27.01/2701MacEnterprise-ManagingSoftwareInstallswithMunki-Part4/index.html]]</td></tr>
+  <tr><td>[[Munki Guide for Schools|https://www.alansiu.net/munkiguide/]]</td></tr>
+  <tr><td>MacTech articles from 2011</td></tr>
+  <tr><td>&nbsp;&nbsp;[[Intro to Munki Part 1|http://www.mactech.com/articles/mactech/Vol.26/26.10/2610MacEnterprise-ManagingSoftwareInstallswithMunki/index.html]]</td></tr>
+  <tr><td>&nbsp;&nbsp;[[Intro to Munki Part 2|http://www.mactech.com/articles/mactech/Vol.26/26.11/2611MacEnterprise-ManagingSoftwareInstallswithMunki-Part2/index.html]]</td></tr>
+  <tr><td>&nbsp;&nbsp;[[Intro to Munki Part 3|http://www.mactech.com/articles/mactech/Vol.26/26.12/2612MacEnterprise-ManagingSoftwareInstallswithMunki-Part3/index.html]]</td></tr>
+  <tr><td>&nbsp;&nbsp;[[Intro to Munki Part 4|http://www.mactech.com/articles/mactech/Vol.27/27.01/2701MacEnterprise-ManagingSoftwareInstallswithMunki-Part4/index.html]]</td></tr>
 </table>
 
 ### Mac Admin Conferences
