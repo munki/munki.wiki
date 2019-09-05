@@ -25,7 +25,7 @@ Microsoft used a non-integer value for some integer-only keys, which the built-i
 #### Create pkginfo file
 
 1. Copy disk image to your munki pkgs folder
-1. Run makepkginfo to create a pkginfo file called Office2008-12.0.0.pkginfo
+1. Run `makepkginfo` to create a pkginfo file called Office2008-12.0.0.pkginfo
 1. Set the "name" key to "Office2008"
 1. Add this installs key to the Office2008-12.0.0.pkginfo:
 
@@ -49,7 +49,7 @@ Microsoft used a non-integer value for some integer-only keys, which the built-i
 
 1. Download the Office 2008 12.1.0 update from Microsoft (Office2008-1210UpdateEN.dmg)
 1. Copy the dmg to your munki pkgs folder
-1. Run makepkginfo to create a pkginfo file called Office2008-12.1.0.pkginfo
+1. Run `makepkginfo` to create a pkginfo file called Office2008-12.1.0.pkginfo
 1. Set the "name" key to "Office2008_update"
 1. Add the "installs" key from above to the Office2008-12.1.0.pkginfo file and set the "CFBundleShortVersionString" key to "12.1.0".  This tells Munki what version the update installs.  (If a previous version exists on the machine, the update will be applied, while if 12.1.0 or later is found, the update will not be run.)
 1. Add these keys to the Office2008-12.1.0.pkginfo file
@@ -71,7 +71,7 @@ Microsoft used a non-integer value for some integer-only keys, which the built-i
 
 1. Download the other Office 2008 updates from Microsoft (12.2.0. 12.2.3, 12.2.4, etc.)
 1. Copy the installers to your munki pkgs folder
-1. Run makepkginfo to create a pkginfo file for each update (Office2008-12.2.0.pkginfo, Office2008-12.2.3.pkginfo, etc.)
+1. Run `makepkginfo` to create a pkginfo file for each update (Office2008-12.2.0.pkginfo, Office2008-12.2.3.pkginfo, etc.)
 1. Set the "name" keys to "Office2008_update"
 1. Add the "installs" key from above to each pkginfo file and set the "CFBundleShortVersionString" key to the correct version (12.2.0, 12.2.3, 12.2.4, etc.)
 1. Add the same "update_for" key from above to each pkginfo file
@@ -81,6 +81,6 @@ Once everything is working, Munki will be able to install a fully patched versio
 
 ### Addendum
 
-Microsoft has an updated Office 2008 installer available, which installs Office 2008 SP2 (The version I was able to obtain installed Office 12.2.2).  The updated installer disk image doesn't need any special tricks to work with makepkginfo. You'll still need to deploy the subsequent updates.
+Microsoft has an updated Office 2008 installer available, which installs Office 2008 SP2 (The version I was able to obtain installed Office 12.2.2).  The updated installer disk image doesn't need any special tricks to work with `makepkginfo`. You'll still need to deploy the subsequent updates.
 
 Will Polley also pointed out that the Office 2008 12.2.5 update contains all the updates after 12.1.0.  So if you can get the updated installer from Microsoft that includes Office 2008 SP2, that plus the 12.2.5 update is all you need.
