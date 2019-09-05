@@ -32,13 +32,13 @@ Microsoft used a non-integer value for some integer-only keys, which the built-i
     ```
     <key>installs</key>
     <array>
-	    <dict>
-                <key>type</key>
-                <string>plist</string>
-                <key>path</key>
-                <string>/Applications/Microsoft Office 2008/Office/MicrosoftComponentPlugin.framework/Resources/Info.plist</string>
-                <key>CFBundleShortVersionString</key>
-                <string>12.0.0</string>
+        <dict>
+            <key>type</key>
+            <string>plist</string>
+            <key>path</key>
+            <string>/Applications/Microsoft Office 2008/Office/MicrosoftComponentPlugin.framework/Resources/Info.plist</string>
+            <key>CFBundleShortVersionString</key>
+            <string>12.0.0</string>
         </dict>
     </array>
     ```
@@ -57,11 +57,11 @@ Microsoft used a non-integer value for some integer-only keys, which the built-i
     ```
     <key>update_for</key>
     <array>
-    	<string>Office2008</string>
+        <string>Office2008</string>
     </array>
     <key>requires</key>
     <array>
-      <string>Office2008-12.0.0.0.0</string>
+        <string>Office2008-12.0.0.0.0</string>
     </array>
     ```
 
@@ -71,7 +71,7 @@ Microsoft used a non-integer value for some integer-only keys, which the built-i
 
 1. Download the other Office 2008 updates from Microsoft (12.2.0. 12.2.3, 12.2.4, etc.)
 1. Copy the installers to your munki pkgs folder
-1. Run makepkgino to create a pkginfo file for each update (Office2008-12.2.0.pkginfo, Office2008-12.2.3.pkginfo, etc.)
+1. Run makepkginfo to create a pkginfo file for each update (Office2008-12.2.0.pkginfo, Office2008-12.2.3.pkginfo, etc.)
 1. Set the "name" keys to "Office2008_update"
 1. Add the "installs" key from above to each pkginfo file and set the "CFBundleShortVersionString" key to the correct version (12.2.0, 12.2.3, 12.2.4, etc.)
 1. Add the same "update_for" key from above to each pkginfo file
