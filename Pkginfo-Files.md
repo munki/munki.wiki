@@ -579,7 +579,9 @@ Starting at 240 minutes (4 hours) before the force datetime, the MSC GUI will be
 
 #### Minimum Notification
 
-If a machine is powered off or asleep while a force install is due to take place, it will start at 60 minutes worth of notifications.  If the machine then is put asleep until that new 60 minute counter has been  started, the machine will perform the force install within minutes of waking up.
+If a machine is powered off or asleep while a force install is due to take place, it will start at 60 minutes worth of notifications. If the machine then is put asleep until that new 60-minute counter has been started, the machine will perform the force install within minutes of waking up.
+
+For machines that do not have enough disk space to download the item which has a force install date attached to it, Munki will treat those the same way it treats powered off or asleep machines. Once enough disk space has been freed up for Munki to download the force-install item, Munki will set the new 60-minute counter.
 
 ### installer_environment
 
