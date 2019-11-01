@@ -80,6 +80,6 @@ See [[Demonstration Setup]] for a walkthrough of setting up a demo Munki server 
 
 If, after working through the [[Demonstration Setup]] -- and reading the other documentation here -- you are still perplexed and need some help, post a a question on the [munki-discuss Google Group](https://groups.google.com/group/munki-discuss).
 
-There is also a #munki channel on the MacAdmins Slack group. Join here: https://macadmins.herokuapp.com
+There is also a #munki channel on the MacAdmins Slack group. Join here: https://www.macadmins.org/
 
 If you are looking for professional support or a managed solution, start here: [Professional Support](Professional-Support)
