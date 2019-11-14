@@ -115,7 +115,7 @@ $ python -c 'import base64; print "Authorization: Basic %s" % base64.b64encode("
 Authorization: Basic VVNFUk5BTUU6UEFTU1dPUkQ=
 ```
 
-Substitute the username and password you created in the .htpasswd file in your repository. Add this line to [ManagedInstalls.plist](Preferences):
+Substitute the username and password you created in the .htpasswd file in your repository. Add this key and value to [Munki's preferences](Preferences):
 
 ```xml
 <key>AdditionalHttpHeaders</key>
@@ -124,10 +124,10 @@ Substitute the username and password you created in the .htpasswd file in your r
 </array>
 ```
 
-Or if you prefer you can set it with `defaults` (e.g. to push it to your existing clients with ARD):
+Or if you prefer you can set it with `defaults` (e.g. to push it to your existing clients with ARD or ssh):
 
 ```bash
-$ defaults write /Library/Preferences/ManagedInstalls AdditionalHttpHeaders -array "Authorization: Basic VVNFUk5BTUU6UEFTU1dPUkQ="
+defaults write /Library/Preferences/ManagedInstalls AdditionalHttpHeaders -array "Authorization: Basic VVNFUk5BTUU6UEFTU1dPUkQ="
 ```
 
 If you have multiple `AdditionalHttpHeaders` use -array-add, otherwise the whole array will be overwritten by the defaults command.
@@ -136,21 +136,24 @@ If you have multiple `AdditionalHttpHeaders` use -array-add, otherwise the whole
 
 As all users on a machine can read /Library/Preferences/ManagedInstalls.plist, they'll be able to read the password and access the repository. You can put the `AdditionalHttpHeaders` in root's preferences (`/private/var/root/Library/Preferences/ManagedInstalls.plist`) instead, which is only readable by administrators.
 
-```
+```bash
 sudo defaults write ManagedInstalls AdditionalHttpHeaders -array "Authorization: Basic xxxxxxxxxxxxxxxxxxx"
 ```
-is one way to write that value to root's preferences file. A script that is run by root with a line like 
-```
+is one way to write that value to root's preferences file. A script that is run by root with a line like:
+
+```bash
 /usr/bin/defaults write ManagedInstalls AdditionalHttpHeaders -array "Authorization: Basic xxxxxxxxxxxxxxxxxxx"
 ```
-is another way to set that value. Avoid methods like
-```
+is another way to set that value. Avoid methods like:
+
+```bash
 defaults write /private/var/root/Library/Preferences/ManagedInstalls ...
 ```
 as that may not cause the internal preferences cache to be updated right away.
 
-#### Verify the Configuration
+#### Verify the Client Configuration
 
+1. Check that the client has the desired configuration by examining the output of `sudo managedsoftwareupdate --show-config`.
 1. Verify that if you run `/usr/local/munki/managedsoftwareupdate --checkonly` on a client with the Authorization header configured that it successfully downloads the manifest and checks for updates.
 
 
