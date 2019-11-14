@@ -136,7 +136,18 @@ If you have multiple `AdditionalHttpHeaders` use -array-add, otherwise the whole
 
 As all users on a machine can read /Library/Preferences/ManagedInstalls.plist, they'll be able to read the password and access the repository. You can put the `AdditionalHttpHeaders` in root's preferences (`/private/var/root/Library/Preferences/ManagedInstalls.plist`) instead, which is only readable by administrators.
 
-`sudo defaults write ManagedInstalls AdditionalHttpHeaders -array "Authorization: Basic xxxxxxxxxxxxxxxxxxx"` is one way to write that value to root's preferences file. A script that is run by root with a line like `/usr/bin/defaults write ManagedInstalls AdditionalHttpHeaders -array "Authorization: Basic xxxxxxxxxxxxxxxxxxx"` is another way to set that value. Avoid `defaults write /private/var/root/Library/Preferences/ManagedInstalls ...` as that may not cause the internal preferences cache to be updated right away.
+```
+sudo defaults write ManagedInstalls AdditionalHttpHeaders -array "Authorization: Basic xxxxxxxxxxxxxxxxxxx"
+```
+is one way to write that value to root's preferences file. A script that is run by root with a line like 
+```
+/usr/bin/defaults write ManagedInstalls AdditionalHttpHeaders -array "Authorization: Basic xxxxxxxxxxxxxxxxxxx"
+```
+is another way to set that value. Avoid methods like
+```
+defaults write /private/var/root/Library/Preferences/ManagedInstalls ...
+```
+as that may not cause the internal preferences cache to be updated right away.
 
 #### Verify the Configuration
 
