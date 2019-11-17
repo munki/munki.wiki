@@ -9,6 +9,11 @@
 * [[Release Notes]]
 * [[Roadmap]]
 
+### Munki 4
+* [Introduction](Munki-4-Information)
+* [[Customizing Python for Munki 4]]
+* [[Upgrading to Munki 4]]
+
 ### Munki 3
 * [Introduction](Munki-3-Information)
 * [[macOS Installer Application support]]
