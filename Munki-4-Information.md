@@ -1,4 +1,4 @@
-# Munki 4
+## Munki 4
 
 Munki 4 is an upcoming release of the Munki tools. Anticipated release is late 2019 or early 2020.
 
