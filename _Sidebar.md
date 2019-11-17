@@ -11,6 +11,7 @@
 
 ### Munki 4
 * [Introduction](Munki-4-Information)
+* [[About the Embedded Python]]
 * [[Customizing Python for Munki 4]]
 * [[Upgrading to Munki 4]]
 
