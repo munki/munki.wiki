@@ -14,8 +14,14 @@ You can build a munkitools package yourself containing any modules you want.
 
 You can edit the py3_requirements.txt in code/tools and add your additional modules, then run code/tools/build_python_framework.sh to build that customized framework.
 
-Or you can use https://github.com/gregneagle/relocatable-python directly to build a Python framework containing whatever modules you'd like, and save/copy that module to the root of your Munki code repo.
+Or you can use https://github.com/gregneagle/relocatable-python directly to build a Python framework containing whatever modules you'd like.
 
-### Building a custom munkitools package
+### Custom Python deployment options
 
-Once you have your custom Python framework in place, you can run code/tools/make_munki_mpkg.sh to build a munkitools distribution pkg containing your customized Python. See [Building Munki Packages](Building-Munki-packages) for additional information.
+#### Building a custom munkitools package
+
+Once you have your custom Python framework, save/copy it to the root of your Munki code repo. You can then run code/tools/make_munki_mpkg.sh to build a munkitools distribution pkg containing your customized Python. See [Building Munki Packages](Building-Munki-packages) for additional information.
+
+#### Separate Python package
+
+Another deployment alternative would be to use the "official" Munki tools releases, but install the tools with the embedded Python deselected, and instead install your custom Python in its place. Building a package of your custom Python is outside the scope of this documentation. You may find some useful pointers [here](Repackaging).
