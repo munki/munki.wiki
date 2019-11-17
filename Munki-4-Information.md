@@ -4,6 +4,6 @@ Munki 4 is an upcoming release of the Munki tools.
 
 All of the command-line tools have been converted to Python 3, and a Python 3 interpreter is included with Munki 4.
 
-Functionality for the initial release is intended to be identical to that of Munki 3.6.
+Functionality for the initial release is intended to be identical to that of Munki 3.6. There are currently no changes in the GUI tools between the current 3.6.x release and the planned initial Munki 4 release.
 
-The first few betas were released as Munki 3.7 betas.
+The first few betas were released as Munki 3.7 betas before the decision was made to number this release as 4.0.
