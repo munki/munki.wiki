@@ -1,3 +1,5 @@
+(This documentation refers to a currently unreleased version of Munki. Some of the things referenced here are planned to exist, but may not yet!)
+
 ## Customizing Python for Munki 4
 
 Munki 4 ships with its own Python 3 interpreter, currently based on the Python.org 3.7.4 release, and adding some additional modules to allow calling Apple's Cocoa frameworks. The additional modules are defined in code/tools/py3_requirements.txt in standard `pip` requirements format, and are intended to support Munki's own Python needs.
