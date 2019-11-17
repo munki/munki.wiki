@@ -6,4 +6,5 @@ All of the command-line tools have been converted to be compatible with Python 3
 
 Functionality for the initial release is intended to be identical to that of Munki 3.6. There are currently no changes in the GUI tools between the current 3.6.x release and the planned initial Munki 4 release.
 
+### What happened to Munki 3.7?
 The first few betas were released as Munki 3.7 betas before the decision was made to number this release as 4.0.
