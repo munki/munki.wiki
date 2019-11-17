@@ -8,7 +8,17 @@ You may find you need additional Python modules to be installed -- especially if
 
 The maintainers of the Munki project want to be slow, cautious, and conservative about what Python modules are included in the "official" Munki distribution, as it puts them on the hook to keep them updated and to answer support questions for modules they may not even use. It's possible, even likely, over time that additional modules _will_ be added to the set in the "official" Munki distribution, but if you need certain modules, you should not (and do not have to) wait to see if those modules are included by default.
 
-### Building a custom Python framework
+### Customization options
+
+#### Installing additional Python modules
+
+Additional Python modules can be installed in `/usr/local/munki/Python.framework/Versions/3.7/lib/python3.7/site-packages` (note that path will change if Munki's embedded Python moves to Python 3.8.x in the future).
+
+`/usr/local/munki/Python.framework/Versions/Current/bin/python3 -m pip install <some_python_module>` would be one way to install modules when developing or testing, though that would not be a good choice for mass-deployment.
+
+For mass-deployment, you could build an Apple installer package that installs the files you need added to the `python3.7/site-packages` directory.
+
+#### Building a custom Python framework
 
 You can build a munkitools package yourself containing any modules you want.
 
@@ -17,6 +27,8 @@ You can edit the py3_requirements.txt in code/tools and add your additional modu
 Or you can use https://github.com/gregneagle/relocatable-python directly to build a Python framework containing whatever modules you'd like.
 
 ### Custom Python deployment options
+
+If you decide to build a customized Python framework, you'll need to deploy it. Here are a couple of options.
 
 #### Building a custom munkitools package
 
