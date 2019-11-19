@@ -10,6 +10,10 @@ Canada:
 * [iAdvance IT](http://iAdvanceIT.ca) (Ontario)
 * [Clicpomme](http://www.Clicpomme.com) (Québec)
 
+Czech Republic
+
+* [Etnetera Logicworks, s.r.o.](https://logicworks.cz) (Prague)
+
 Finland:
 * [mcare pro Oy](https://www.mcare.pro)
 
