@@ -16,14 +16,17 @@ See [[Demonstration Setup]] for a walk-through of setting up a functional Munki 
 * Munki 2.x supports Mac OS X 10.6 – 10.11.x
 * Munki 2.3.1 or higher is recommended for use with OS X 10.11 and macOS 10.12.
 * Munki 3.0-3.5.x supports OS X 10.8 and higher.
-* Munki 3.6 will drop support for Mac OS X 10.8 and 10.9, and is supported on 10.10-10.14.
+* Munki 3.6 drops support for OS X 10.8 and 10.9, and is supported on macOS 10.10-10.14.
+* Munki 3.6.3 or later is recommended for macOS 10.15.
+* Munki 4 (currently unreleased) will be supported on macOS 10.10-10.15.
 
 #### Requirements:
 
 ##### Python
 
-Munki requires Python 2.5 or higher with Objective-C Python bindings, which is included by default in macOS. 
+Munki versions 1-3 require Python 2.5 or higher with Objective-C Python bindings, which is included by default in macOS.
 To see how to report cases where Python dependencies are broken, see [[Report Broken Client]].
+Munki 4 includes its own Python interpreter with all required dependencies.
 
 ##### Web server
 
