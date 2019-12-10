@@ -18,7 +18,7 @@ See [[Demonstration Setup]] for a walk-through of setting up a functional Munki 
 * Munki 3.0-3.5.x supports OS X 10.8 and higher.
 * Munki 3.6 drops support for OS X 10.8 and 10.9, and is supported on macOS 10.10-10.14.
 * Munki 3.6.3 or later is recommended for macOS 10.15.
-* Munki 4 (currently unreleased) will be supported on macOS 10.10-10.15.
+* Munki 4 is supported on macOS 10.10-10.15.
 
 #### Requirements:
 
