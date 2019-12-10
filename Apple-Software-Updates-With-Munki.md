@@ -98,7 +98,7 @@ Due to changes in how the `/usr/sbin/softwareupdate` tool works in OS X 10.9 and
 
 As an alternative to managing this preference with MCX or configuration profiles, consider just directly setting your desired `CatalogURL` in `/Library/Preferences/com.apple.SoftwareUpdate.plist`.
 
-#### macOS 10.11 (El Capitan)and later notes
+#### macOS 10.11 (El Capitan) and later notes
 
 Due to changes in how the `/usr/sbin/softwareupdate` tool works in OS X 10.11 and later, it is no longer recommended to set SoftwareUpdateServerURL in Munki's preferences. Instead you should just allow Munki to use whatever Apple Software Update is using "normally" -- either the system defaults, or a CatalogURL value set in the com.apple.SoftwareUpdate preferences domain.
 
