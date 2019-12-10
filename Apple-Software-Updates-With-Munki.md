@@ -44,6 +44,37 @@ In order to prevent such a blackout the admin has two options:
 
 For additional notes on the `apple_item` key see [this section](https://github.com/munki/munki/wiki/Installing-OS-X#pkginfo-notes) of the Munki wiki.
 
+#### Apple Update Metadata
+
+Munki supports admin-provided additional metadata for Apple updates, which allows admins to better control the timing and conditions of Apple updates.  **Adding metadata information for an Apple update cannot cause Munki to offer any update Apple Software Update will not offer.** It can only change *how* the update, if available from Apple Software Update, is installed. It can allow Munki to install an Apple update in an unattended manner; it can require a logout or restart even if the update normally would not require these, or it can be force installed after a certain date. Again, if Software Update is not offering the item to the client, Apple Update Metadata cannot force it to do so.
+
+More info on Apple Update Metadata is [[Pkginfo For Apple Software Updates|Pkginfo-For-Apple-Software-Updates]].
+
+#### Unattended Apple Updates
+
+The most common use for Apple Update Metadata has been to mark updates as unattended so that Munki will install them in the background.
+
+With the 2.5.0 release of the Munki tools (and on OS X Yosemite or later), setting UnattendedAppleUpdates to true in Munki's preferences will cause Munki to automatically install all possible Apple updates in the background without notifying the user, such as iTunes, Safari, and Command Line Tools updates.  Updates requiring a reboot will be ignored by this setting, and blocking applications are automatically extracted from the update's distribution file.  This generally alleviates the need to create the metadata specified above unless there is a need for using `force_install_by_date`
+
+```xml
+<key>UnattendedAppleUpdates</key>
+<true/>
+```
+
+#### Using the Munki tools only to install Apple Software Updates
+
+You can use the Munki tools without any Munki repository to install Apple updates. In /Library/Preferences/ManagedPreferences.plist, set `AppleSoftwareUpdatesOnly` to True. 
+
+```bash
+defaults write /Library/Preferences/ManagedInstalls AppleSoftwareUpdatesOnly -bool True
+```
+
+managedsoftwareupdate will then not request a manifest and catalog(s) from a Munki server, but will proceed directly to checking for (and possibly installing) Apple Software Updates.
+
+Apple Update Metadata functionality is not available with this configuration, since the additional metadata is stored in a Munki repo.
+
+### OS-specific notes
+
 #### Pre-10.11 notes (10.10 and below)
 
 For OS X versions prior to 10.11, you may also direct Munki to use a different Apple Software Update server (for example, one you host internally) by setting the SoftwareUpdateServerURL key in Munki's preferences to the appropriate CatalogURL:
@@ -74,32 +105,3 @@ Due to changes in how the `/usr/sbin/softwareupdate` tool works in OS X 10.11 an
 With the 2.8.0 release of the Munki tools, the SoftwareUpdateServerURL, if set, will be _ignored_ under 10.11+.
 
 Unlike with earlier versions of macOS/OS X, under macOS 10.11+, due to the changed implementation, it's fine to manage com.apple.SoftwareUpdate's CatalogURL using a configuration profile (or MCX!).
-
-#### Apple Update Metadata
-
-Munki supports admin-provided additional metadata for Apple updates, which allows admins to better control the timing and conditions of Apple updates.  **Adding metadata information for an Apple update cannot cause Munki to offer any update Apple Software Update will not offer.** It can only change *how* the update, if available from Apple Software Update, is installed. It can allow Munki to install an Apple update in an unattended manner; it can require a logout or restart even if the update normally would not require these, or it can be force installed after a certain date. Again, if Software Update is not offering the item to the client, Apple Update Metadata cannot force it to do so.
-
-More info on Apple Update Metadata is [[Pkginfo For Apple Software Updates|Pkginfo-For-Apple-Software-Updates]].
-
-#### Unattended Apple Updates
-
-The most common use for Apple Update Metadata has been to mark updates as unattended so that Munki will install them in the background.
-
-With the 2.5.0 release of the Munki tools (and on OS X Yosemite or later), setting UnattendedAppleUpdates to true in Munki's preferences will cause Munki to automatically install all possible Apple updates in the background without notifying the user, such as iTunes, Safari, and Command Line Tools updates.  Updates requiring a reboot will be ignored by this setting, and blocking applications are automatically extracted from the update's distribution file.  This generally alleviates the need to create the metadata specified above unless there is a need for using `force_install_by_date`
-
-```xml
-<key>UnattendedAppleUpdates</key>
-<true/>
-```
-
-#### Using the Munki tools only to install Apple Software Updates
-
-You can use the Munki tools without any Munki repository to install Apple updates. In /Library/Preferences/ManagedPreferences.plist, set `AppleSoftwareUpdatesOnly` to True. 
-
-```bash
-defaults write /Library/Preferences/ManagedInstalls AppleSoftwareUpdatesOnly -bool True
-```
-
-managedsoftwareupdate will then not request a manifest and catalog(s) from a Munki server, but will proceed directly to checking for (and possibly installing) Apple Software Updates.
-
-Apple Update Metadata functionality is not available with this configuration, since the additional metadata is stored in a Munki repo.
