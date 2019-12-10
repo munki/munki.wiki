@@ -1,6 +1,6 @@
 ## Munki 4
 
-Munki 4 is an upcoming release of the Munki tools. Anticipated release is late 2019 or early 2020.
+Munki 4 is an upcoming release of the Munki tools. Planned release date is December 10, 2019.
 
 All of the command-line tools have been converted to be compatible with Python 3, and a Python 3 interpreter is included with Munki 4. This is a major architectural change for Munki, and so the major version has been incremented to help bring attention to this.
 
