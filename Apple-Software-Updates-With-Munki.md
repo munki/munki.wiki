@@ -92,13 +92,13 @@ defaults write /Library/Preferences/ManagedInstalls SoftwareUpdateServerURL "htt
 
 (Beginning with OS X 10.11, setting this value is not currently recommended)
 
-#### Mavericks and Yosemite notes
+#### Mavericks (macOS 10.9) and Yosemite (macOS 10.10) notes
 
 Due to changes in how the `/usr/sbin/softwareupdate` tool works in OS X 10.9 and 10.10, you may have unexpected/undesirable results if you use MCX or configuration profiles to manage the `CatalogURL` in `com.apple.SoftwareUpdate`. See this discussion: https://groups.google.com/d/topic/munki-dev/fxnOkoweSIo/discussion
 
 As an alternative to managing this preference with MCX or configuration profiles, consider just directly setting your desired `CatalogURL` in `/Library/Preferences/com.apple.SoftwareUpdate.plist`.
 
-#### El Capitan+ notes
+#### macOS 10.11 (El Capitan)and later notes
 
 Due to changes in how the `/usr/sbin/softwareupdate` tool works in OS X 10.11 and later, it is no longer recommended to set SoftwareUpdateServerURL in Munki's preferences. Instead you should just allow Munki to use whatever Apple Software Update is using "normally" -- either the system defaults, or a CatalogURL value set in the com.apple.SoftwareUpdate preferences domain.
 
