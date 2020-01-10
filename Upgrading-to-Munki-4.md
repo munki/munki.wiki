@@ -1,5 +1,3 @@
-(This documentation refers to a currently unreleased version of Munki. Some of the things referenced here are planned to exist, but may not yet!)
-
 ### Introduction
 
 Upgrading to Munki 4 is easy. You don't have to make any changes on your server if you are currently supporting clients running Munki 3.
