@@ -6,7 +6,7 @@ Munki 4 ships with its own Python 3 interpreter, currently based on the Python.o
 
 You may find you need additional Python modules to be installed -- especially if you use third-party [repo plugins](Repo-Plugins) or [middleware](Middleware).
 
-The maintainers of the Munki project want to be slow, cautious, and conservative about what Python modules are included in the "official" Munki distribution, as it puts them on the hook to keep them updated and to answer support questions for modules they may not even use. It's possible, even likely, over time that additional modules _will_ be added to the set in the "official" Munki distribution, but if you need certain modules, you should not (and do not have to) wait to see if those modules are included by default.
+The maintainers of the Munki project want to be slow, cautious, and conservative about what Python modules are included in the "official" Munki distribution, as it puts them on the hook to keep them updated and to answer support questions for modules they may not even use. It's possible, even likely, over time that additional modules _will_ be added to the set in the "official" Munki distribution, but if you need certain modules, you should not (and do not have to) wait for those modules to be included in the Python bundled with Munki 4.
 
 ### Customization options
 
