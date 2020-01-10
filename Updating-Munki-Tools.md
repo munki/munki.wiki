@@ -100,6 +100,7 @@ If a managed_installs in a manifest specified only "munki-app", munki-app, munki
 Extracting the component packages from the distribution package might look like:
 
 ```bash
+#### Expand the distribution package
 $ pkgutil --expand munkitools-4.0.1.3899.pkg munkitools_pkg
 $ cd munkitools_pkg
 $ ls
@@ -107,6 +108,8 @@ Distribution				munkitools_core-4.0.1.3899.pkg
 munkitools_admin-4.0.1.3899.pkg		munkitools_launchd-3.0.3265.pkg
 munkitools_app-5.1.0.3899.pkg		munkitools_no_python-4.0.1.3899.pkg
 munkitools_app_usage-4.0.1.3899.pkg	munkitools_python-3.7.4.pkg
+
+#### Convert the expanded subpackages back to flat packages
 $ pkgutil --flatten munkitools_admin-4.0.1.3899.pkg ../munkitools_admin-4.0.1.3899.pkg
 $ pkgutil --flatten munkitools_app-5.1.0.3899.pkg ../munkitools_app-5.1.0.3899.pkg
 $ pkgutil --flatten munkitools_app_usage-4.0.1.3899.pkg ../munkitools_app_usage-4.0.1.3899.pkg
@@ -121,7 +124,8 @@ munkitools_admin-4.0.1.3899.pkg		munkitools_launchd-3.0.3265.pkg
 munkitools_app-5.1.0.3899.pkg		munkitools_no_python-4.0.1.3899.pkg
 munkitools_app_usage-4.0.1.3899.pkg	munkitools_python-3.7.4.pkg
 munkitools_core-4.0.1.3899.pkg
-#### import the extracted subpackages we want
+
+#### Import the extracted subpackages we want
 $ munkiimport munkitools_admin-4.0.1.3899.pkg
 $ munkiimport munkitools_app-5.1.0.3899.pkg
 $ munkiimport munkitools_app_usage-4.0.1.3899.pkg
