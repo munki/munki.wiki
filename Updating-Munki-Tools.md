@@ -2,11 +2,11 @@ _Options for updating Munki tools on client machines_
 
 ### tl;dr:
 
-Use AutoPkg and run the munkitools3.munki recipe.
+Use AutoPkg and run the munkitools4.munki recipe.
 
 ### Details
 
-The Munki tools are distributed as a distribution package, which contains four component packages. This enables several things for the Munki admin:
+The Munki tools are distributed as a distribution package, which contains multiple component packages. This enables several things for the Munki admin:
 
 1. Admins can choose to install only a subset of the Munki tools; for example, they can choose to *not* install the Munki admin tools (makecatalogs, makepkginfo, munkiimport) on most client machines (though doing so is probably not worth the effort).
 1. If you have customized or replaced the launchd jobs used by Munki, you can upgrade to newer tools without having your changes overwritten, by choosing not to install the launchd jobs that are included with the munkitools pkg.
@@ -60,36 +60,50 @@ All of these require installing only a subset of the packages included in the di
 
 An easier approach is to extract the component pkgs from the distribution pkg, and then import each component pkg seperately.  
 
-You can create pkginfo items for munki-core, munki-admin, munki-app, munki-launchd and use Munki's dependency relationships to ensure everything needed gets installed and that reboots are enforced only when necessary.
+You can create pkginfo items for munki-core, munki-admin, munki-app, munki-launchd, munki-app_usage and munki-python and use Munki's dependency relationships to ensure everything needed gets installed and that reboots are enforced only when necessary.
 
 <table>
+  <tr><td>munki-python</td><td>unattended_install: True</td>
+  <tr><td>munki-launchd</td><td>RestartAction: RequireRestart</td><td></td></tr>
+  <tr><td>munki-core</td><td>unattended_install: True</td><td>requires: munki-python, munki-launchd</td></tr>
   <tr><td>munki-app</td><td>unattended_install: True</td><td>requires: munki-core</td></tr>
   <tr><td>munki-admin</td><td>unattended_install: True</td><td>requires: munki-core</td></tr>
-  <tr><td>munki-core</td><td>unattended_install: True</td><td>requires: munki-launchd</td></tr>
-  <tr><td>munki-launchd</td><td>RestartAction: RequireRestart</td><td></td></tr>
+  <tr><td>munki-app_usage</td><td>unattended_install: True</td><td>requires: munki-core</td></tr>
 </table>
 
-If a managed_installs in a manifest specified only "munki-app", munki-app, munki-core, and munki-launchd would be installed. For future updates, as long as munki-launchd hasn't changed, the updates would happen as unattended installs.  If a future update included an updated munki-launchd, the unattended_install would be invalidated, and a reboot would be needed, meaning the update would either wait until all users were logged out, or for a user to initiate the update via Managed Software Center.
+If a managed_installs in a manifest specified only "munki-app", munki-app, munki-core, munki-launchd and munki-python would be installed. For future updates, as long as munki-launchd hasn't changed, the updates would happen as unattended installs.  If a future update included an updated munki-launchd, the unattended_install would be invalidated, and a reboot would be needed, meaning the update would either wait until all users were logged out, or for a user to initiate the update via Managed Software Center.
 
 Extracting the component packages from the distribution package might look like:
 
 ```bash
-% pkgutil --expand munkitools-2.8.0.2810.pkg munkitools_pkg
-% cd munkitools_pkg
-% ls
-Distribution                      munkitools_app-4.2.2759.pkg       munkitools_launchd-2.0.0.1969.pkg
-munkitools_admin-2.8.0.2810.pkg   munkitools_core-2.8.0.2810.pkg
-% pkgutil --flatten munkitools_app-4.2.2759.pkg ../munkitools_app-4.2.2759.pkg
-% pkgutil --flatten munkitools_launchd-2.0.0.1969.pkg ../munkitools_launchd-2.0.0.1969.pkg
-% pkgutil --flatten munkitools_admin-2.8.0.2810.pkg ../munkitools_admin-2.8.0.2810.pkg
-% pkgutil --flatten munkitools_core-2.8.0.2810.pkg ../munkitools_core-2.8.0.2810.pkg
-% cd ..
-% ls munkitools_*.pkg
-munkitools_admin-2.8.0.2810.pkg   munkitools_app-4.2.2759.pkg       munkitools_core-2.8.0.2810.pkg    munkitools_launchd-2.0.0.1969.pkg
-% munkiimport munkitools_admin-2.8.0.2810.pkg
-<snip>
-% munkiimport munkitools_app-4.2.2759.pkg
-<etc>
+$ pkgutil --expand munkitools-4.0.1.3899.pkg munkitools_pkg
+$ cd munkitools_pkg
+$ ls
+Distribution				munkitools_core-4.0.1.3899.pkg
+munkitools_admin-4.0.1.3899.pkg		munkitools_launchd-3.0.3265.pkg
+munkitools_app-5.1.0.3899.pkg		munkitools_no_python-4.0.1.3899.pkg
+munkitools_app_usage-4.0.1.3899.pkg	munkitools_python-3.7.4.pkg
+$ pkgutil --flatten munkitools_admin-4.0.1.3899.pkg ../munkitools_admin-4.0.1.3899.pkg
+$ pkgutil --flatten munkitools_app-5.1.0.3899.pkg ../munkitools_app-5.1.0.3899.pkg
+$ pkgutil --flatten munkitools_app_usage-4.0.1.3899.pkg ../munkitools_app_usage-4.0.1.3899.pkg
+$ pkgutil --flatten munkitools_core-4.0.1.3899.pkg ../munkitools_core-4.0.1.3899.pkg
+$ pkgutil --flatten munkitools_launchd-3.0.3265.pkg ../munkitools_launchd-3.0.3265.pkg
+#### odds are you don't actually want the no_python pkg, but listed here for completeness ####
+$ pkgutil --flatten munkitools_no_python-4.0.1.3899.pkg ../munkitools_no_python-4.0.1.3899.pkg
+$ pkgutil --flatten munkitools_python-3.7.4.pkg ../munkitools_python-3.7.4.pkg
+$ cd ..
+$ ls munkitools_*.pkg
+munkitools_admin-4.0.1.3899.pkg		munkitools_launchd-3.0.3265.pkg
+munkitools_app-5.1.0.3899.pkg		munkitools_no_python-4.0.1.3899.pkg
+munkitools_app_usage-4.0.1.3899.pkg	munkitools_python-3.7.4.pkg
+munkitools_core-4.0.1.3899.pkg
+#### import the extracted subpackages we want
+$ munkiimport munkitools_admin-4.0.1.3899.pkg
+$ munkiimport munkitools_app-5.1.0.3899.pkg
+$ munkiimport munkitools_app_usage-4.0.1.3899.pkg
+$ munkiimport munkitools_core-4.0.1.3899.pkg
+$ munkitools_launchd-3.0.3265.pkg
+$ munkitools_python-3.7.4.pkg
 ```
 
 #### Easiest approach
@@ -99,10 +113,10 @@ The easiest approach is to use AutoPkg: https://github.com/autopkg/autopkg
 Once you've installed the Munkitools recipes (hint: `autopkg repo-add recipes`) you can simply do
 
 ```
-autopkg run munkitools3.munki
+autopkg run munkitools4.munki
 ```
 
-to import the Munki 3 tools into your Munki repo.
+to import the Munki 4 tools into your Munki repo.
 
 ### Conclusion
 
