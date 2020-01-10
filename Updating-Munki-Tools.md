@@ -10,6 +10,7 @@ The Munki tools are distributed as a distribution package, which contains multip
 
 1. Admins can choose to install only a subset of the Munki tools; for example, they can choose to *not* install the Munki admin tools (makecatalogs, makepkginfo, munkiimport) on most client machines (though doing so is probably not worth the effort).
 1. If you have customized or replaced the launchd jobs used by Munki, you can upgrade to newer tools without having your changes overwritten, by choosing not to install the launchd jobs that are included with the munkitools pkg.
+1. You can elect to not import/install Munki's embedded Python and use a different Python install you manage.
 1. In many cases, you can update the Munki tools silently in the background without needing a restart. As long as the launchd subpackage has not changed, no reboot is required.
 
 All of these require installing only a subset of the packages included in the distribution package. There are a few approaches to accomplishing that:
