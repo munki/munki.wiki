@@ -14,7 +14,7 @@ The Munki tools are distributed as a distribution package, which contains multip
 
 All of these require installing only a subset of the packages included in the distribution package. There are a few approaches to accomplishing that:
 
-1. Using installer's ChoiceChangesXML files and Munki's support for embedding them into pkginfo. You could, for example, use the following installer_choices_xml to install only the core tools and Managed Software Center.app; skipping the install of the admin tools and the launchd plists:
+1. Using installer's ChoiceChangesXML files and Munki's support for embedding them into pkginfo. You could, for example, use the following installer_choices_xml to install only the core tools, Python, and Managed Software Center.app; skipping the install of the admin tools, the app_usage tools and the launchd plists:
 
     ```xml
     <key>installer_choices_xml</key>
@@ -51,6 +51,30 @@ All of these require installing only a subset of the packages included in the di
             <key>choiceIdentifier</key>
             <string>launchd</string>
         </dict>
+        <dict>
+            <key>attributeSetting</key>
+            <integer>0</integer>
+            <key>choiceAttribute</key>
+            <string>selected</string>
+            <key>choiceIdentifier</key>
+            <string>app_usage</string>
+        </dict>
+        <dict>
+            <key>attributeSetting</key>
+            <integer>1</integer>
+            <key>choiceAttribute</key>
+            <string>selected</string>
+            <key>choiceIdentifier</key>
+            <string>python</string>
+        </dict>
+        <dict>
+            <key>attributeSetting</key>
+            <integer>0</integer>
+            <key>choiceAttribute</key>
+            <string>selected</string>
+            <key>choiceIdentifier</key>
+            <string>no_python</string>
+        </dict>
     </array>
     ```
 
@@ -63,7 +87,7 @@ An easier approach is to extract the component pkgs from the distribution pkg, a
 You can create pkginfo items for munki-core, munki-admin, munki-app, munki-launchd, munki-app_usage and munki-python and use Munki's dependency relationships to ensure everything needed gets installed and that reboots are enforced only when necessary.
 
 <table>
-  <tr><td>munki-python</td><td>unattended_install: True</td>
+  <tr><td>munki-python</td><td>unattended_install: True</td><td></td></tr>
   <tr><td>munki-launchd</td><td>RestartAction: RequireRestart</td><td></td></tr>
   <tr><td>munki-core</td><td>unattended_install: True</td><td>requires: munki-python, munki-launchd</td></tr>
   <tr><td>munki-app</td><td>unattended_install: True</td><td>requires: munki-core</td></tr>
@@ -116,7 +140,7 @@ Once you've installed the Munkitools recipes (hint: `autopkg repo-add recipes`) 
 autopkg run munkitools4.munki
 ```
 
-to import the Munki 4 tools into your Munki repo.
+to import the Munki 4 tools into your Munki repo. This recipe does the hard/tedious work of extracting the component packages and importing them with the correct interdependencies.
 
 ### Conclusion
 
