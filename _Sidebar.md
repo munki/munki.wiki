@@ -128,7 +128,7 @@
   - [Office 2011 updates](Munki-And-Office-2011-Updates)
   - [Office 2016](Munki-And-Office-2016)
 - [[Xcode]]
-- [Installing OS X with Munki](Installing-OS-X)
+- [Installing macOS with Munki](Installing-macOS)
 - [[Updating Munki Tools]]
 
 ### Legacy Documentation
