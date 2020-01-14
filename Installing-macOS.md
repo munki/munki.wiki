@@ -1,7 +1,7 @@
 _Packaging the OS X installer for use with Munki_
 
-### Munki 3 note
-Munki 3 provides a "native" option: see [[macOS Installer Application support]]. Use this native support for upgrading to Sierra or later with Munki 3 or later. The remainder of this document is for historical record, or for those still running Munki 2 and/or "upgrading" to a release of macOS older than 10.12.
+### Munki 3+ note
+Munki 3 and later provide a "native" option: see [[macOS Installer Application support]]. Use this native support for upgrading to Sierra or later with Munki 3 or later. The remainder of this document is for historical record, or for those still running Munki 2 and/or "upgrading" to a release of macOS older than 10.12.
 
 ### Introduction
 
