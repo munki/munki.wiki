@@ -31,13 +31,15 @@ Munki can be configured to check for and install Apple software updates; in that
 
 #### Server troubleshooting
 
-The Munki client talks to the Munki server via normal web protocols -- you may be able to troubleshoot by using a web browser to download the same info:
+The Munki client talks to the Munki server via normal web protocols -- you may be able to troubleshoot by using a web browser to download the same info from the relevant URLs:
 
-http://yourmunkiserver/repo/manifests/name_of_client_manifest
+```
+http://(yourmunkiserver)/repo/manifests/name_of_client_manifest
 
-http://yourmunkiserver/repo/catalogs/production
+http://(yourmunkiserver)/repo/catalogs/production
 
-http://yourmunkiserver/repo/catalogs/testing
+http://(yourmunkiserver)/repo/catalogs/testing
+```
 
 #### Still stuck?
 Ask for help here: http://groups.google.com/group/munki-discuss
