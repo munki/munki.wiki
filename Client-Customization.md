@@ -2,6 +2,7 @@
 
 Managed Software Center can be customized for your organization. Further, you can customize it per site, workgroup, or even user. Customization requires some familiarity with basic web development tools and techniques.
 
+
 ### Details
 
 Most of what Managed Software Center displays is within a WebKit WebView. The views are generated dynamically, combining HTML templates with live data and static resources (images, CSS, JavaScript).
@@ -11,6 +12,15 @@ The default templates are in `Managed Software Center.app/Contents/Resources/tem
 One approach to customization would be to replace some of these files and (optionally) add additional files to these directories. You'd have to be certain to re-do your modifications each time Managed Software Center.app was updated, so that might be a tedious method of customization.
 
 Instead, you can create one or more zip archives of your desired customization files and make them available at a URL, typically in your Munki repo. `managedsoftwareupdate` will attempt to download any client customization resources when it runs; Managed Software Center.app will use any custom resources downloaded by `managedsoftwareupdate`.
+
+#### Enable the HTML Web Inspector
+
+For debugging you can activate the Web Inspector in the Managed Software Center.
+
+Enter this in Terminal:
+`defaults write com.googlecode.munki.ManagedSoftwareCenter developerExtrasEnabled -bool YES`
+
+Now open MSC.app. Go to the product page you are debugging. Control-click inside the WebView and choose "Inspect Element" from the pop-up menu. You'll get a Safari-style Web Inspector to debug the HTML.
 
 #### Customization overview
 
