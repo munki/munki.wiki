@@ -10,7 +10,7 @@ You can also build a Munki installer package yourself.
 
 #### Requirements
 
-* Xcode -- the current build scripts are known to work under Xcode 9.x and Xcode 10.2. Building older versions of Munki might require older versions of Xcode.  
+* Xcode -- the current build scripts are known to work under Xcode 9, Xcode 10.2+, and Xcode 11. Building older versions of Munki might require older versions of Xcode.  
 * git (which you get for "free" when you install Xcode...)
 
 #### Procedure
