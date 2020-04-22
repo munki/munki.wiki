@@ -88,6 +88,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2014-2015
 [How Facebook uses IT automation to manage 16,000 MacBooks](https://www.cio.com/article/2948759/macbook/how-facebook-uses-it-automation-to-manage-16-000-macbooks.html)
 
+## Federation University (Australia)
+2018
+[Managed Software Center]
+
 ## First Baptist Rogers
 2017
 [What is Managed Software Center?](http://helpdesk.fbcrogers.org/mmsc/what-is-managed-software-center)
