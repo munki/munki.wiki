@@ -105,7 +105,7 @@ Do note that if a user ignores pending updates for too long (default: 3 days; ad
 
 #### Q: How does Munki determine if the correct version of an application is installed?
 
-**A**: If the path to the application appears in the "installs" array, Munki will first check that path.  If the application is found at the given path, its CFBundleShortVersionString string is checked.  If it matches what's listed in the the manifest, Munki knows the correct version is installed.  If the application isn't found at the given path, LaunchServices and Spotlight are consulted to gather a list of all installed applications.  If the application is listed with the correct version number, Munki knows the correct version is installed.  If it's not listed, or it has an earlier version number, Munki knows the application must be installed.
+**A**: If the path to the application appears in the "installs" array, Munki will first check that path.  If the application is found at the given path, its CFBundleShortVersionString string is checked.  If it matches what's listed in the manifest, Munki knows the correct version is installed.  If the application isn't found at the given path, LaunchServices and Spotlight are consulted to gather a list of all installed applications.  If the application is listed with the correct version number, Munki knows the correct version is installed.  If it's not listed, or it has an earlier version number, Munki knows the application must be installed.
 
 If there is no "installs" list, Munki relies on package receipts listed in the "receipts" array to determine installation status.
 
