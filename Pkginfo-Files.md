@@ -560,7 +560,7 @@ Using an additional key in the pkginfo file, admins can designate installs/updat
 
 The pkginfo key, **force_install_after_date**, is a date value expressed in the following format: `yyyy-mm-ddThh:mm:ssZ`. For example, August 3rd 2017 at 1PM would be set like this:
 
-```plist
+```xml
 <key>force_install_after_date</key>
 <date>2017-08-03T13:00:00Z</date>
 ```
