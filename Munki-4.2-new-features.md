@@ -36,5 +36,6 @@ If the user clicks "Skip these updates", any Apple updates that require a restar
 
 ![](images/munki4.2-4.png)
 
+## Additional update encouragement
 
- 
+## More aggressive update notifications
