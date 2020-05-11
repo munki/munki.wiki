@@ -2,6 +2,11 @@
 
 New features introduced in Munki 4.2
 
+* [Manual Apple Updates](#manual-apple-updates)
+* [Additional update encouragement](#additional-update-encouragement)
+* [More aggressive update notifications](#more-aggressive-update-notifications)
+* [New AggressiveUpdateNotificationDays preference](#new-aggressiveupdatenotificationdays-preference)
+
 # Details
 
 ## Manual Apple Updates
@@ -55,3 +60,13 @@ Note that the Quit button is disabled. After a five-second delay, it is enabled 
 ![](https://github.com/munki/munki/wiki/images/munki4.2-8.png)
 
 ## More aggressive update notifications
+
+If one or more updates has been pending for a long time (again, the default is 14 days), when managedsoftwareupdate triggers Managed Software Center to notify about pending updates, the app will switch to a mode that makes it difficult to ignore.
+
+![](https://github.com/munki/munki/wiki/images/munki4.2-9.png)
+
+In this mode, access to the Command-Tab task switcher and Dock is removed, the ability to click other applications to switch to them is blocked; force-quit is blocked, and several other items in the Apple menu are disabled. The user is highly encouraged to interact with Managd Software Center.app. The rest of the behavior is as described in  [Additional update encouragement](#additional-update-encouragement).
+
+## New AggressiveUpdateNotificationDays preference
+
+The more aggressive update behaviors by default begin when one or more updates have been pending for more than 14 days. Munki admins can control this behavior by setting the new AggressiveUpdateNotificationDays preference. This should be an integer representing the number of days after which pending updates should trigger the more aggressive behavior. Set it to 0 to never trigger the aggressive behavior.
