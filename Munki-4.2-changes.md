@@ -5,6 +5,7 @@ Changes introduced in Munki 4.2
 # Contents
 
 * [Manual Apple Updates](#manual-apple-updates)
+* [force_install_after_date for Apple Updates](force_install_after_date-for-apple-updates)
 * [Additional update encouragement](#additional-update-encouragement)
 * [More aggressive update notifications](#more-aggressive-update-notifications)
 * [AggressiveUpdateNotificationDays preference](#aggressiveupdatenotificationdays-preference)
@@ -46,6 +47,10 @@ If the user is unable to install the updates (because he or she is not an admin 
 If the user clicks "Skip these updates", any Apple updates that require a restart are removed from the list of pending updates:
 
 ![](https://github.com/munki/munki/wiki/images/munki4.2-4.png)
+
+## force_install_after_date for Apple Updates
+
+Since we are no longer using `softwareupdate` to install Apple updates that require a restart on macOS Mojave and later, any Apple update metadata-provided `force_install_after_date` info will be ignored on macOS Mojave and later.
 
 ## Additional update encouragement
 
