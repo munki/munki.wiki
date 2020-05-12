@@ -97,3 +97,7 @@ There are two preference domains and keys that affect this functionality:
 | com.apple.appstore       | restrict-store-require-admin-to-install           | Boolean |
 
 If either is set to true, non-admins will not be able to install Apple updates, nor will they be able to install software from the App Store. Not managing these, or setting them to false, allows non-admins to install from both sources. (Yes, despite the two different preference domains and the names of the keys, these keys appear to function identically and affect both Software Update installs _and_ App Store installs. File bugs with Apple if you think this behavior should change.)
+
+See also:  
+https://developer.apple.com/documentation/devicemanagement/appstore  
+https://developer.apple.com/documentation/devicemanagement/softwareupdate
