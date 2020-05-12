@@ -5,7 +5,7 @@ Changes introduced in Munki 4.2
 # Contents
 
 * [Manual Apple Updates](#manual-apple-updates)
-* [force_install_after_date for Apple Updates](force_install_after_date-for-apple-updates)
+* [force_install_after_date for Apple Updates](#force_install_after_date-for-apple-updates)
 * [Additional update encouragement](#additional-update-encouragement)
 * [More aggressive update notifications](#more-aggressive-update-notifications)
 * [AggressiveUpdateNotificationDays preference](#aggressiveupdatenotificationdays-preference)
