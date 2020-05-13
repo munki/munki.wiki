@@ -1,4 +1,5 @@
-Munki 5 is an upcoming release of the Munki tools.
+Munki 5 is an upcoming release of the Munki tools.  
+You can find a preview release here: https://github.com/munki/munki/releases
 
 The most important change in Munki 5 is [how it handles Apple software updates that require a restart](manual-apple-updates-in-munki-5) on macOS 10.14 and above.
 
