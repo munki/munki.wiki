@@ -35,3 +35,12 @@ See [[Repo Plugins]].
 
 * Support for macOS 10.8 and 10.9.
 
+## More information:
+* [[macOS Installer Application support]]
+* [[Authorized Restarts]]
+* [[Notification Center Support]]
+* [[Repo Plugins]]
+* [[Removal of Unused Software]]
+* [Featured Items](Featured-Items-in-Managed-Software-Center)
+* [[Allowing Untrusted Packages]]
+* [[Upgrading to Munki 3]]
