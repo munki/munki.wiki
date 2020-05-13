@@ -9,6 +9,16 @@
 * [[Release Notes]]
 * [[Roadmap]]
 
+### Munki 5
+* [Introduction](Munki-5-Information)
+* [Manual Apple Updates](#manual-apple-updates)
+* [force_install_after_date for Apple Updates](#force_install_after_date-for-apple-updates)
+* [Additional update encouragement](#additional-update-encouragement)
+* [More aggressive update notifications](#more-aggressive-update-notifications)
+* [AggressiveUpdateNotificationDays preference](#aggressiveupdatenotificationdays-preference)
+* [Additional changes](#additional-changes)
+* [Configuration profile notes](#configuration-profile-notes)
+
 ### Munki 4
 * [Introduction](Munki-4-Information)
 * [[About Munki 4's Embedded Python]]
