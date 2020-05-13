@@ -1,0 +1,5 @@
+In Munki 5, if one or more updates has been pending for a long time (the default is 14 days), when `managedsoftwareupdate` triggers Managed Software Center to notify about pending updates, the app will switch to a mode that makes it difficult to ignore.
+
+![](https://github.com/munki/munki/wiki/images/munki4.2-9.png)
+
+In this mode, access to the Command-Tab task switcher and Dock is removed, the ability to click other applications to switch to them is blocked; force-quit is blocked, and several other items in the Apple menu are disabled. The user is highly encouraged to interact with Managd Software Center.app. The rest of the behavior is as described in  [Additional update encouragement](munki-5-additional-update-encouragement).
