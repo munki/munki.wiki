@@ -8,7 +8,7 @@ Apple's `softwareupdate` tool, which Munki uses to install Apple software update
 
 These issues do not seem to occur if you use the System Preferences Software Update pane to install these updates.
 
-In Munki 4.2, Munki will no longer attempt to install macOS updates or Security Updates for macOS Mojave or later. Managed Software Center will direct users to use the System Preferences Software Update pane to install these updates.
+In Munki 5, Munki will no longer attempt to install macOS updates or Security Updates for macOS Mojave or later. Managed Software Center will direct users to use the System Preferences Software Update pane to install these updates.
 
 More specifically, on macOS Mojave and later, Munki will not install Apple software updates that require a restart. Other Apple software updates will be handled as they have been in previous Munki releases.
 
