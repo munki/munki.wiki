@@ -5,7 +5,7 @@ The most important change in Munki 5 is [how it handles Apple software updates t
 
 Munki 5 is intended to be supported on macOS 10.10 through macOS 10.15.
 
-More information about the changes in Munki 5:
+## More information:
 
 * [Manual Apple Updates](manual-apple-updates-in-Munki-5)
 * [force_install_after_date for Apple Updates](force_install_after_date-for-Apple-Updates-in-munki-5)
