@@ -7,7 +7,6 @@
 * [Frequently Asked Questions](FAQ)
 * [[Contributing to Munki]]
 * [[Release Notes]]
-* [[Roadmap]]
 
 ### Munki 5
 * [Introduction](Munki-5-Information)
