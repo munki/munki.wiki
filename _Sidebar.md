@@ -11,13 +11,13 @@
 
 ### Munki 5
 * [Introduction](Munki-5-Information)
-* [Manual Apple Updates](#manual-apple-updates)
-* [force_install_after_date for Apple Updates](#force_install_after_date-for-apple-updates)
-* [Additional update encouragement](#additional-update-encouragement)
-* [More aggressive update notifications](#more-aggressive-update-notifications)
-* [AggressiveUpdateNotificationDays preference](#aggressiveupdatenotificationdays-preference)
-* [Additional changes](#additional-changes)
-* [Configuration profile notes](#configuration-profile-notes)
+* [Manual Apple Updates](munki-5-manual-apple-updates)
+* [force_install_after_date for Apple Updates](munki-5-force_install_after_date-for-apple-updates)
+* [Additional update encouragement](munki-5-additional-update-encouragement)
+* [Aggressive update notifications](munki-5-aggressive-update-notifications)
+* [AggressiveUpdateNotificationDays preference](munki-5-aggressiveupdatenotificationdays-preference)
+* [[Additional Munki 5 changes]]
+* [[Configuration profile notes]]
 
 ### Munki 4
 * [Introduction](Munki-4-Information)
