@@ -15,3 +15,5 @@ If there are pending updates even older (the default age is 14 days), if the use
 Note that the Quit button is disabled. After a five-second delay, it is enabled again:
 
 ![](https://github.com/munki/munki/wiki/images/munki4.2-8.png)
+
+The timing of this more insistent alert is controlled by the [[AggressiveUpdateNotificationDays preference]].
