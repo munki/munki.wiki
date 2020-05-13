@@ -22,7 +22,7 @@ If the user clicks "Update All", he or she is presented with this alert, directi
 
 If he or she clicks "Install now", Managed Software Center attempts to launch System Preferences and display the Software Update pane. It's up to the user to follow through and actually install any pending Apple updates. managedsoftwareupdate is also configured to install the remaining displayed updates after the Mac restarts.
 
-This, of course, requires that the user is actually able to install the updates. By default in recent macOS releases, even non-admins can install Apple updates using the Software Update pane, but this ability can be restricted with configuration profiles. See [Configuration profile notes](#configuration-profile-notes) for additional information.
+This, of course, requires that the user is actually able to install the updates. By default in recent macOS releases, even non-admins can install Apple updates using the Software Update pane, but this ability can be restricted with configuration profiles. See [softwareupdate and configuration profile notes](softwareupdate-and-configuration-profile-notes) for additional information.
 
 If the user is unable to install the updates (because he or she is not an admin user, and a configuration profile that restrict these installs is present), a different alert is presented:
 
