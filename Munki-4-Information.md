@@ -12,7 +12,7 @@ If you use custom [[Repo Plugins]] or [[Middleware]], do not upgrade to Munki 4 
 ### What happened to Munki 3.7?
 The first few betas were released as Munki 3.7 betas before the decision was made to number this release as 4.0.
 
-More info:
+## More information:
 
 * [[About Munki 4's Embedded Python]]
 * [[Customizing Python for Munki 4]]
