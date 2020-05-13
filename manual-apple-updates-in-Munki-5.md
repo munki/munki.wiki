@@ -20,7 +20,7 @@ If the user clicks "Update All", he or she is presented with this alert, directi
 
 ![](https://github.com/munki/munki/wiki/images/munki4.2-2.png)
 
-If he or she clicks "Install now", Managed Software Center attempts to launch System Preferences and display the Software Update pane. It's up to the user to follow through and actually install any pending Apple updates.
+If he or she clicks "Install now", Managed Software Center attempts to launch System Preferences and display the Software Update pane. It's up to the user to follow through and actually install any pending Apple updates. managedsoftwareupdate is also configured to install the remaining displayed updates after the Mac restarts.
 
 This, of course, requires that the user is actually able to install the updates. By default in recent macOS releases, even non-admins can install Apple updates using the Software Update pane, but this ability can be restricted with configuration profiles. See [Configuration profile notes](#configuration-profile-notes) for additional information.
 
@@ -31,3 +31,5 @@ If the user is unable to install the updates (because he or she is not an admin 
 If the user clicks "Skip these updates", any Apple updates that require a restart are removed from the list of pending updates:
 
 ![](https://github.com/munki/munki/wiki/images/munki4.2-4.png)
+
+The user can then use the normal/previous methods of interacting with Managed Software Center to install these remaining updates.
