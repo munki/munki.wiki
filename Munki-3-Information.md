@@ -41,6 +41,4 @@ See [[Repo Plugins]].
 * [[Notification Center Support]]
 * [[Repo Plugins]]
 * [[Removal of Unused Software]]
-* [Featured Items](Featured-Items-in-Managed-Software-Center)
 * [[Allowing Untrusted Packages]]
-* [[Upgrading to Munki 3]]
