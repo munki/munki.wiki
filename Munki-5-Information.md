@@ -1,0 +1,1 @@
+Munki 5 is an upcoming release of the Munki tools.
