@@ -28,7 +28,6 @@
 ### Munki 3
 * [Introduction](Munki-3-Information)
 * [[macOS Installer Application support]]
-* [[Authorized Restarts]]
 * [[Notification Center Support]]
 * [[Repo Plugins]]
 * [[Removal of Unused Software]]
