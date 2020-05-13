@@ -17,7 +17,7 @@
 * [Aggressive update notifications](munki-5-aggressive-update-notifications)
 * [AggressiveUpdateNotificationDays preference](munki-5-aggressiveupdatenotificationdays-preference)
 * [[Additional Munki 5 changes]]
-* [[Configuration profile notes]]
+* [Configuration profile notes](softwareupdate-and-configuration-profile-notes)
 
 ### Munki 4
 * [Introduction](Munki-4-Information)
