@@ -2,4 +2,11 @@ In Munki 5, if one or more updates has been pending for a long time (the default
 
 ![](https://github.com/munki/munki/wiki/images/munki4.2-9.png)
 
-In this mode, access to the Command-Tab task switcher and Dock is removed, the ability to click other applications to switch to them is blocked; force-quit is blocked, and several other items in the Apple menu are disabled. The user is highly encouraged to interact with Managd Software Center.app. The rest of the behavior is as described in  [Additional update encouragement](munki-5-additional-update-encouragement).
+In this mode:
+* Access to the Command-Tab task switcher and Dock is removed
+* The ability to click other applications to switch to them is blocked
+* Other apps appear "grayed out"
+* Force-quit is blocked
+* Several other items in the Apple menu are disabled
+
+The user is highly encouraged to interact with Managd Software Center.app. The rest of the behavior is as described in  [Additional update encouragement](munki-5-additional-update-encouragement).
