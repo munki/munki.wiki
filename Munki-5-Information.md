@@ -5,6 +5,8 @@ The most important change in Munki 5 is [how it handles Apple software updates t
 
 Munki 5 is intended to be supported on macOS 10.10 through macOS 10.15.
 
+Like Munki 4, Munki 5 includes its own Python 3 interpreter by default, and is not dependent on Apple's included Python. See [[About Munki 4's Embedded Python]] and [[Customizing Python for Munki 4]] for more information on Munki's Python interpreter.
+
 ## More information:
 
 * [Manual Apple Updates](manual-apple-updates-in-Munki-5)
