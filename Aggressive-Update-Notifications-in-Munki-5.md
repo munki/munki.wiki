@@ -6,7 +6,7 @@ In this mode:
 * Only the Updates tab/view is available in Managed Software Center
 * Access to the Command-Tab task switcher and Dock is removed
 * The ability to click other applications to switch to them is blocked
-* Other apps appear "grayed out"
+* Other apps appear "grayed out"/disabled
 * Force-quit is blocked
 * Several other items in the Apple menu are disabled
 
