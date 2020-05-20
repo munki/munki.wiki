@@ -9,4 +9,4 @@ In this mode:
 * Force-quit is blocked
 * Several other items in the Apple menu are disabled
 
-The user is highly encouraged to interact with Managd Software Center.app. The rest of the behavior is as described in  [Additional update encouragement](https://github.com/munki/munki/wiki/additional-update-encouragement-in-munki-5).
+The user is highly encouraged to interact with Managd Software Center.app. The rest of the behavior is as described in  [Additional update encouragement](additional-update-encouragement-in-munki-5).
