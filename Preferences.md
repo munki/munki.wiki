@@ -39,6 +39,7 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 | Key | Type | Default | Description |
 | --- | -------- | ------- | ----------- |
 | AppleSoftwareUpdatesOnly | boolean | false | If true, only install updates from an Apple Software Update server. No Munki repository is needed or used.|
+| AggressiveUpdateNotificationDays| integer | 14 | Munki 5's more aggressive update behaviors begin when one or more updates have been pending for more than 14 days by default. Set it to 0 to never trigger the aggressive behavior.|
 | InstallAppleSoftwareUpdates | boolean | false | If true, install updates from an Apple Software Update server, in addition to "regular" Munki updates.|
 | UnattendedAppleUpdates | boolean | false | If true, updates that declare no "must-close" applications, or have one or more "must-close" applications, none of which is running, and do not require a logout or restart will be installed as part of a normal periodic background run without notifying the user. (OS X 10.10+, Munki 2.5+)|
 | (SoftwareUpdateServerURL) [Deprecated](https://github.com/munki/munki/wiki/Apple-Software-Updates-With-Munki#el-capitan-notes)| string |  | Catalog URL for Apple Software Updates. If undefined or empty, Munki will use the same catalog that the OS uses when you run Apple's Software Update application or call /usr/sbin/softwareupdate. |
