@@ -17,6 +17,7 @@
 * [AggressiveUpdateNotificationDays preference](aggressiveupdatenotificationdays-preference)
 * [[Additional Munki 5 changes]]
 * [Configuration profile notes](softwareupdate-and-configuration-profile-notes)
+* [Major macOS upgrade notes](major-macos-upgrade-notes)
 
 ### Munki 4
 * [Introduction](Munki-4-Information)
