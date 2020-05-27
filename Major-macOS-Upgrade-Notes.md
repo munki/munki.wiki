@@ -1,0 +1,18 @@
+If your machines are not running the latest major version of macOS -- for example, at the time of this writing, if you machines are running macOS Mojave -- when your users open the Software Update preferences pane, instead of seeing the updates applicable to the major version of macOS their machine is currently running, instead they may be presented with an "advertisement" to upgrade to the latest major macOS release.
+
+Clicking "Upgrade Now" causes the latest "Install macOS" application to be downloaded and launched.
+
+If you don't want your users to upgrade to the latest macOS yet, you currently have two options:
+
+1. Run a script that does `softwareupdate --ignore "macOS Catalina"` (as root/with `sudo`)
+1. Run your own internal softwareupdate server (or offer your own softwareupdate catalogs) that don't include the macOS Catalina item.
+
+macOS 10.15.5 and the late May Security Updates for 10.14 and 10.13 remove the `--ignore` option.
+
+macOS 10.16 is widely expected to remove the option to set a custom softwareupdate CatalogURL.
+
+This means your only remaining option might be user education -- begging them not to click "Upgrade Now" and training them to instead click the "Additional updates..." button to see the updates applicable to the currently installed version of macOS.
+
+See also:
+* https://derflounder.wordpress.com/2019/10/07/preventing-the-macos-catalina-upgrade-advertisement-from-appearing-in-the-software-update-preference-pane-on-macos-mojave/
+* https://babodee.wordpress.com/2020/04/16/apple-plans-on-removing-enterprise-options-for-macos-software-update/
