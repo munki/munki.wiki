@@ -1,5 +1,7 @@
 If your machines are not running the latest major version of macOS -- for example, at the time of this writing, if you machines are running macOS Mojave -- when your users open the Software Update preferences pane, instead of seeing the updates applicable to the major version of macOS their machine is currently running, instead they may be presented with an "advertisement" to upgrade to the latest major macOS release.
 
+![](https://github.com/munki/munki/wiki/images/macOS-Catalina-Upgrade-Now.jpg)
+
 Clicking "Upgrade Now" causes the latest "Install macOS" application to be downloaded and launched.
 
 To get to the updates applicable for the currently installed macOS, one must click the blue "More info.." link under an "Other updates are available" message.
