@@ -13,7 +13,7 @@ If you don't want your users to upgrade to the latest macOS yet (or via the Soft
 1. Run a script that does `softwareupdate --ignore "macOS Catalina"` (as root/with `sudo`)
 1. Run your own internal softwareupdate server (or offer your own softwareupdate catalogs) that don't include the macOS Catalina item.
 
-macOS 10.15.5 and the late May Security Updates for 10.14 and 10.13 remove the `--ignore` option.
+macOS 10.15.5 and Security Update 2020-003 for macOS Mojave and High Sierra remove the `--ignore` option.
 
 macOS 10.16 is widely expected to remove the option to set a custom softwareupdate CatalogURL.
 
@@ -22,5 +22,6 @@ This means your only remaining option might be user education -- begging them no
 (One other option might be to deploy something that blocks the "Install macOS" application from running, but done without care could lead to terrible user experience...)
 
 See also:
+* https://lapcatsoftware.com/articles/software-update.html
 * https://derflounder.wordpress.com/2019/10/07/preventing-the-macos-catalina-upgrade-advertisement-from-appearing-in-the-software-update-preference-pane-on-macos-mojave/
 * https://babodee.wordpress.com/2020/04/16/apple-plans-on-removing-enterprise-options-for-macos-software-update/
