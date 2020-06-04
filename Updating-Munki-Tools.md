@@ -131,8 +131,8 @@ $ munkiimport munkitools_admin-4.0.1.3899.pkg
 $ munkiimport munkitools_app-5.1.0.3899.pkg
 $ munkiimport munkitools_app_usage-4.0.1.3899.pkg
 $ munkiimport munkitools_core-4.0.1.3899.pkg
-$ munkitools_launchd-3.0.3265.pkg
-$ munkitools_python-3.7.4.pkg
+$ munkiimport munkitools_launchd-3.0.3265.pkg
+$ munkiimport munkitools_python-3.7.4.pkg
 ```
 
 #### Easiest approach
