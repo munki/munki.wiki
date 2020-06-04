@@ -18,6 +18,7 @@
 * [[Additional Munki 5 changes]]
 * [Configuration profile notes](softwareupdate-and-configuration-profile-notes)
 * [Major macOS upgrade notes](major-macos-upgrade-notes)
+* [[Upgrading to Munki 5]]
 
 ### Munki 4
 * [Introduction](Munki-4-Information)
