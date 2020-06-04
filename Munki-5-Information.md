@@ -17,3 +17,4 @@ Like Munki 4, Munki 5 includes its own Python 3 interpreter by default, and is n
 * [[Additional Munki 5 changes]]
 * [Configuration profile notes](softwareupdate-and-configuration-profile-notes)
 * [Major macOS upgrade notes](major-macos-upgrade-notes)
+* [[Updating Munki tools]]
