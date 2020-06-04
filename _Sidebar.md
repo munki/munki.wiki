@@ -23,6 +23,7 @@
 * [Introduction](Munki-4-Information)
 * [[About Munki 4's Embedded Python]]
 * [[Customizing Python for Munki 4]]
+* [[Munki 4 Distribution Package Details]]
 * [[Upgrading to Munki 4]]
 
 ### Munki 3
