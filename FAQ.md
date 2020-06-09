@@ -20,7 +20,7 @@
 
 #### Q: How do I deploy the Munki tools to the Macs I want to manage?
 
-**A**: There are many approaches to this. See [[Munki packages and restarts]] for some ideas.
+**A**: There are many approaches to this. See [Deploying Munki](Munki-packages-and-restarts#deploying-munki) for some ideas.
 
 #### Q: Why does the munkitools.mpkg/launchd.pkg require a restart? This prevents an unattended upgrade of the Munki tools!
 
