@@ -18,6 +18,10 @@
 
 **A**: Official releases (and release candidates) are here: [Munki Releases](https://github.com/munki/munki/releases)
 
+#### Q: How do I deploy the Munki tools to the Macs I want to manage?
+
+**A**: There are many approaches to this. See [[Munki packages and restarts]] for some ideas.
+
 #### Q: Why does the munkitools.mpkg/launchd.pkg require a restart? This prevents an unattended upgrade of the Munki tools!
 
 **A**: It is non-trivial to load launchd jobs, especially user-level LaunchAgents, in the correct Mach context from a package postinstall script in all possible execution contexts in which a package can be installed. But more importantly, the launchd jobs control Munki itself, and so Munki could not unload and reload these jobs without killing itself during the unload. So for maximum reliability, we require a restart so we ensure the jobs are loaded in the correct context and that Munki can actually complete the task! See [[Munki packages and restarts]] for even more information about this.  
