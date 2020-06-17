@@ -15,7 +15,8 @@ Options:
   --repo_url=REPO_URL, --repo-url=REPO_URL
                         Optional repo URL that takes precedence over the
                         default repo_url specified via --configure.
-  --plugin=PLUGIN       Specify a custom plugin to connect to repo.```
+  --plugin=PLUGIN       Specify a custom plugin to connect to repo.
+```
 
 This tool scans the repo/pkgsinfo directory and builds catalogs from the pkginfo files.
 
