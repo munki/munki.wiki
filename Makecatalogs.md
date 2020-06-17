@@ -6,8 +6,16 @@ Usage: `/usr/local/munki/makecatalogs [[/path/to/repo](options])`
 
 Options:
 
-    -h, --help            show this help message and exit
-    -V, --version         Print the version of the munki tools and exit.
+ ` -h, --help            show this help message and exit`
+  `-V, --version         Print the version of the munki tools and exit.`
+  `-f, --force           Disable sanity checks.`
+  `-s, --skip-pkg-check  Skip checking of pkg existence. Useful when pkgs`
+                        `aren't on the same server as pkginfo, catalogs and`
+                        `manifests.`
+  `--repo_url=REPO_URL, --repo-url=REPO_URL`
+                        `Optional repo URL that takes precedence over the`
+                        `default repo_url specified via --configure.`
+  `--plugin=PLUGIN       Specify a custom plugin to connect to repo.`
 
 This tool scans the repo/pkgsinfo directory and builds catalogs from the pkginfo files.
 
