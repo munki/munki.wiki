@@ -13,7 +13,7 @@ You can also build a Munki installer package yourself.
 * Xcode -- the current build scripts are known to work under Xcode 9, Xcode 10.2+, and Xcode 11. Building older versions of Munki might require older versions of Xcode.  
 * git (which you get for "free" when you install Xcode...)
 
-##### Catalina(+) note
+#### Catalina(+) note
 New privacy protections introduced in Catalina might cause parts of the build process to fail mysteriously if your local git clone of the Munki code is in a directory affected by these protections (for example, ~/Desktop, ~/Documents, ~/Downloads, or a network volume). /Users/Shared is a writeable space on most Macs that is not (currently) affected by these new privacy protections.
 
 #### Procedure
