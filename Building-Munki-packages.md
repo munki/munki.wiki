@@ -18,7 +18,7 @@ New privacy protections introduced in Catalina might cause parts of the build pr
 
 #### Procedure
 
-In a directory you can write to (for example, /Users/Shared), run:
+In a directory you can write to and that is not affected by macOS privacy protections (for example, /Users/Shared), run:
 
 `git clone https://github.com/munki/munki`
 This will create a new "munki" directory containing the latest git repo. 
