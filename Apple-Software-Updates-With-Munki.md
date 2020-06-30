@@ -1,8 +1,6 @@
 ### Introduction
 
 Munki can be configured to install available Apple Software Updates, with the benefit that users don't need to be administrators to install updates.
-
-
 ### Details
 
 To install Apple Software Updates with Munki, set InstallAppleSoftwareUpdates to True in [[Munki's preferences|Preferences]]:
@@ -105,3 +103,7 @@ Due to changes in how the `/usr/sbin/softwareupdate` tool works in OS X 10.11 an
 With the 2.8.0 release of the Munki tools, the SoftwareUpdateServerURL, if set, will be _ignored_ under 10.11+.
 
 Unlike with earlier versions of macOS/OS X, under macOS 10.11+, due to the changed implementation, it's fine to manage com.apple.SoftwareUpdate's CatalogURL using a configuration profile (or MCX!).
+
+#### macOS 10.14 and later notes
+
+See [Manual Apple Updates](manual-apple-updates-in-Munki-5).
