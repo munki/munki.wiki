@@ -21,7 +21,7 @@ Traditional deployment workflows that utilized NetBoot or booting from an altern
 But many organizations have moved or are moving to deployment workflows utilizing DEP and MDM. In these workflows, the Munki tools may be installed during or shortly after the Setup Assistant that appears on first boot of a new machine. These workflows don't really have a UI/UX for installed packages that need a reboot for full functionality. So you either have a partially-broken Munki install until the machine is eventually rebooted, or some script/tool created by the admin has to do the reboot. Neither is an appealing prospect.
 
 #### DEP-triggered workflow
-Erik Gomez created an alternate Munki package building script called `make_munki_mpkg_DEP.sh` for this workflow. It contains scripts to load the Munki LaunchDaemons. Once the GUI user logs in, the appropriate LaunchAgents are loaded as well. This is a better UX for DEP-triggered Munki enrollments. That script is in the Munki code repo here: https://github.com/munki/munki/blob/master/code/tools/make_munki_mpkg_DEP.sh  
+Erik Gomez created an alternate Munki package building script called `make_munki_mpkg_DEP.sh` for this workflow. It contains scripts to load the Munki LaunchDaemons. Once the GUI user logs in, the appropriate LaunchAgents are loaded as well. This is a better UX for DEP-triggered Munki enrollments. That script is in the Munki code repo here: https://github.com/munki/munki/blob/main/code/tools/make_munki_mpkg_DEP.sh  
 Use of the script is similar to that of the `make_munki_mpkg.sh` script described here: [[Building Munki packages]]
 
 #### Future developments
