@@ -117,15 +117,6 @@ Authorization: Basic VVNFUk5BTUU6UEFTU1dPUkQ=
 
 Substitute the username and password you created in the .htpasswd file in your repository. Add this key and value to [Munki's preferences](Preferences):
 
-```xml
-<key>AdditionalHttpHeaders</key>
-<array>
-    <string>Authorization: Basic VVNFUk5BTUU6UEFTU1dPUkQ=</string>
-</array>
-```
-
-Or if you prefer you can set it with `defaults` (e.g. to push it to your existing clients with ARD or ssh):
-
 ```bash
 defaults write /Library/Preferences/ManagedInstalls AdditionalHttpHeaders -array "Authorization: Basic VVNFUk5BTUU6UEFTU1dPUkQ="
 ```
