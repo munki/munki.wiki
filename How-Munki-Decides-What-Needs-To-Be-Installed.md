@@ -19,7 +19,13 @@ The order is as follows:
 When combining these methods, **only** the highest priority method is used.  For example, if a given pkginfo item has both an "installs" list and a "receipts" list, the receipts will be ignored for purposes of determining installation status. Even in this case, though, receipts may be used when removing an item, as they help Munki determine exactly which files were installed.
 
 #### OnDemand
-Pkginfo items marked as `OnDemand` will always be installed.
+Pkginfo items with a top-level key of `OnDemand` set to `true` will always be installed:
+```
+    <key>OnDemand</key>
+    <true/>
+```
+
+The default value is `false`.
 
 #### Install Check Script
 
