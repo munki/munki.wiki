@@ -19,13 +19,15 @@ The order is as follows:
 When combining these methods, **only** the highest priority method is used.  For example, if a given pkginfo item has both an "installs" list and a "receipts" list, the receipts will be ignored for purposes of determining installation status. Even in this case, though, receipts may be used when removing an item, as they help Munki determine exactly which files were installed.
 
 #### OnDemand
-Pkginfo items with a top-level key of `OnDemand` set to `true` will always be installed:
+Pkginfo items with a key of `OnDemand` set to `true` will always be installed:
 ```
     <key>OnDemand</key>
     <true/>
 ```
 
 The default value is `false`.
+
+https://github.com/munki/munki/wiki/On-Demand-Items
 
 #### Install Check Script
 
@@ -68,6 +70,7 @@ fi
 ```
 
 Inversely, if an item that included an "installcheck_script" were to be a "managed_uninstall", this same script would be used to determine if the item is installed so that a removal can be processed.  This is similar to how removals are processed, based on "installs" items.
+
 
 #### Uninstall Check Script
 
@@ -187,6 +190,8 @@ If you'd like Munki to only check for the existence of a file and do not care ab
     </dict>
 </array>
 ```
+
+https://github.com/munki/munki/wiki/Pkginfo-Files#installs-array
 
 #### Receipts
 
