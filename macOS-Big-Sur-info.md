@@ -1,0 +1,14 @@
+If you are testing Munki with a macOS Big Sur Beta, you'll want to be using code from the Munki5dev branch.
+
+Munki 5.0.1 and earlier are not compatible with macOS Big Sur.
+
+Until there is a Munki 5.1 release (or release candidate), you'll need to build your own.
+
+https://github.com/munki/munki/wiki/Building-Munki-packages
+
+```
+./code/tools/make_munki_mpkg_from_git -b Munki5dev
+```
+
+### Known issues
+https://github.com/munki/munki/labels/BigSur-Issue
