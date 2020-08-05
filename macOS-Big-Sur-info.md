@@ -1,4 +1,5 @@
-If you are testing Munki with a macOS Big Sur Beta, you'll want to be using code from the Munki5dev branch.
+### Munki tools version
+If you are testing Munki with a macOS Big Sur Beta, you'll want to be using code from the Munki5dev branch. This code will eventually be the Munki 5.1 release.
 
 Munki 5.0.1 and earlier are not compatible with macOS Big Sur.
 
