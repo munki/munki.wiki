@@ -18,7 +18,7 @@ https://github.com/munki/munki/wiki/Building-Munki-packages
 
 ### What doesn't
 
-- Configuration profile installation no longer works, and this is expected under Big Sur, since Apple has removed the install functionality from the `profiles` command-line tool. There is an experimental branch ("bigsur-profiles") that does provide some managed preferences support. Of course, Apple's party line is you should move all profile installation to MDM.
+- Configuration profile installation no longer works, and this is expected under Big Sur, since Apple has removed the install functionality from the `profiles` command-line tool. There is an experimental branch ( https://github.com/munki/munki/tree/bigsur-profiles ) that does provide some managed preferences support. Of course, Apple's party line is you should move all profile installation to MDM.
 
 ### Other known issues
 #### Big Sur-related
