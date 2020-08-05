@@ -11,4 +11,7 @@ https://github.com/munki/munki/wiki/Building-Munki-packages
 ```
 
 ### Known issues
+#### Big Sur-related
 https://github.com/munki/munki/labels/BigSur-Issue
+#### Other Munki 5.1 issues
+https://github.com/munki/munki/labels/Munki5.1-issue
