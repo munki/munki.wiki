@@ -40,7 +40,7 @@ Sweden:
 * [Dicom Data](http://www.dicom.se) (Stockholm)
 
 UK:
-* [pebble.it](http://pebbleit.com) (also: http://salsoftware.com)
+* [pebble.it](http://pebbleit.com)
 * [dataJAR](https://www.datajar.co.uk)
 * [Gal](https://www.gal.uk)
 
