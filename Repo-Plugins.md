@@ -187,3 +187,4 @@ If you experience issues with a plugin please make sure to send that issue to th
 | Name | URL | Description |
 | ---- | --- | ----------- |
 | s3Repo | https://github.com/clburlison/Munki-s3Repo-Plugin | This plugin allows administrators to interact with their Munki repo hosted in a S3 compatible bucket. |
+| SimpleMDMRepo | https://github.com/SimpleMDM/munki-plugin | Upload pkgs, pkginfos, and icons to a SimpleMDM account. |
