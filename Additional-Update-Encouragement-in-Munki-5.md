@@ -1,6 +1,6 @@
 Since in Munki 5, successful installation of Apple updates that require a restart now is much more dependent on user cooperation, Managed Software Center now provides additional "encouragement" and cues intended to help guide the user to do the right thing.
 
-Updates that have been pending for more than two days now have an additional label showing how long they've ben pending. Additional text may also appear near the top of this view. An example:
+Updates that have been pending for more than two days now have an additional label showing how long they've been pending. Additional text may also appear near the top of this view. An example:
 
 ![](https://github.com/munki/munki/wiki/images/munki5-5.png)
 
