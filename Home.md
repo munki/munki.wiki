@@ -20,7 +20,7 @@ See [[Demonstration Setup]] for a walk-through of setting up a functional Munki 
 * Munki 3.6.3 or later is recommended for macOS 10.15.
 * Munki 4 is supported on macOS 10.10-10.15.
 * Munki 5 is supported on macOS 10.10-10.15.
-
+* Munki 5.1 or later is recommended for macOS 11.
 
 #### Requirements:
 
