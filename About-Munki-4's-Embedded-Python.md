@@ -1,12 +1,12 @@
 ## Embedded Python in Munki 4
 
-Munki 4 embeds its own Python 3 framework and does not rely on Apple's Python installation.
+Munki 4 and above embeds its own Python 3 framework and does not rely on Apple's Python installation.
 
 The included framework is created via this [tool](https://github.com/gregneagle/relocatable-python). The Python framework it builds is based on Python.org's 3.8.5 release, and adds PyObjC, xattr, and six to the installed Python modules.
 
 The "embedded" Python framework is installed by default to `/usr/local/munki/Python.framework`.
 
-The command-line tools have their "she-bang" line as `#!/usr/local/munki/munki-python`. `/usr/local/munki/munki-python` is a symlink to `Python.framework/Versions/Current/bin/python3`.
+The command-line tools have their "she-bang" line as `#!/usr/local/munki/munki-python` as of Munki 5. `/usr/local/munki/munki-python` is a symlink to `Python.framework/Versions/Current/bin/python3`.
 
 This arrangement has a few implications.
 
