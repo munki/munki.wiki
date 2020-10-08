@@ -14,6 +14,6 @@ The first few betas were released as Munki 3.7 betas before the decision was mad
 
 ## More information:
 
-* [[About Munki 4's Embedded Python]]
-* [[Customizing Python for Munki 4]]
+* [[About Munki's Embedded Python]]
+* [[Customizing Python for Munki]]
 * [[Upgrading to Munki 4]]
