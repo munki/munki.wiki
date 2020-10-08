@@ -1,4 +1,4 @@
-## Embedded Python in Munki 4
+## About Munki's Embedded Python
 
 Munki 4 and above embeds its own Python 3 framework and does not rely on Apple's Python installation.
 
@@ -6,7 +6,7 @@ The included framework is created via this [tool](https://github.com/gregneagle/
 
 The "embedded" Python framework is installed by default to `/usr/local/munki/Python.framework`.
 
-The command-line tools have their "she-bang" line as `#!/usr/local/munki/munki-python` as of Munki 5. `/usr/local/munki/munki-python` is a symlink to `Python.framework/Versions/Current/bin/python3`.
+The command-line tools have their "she-bang" line. This was set to `#!/usr/local/munki/python` in Munki 4 and was changed to `#!/usr/local/munki/munki-python` in Munki 5.1. `/usr/local/munki/munki-python` is a symlink to `Python.framework/Versions/Current/bin/python3`.
 
 This arrangement has a few implications.
 
