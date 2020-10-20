@@ -10,6 +10,11 @@
 * [[Contributing to Munki]]
 * [[Release Notes]]
 
+### Munki 5.2
+* [Introduction](Munki-5.2-Information)
+* [[Managed Software Center in Munki 5.2]]
+* [[Configuration Profile Emulation]]
+
 ### Munki 5
 * [Introduction](Munki-5-Information)
 * [Manual Apple Updates](manual-apple-updates-in-Munki-5)
