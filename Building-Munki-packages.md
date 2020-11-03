@@ -2,8 +2,6 @@
 
 Milestone releases of the Munki tools are made available here: https://github.com/munki/munki/releases
 
-Automated builds of the Munki installer packages are available at https://munkibuilds.org. These are not official builds, but are made available by a friendly third party.
-
 ### Building it yourself
 
 You can also build a Munki installer package yourself.
