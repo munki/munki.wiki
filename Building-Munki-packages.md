@@ -40,9 +40,9 @@ If the script runs successfully, it will tell you where to find the Installer pa
 
 You can also build other versions of Munki using the `make_munki_mpkg_from_git.sh` script.
 
-`./code/tools/make_munki_mpkg_from_git.sh -b Munki2` will build the latest (now final) Munki 2 package.
+`./code/tools/make_munki_mpkg_from_git.sh -b Munki4` will build the latest (now final) Munki 4 package.
 
-`./code/tools/make_munki_mpkg_from_git.sh -b Munki1` will build the latest (now final) Munki 1 package. 
+`./code/tools/make_munki_mpkg_from_git.sh -b Munki3` will build the latest (now final) Munki 3 package. 
 
 You may need an older version of Xcode to successfully build the applications included with Munki 1 and Munki 2, and/or access to older OS X SDKs. Almost certainly this is not worth the effort and you should stick with a pre-built package from the Releases section.
 
