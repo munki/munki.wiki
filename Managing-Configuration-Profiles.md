@@ -7,6 +7,8 @@ Since version 2.2, Munki offers "native" support for configuration profiles. Ins
 Munki manages system-level configuration profiles, as it runs as root. Enrollment profiles, for configuring the computer to be managed by an MDM server, are not supported.  
 For configuration profiles not supported by Munki, consider wrapping them in a package with this tool: https://github.com/timsutton/make-profile-pkg
 
+In macOS Big Sur (and presumably beyond), it is no longer possible to use the `profiles` command to install profiles. This prevents Munki from installing profiles on Big Sur and beyond. See [[Configuration Profile Emulation]] for more info and a partial workaround.
+
 ### Details
 Use `munkiimport /path/to/some.mobileconfig` to import a .mobileconfig file into your Munki repo. Like a package, munkiimport will create a pkginfo file, add it to your pkginfo directory, and import the .mobileconfig file into the pkgs directory.
 
