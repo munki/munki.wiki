@@ -49,3 +49,7 @@ You may need an older version of Xcode to successfully build the applications in
 `./code/tools/make_munki_mpkg_from_git.sh -b TAGNAME` will build Munki based on the code at TAGNAME.
 
 `./code/tools/make_munki_mpkg_from_git.sh -r GIT_REVISION_HASH` will build Munki based on the code in a particular Git commit (revision).
+
+#### More info on the build scripts
+
+Both `make_munki_mpkg.sh` and `make_munki_mpkg_from_git.sh` support the `-h` option for help on the various options.
