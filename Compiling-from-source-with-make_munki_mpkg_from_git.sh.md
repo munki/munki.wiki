@@ -1,4 +1,4 @@
-[make_munki_mpkg_from_git.sh](https://github.com/munki/munki/blob/main/code/tools/make_munki_mpkg_from_git.sh) can be used to check out the Munki source from GitHub and then build a distribution package.
+[make_munki_mpkg_from_git.sh](https://github.com/munki/munki/blob/main/code/tools/make_munki_mpkg_from_git.sh) is a script included in `/munki/code/tools/` that can be used to check out the Munki source from GitHub and then build a distribution package.
 
 When running `make_munki_mpkg_from_git.sh`, a number of flags are available for different options.
 
