@@ -31,6 +31,8 @@ A basic manifest would contain a list of one or more catalogs to be searched for
 
 In this example, Munki is told to search the production catalog for Firefox and Thunderbird, and ensure the latest versions of these items are installed. The concept of "catalogs" is an important one. It is possible to have different versions of software available in different catalogs. A very common and powerful configuration is to maintain a "testing" catalog and a "production" catalog. New versions of software are first added to the "testing" catalog. Only a subset of managed machines is configured to use the "testing" catalog, and this subset gets the newer versions of software first. Once you are satisfied there are no major issues with a new version of a piece of software, you can add the new version to the "production" catalog, where the rest of your managed machines will find it and install it.
 
+A useful metaphor to understand how manifests and catalogs interact is that of _a shopping list at a store._ A catalog can be thought of as the products available at the store, while a manifest can be thought of as the shopping list.
+
 #### catalogs
 
 The key 'catalogs' defines which catalogs to search for the given items. The catalogs are searched in order, but any valid match stops the search, so in the below example, a matching item in the testing catalog would stop the search - the production catalog would not be searched.
