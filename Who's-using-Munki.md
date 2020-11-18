@@ -421,7 +421,7 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 
 ## Willem de Kooning academy / Hogeschool Rotterdam, Netherlands
 2020
-[munki-and-jamf-school] (https://macosxbytes.wordpress.com/2020/06/17/munki-and-jamf-school/)
+[munki-and-jamf-school](https://macosxbytes.wordpress.com/2020/06/17/munki-and-jamf-school/)
 
 ## William Paterson University
 2017
