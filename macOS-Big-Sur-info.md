@@ -8,5 +8,5 @@ Releases of Munki 5.1 and later are available here: https://github.com/munki/mun
 #### Limitations
 Due to changes in the `profiles` command, Munki cannot install configuration profiles on macOS Big Sur. Apple's recommendation is to use MDM to install all configuration profiles.
 
-Munki 5.2 (in beta) will have a partial substitute for configuration profile installation on Big Sur that might help during your transition: [[Configuration Profile Emulation]]
+Munki 5.2 has a partial substitute for configuration profile installation on Big Sur that might help during your transition: [[Configuration Profile Emulation]]
 
