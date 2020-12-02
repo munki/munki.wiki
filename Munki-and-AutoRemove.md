@@ -2,6 +2,8 @@
 
 Munki has support for a boolean 'autoremove' key, to specify items that should be automatically removed if they are not listed in 'managed_installs' in the client's manifest (or included manifests).
 
+If an 'autoremove' item is listed in 'managed_updates' or in 'optional_installs' but not in 'managed_installs', that item will be removed.
+
 ### Details
 
 An example:
