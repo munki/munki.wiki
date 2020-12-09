@@ -5,7 +5,7 @@ Managed Software Center can be customized for your organization. Further, you ca
 
 ### Details
 
-Most of what Managed Software Center displays is within a WebKit WebView. The views are generated dynamically, combining HTML templates with live data and static resources (images, CSS, JavaScript).
+Most of what Managed Software Center displays is within a WebKit WKWebView. The views are generated dynamically, combining HTML templates with live data and static resources (images, CSS, JavaScript).
 
 The default templates are in `Managed Software Center.app/Contents/Resources/templates/` and the static assets are in `Managed Software Center.app/Contents/Resources/WebResources/`
 
