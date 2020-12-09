@@ -110,7 +110,7 @@ Notice the special links for the second and third images. These are URLs interna
 
 #### sidebar_template.html example
 
-**NOTE:** Managed Software Center prior to version 5.3 (included with Munki 5.2) displayed a sidebar of links on the right side of the window. With Managed Software Center 5.2, these links are now displayed in a strip below the banner images. The html template continues to be called "sidebar_template.html".
+> **NOTE:** Managed Software Center prior to version 5.3 (included with Munki 5.2) displayed a sidebar of links on the right side of the window. With Managed Software Center 5.2, these links are now displayed in a strip below the banner images. The html template continues to be called "sidebar_template.html".
 
 Here's an example of a customized sidebar_template.html showing some of the possibilities:
 
