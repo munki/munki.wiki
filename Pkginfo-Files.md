@@ -399,6 +399,15 @@ Intel Only (Both 32bit and 64bit) :
     	</array>
 ```
 
+Apple Silicon (requires either Munki 5.2.1 or later or a Universal2 Python framework with Munki pre-5.2.1):
+
+```xml
+    	<key>supported_architectures</key>
+    	<array>
+    		<string>arm64</string>
+    	</array>
+```
+
 ### RestartAction
 
 You may specify which type of Restart you would prefer for a given package:
