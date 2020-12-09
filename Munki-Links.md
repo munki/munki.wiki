@@ -14,30 +14,32 @@ Opens the main Software page:
 
 ![](https://github.com/munki/munki/wiki/images/managed_software_center.png)
 
-`munki://developer-google`
+`munki://developer-microsoft`
 
-Opens Managed Software Center to a page listing all the items with developer "Google":
+Opens Managed Software Center to a page listing all the items with developer "Microsoft":
 
-![](https://github.com/munki/munki/wiki/images/developer_google.png)
+![](https://github.com/munki/munki/wiki/images/msc_5_3_microsoft_items.png)
 
 `munki://myitems`
 
 Opens Managed Software Center to the My Items view.
 
+![](https://github.com/munki/munki/wiki/images/msc_5_3_my_items.png)
+
 `munki://updates`
 
 Opens the application to the Updates view:
 
-![](https://github.com/munki/munki/wiki/images/updates_view.png)
+![](https://github.com/munki/munki/wiki/images/msc_5_3_updates.png)
 
-`munki://detail-Firefox`
+`munki://detail-AdobeReaderDC`
 
-Displays the detail page for Firefox.
+Displays the detail page for an item named "AdobeReaderDC".
 
 The link format is `munki://detail-[item name]`, where 'name' is the pkginfo 'name' key (and not the 'display_name').
 Detail links are case sensitive.
 
-![](https://github.com/munki/munki/wiki/images/screen_shots_in_descriptions.png)
+![](https://github.com/munki/munki/wiki/images/msc_5_3_product_detail.png)
 
 
 #### Caveats
