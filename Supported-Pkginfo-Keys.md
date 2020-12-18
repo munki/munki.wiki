@@ -13,10 +13,10 @@ This is a list of all the supported keys for pkginfo files.  See [[Pkginfo Files
 | autoremove            | boolean          | See [Munki and AutoRemove](https://github.com/munki/munki/wiki/Munki-and-AutoRemove). Defaults to false. | 
 | blocking_applications | array of strings | See [Blocking Applications](https://github.com/munki/munki/wiki/Blocking-Applications) |
 | catalogs              | array of strings | See MunkiCatalogDocumentation |
-| category              | string           | Munki2-specific customization, not required |
+| category              | string           | Optional, available in Munki2 |
 | copy_local            | boolean          | Adobe CS5 install items only. Copy update to /tmp before installing. Optional. |
-| description           | string           | Description of the item being installed |
-| developer             | string           | Munki2-specific customization, not required |
+| description           | string           | Description of the item being installed. May contain (escaped) HTML for links (in standard `<a href="https://web.link">link</a>` format) and/or [images](https://github.com/munki/munki/wiki/Screenshots-In-Product-Descriptions)|
+| developer             | string           | Optional, available in Munki2 |
 | display_name          | string           | "Pretty" display name that is used in MSC.app |
 | force_install_after_date | date | yyyy-mm-ddThh:mm:ssZ (evaluated in local time)   |
 | forced_install        | boolean          | This is Deprecated.  Use unattended_install |
@@ -32,7 +32,7 @@ This is a list of all the supported keys for pkginfo files.  See [[Pkginfo Files
 | items_to_copy         | array of dictionaries | A list of items to copied from a disk image. See [items_to_copy](#items_to_copy). |
 | installer_choices_xml | array of dictionaries | See [installer_choices_xml](#installer_choices_xml). |
 | installer_environment | dictionary | See [installer_environment](#installer_environment). |
-| localized_strings     | dictionary       | Optional key to localize pkgsinfo strings, available in 3.2.0. see [localized_strings](https://github.com/munki/munki/wiki/Pkginfo-Files#localized_strings)   
+| localized_strings     | dictionary       | Optional key to localize pkgsinfo strings, available in Munki3.2. See [localized_strings](https://github.com/munki/munki/wiki/Pkginfo-Files#localized_strings)   
 | minimum_munki_version | string           | Lowest version of the Munki tools that must be running before attempting to install this item. |
 | minimum_os_version    | string           | Lowest OS version with which this item is compatible. Defaults to 10.4.0 for bundle packages and 10.5.0 for flat packages |
 | maximum_os_version    | string           | Highest OS version with which this item is compatible.|
@@ -43,10 +43,10 @@ This is a list of all the supported keys for pkginfo files.  See [[Pkginfo Files
 | package_path          | string           | Relative path to the package from the root of a mounted disk image. Useful if there are multiple packages on a disk image or the package you'd like to install is not located at the root of the mounted disk image.|
 | installcheck_script   | string           | If present, this script is executed to determine if an item needs to be installed. A return code of 0 means install is needed; any other return code causes install to be skipped.|
 | uninstallcheck_script | string           | If present, this script is executed to determine if an item needs to be uninstalled. A return code of 0 means uninstall is needed; any other return code causes uninstall to be skipped.|
-| OnDemand              | boolean          | Whether this item should be treated as an "OnDemand" install. [More info](https://github.com/munki/munki/wiki/On-Demand-Items)|
+| OnDemand              | boolean          | Whether this item should be treated as an "OnDemand" install, available in Munki2.3. [More info](https://github.com/munki/munki/wiki/On-Demand-Items)|
 | postinstall_script    | string           | A script to be executed after a successful install.|
 | postuninstall_script  | string           | A script to be executed after a successful uninstall.|
-| precache              | boolean          | Whether to precache a download for an optional install item. See [here](Pkginfo-Files#precache) for more details.|
+| precache              | boolean          | Whether to precache a download for an optional install item, available in Munki3.5. See [here](Pkginfo-Files#precache) for more details.|
 | preinstall_alert      | dictionary       | An alert dialog to be shown to the user before an attempted install. [More info](https://github.com/munki/munki/wiki/Pkginfo-Files#preinstall_alertpreuninstall_alert)|
 | preuninstall_alert    | dictionary       | An alert dialog to be shown to the user before an attempted uninstall. [More info](https://github.com/munki/munki/wiki/Pkginfo-Files#preinstall_alertpreuninstall_alert)|
 | preupgrade_alert      | dictionary       | An alert dialog to be shown to the user before an attempted upgrade. [More info](https://github.com/munki/munki/wiki/Pkginfo-Files#preinstall_alertpreuninstall_alert)|
