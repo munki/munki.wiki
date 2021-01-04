@@ -40,7 +40,7 @@ If the script runs successfully, it will tell you where to find the Installer pa
 
 You can also build other versions of Munki using the `make_munki_mpkg_from_git.sh` script.
 
-`./code/tools/make_munki_mpkg_from_git.sh -b <tagname>` will build a Munki release pointed to by the tag name. `git tags` will show you the available tags.
+`./code/tools/make_munki_mpkg_from_git.sh -b <tagname>` will build a Munki release pointed to by the tag name. `% git tag` will show you the available tags.
 
 You may need an older version of Xcode to successfully build the applications included with older versions of Munki, and/or access to older OS X SDKs. Almost certainly this is not worth the effort and you should stick with a pre-built package from the Releases section.
 
