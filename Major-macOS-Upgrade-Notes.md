@@ -13,9 +13,9 @@ If you don't want your users to upgrade to the latest macOS yet (or via the Soft
 1. Run a script that does `softwareupdate --ignore "macOS Catalina"` (as root/with `sudo`)
 1. Run your own internal softwareupdate server (or offer your own softwareupdate catalogs) that don't include the macOS Catalina item.
 
-macOS 10.15.5 and Security Update 2020-003 for macOS Mojave and High Sierra remove the `--ignore` option.
+macOS 10.15.5 and Security Update 2020-003 for macOS Mojave and High Sierra remove the `--ignore` option. It was added back in 10.15.7 (and 10.14.6 with latest security update) for Mac devices enrolled via Apple Business Manager or Apple School Manager. However, macOS Big Sur removed this option again. 
 
-macOS 10.16 is widely expected to remove the option to set a custom softwareupdate CatalogURL.
+macOS Big Sur 11.x has removed the option to set a custom softwareupdate CatalogURL. 
 
 This means your only remaining option might be user education -- begging them not to click "Upgrade Now" and training them to instead click the "More info..." link to see the updates applicable to the currently installed version of macOS.
 
