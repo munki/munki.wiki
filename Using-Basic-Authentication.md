@@ -108,7 +108,7 @@ I will assume that you already have a repository set up that clients can connect
 
 ### Configuring the Clients to Use a Password
 
-[HTTP Basic Authentication](http://en.wikipedia.org/wiki/Basic_access_authentication) consists of an extra `Authorization` header, which we can add to the [munki configuration file](configuration) in the `AdditionalHttpHeaders` array. But first we have to [base64](http://en.wikipedia.org/wiki/Base64) encode the username and password:
+[HTTP Basic Authentication](http://en.wikipedia.org/wiki/Basic_access_authentication) consists of an extra `Authorization` header, which we can add to the ManagedInstalls.plist [[Preferences]] in the `AdditionalHttpHeaders` array. But first we have to [base64](http://en.wikipedia.org/wiki/Base64) encode the username and password:
 
 ```bash
 $ python -c 'import base64; print "Authorization: Basic %s" % base64.b64encode("USERNAME:PASSWORD")'
