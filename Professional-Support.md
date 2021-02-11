@@ -61,7 +61,7 @@ Russia:
 
 Spain:
 
-* [@LcTrKiD](info@macadmin.ninja)
+* [@LcTrKiD](mailto:info@macadmin.ninja)
 
 Switzerland:
 * [Amaris](http://www.amaris.com)
