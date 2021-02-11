@@ -40,7 +40,7 @@ In order to prevent such a blackout the admin has two options:
 - Mark all Apple updates in Munki as unattended where possible
 - Set the `apple_item` key to `<false/>` in any Apple item's pkginfo file
 
-For additional notes on the `apple_item` key see [this section](https://github.com/munki/munki/wiki/Installing-OS-X#pkginfo-notes) of the Munki wiki.
+For additional notes on the `apple_item` key see [this section](https://github.com/munki/munki/wiki/Installing-macOS#pkginfo-notes) of the Munki wiki.
 
 #### Apple Update Metadata
 
