@@ -32,7 +32,7 @@ When using the `--configure` option with `manifestutil` and `munkiimport`, there
 - Repo URL can take several forms:
    - a file: url: file:///Users/Shared/munki\_repo will cause these tools to use a local file-based repo located at /Users/Shared/munki_repo
    - a filesharing url: afp://someserver/sharename or smb://someserver/sharename or nfs://someserver/sharename These tools will attempt to mount these URLs and use whatever mountpoint they mount at (typically under /Volumes)
-   - An http/https url: Example: https://mwa2.my.org/api These sorts of repos require a custom plugin that knows how to talk to the repo at the given URL.
+   - An http/https url: Example: `https://mwa2.my.org/api` These sorts of repos require a custom plugin that knows how to talk to the repo at the given URL.
 
 - You will be prompted for a plugin name. For traditional file-based repos (either local or those available via fileshare, the default FileRepo plugin can be used. If plugin is not defined, the FileRepo plugin will be used.)
 
