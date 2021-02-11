@@ -25,11 +25,11 @@ While not absolutely, strictly necessary to build the Munki tools, in order to f
 
 So now a bit of the chicken-and-the-egg problem. You need the Munki build script available here:
 
-https://munki.googlecode.com/git/code/tools/make_munki_mpkg_from_git.sh
+https://github.com/munki/munki/blob/main/code/tools/make_munki_mpkg_from_git.sh
 
 You can quickly download and execute it like so:
 
-    curl https://munki.googlecode.com/git/code/tools/make_munki_mpkg_from_git.sh | bash
+    curl https://raw.githubusercontent.com/munki/munki/main/code/tools/make_munki_mpkg_from_git.sh | bash
 
 This uses curl to download the latest make_munki_mpkg_from_git.sh script, and pipes it to the bash shell, which executes it.
 
