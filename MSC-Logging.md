@@ -13,7 +13,7 @@ With MSU logging the Munki admin can determine these facts.
 
 ### Enable GUI Logging
 
-By default logs regarding actions in the GUI are disabled. (The main GUI client used to be named Managed Software Update, so abbreviations in keys described hereafter retain the previous naming, similar to how launchd jobs use the original googlecode (RIP) hosting designation.) To enable GUI logging, set the key MSULogEnabled to True in [ManagedInstalls.plist](configuration) on Munki clients:
+By default logs regarding actions in the GUI are disabled. (The main GUI client used to be named Managed Software Update, so abbreviations in keys described hereafter retain the previous naming, similar to how launchd jobs use the original googlecode (RIP) hosting designation.) To enable GUI logging, set the key MSULogEnabled to True in [ManagedInstalls.plist](Preferences) on Munki clients:
 
 ```
 sudo defaults write /Library/Preferences/ManagedInstalls MSULogEnabled -bool TRUE
