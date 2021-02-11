@@ -43,7 +43,7 @@ Disclaimer: The scripts provided in the materials folder are only intended to ex
 
 To configure a secure Munki HTTPS repository, we will need to do two things: establish a Certificate Authority and create a Secure Virtual Host configuration for Apache to serve.
 
-If you have not already done so, login to your server host and download the [demo materials](http://munki.googlecode.com/files/UsingMunkiWithSSLClientCertificates-demo.zip). We will assume you to be working on the actual Munki web server for this portion of the demo.
+If you have not already done so, login to your server host and download the [demo materials](https://web.archive.org/web/20160123094601/http://munki.googlecode.com/files/UsingMunkiWithSSLClientCertificates-demo.zip). We will assume you to be working on the actual Munki web server for this portion of the demo.
 
 NOTE: The certificates we are going to be generating are 1024 bits long. This is the lowest common denominator approach, instituted to avoid compatibility issues with Apache and like components.
 
