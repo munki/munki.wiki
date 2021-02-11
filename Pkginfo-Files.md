@@ -210,7 +210,7 @@ Once again, if (optional) *minimum_update_version* is supplied, only installed v
 
 The attribute *path* is checked for existence.  If the key *md5checksum* exists, the checksum of the *file* on disk is compared with the provided checksum.
 
-The easiest way to create the *installs* item keys is using the [makepkginfo](makecatalogs]) tool, and providing paths to the items:
+The easiest way to create the *installs* item keys is using the [[makepkginfo]] tool, and providing paths to the items:
 
 `makepkginfo /path/to/TextWrangler.pkg.dmg -f /Applications/TextWrangler.app`
 
