@@ -271,4 +271,5 @@ Now, if someone tries to access http://munki/repo/.git/, all they get is "403 Fo
 #### Links
 
 - [Git home page](http://git-scm.com/)
-- [Git Community Book](http://book.git-scm.com/index.html)
+- [Pro Git Book](https://git-scm.com/book/en/v2)
+- [Git Community Book](https://shafiul.github.io/gitbook/)
