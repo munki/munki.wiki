@@ -35,10 +35,10 @@ This uses curl to download the latest make_munki_mpkg_from_git.sh script, and pi
 
 When it's done, in the current directory, you'll have a Git clone of the current Munki code (munki-git) and a metapackage of the tools.
 
-#### That's still too much work!
+#### Autobuilds of Munki v3
 
-Timothy Sutton has set up an autobuild server for Munki, available here:
+For installer packages of Munki 3.x, Timothy Sutton had set up an autobuild server for Munki, available here:
 
 http://munkibuilds.org
 
-This machine automatically builds and makes available the the most recent Git commits. If you want to test a Git revision and don't want to/can't build it yourself, you can take advantage of these automatic builds.
+This machine automatically built and made available the the most recent Git commits. As of this writing, version 3.6.3.3784 is the latest available build, so for newer Munki versions you may be better off following the methods mentioned above.
