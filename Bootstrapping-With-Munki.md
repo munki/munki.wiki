@@ -35,7 +35,7 @@ Munki 3.1 contains changes to improve the bootstrapping experience on machines e
 
 `managedsoftwareupdate` has two new options: `--set-bootstrap-mode` and `--clear-bootstrap-mode`.
 
-`managedsoftwareupdate --set-bootstrap-mode` creates the needed `/Users/Shared/.com.googlecode.munki.checkandinstallatstartup` file, and also turns off FileVault auto login (this is the automatic login to the account of the user who unlocks the FV2-encrpyted disk at boot), by setting the com.apple.loginwindow DisableFDEAutoLogin preference to True. (See https://support.apple.com/en-us/HT202842)
+`managedsoftwareupdate --set-bootstrap-mode` creates the needed `/Users/Shared/.com.googlecode.munki.checkandinstallatstartup` file, and also turns off FileVault auto login (this is the automatic login to the account of the user who unlocks the FV2-encrpyted disk at boot), by setting the com.apple.loginwindow DisableFDEAutoLogin preference to True. (See deprecated [Apple support article HT202842](https://web.archive.org/web/20190408214404/https://support.apple.com/en-us/HT202842).)
 
 `managedsoftwareupdate --clear-bootstrap-mode` removes the `/Users/Shared/.com.googlecode.munki.checkandinstallatstartup` file and resets the com.apple.loginwindow DisableFDEAutoLogin preference to its previous value.
 
