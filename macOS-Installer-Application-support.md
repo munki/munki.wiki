@@ -66,6 +66,7 @@ Preinstall and postinstall script support is present, but currently untested. No
 - What OS versions are supported for running `startosinstall`?  
    - Testing by Eric Holtam, Clayton Burlison and myself seems to indicate that we should be able to successfully upgrade to 10.12.x from 10.8-10.11. See https://docs.google.com/spreadsheets/d/19PmHyriABFeJZ2NluIDPh9BTlwJYmy_fUAI5p4P2bb0/
   - In testing by Ben Toms, he could upgrade to 10.13.x from 10.11-10.12; it's likely upgrading from any older version of macOS that supports installing 10.13 will work as well.
+  - Anecdotally, successful upgrades have been performed from 10.15.7 to 11.2.1 with `munkiimport` on a DMG downloaded from the https://github.com/munki/macadmin-scripts/blob/master/installinstallmacos.py tool and editing the `apple_item` key to `false` in the generated pkginfo file to prevent the redirect to System Preferences.
 
 - Which "Install macOS/OS X" applications actually work with this implementation, especially at the loginwindow (with no active user session)?  
   - The Sierra (10.12.4-10.12.6), High Sierra (10.13+), and Mojave (10.14+) installers are known to work. Use the [`createOSXinstallPkg` tool](https://github.com/munki/createOSXinstallPkg) to create installer packages for older versions of macOS/OS X.
