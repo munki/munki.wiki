@@ -14,6 +14,10 @@ Opens the main Software page:
 
 ![](https://github.com/munki/munki/wiki/images/managed_software_center.png)
 
+`munki://categories`
+
+Opens the Categories page.
+
 `munki://developer-microsoft`
 
 Opens Managed Software Center to a page listing all the items with developer "Microsoft":
