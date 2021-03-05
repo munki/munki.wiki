@@ -592,6 +592,11 @@ If a machine is powered off or asleep while a force install is due to take place
 
 For machines that do not have enough disk space to download the item which has a force install date attached to it, Munki will treat those the same way it treats powered off or asleep machines. Once enough disk space has been freed up for Munki to download the force-install item, Munki will set the new 60-minute counter.
 
+#### Behavior with unattended installs
+There may be cases in which you want to force-install an item that is ordinarily an unattended install but has blocking applications (so as not to update an application if it is running, for example). Even though the item may be marked as an unattended install, because it is a forced install, after the deadline, Munki will forcibly log the user out in order to ensure none of the blocking applications are running when Munki installs the item.
+
+Users who do not want to be forcibly logged out for an otherwise unattended install can use Managed Software Center to install the pending item, and after that installation, Managed Software Center will cancel the forced logout. If the user updates or installs the pending item outside of Managed Software Center, there is no guarantee that the scheduled forced logout will get canceled.
+
 ### installer_environment
 
 This key allows the admin to specify arbitrary environment variables for use by `/usr/sbin/installer`.
