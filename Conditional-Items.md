@@ -67,7 +67,7 @@ Currently available built-in attributes for conditional comparison:
 | *Attribute* | *Type* | *Description* | *Example Comparison* |
 | ----------- | ------ | ------------- | -------------------- |
 | hostname | string | Hostname | hostname == "LobbyiMac" |
-| arch | string | Processor architecture. e.g. 'powerpc',  'i386',  'x86_64'. | arch == "x86_64" |
+| arch | string | Processor architecture. e.g. 'powerpc',  'i386',  'x86_64', 'arm64'. | arch == "x86_64" |
 | os_vers | string | Full OS Version e.g. "10.7.2" | os_vers BEGINSWITH "10.7" |
 | os_vers_major | integer | Major OS Version e.g. '10' | os_vers_major == 10 |
 | os_vers_minor | integer | Minor OS Version e.g. '7' | os_vers_minor == 7 |
