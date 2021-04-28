@@ -1,6 +1,11 @@
 ### Introduction
 
 Munki can be configured to install available Apple Software Updates, with the benefit that users don't need to be administrators to install updates.
+
+### Recent developments
+
+Due to changes in Apple's softwareupdate, Munki can currently only install a subset of Apple updates on Intel, and no updates at all on Apple silicon. See https://github.com/munki/munki/wiki/manual-apple-updates-in-Munki-5 for some of the changes that affect Mojave+ on Intel.
+
 ### Details
 
 To install Apple Software Updates with Munki, set InstallAppleSoftwareUpdates to True in [[Munki's preferences|Preferences]]:
