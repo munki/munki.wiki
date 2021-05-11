@@ -115,4 +115,4 @@ Failure of the postinstall_script will log errors, but the install will be consi
 
 ### Logging
 
-```echo``` statements will be logged to ```/Library/Managed Installs/Logs/ManagedSoftwareUpdate.log```
+```echo``` statements (or anything else that outputs to stdout) will be logged to ```/Library/Managed Installs/Logs/ManagedSoftwareUpdate.log```
