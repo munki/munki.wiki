@@ -6,6 +6,8 @@ A common reason to repackage software is to perform additional configuration tas
 
 Another technique to avoid repackaging is to add a preinstall_script and/or a postinstall_script to the pkginfo for an item. These scripts can take care of some of the tasks you may have previously needed to resort to repackaging to implement.
 
+These scripts can be in any language with an accessible interpreter on the target systems in question, but keep in mind that Apple has considered the inclusion of common scripting languages 'deprecated' and may remove certain ones (if not many of them) in the future. It is usually recommended to use a shebang with either the explicit path to an interpreter or its 'standard' symlink rather than picking it up from `env`, but you'd likely already know if you should not heed this guidance.  
+
 ### Details
 
 TextWrangler, a popular text editor, is distributed as a "drag-n-drop" disk image containing the TextWrangler application. But on first launch of the TextWrangler application, the user is prompted for admin credentials so some command-line tools can be installed. One approach to avoid this prompt is to repackage TextWrangler so that the applications and command-line tools are installed up front. But this can quickly become tedious as newer versions of TextWrangler are released.
