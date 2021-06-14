@@ -70,4 +70,4 @@ Preinstall and postinstall script support is present, but currently untested. No
   - The Sierra (10.12.4-10.12.6), High Sierra (10.13+), Mojave (10.14+), Catalina (10.15+), and Big Sur (11.x) installers are known to work. Use the [`createOSXinstallPkg` tool](https://github.com/munki/createOSXinstallPkg) to create installer packages for older versions of macOS/OS X.
 
 - Is there an easier way to get the Install macOS.app than using the App Store? I keep getting the "stub" or "shell" application that doesn't contain all the needed resources.
-  - You might find this tool useful to get High Sierra and Mojave installers: https://github.com/munki/macadmin-scripts/blob/master/installinstallmacos.py 
+  - You might find this tool useful to get High Sierra and later installers: https://github.com/munki/macadmin-scripts/blob/master/installinstallmacos.py 
