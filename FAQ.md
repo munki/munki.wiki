@@ -69,7 +69,7 @@ Munki does _not_ directly support other third-party installer formats like Insta
 
 **A**: Yes. See [[Updating Munki Tools|Updating-Munki-Tools]].
 
-#### Q: Can I use Munki to install major macOS upgrades (like upgrade machines to High Sierra or Mojave)?
+#### Q: Can I use Munki to install major macOS upgrades (like upgrade machines to Big Sur)?
 
 **A**: Yes. See  [[macOS Installer Application support|macOS-Installer-Application-support]] and [[Installing macOS|Installing-macOS]] (for older releases of macOS).
 
