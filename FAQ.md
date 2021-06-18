@@ -135,6 +135,10 @@ Other (not-recommended) methods of suppressing this error include:
 - Deleting the "installer_item_hash" key from the pkginfo for that item. Munki will not verify the integrity hash.
 - Configure Munki to not verify package checksums (not recommended). See the PackageVerificationMode key in https://github.com/munki/munki/wiki/Preferences.
 
+#### Q: I made a change to a pkginfo file but my clients aren't seeing the change.
+
+**A**: Did you run `makecatalogs` after modifying the pkginfo file?
+
 #### Q: I keep seeing warnings like _WARNING: Could not process item Office2011_update-14.4.2 for update. No pkginfo found in catalogs: production_, yet there is definitely an item named "Office2011_update-14.4.2" in the production catalog. What is happening?
 
 **A**: A name followed by a hyphen and a version number (or a number!) has special meaning: it means NAME-VERSION. So Munki is actually looking for an item named "Office2011_update" with a version of "14.4.2". It is NOT looking for an item with the name "Office2011_update-14.4.2". To avoid this type of confusion, don't put versions into names. It's rarely good practice to do so. If you must, don't precede the version with a hyphen. (Any number preceded by a hyphen is likely to be interpreted as a version number.)
