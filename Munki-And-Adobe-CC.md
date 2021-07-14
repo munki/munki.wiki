@@ -314,7 +314,7 @@ Adobe CC is in the middle of transition of their installer tools, and so the met
 
 ### 2015.5 and later
 
-All CC 2017 releases and the 2015 ".5" releases from June 2016 ship using a new installer technology known by Adobe as HyperDrive. This supports completely self-contained "update" installers which, to use Adobe's description, can be ["installed without a base version."](https://helpx.adobe.com/creative-cloud/packager/apps-deployed-without-their-base-versions.html)
+All CC 2017 releases and the 2015 ".5" releases from June 2016 ship using a new installer technology known by Adobe as HyperDrive. This supports completely self-contained "update" installers which, to use Adobe's description, can be ["installed without a base version."](https://helpx.adobe.com/enterprise/kb/apps-deployed-without-base-versions.html)
 
 To add these updates, package new versions using CCP and add them as previous versions were added. Any related updates like Camera Raw may be either included in the new packages or added separately as their own Munki items using `update_for` relationships.
 
