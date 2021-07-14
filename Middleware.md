@@ -145,3 +145,4 @@ Here are some middleware modules to try:
 | Amazon s3 | https://github.com/waderobson/s3-auth |
 | Backblaze B2 | https://github.com/sphen13/B2-Middleware |
 | Google Cloud storage | https://github.com/waderobson/gcs-auth |
+| Azure Blob Storage | https://github.com/okieselbach/Munki-Middleware-Azure-Storage |
