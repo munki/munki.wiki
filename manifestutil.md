@@ -12,10 +12,10 @@ _Documentation for manifestutil_
 
 ```bash
 % /usr/local/munki/manifestutil --configure
-Path to munki repo (example: /Volumes/repo) [Repo fileshare URL (example: afp://munki.pretendco.com/repo) [afp://munki/repo](/Volumes/repo]:):
+Repo URL (example: afp://munki.example.com/repo): file:///Users/Shared/munki_repo
 ```
 
-You need to provide the local path to the munki repo, and if the repo lives on a file share that must be mounted locally, the URL for that share (afp or smb).
+You need to provide a URL to the munki repo. file://, smb:// and afp:// URLs are supported; other URL schemes may be supported with the use of repo plugins.
 
 
 ### Usage
