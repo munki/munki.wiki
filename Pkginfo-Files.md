@@ -286,11 +286,11 @@ You may also specify "uninstall_script" as the uninstall_method; in that case yo
 
 #### Optional dependencies/relationship keys
 
-There are two kinds of dependency/relationship keys, which define how various install items are related to each other. This provides a mechanism for munki to automatically discover related items without the admin having to explicitly include one or many of them in existing manifest files.
+There are two kinds of dependency/relationship keys, which define how various install items are related to each other. This provides a mechanism for munki to automatically discover related items without the admin having to explicitly include one or many of them in a manifest, as long as munki has the related item in an accessible catalog.
 
 ### requires
 
-**requires** are prerequisites: package B requires package A be installed first. Package A may be in the manifest, but it is not necessary to be included at all.
+**requires** are prerequisites: package B requires package A be installed first. Package A may be in the manifest, but only its inclusion in a catalog accessible from the intended computer is needed.
 If package B is removed, package A is unaffected.
 
 The **requires** key has an array as its value, as a given item could require multiple items to be installed first.
