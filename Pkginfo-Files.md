@@ -286,12 +286,12 @@ You may also specify "uninstall_script" as the uninstall_method; in that case yo
 
 #### Optional dependencies/relationship keys
 
-There are two kinds of dependency/relationship keys, which define how various install items are related to each other.
+There are two kinds of dependency/relationship keys, which define how various install items are related to each other. This provides a mechanism for munki to automatically discover related items without the admin having to explicitly include one or many of them in existing manifest files.
 
-#### requires
+### requires
 
-**requires** are prerequisites: package B requires package A be installed first.
-if package B is removed, package A is unaffected.
+**requires** are prerequisites: package B requires package A be installed first. Package A may be in the manifest, but it is not necessary to be included at all.
+If package B is removed, package A is unaffected.
 
 The **requires** key has an array as its value, as a given item could require multiple items to be installed first.
 
@@ -320,7 +320,7 @@ If the above dependencies key was included in the pkginfo for ServerAdminTools, 
 This is also a list of other pkginfo items.
 When processing managed_installs, munki looks at each item in turn. When considering item 'A', if it is installed, or scheduled to be installed, munki looks through the available catalogs, looking for other items that declare that they are updates for 'A'. If it finds any, and they are not currently installed, it adds them to the install list.
 
-This provides a mechanism for munki to automatically discover new updates for items without the admin having to edit existing manifest files. Items that declare (via update_for) they are updates for other items generally are *not* added to a manifest; Munki finds and applies them "automatically".
+As with **requires** above, this provides a mechanism for munki to automatically discover new updates for items without the admin having to edit existing manifest files. Items that declare (via update_for) they are updates for other items generally are *not* added to a manifest; Munki finds and applies them "automatically".
 
 Some examples:
 
