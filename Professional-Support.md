@@ -6,7 +6,6 @@ Australia:
 * [eWhizz](http://eWhizz.net)
 
 Canada:
-* [Harrop Group](http://www.harropgroup.com)
 * [iAdvance IT](http://iAdvanceIT.ca) (Ontario)
 * [Clicpomme](http://www.Clicpomme.com) (Québec)
 
