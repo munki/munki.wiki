@@ -73,9 +73,9 @@ Munki does _not_ directly support other third-party installer formats like Insta
 
 **A**: Yes. See  [[macOS Installer Application support|macOS-Installer-Application-support]] and [[Installing macOS|Installing-macOS]] (for older releases of macOS).
 
-#### Q: Can Munki install a certain package for "FooSofware" on Intel Macs and a different package for the same software on Apple Silicon Macs?
+#### Q: Can Munki install a certain package for "FooSoftware" on Intel Macs and a different package for the same software on Apple Silicon Macs?
 
-**A**: Yes. See [[Supported Architectures|https://github.com/munki/munki/wiki/Pkginfo-Files#supported_architectures]]. Import the package for Intel and set its supported_architectures to an array containing "x86_64". Import the package for Apple Silicon under the same product name and set its supported_architectures to an array containing "arm64". `munkiimport`'s `--arch` option is useful here.
+**A**: Yes. See [[Supported Architectures|https://github.com/munki/munki/wiki/Pkginfo-Files#supported_architectures]]. Import the package for Intel and set its supported_architectures to an array containing "x86_64". Import the package for Apple Silicon under the same product name and set its supported_architectures to an array containing "arm64". `munkiimport`'s `--arch` option is useful here. (If the vendor offers a package/disk image containing a Universal2 version of the software that is arguably a better approach.)
 
 ***
 ### Munki Behaviors
