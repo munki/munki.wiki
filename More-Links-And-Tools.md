@@ -7,12 +7,12 @@ Here you'll find additional links and tools of interest to Munki admins.
 ### Related tools
 
 <table>
-  <tr><td>[[Munki Auto-Builds|https://munkibuilds.org]]</td><td>Automatically-generated package builds of current Munki git repo</td></tr>
   <tr><td>[[AutoPkg|https://autopkg.github.io/autopkg/]]</td><td>Recipes for downloading and preparing updates for your Munki repo</td></tr>
   <tr><td>[[AutoPkgr|https://github.com/lindegroup/autopkgr]]</td><td>AutoPkgr is a free Mac app that makes it easy to install and configure AutoPkg. (No longer under active development.)</td></tr>
-  <tr><td>[[Reposado|https://github.com/wdas/reposado]]</td><td>Replacement for Apple's Software Update service; runs on virtually any host OS or hardware</td></tr>
+  <tr><td>[[macadmin-scripts|https://github.com/munki/macadmin-scripts]]</td><td>Includes installinstallmacos.py, a script for downloading macOS installers that can be easily imported into Munki.</td></tr>
   <tr><td>[[MunkiAdmin|https://github.com/hjuutilainen/munkiadmin]]</td><td>Cocoa GUI app for managing a Munki repo</td></tr>
   <tr><td>[[munki-in-a-box|https://github.com/tbridge/munki-in-a-box]]</td><td>Script to quickly setup a Munki server, complete with AutoPkg and MunkiAdmin on OS X Server</td></tr>
+  <tr><td>[[munki-pkg|https://github.com/munki/munki-pkg/]]</td><td>Simple, version control-friendly tool for building packages.</td></tr>
 </table>
 
 ### Reporting/Web consoles
@@ -21,14 +21,6 @@ Here you'll find additional links and tools of interest to Munki admins.
   <tr><td>[[MunkiReport-PHP|https://github.com/munkireport/munkireport-php]]</td><td>PHP-based reporting console for Munki clients</td></tr>
   <tr><td>[[Sal|https://github.com/salopensource/sal]]</td><td>Python-based multi-organization reporting console for Munki clients</td></tr>
   <tr><td>[[MunkiWebAdmin2|https://github.com/munki/mwa2]]</td><td>Web-based management interface for Munki. Written in Django (which itself is Python)</td></tr>
-  <tr><td>[[Moscargo|https://github.com/arubdesu/Moscargo]]</td><td>Helps techs and other savvy folk find the most current version of the software you curate, and makes them available for ad-hoc download.</td></tr>
-</table>
-
-### Alternate Servers/Backends
-
-<table>
-  <tr><td>[[Simian|https://github.com/google/simian]]</td><td>Google App Engine-based server for Munki</td></tr>
-  <tr><td>[[MunkiServer|https://github.com/munkiserver/munkiserver]]</td><td>Ruby-on-Rails Server for Munki</td></tr>
 </table>
 
 ### Discussion Groups/Maillists/IRC/Slack
