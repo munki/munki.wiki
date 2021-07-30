@@ -79,7 +79,7 @@ Munki does _not_ directly support other third-party installer formats like Insta
 
 #### Q: Can Munki install a certain package for "FooSoftware" on Macs running Catalina and below and a different package for the same software on Macs running Big Sur and higher?
 
-**A**: Yes. See the above answer. In this case, you'd set `minimum_os_version` and/or `maximum_os_version` to indicate which item should be installed on which OS version. You can use the `--minimum-os-version` and `--maximum-os-version` options with `munkiimport` and `makepkginfo` to set these.
+**A**: Yes. See the previous question and answer. In this case, you'd set `minimum_os_version` and/or `maximum_os_version` to indicate which item should be installed on which OS version. You can use the `--minimum-os-version` and `--maximum-os-version` options with `munkiimport` and `makepkginfo` to set these.
 
 ***
 ### Munki Behaviors
