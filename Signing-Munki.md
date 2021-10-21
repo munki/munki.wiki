@@ -25,6 +25,6 @@ Munki includes several applications: Managed Software Center.app, MunkiStatus.ap
 
 Signed apps are allowed (as of macOS Mojave) to display notifications as alerts by default. Unsigned apps may only display banner-style alerts by default.
 
-### Signing Munki Applications
+### Signing and notarizing Munki Applications
 LifeUnexpected has created 2 scripts that lets you package, sign and notarize munkitools.pkg.
 [Notarization scripts](https://github.com/lifeunexpected/Scripts)
