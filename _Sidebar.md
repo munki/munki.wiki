@@ -1,4 +1,4 @@
-### [[macOS Big Sur info]]
+### [[macOS Monterey info]]
 
 ### Introduction
 * [Getting Started](Home)
