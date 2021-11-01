@@ -33,7 +33,7 @@ Japan:
 * [mrHappyMac](http://mrhappymac.solutions) (Tokyo)
 
 Netherlands: 
-* [UPTIC BV](https://www.uptic.io)
+* [UPTIC.IO](https://www.uptic.io)
 
 New Zealand:
 * [Imagetext Integrated Solutions](http://www.imagetext.co.nz)
