@@ -56,15 +56,18 @@ Before the reboot, however, Munki will create the `/Users/Shared/.com.googlecode
 Nothing prevents you from defining other Munki items as 'update_for' a `startosinstall` item, but such items will _not_ be installed during the same session in which the macOS upgrade is started; instead they will be re-evaluated (and possibly installed) during the "bootstrapping mode" after the OS upgrade is complete. (If your item that installs Sierra is conditionally offered only to machines running < 10.12, though, it will no longer be in managed_installs after the OS upgrade is complete, and "update_for" items will not be processed at all.)
 
 #### Supported versions
-Sierra through Big Sur installers are supported; `startosinstall` was added in El Capitan, but the syntax and behavior is different and testing showed that quite a lot of additional code would need to be written to attempt to get a acceptable experience and success rate with El Capitan installs. Using `createosxinstallpkg` will continue to be the recommendation for El Capitan and earlier OS installs.  
+Sierra through Monterey installers are supported; `startosinstall` was added in El Capitan, but the syntax and behavior is different and testing showed that quite a lot of additional code would need to be written to attempt to get a acceptable experience and success rate with El Capitan installs. Using `createosxinstallpkg` will continue to be the recommendation for El Capitan and earlier OS installs.  
 
 #### preinstall_script and postinstall_script
 Preinstall and postinstall script support is present, but currently untested. Note that a postinstall_script will actually run after the macOS upgrade is set up, but before the OS is actually installed/upgraded. If you need a script to run after the the OS is upgraded, you'll need to use "requires" to install the script as something that runs at boot (one time only perhaps) _before_ you start the macOS update. The "outset" tool or a similar mechanism might be a good choice for this task.
 
 ### More questions and answers
 
+- Can I use this feature to upgrade Apple silicon Macs from Big Sur to Monterey?
+  - Not currently. On Apple silicon, `startosinstall` requires credentials of a local "volume owner" user. Munki currently has not way to collect and provide those credentials.
+
 - What OS versions are supported for running `startosinstall`?  
-   - Sierra (10.12.x) - Big Sur (11.x). Not all combinations of older OS and OS-to-upgrade-to work: you might not be able to upgrade directly from say, 10.10 to Big Sur. Consult Apple documentation on supported upgrade paths.
+   - Sierra (10.12.x) - Monterey (12.x). Not all combinations of older OS and OS-to-upgrade-to work: you might not be able to upgrade directly from say, 10.10 to Big Sur. Consult Apple documentation on supported upgrade paths.
 
 - Which "Install macOS/OS X" applications actually work with this implementation, especially at the loginwindow (with no active user session)?  
   - The Sierra (10.12.4-10.12.6), High Sierra (10.13+), Mojave (10.14+), Catalina (10.15+), and Big Sur (11.x) installers are known to work. Use the [`createOSXinstallPkg` tool](https://github.com/munki/createOSXinstallPkg) to create installer packages for older versions of macOS/OS X.
