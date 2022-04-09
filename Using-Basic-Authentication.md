@@ -111,11 +111,18 @@ I will assume that you already have a repository set up that clients can connect
 [HTTP Basic Authentication](http://en.wikipedia.org/wiki/Basic_access_authentication) consists of an extra `Authorization` header, which we can add to the ManagedInstalls.plist [[Preferences]] in the `AdditionalHttpHeaders` array. But first we have to [base64](http://en.wikipedia.org/wiki/Base64) encode the username and password:
 
 ```bash
-$ python -c 'import base64; print "Authorization: Basic %s" % base64.b64encode("USERNAME:PASSWORD")'
+munki-python -c 'import base64; print("Authorization: Basic %s" % base64.b64encode("USERNAME:PASSWORD".encode("UTF-8")).decode("UTF-8"))'
+```
+
+Substitute the username and password you created in the .htpasswd file in your repository in the above command.
+
+The command will return a value similar to:
+
+```bash
 Authorization: Basic VVNFUk5BTUU6UEFTU1dPUkQ=
 ```
 
-Substitute the username and password you created in the .htpasswd file in your repository. Add this key and value to [Munki's preferences](Preferences):
+Add this key and value to [Munki's preferences](Preferences):
 
 ```bash
 defaults write /Library/Preferences/ManagedInstalls AdditionalHttpHeaders -array "Authorization: Basic VVNFUk5BTUU6UEFTU1dPUkQ="
@@ -141,6 +148,17 @@ is another way to set that value. Avoid methods like:
 defaults write /private/var/root/Library/Preferences/ManagedInstalls ...
 ```
 as that may not cause the internal preferences cache to be updated right away.
+
+#### Configuration Profile
+
+The preference can also be included in a configuration profile using the key `AdditionalHttpHeaders` with an array of strings:
+
+```
+<key>AdditionalHttpHeaders</key>
+<array>
+	<string>Authorization: Basic VVNFUk5BTUU6UEFTU1dPUkQ=</string>
+</array>
+```
 
 #### Verify the Client Configuration
 
