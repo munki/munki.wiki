@@ -73,7 +73,7 @@ Munki does _not_ directly support other third-party installer formats like Insta
 
 **A**: Yes. See  [[macOS Installer Application support|macOS-Installer-Application-support]] and [[Installing macOS|Installing-macOS]] (for older releases of macOS).
 
-#### Q: Can Munki install a certain package for "FooSoftware" on Intel Macs and a different package for the same software on Apple Silicon Macs?
+#### Q: Can Munki install a certain package for "FooSoftware" on Intel Macs and a different package for the same software on Apple silicon Macs?
 
 **A**: Yes. See [[Supported Architectures|https://github.com/munki/munki/wiki/Pkginfo-Files#supported_architectures]]. Import the package for Intel and set its supported_architectures to an array containing "x86_64". Import the package for Apple Silicon under the same product name and set its supported_architectures to an array containing "arm64". `munkiimport`'s `--arch` option is useful here. (If the vendor offers a package/disk image containing a Universal2 version of the software that is arguably a better approach.)
 
@@ -90,22 +90,20 @@ Munki does _not_ directly support other third-party installer formats like Insta
 
 #### Q:  How is a user notified of available updates?
 
-**A**: In Munki 2, an application named "Managed Software Center", which looks very much like Apple's App Store application, will open and display available updates. Like with Apple's App Store, the user can then choose to install the updates now, or wait until later. Unlike with Apple's App Store, the user cannot pick and choose among the updates. Those are managed by the Munki administrator. If any update requires a logout or restart, Managed Software Center triggers a logout before proceeding. Otherwise, the user can choose to update immediately.
-
-In Munki 3, Munki uses Notification Center notifications to notify users of pending updates. If a user ignores pending updates for too long (default 3 days), notifications revert to Munki 2's behavior.
+**A**: Munki uses Notification Center notifications to notify users of pending updates. If a user ignores pending updates for too long (default 3 days), an application named "Managed Software Center", which looks very much like Apple's App Store application, will open and display available updates. Like with Apple's App Store, the user can then choose to install the updates now, or wait until later. Unlike with Apple's App Store, the user cannot pick and choose among the updates. Those are managed by the Munki administrator. If any update requires a logout or restart, Managed Software Center triggers a logout before proceeding. Otherwise, the user can choose to update immediately.
 
 #### Q: Does Munki support Notification Center notifications?
 
-**A**: Munki 3 adds support for Notification Center. See [[Notification Center Support]]. Earlier versions of Munki do not support Notification Center notifications.
+**A**: Munki 3 added support for Notification Center. See [[Notification Center Support]]. Earlier versions of Munki do not support Notification Center notifications.
 
 #### Q: Will Munki pop up notifications if a user is doing a presentation in front of an audience?
 
 **A**: Yes, it might.  
 There is no reliable way to detect that a user is "doing a presentation", so Munki can't automagically not notify when a presentation is happening. There are many, many possible presentation applications. Here are a few: Keynote, PowerPoint, Preview, Prezi, Acrobat, Acrobat Reader, Safari, Chrome, Firefox -- even the Finder by using the full-screen slideshow feature. There are multiple ways for an app to display content full-screen, and not all of them are "detectable" by other apps.
 
-Apple provides a mechanism: Notification Center's "Do Not Disturb" setting. It is designed to temporarily suppress all Notification Center notifications. Munki 3 uses Notification Center and respects Do Not Disturb. But your users must remember to activate it.
+Apple provides a mechanism: Notification Center's "Do Not Disturb" setting. It is designed to temporarily suppress all Notification Center notifications. Munki uses Notification Center and respects Do Not Disturb. But your users must remember to activate it.
 
-Do note that if a user ignores pending updates for too long (default: 3 days; admin-configurable), Munki 3 stops posting Notification Center notifications and instead launches Managed Software Center to display the list of available updates, and this could well happen during a "presentation".
+Do note that if a user ignores pending updates for too long (default: 3 days; admin-configurable), Munki stops posting Notification Center notifications and instead launches Managed Software Center to display the list of available updates, and this could well happen during a "presentation".
 
 #### Q:  What happens if the user chooses to update without logging out, but some of the updates are for applications that are currently open?
 
