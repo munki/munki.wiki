@@ -12,11 +12,12 @@ To search this wiki use the "Search" field in the GitHub navigation bar above. T
 See [[Demonstration Setup]] for a walk-through of setting up a functional Munki client and server on a single machine; no separate web server needed. This is a quick and easy way to get started with Munki, and is a recommended starting point for people new to Munki.
 
 #### Munki Versions
-* Munki 1.x and earlier support Mac OS X 10.5–10.9.x.
-* Munki 2.x supports Mac OS X 10.6 – 10.11.x
-* Munki 2.3.1 or higher is recommended for use with OS X 10.11 and macOS 10.12.
-* Munki 3.0-3.5.x supports OS X 10.8 and higher.
-* Munki 3.6 drops support for OS X 10.8 and 10.9, and is supported on macOS 10.10-10.14.
+> NOTE: only the current/latest version of Munki is actively supported. This list is mostly for historical purposes. If you are running an old version of macOS not supported by the current version of Munki, use this list to find an older (but no-longer supported) version that will work with your OS.
+* Munki 1.x and earlier supported Mac OS X 10.5–10.9.x.
+* Munki 2.x supported Mac OS X 10.6 – 10.11.x
+* Munki 2.3.1 or higher was recommended for use with OS X 10.11 and macOS 10.12.
+* Munki 3.0-3.5.x dropped support for Mac OS X 10.6 and 10.7, and was supported on OS X 10.8 - macOS 10.13.
+* Munki 3.6 dropped support for OS X 10.8 and 10.9, and was supported on macOS 10.10-10.14.
 * Munki 3.6.3 or later is recommended for macOS 10.15.
 * Munki 4 is supported on macOS 10.10-10.15.
 * Munki 5.0 and 5.1 is supported on macOS 10.10-10.15.
