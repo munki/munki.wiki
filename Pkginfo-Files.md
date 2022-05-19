@@ -699,11 +699,15 @@ There's also support for these dictionaries: `preinstall_alert`,  `preuninstall_
 
 ### Language code
 
-To get a list of language codes, you can use the following python snippet:
+To get a list of language codes, you can use the following AppleScript snippet:
 
-```python
-from Foundation import NSLocale
-print NSLocale.ISOLanguageCodes()
+```applescript
+use AppleScript version "2.4" -- Yosemite (10.10) or later
+use framework "Foundation"
+
+property NSLocale : a reference to current application's NSLocale
+
+NSLocale's ISOLanguageCodes() as list
 ```
 
 ### Fallback language
