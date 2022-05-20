@@ -710,6 +710,12 @@ property NSLocale : a reference to current application's NSLocale
 NSLocale's ISOLanguageCodes() as list
 ```
 
+or this one-liner:
+
+```bash
+/usr/local/munki/munki-python -c "from Foundation import NSLocale ; print(NSLocale.ISOLanguageCodes())"
+```
+
 ### Fallback language
 
 To indicate the default language that the strings in the pkgsinfo are in, you should add the `fallback_locale` key to the `localized_strings` dict.
