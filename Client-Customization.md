@@ -144,7 +144,7 @@ Here's an example of a customized sidebar_template.html showing some of the poss
 </div>
 ```
 
-The customized sidebar would look like this:
+The customized "sidebar" (now more of a "link bar") would look like this:
 
 ![](https://github.com/munki/munki/wiki/images/customized_sidebar.png)
 
