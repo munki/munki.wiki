@@ -133,15 +133,11 @@ Here's an example of a customized sidebar_template.html showing some of the poss
                         </label>
                     </div>
                 </li>
-                <li class="link"><a href="http://www.apple.com/osx/whats-new/">What's new in Mavericks</a></li>
-                <li class="link"><a target="_blank" href="http://www.apple.com">Apple</a></li>
                 <li class="link"><a target="_blank" href="http://google.com">Search Google</a></li>
                 <li class="link"><a target="_blank" href="http://bing.com">Search Bing</a></li>
                 <li class="separator"><hr/></li>
-                <li class="link"><a target="_blank" href="http://www.apple.com/support/">Apple support</a></li>
-                <li class="link"><a target="_blank" href="http://www.apple.com/support/mac/">Mac</a></li>
-                <li class="link"><a target="_blank" href="http://www.apple.com/support/osx/">OS X</a></li>
-                <li class="link"><a target="_blank" href="http://www.apple.com/support/mac-apps/">Mac Apps</a></li>
+                <li class="link"><a target="_blank" href="https://www.apple.com/macos/monterey/features/">What's new in macOS Monterey</a></li>
+                <li class="link"><a target="_blank" href="https://www.apple.com">Apple</a></li>
             </ol>
         </div>
     </div>
