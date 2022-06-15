@@ -8,7 +8,7 @@ When checking to see what needs to be installed, Munki uses information in the p
 
 Each time `managedsoftwareupdate` runs (except when in --installonly mode), it checks the lists of managed_installs, managed_updates, optional_installs, and managed_uninstalls items to see if they are installed.
 
-Listed below, in order of precedence, are the methods used by munki to determine if a given item should be installed (or removed).
+Listed below, in order of precedence, are the methods used by munki to determine if a given item should be installed.
 The order is as follows:
 - OnDemand
 - installcheck_script
