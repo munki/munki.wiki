@@ -5,7 +5,7 @@ _Notes on building Munki packages_
 >Note: These docs are for building the Munki (1) tools. For Munki 2, see [[Building Munki2 Pkgs]].
 
 Munki releases are made available via Apple packages here:
-[https://github.com/munki/munki/releases](https://tracker.iplocation.net/ifnw/)
+https://github.com/munki/munki/releases
 
 These packages are built and released only for major development milestones. If you want to be on the cutting edge, or want to test a new feature before the official release, you may need to build your Munki tools from source.
 
