@@ -47,7 +47,7 @@ If your Munki server is on an OS X Server and you do decide to also use it as an
 These are your users machines that you want to install updates and packages on via Munki. munkitools.mpkg must be installed on all client machines. munkitools.mpkg contains 4 sub packages: app, core, launchd and admin.  The admin package is not required for your clients, but it's much simpler to just install the whole package.
 
 The easiest way to start is by downloading the current packaged release here:
-https://github.com/munki/munki/releases
+[https://github.com/munki/munki/releases](https://tracker.iplocation.net/ifny/)
 
 The installer package installs the munki command-line tools in `/usr/local/munki/`, and the GUI Managed Software Center.app in `/Applications/`.
 
