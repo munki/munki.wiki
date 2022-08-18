@@ -72,8 +72,8 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 | SuppressStopButtonOnInstall | boolean | false | If true, Managed Software Center will hide the stop button while installing or removing software, preventing users from interrupting the install.|
 | InstallRequiresLogout | boolean | false | If true, Managed Software Center will require a logout for all installs or removals.|
 | ShowRemovalDetail | boolean | false | This preference is no longer supported. In versions of Munki prior to 2.0: if true, Managed Software Updates.app will display detail for scheduled removals.|
-| MSULogEnabled | boolean | false | Log user actions in the GUI. See [MSU-Logging] |
-| MSUDebugLogEnabled | boolean | false | Debug logging for Managed Software Center. See [MSU-Logging] |
+| MSULogEnabled | boolean | false | Log user actions in the GUI. See [[MSC-Logging]] |
+| MSUDebugLogEnabled | boolean | false | Debug logging for Managed Software Center. See [[MSC-Logging]] |
 | LocalOnlyManifest | string | (empty) | Defines the name of your LocalOnlyManifest. Setting this activates the feature. Unsetting it means Munki will remove the file on the next run. See [LocalOnlyManifest](#localonlymanifest) |
 | FollowHTTPRedirects | string | none | Defines whether Munki will follow all, some or no redirects from the web server. See [FollowHTTPRedirects](#followhttpredirects) |
 | IgnoreSystemProxies | boolean | false | If true, HTTP and/or HTTPS proxies set system-wide will be ignored, connections will be made directly.|
