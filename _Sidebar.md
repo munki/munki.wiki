@@ -12,6 +12,7 @@
 
 ### Munki 6 (currently in beta)
 * [Introduction](Munki-6-Information)
+* [[Staging macOS Installers]]
 
 ### Munki 5.2
 * [Introduction](Munki-5.2-Information)
