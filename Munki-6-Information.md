@@ -8,4 +8,4 @@ Munki 6 is compatible with Intel and Apple silicon. So far, it's been tested lar
 
 ### Staging macOS Installers
 
-More information about staging macOS installers for Munki-assisted macOS upgrades is [here](Staging_macOS_Installers).
+More information about staging macOS installers for Munki-assisted macOS upgrades is [here](Staging-macOS-Installers).
