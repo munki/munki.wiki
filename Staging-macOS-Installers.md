@@ -4,7 +4,7 @@ Munki 6 adds support for a new feature to assist in upgrading macOS. This featur
 
 ### Other macOS upgrade strategies
 
-Munki 3 added support for Apple's `startosinstall` tool to initiate macOS upgrades. This is still supported in Munki 6, but as with Munki 5, it currently works only on Intel Macs. Learn more [here](macOS Installer Application support).
+Munki 3 added support for Apple's `startosinstall` tool to initiate macOS upgrades. This is still supported in Munki 6, but as with Munki 5, it currently works only on Intel Macs. Learn more [here](macOS-Installer-Application-support).
 
 ### munkiimport changes
 
