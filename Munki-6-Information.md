@@ -4,7 +4,7 @@ Munki 6 is a major new release of the Munki tools, and is currently in beta test
 
 ### Compatibility
 
-Munki 6 is compatible with Intel and Apple silicon. So far, it's been tested largely on Big Sur, Monterey, and the Ventura betas, but is should work on macOS 10.11 through macOS 13.
+Munki 6 is compatible with Intel and Apple silicon. So far, it's been tested largely on Big Sur, Monterey, and the Ventura betas, but it should work on macOS 10.11 through macOS 13.
 
 ### Staging macOS Installers
 
