@@ -10,6 +10,9 @@
 * [[Contributing to Munki]]
 * [[Release Notes]]
 
+### Munki 6 (currently in beta)
+* [Introduction](Munki-6-Information)
+
 ### Munki 5.2
 * [Introduction](Munki-5.2-Information)
 * [[Managed Software Center in Munki 5.2]]
