@@ -20,7 +20,7 @@ You could use a `stage_os_installer` item on both Intel and Apple silicon, or yo
 
 ### Additional info
 
-I recommend setting "unattended_install" to _True_ for `stage_os_installer` item. This will cause Munki to do the staging in the background without necessarily requiring user interaction. The actual launch of the Install macOS application will still always only happen interactively (meaning the user must explicitly initiate the install).
+I recommend setting "unattended_install" to _True_ for a `stage_os_installer` item. This will cause Munki to do the staging in the background without necessarily requiring user interaction. The actual launch of the Install macOS application will still always only happen interactively (meaning the user must explicitly initiate the install).
 
 There are two "phases" to a `stage_os_installer` installation flow:
   - Download the disk image and copy the app to /Applications (this is nearly identical to the existing copy_from_dmg installer type)
