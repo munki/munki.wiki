@@ -51,7 +51,20 @@ You can modify the display names and descriptions to meet your needs.
 
 ### Getting the macOS installer application
 
-Ways to get the "Install macOS" application:
+Some ways to get the "Install macOS" application:
 - App Store
 - `softwareupdate --fetch-full-installer` (See `man softwareupdate` for more info on this option)
 - https://github.com/munki/macadmin-scripts/blob/main/installinstallmacos.py
+- I'm quite sure there are other methods and tools
+
+### More notes
+
+Untested, but should work (but maybe not as you'd expect):
+- update_for
+- requires
+- preinstall_script
+- postinstall_script
+
+All of those will be processed as part of the "staging" phase; in other words, a preinstall_script would be run right before the "Install macOS" application is copied to /Applications; similarly, a postinstall_script would be run right _after_ the application is copied to /Applications. None of these items would be processed or executed as part of the launching of the staged "Install macOS" application.
+
+By default, a `stage_os_installer` item is marked with `uninstallable` = `True` and `uninstall_method` = `remove_copied_items`. This means only that a staged macOS installer application can be removed before the actual install is triggered -- it does not mean that you can downgrade macOS.
