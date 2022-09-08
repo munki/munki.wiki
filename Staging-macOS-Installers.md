@@ -49,7 +49,7 @@ It's better that the display name and description displayed in Managed Software 
 
 You can modify the display names and descriptions to meet your needs.
 
-### Getting the macOS Installer application
+### Getting the macOS installer application
 
 Ways to get the "Install macOS" application:
 - App Store
