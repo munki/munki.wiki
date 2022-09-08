@@ -48,3 +48,10 @@ It's better that the display name and description displayed in Managed Software 
 ```
 
 You can modify the display names and descriptions to meet your needs.
+
+### Getting the macOS Installer application
+
+Ways to get the "Install macOS" application:
+- App Store
+- `softwareupdate --fetch-full-installer` (See `man softwareupdate` for more info on this option)
+- https://github.com/munki/macadmin-scripts/blob/main/installinstallmacos.py
