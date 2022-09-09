@@ -64,7 +64,7 @@ Preinstall and postinstall script support is present, but currently untested. No
 ### More questions and answers
 
 - Can I use this feature to upgrade Apple silicon Macs from Big Sur to Monterey?
-  - Not currently. On Apple silicon, `startosinstall` requires credentials of a local "volume owner" user. Munki currently has not way to collect and provide those credentials.
+  - Not currently. On Apple silicon, `startosinstall` requires credentials of a local "volume owner" user. Munki currently has no way to collect and provide those credentials. (Munki 6, currently in beta, provides a different way for Munki to assist in macOS upgrades that does work on Apple silicon.)
 
 - What OS versions are supported for running `startosinstall`?  
    - Sierra (10.12.x) - Monterey (12.x). Not all combinations of older OS and OS-to-upgrade-to work: you might not be able to upgrade directly from say, 10.10 to Big Sur. Consult Apple documentation on supported upgrade paths.
@@ -72,5 +72,5 @@ Preinstall and postinstall script support is present, but currently untested. No
 - Which "Install macOS/OS X" applications actually work with this implementation, especially at the loginwindow (with no active user session)?  
   - The Sierra (10.12.4-10.12.6), High Sierra (10.13+), Mojave (10.14+), Catalina (10.15+), and Big Sur (11.x) installers are known to work. Use the [`createOSXinstallPkg` tool](https://github.com/munki/createOSXinstallPkg) to create installer packages for older versions of macOS/OS X.
 
-- Is there an easier way to get the Install macOS.app than using the App Store? I keep getting the "stub" or "shell" application that doesn't contain all the needed resources.
+- Is there an easier way to get the Install macOS application than using the App Store? I keep getting the "stub" or "shell" application that doesn't contain all the needed resources.
   - You might find this tool useful to get High Sierra and later installers: https://github.com/munki/macadmin-scripts/blob/master/installinstallmacos.py 
