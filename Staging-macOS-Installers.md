@@ -12,11 +12,14 @@ Since an admin could import a macOS installer with the intention of creating a `
 
 ### Creating a "stage_os_installer" item
 
-Use `munkiimport --installer-type stage_os_installer /path/to/dmg/containing/Install\ macOS\ Foo.app` to generate a pkginfo supporting this new install mechanism. Optionally use --arch arm64 to limit this to Apple silicon.
+Use  
+  `munkiimport --installer-type stage_os_installer /path/to/dmg/containing/Install\ macOS\ Foo.app` or  
+  `munkiimport --installer-type stage_os_installer /path/to/Install\ macOS\ Foo.app`  
+to generate a pkginfo supporting this new install mechanism (and import the installer). Optionally use `--arch arm64` to limit this to Apple silicon.
 
 ### Supporting Intel Macs and Apple silicon Macs
 
-You could use a `stage_os_installer` item on both Intel and Apple silicon, or you could use `supported_architectures` to have two items, both named "InstallVentura" -- one for Intel that uses `startosinstall`, and one for Apple silicon that uses `stage_os_installer`
+You could use a `stage_os_installer` item on both Intel and Apple silicon, or you could use `supported_architectures` to have two items, both named "InstallVentura" -- one for Intel that uses `startosinstall`, and one for Apple silicon that uses `stage_os_installer`.
 
 ### `stage_os_installer` client flow
 
