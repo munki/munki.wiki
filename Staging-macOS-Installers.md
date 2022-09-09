@@ -21,6 +21,8 @@ to generate a pkginfo supporting this new install mechanism (and import the inst
 
 You could use a `stage_os_installer` item on both Intel and Apple silicon, or you could use `supported_architectures` to have two items, both named "InstallVentura" -- one for Intel that uses `startosinstall`, and one for Apple silicon that uses `stage_os_installer`.
 
+It's possible for multiple pkginfos to reference the same installer item, so even if you have a `startosinstall` item and a `stage_os_installer` item for a given macOS installer, the repo needs only a single copy of the macOS installer.
+
 ### `stage_os_installer` client flow
 
 There are two "phases" to a `stage_os_installer` installation flow:
