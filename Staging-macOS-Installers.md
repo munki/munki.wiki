@@ -27,6 +27,8 @@ There are two "phases" to a `stage_os_installer` installation flow:
   - Download the disk image and copy the app to /Applications (this is nearly identical to the existing copy_from_dmg installer type)
   - Notify the user of a staged OS installer and launch it for the user, temporarily adding admin rights if needed.
 
+The first "phase" can be done as an `unattended_install`. The second phase always requires user interaction and is unaffected by the value of the `unattended_install` field.
+
 The first "phase" can take quite some time. It takes time to download a 12+ gig disk image, to copy the 12+ gig application from the disk image to /Applications, and time to run a "verification" step after the copy. (This verification step shortens the launch time for the initial launch of the app; if we did not do this, the user would have to wait for the verification when they decided to launch the app). This is why I recommend setting "unattended_install" to _True_ for a `stage_os_installer` item. This will allow Munki to do the "staging" phase in the background if possible, so the user is not impacted by the long download/copy/verify tasks.
 
 Once the installer is staged, Managed Software Center will display the pending macOS upgrade for the user to initiate. If they start the install, Munki will add admin rights to the user's account if needed, and launch the installer app (using a wrapper that removes the added admin rights on exit). Munki additionally sets bootstrapping mode so Munki will at least attempt to run on the first boot of the machine under the upgraded OS.
