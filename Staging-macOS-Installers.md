@@ -12,7 +12,7 @@ Since an admin could import a macOS installer with the intention of creating a `
 
 ### Creating a "stage_os_installer" item
 
-Use `munkiimport --installer-type stage_os_installer <path/to/dmg/containing/Install\ macOS\ Foo.app` to generate a pkginfo supporting this new install mechanism. Optionally use --arch arm64 to limit this to Apple silicon.
+Use `munkiimport --installer-type stage_os_installer /path/to/dmg/containing/Install\ macOS\ Foo.app` to generate a pkginfo supporting this new install mechanism. Optionally use --arch arm64 to limit this to Apple silicon.
 
 ### Supporting Intel Macs and Apple silicon Macs
 
