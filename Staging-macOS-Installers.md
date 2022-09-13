@@ -10,7 +10,7 @@ Munki 3 added support for Apple's `startosinstall` tool to initiate macOS upgrad
 
 Since an admin could import a macOS installer with the intention of creating a `startosinstall` item or a `stage_os_installer` item, `munkiimport` now has an `--installer-type` option, which is currently supported _only_ for use with macOS installers, and can take a value of one of "startosinstall", "stage_os_installer", or "copy_from_dmg" (the latter would create a pkginfo item that resulted in the "Install macOS" app being copied into /Applications just as it would with, say, Firefox, or Chrome).
 
-### Creating a "stage_os_installer" item
+### Creating a `stage_os_installer` item
 
 Use  
   `munkiimport --installer-type stage_os_installer /path/to/dmg/containing/Install\ macOS\ Foo.app` or  
@@ -23,7 +23,7 @@ You could use a `stage_os_installer` item on both Intel and Apple silicon, or yo
 
 It's possible for multiple pkginfos to reference the same installer item, so even if you have a `startosinstall` item and a `stage_os_installer` item for a given macOS installer, the repo needs only a single copy of the macOS installer.
 
-### `stage_os_installer` client flow
+### `stage_os_installer` client-side behavior
 
 There are two "phases" to a `stage_os_installer` installation flow:
   - Download the disk image and copy the app to /Applications (this is nearly identical to the existing copy_from_dmg installer type)
