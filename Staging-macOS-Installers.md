@@ -66,11 +66,11 @@ Some ways to get the "Install macOS" application:
 
 ### More notes
 
-Untested, but should work (but maybe not as you'd expect):
-- update_for
-- requires
-- preinstall_script
-- postinstall_script
+Untested, but these pkginfo keys should work (though maybe not as you might expect):
+- `update_for`
+- `requires`
+- `preinstall_script`
+- `postinstall_script`
 
 All of those will be processed as part of the "staging" phase; in other words, a preinstall_script would be run right before the "Install macOS" application is copied to /Applications; similarly, a postinstall_script would be run right _after_ the application is copied to /Applications. None of these items would be processed or executed as part of the launching of the staged "Install macOS" application.
 
