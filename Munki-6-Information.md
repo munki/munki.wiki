@@ -1,6 +1,6 @@
 ### Introduction
 
-Munki 6 is a major new release of the Munki tools, and is currently in beta testing. The primary new feature is support for staging an "Install macOS" application, and launching it for the user, temporarily adding admin privileges to the user's account if needed.
+Munki 6 is a major new release of the Munki tools. The primary new feature is support for staging an "Install macOS" application, and launching it for the user, temporarily adding admin privileges to the user's account if needed.
 
 ### Compatibility
 
