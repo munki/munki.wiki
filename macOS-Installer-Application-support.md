@@ -64,7 +64,7 @@ Preinstall and postinstall script support is present, but currently untested. No
 ### More questions and answers
 
 - Can I use this feature to upgrade Apple silicon Macs from Big Sur to Monterey?
-  - Not currently. On Apple silicon, `startosinstall` requires credentials of a local "volume owner" user. Munki currently has no way to collect and provide those credentials. (Munki 6, currently in beta, provides a [different way](Staging-macOS-Installers) for Munki to assist in macOS upgrades that does work on Apple silicon.)
+  - No. On Apple silicon, `startosinstall` requires credentials of a local "volume owner" user. Munki currently has no way to collect and provide those credentials. (Munki 6 provides a [different way](Staging-macOS-Installers) for Munki to assist in macOS upgrades that does work on Apple silicon.)
 
 - What OS versions are supported for running `startosinstall`?  
    - Sierra (10.12.x) - Monterey (12.x). Not all combinations of older OS and OS-to-upgrade-to work: you might not be able to upgrade directly from say, 10.10 to Big Sur. Consult Apple documentation on supported upgrade paths.
