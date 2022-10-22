@@ -2,7 +2,7 @@ _Built-in support for the import and use of macOS Installer applications to perf
 
 ### Introduction
 
-Munki 3 adds "native" support for using the `startosinstall` tool – included inside the macOS installer application since 10.11 – to install macOS upgrades.
+Munki 3 adds "native" support for using the `startosinstall` tool – included inside the macOS installer application since 10.11 – to install macOS upgrades. This allows you to use Munki to upgrade a Mac from one "major" macOS release to a newer one. It is not supported for doing "minor" updates.
 
 This feature is new in Munki 3.
 
