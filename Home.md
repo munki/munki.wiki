@@ -24,6 +24,7 @@ See [[Demonstration Setup]] for a walk-through of setting up a functional Munki 
 * Munki 5.2 drops support for macOS 10.10, and is supported on macOS 10.11 - macOS 11.
 * Munki 5.2.2 or later is recommended for use on Apple silicon.
 * Munki 5.6 or later is recommended for use on macOS 12.
+* Munki 5.7.2 or later is recommended for macOS 13, but Munki 6.0 or later is recommended even more.
 
 #### Requirements:
 
