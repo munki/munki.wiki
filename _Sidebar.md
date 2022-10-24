@@ -1,5 +1,4 @@
 ### [[macOS Ventura info]]
-### [[macOS Monterey info]]
 
 ### Introduction
 * [Getting Started](Home)
