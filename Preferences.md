@@ -46,7 +46,7 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 | SoftwareRepoURL | string | See [[Default Repo Detection]] | Base URL for Munki repository|
 | PackageURL | string | `<SoftwareRepoURL>`/pkgs | Base URL for Munki pkgs. Useful if your packages are served from a different server than your catalogs or manifests.|
 | CatalogURL | string | `<SoftwareRepoURL>`/catalogs | Base URL for Munki catalogs. Useful if your catalogs are served from a different server than your packages or manifests.|
-| ManifestURL | string | `<SoftwareRepoURL>`/manifests | Base URL for Munki manifests. Useful if your manifests are served from a different server than your catalogs or manifests.|
+| ManifestURL | string | `<SoftwareRepoURL>`/manifests | Base URL for Munki manifests. Useful if your manifests are served from a different server than your catalogs or packages.|
 | IconURL | string | `<SoftwareRepoURL>`/icons | Base URL for product icons. Useful if your icons are served from a different server or different directory than the default.|
 | ClientResourceURL | string | `<SoftwareRepoURL>`/client_resources | Base URL for custom client resources for Managed Software Center. Useful if your resources are served from a different server or different directory than the default.|
 | ClientResourcesFilename | string | manifest name.zip or site_default.zip | Specific filename to use when requesting custom client resources.|
