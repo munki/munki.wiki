@@ -81,3 +81,29 @@ All of those will be processed as part of the "staging" phase; in other words, a
 #### Uninstalling
 
 By default, a `stage_os_installer` item is marked with `uninstallable` = `True` and `uninstall_method` = `remove_copied_items`. This means only that a staged macOS installer application can be removed before the actual install is triggered -- it does not mean that you can downgrade macOS.
+
+### Alternate optional install workflows
+
+One requested/desired workflow is this: have Munki pre-stage the macOS installer, ready to go. Then an "Install macOS Foo" item can be an optional install that can be triggered quickly, without the user waiting for the download of the installer (and possibly also the lengthy copy and verfication stage.)
+
+With startosinstall items, this can be achieved by adding the item to optional_installs and also marking it with `precache` as True (More info on [precache](Pkginfo-Files#precache)). Munki will precache the disk image containing the installer in its download cache folder. If/when the user selects the item for install from Managed Software Center's optional installs, the user does not have to wait for the download of the item, and the install can commence nearly immediately.
+
+With stage_os_installer items, `precache` also works to avoid the download wait. But there is also a need to copy the installer to /Applications (or at least to local disk) and to run a "verification" step. `precache` alone cannot also perform those additional steps.
+
+The solution here is _two_ Munki items that work together. The first is a copy_from_dmg item with a postinstall_script. The needed script for a Ventura install is:
+
+```sh
+#!/bin/sh
+
+"/Applications/Install macOS Ventura.app/Contents/Resources/startosinstall" --usage
+```
+
+You'd import the installer as a copy_from_dmg item like so:
+
+```
+munkiimport --installer-type copy_from_dmg /path/to/VenturaInstaller.dmg
+```
+
+You'd add this item to managed_installs. Munki would then download the disk image, copy the Install macOS Ventura application to /Applications, and trigger the verification. The application would then remain in /Applications, waiting to be launched.
+
+The second item would be the stage_os_installer item. You'd put this item in optional_installs. Once selected for install, if the Install macOS application is already in /Applications, the download, copy, and verify steps would be skipped, and it would proceed directly to launching the Install macOS application. If the Install macOS application has not yet been staged in /Applications, it would be downloaded, copied and verified first.
