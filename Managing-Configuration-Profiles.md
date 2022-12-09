@@ -1,6 +1,8 @@
 _Using Munki to manage configuration profiles_
 
 ### Introduction
+>(Recent versions of macOS have broken this functionality. See [[Configuration Profile Emulation]] for more info and a partial workaround. Ultimately, though, you should be using an MDM server to manage configuration profiles for your managed Macs.)
+
 Since version 2.2, Munki offers "native" support for configuration profiles. Instead of having to wrap a configuration profile in a package to be able to deploy with Munki, Munki supports configuration profiles as an item it knows how to install and remove without "wrapping".
 
 ### Limitations
