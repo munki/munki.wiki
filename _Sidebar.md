@@ -10,6 +10,9 @@
 * [[Contributing to Munki]]
 * [[Release Notes]]
 
+### Munki 6.1 (currently in beta)
+* [[Default Installs]]
+
 ### Munki 6
 * [Introduction](Munki-6-Information)
 * [[Staging macOS Installers]]
