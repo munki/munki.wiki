@@ -45,6 +45,10 @@ Detail links are case sensitive.
 
 ![](https://github.com/munki/munki/wiki/images/msc_5_3_product_detail.png)
 
+Links do not have to be crafted by hand, and can be copied directly from the Managed Software Center application user interface by right-clicking on the categories on the Software and Categories tabs (for category links), and on application icons (for application links) _except_ on the application detail view.
+
+![](https://user-images.githubusercontent.com/1046239/212072707-0cb15f35-e9ef-438e-994a-2789b43b812f.png)
+
 
 #### Caveats
 
