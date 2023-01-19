@@ -10,7 +10,7 @@
 * [[Contributing to Munki]]
 * [[Release Notes]]
 
-### Munki 6.1 (currently in beta)
+### Munki 6.1
 * [[Default Installs]]
 
 ### Munki 6
