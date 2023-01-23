@@ -18,7 +18,7 @@ installer -showChoiceChangesXML -pkg /path/to/pkg -target /
 Let's use the munki tools package as an example:
 
 ```bash
-installer -showChoiceChangesXML -pkg munkitools-3.6.2.3776.pkg -target /
+installer -showChoiceChangesXML -pkg munkitools-6.1.0.4536.pkg -target /
 ```
 
 ```xml
@@ -146,11 +146,35 @@ installer -showChoiceChangesXML -pkg munkitools-3.6.2.3776.pkg -target /
 		<key>choiceIdentifier</key>
 		<string>app_usage</string>
 	</dict>
+	<dict>
+		<key>attributeSetting</key>
+		<true/>
+		<key>choiceAttribute</key>
+		<string>visible</string>
+		<key>choiceIdentifier</key>
+		<string>python</string>
+	</dict>
+	<dict>
+		<key>attributeSetting</key>
+		<true/>
+		<key>choiceAttribute</key>
+		<string>enabled</string>
+		<key>choiceIdentifier</key>
+		<string>python</string>
+	</dict>
+	<dict>
+		<key>attributeSetting</key>
+		<integer>1</integer>
+		<key>choiceAttribute</key>
+		<string>selected</string>
+		<key>choiceIdentifier</key>
+		<string>python</string>
+	</dict>
 </array>
 </plist>
 ```
 
-There are 5 subpackage choices and 3 choiceAttributes ("visible", "enabled", and "selected") for each choice, for a total of 15 dictionaries inside the array. Changing the "visible" and "enabled" attributes only affects their display in Installer.app; to control what is installed, we need to control the "selected" choiceAttributes.  We can delete the other choiceAttributes, and are left with:
+There are 6 subpackage choices and 3 choiceAttributes ("visible", "enabled", and "selected") for each choice, for a total of 18 dictionaries inside the array. Changing the "visible" and "enabled" attributes only affects their display in Installer.app; to control what is installed, we need to control the "selected" choiceAttributes.  We can delete the other choiceAttributes, and are left with:
 
 ```xml
 <array>
@@ -169,7 +193,7 @@ There are 5 subpackage choices and 3 choiceAttributes ("visible", "enabled", and
 		<string>selected</string>
 		<key>choiceIdentifier</key>
 		<string>admin</string>
-	</dict>  
+	</dict>
 	<dict>
 		<key>attributeSetting</key>
 		<integer>1</integer>
@@ -193,6 +217,14 @@ There are 5 subpackage choices and 3 choiceAttributes ("visible", "enabled", and
 		<string>selected</string>
 		<key>choiceIdentifier</key>
 		<string>app_usage</string>
+	</dict>
+	<dict>
+		<key>attributeSetting</key>
+		<integer>1</integer>
+		<key>choiceAttribute</key>
+		<string>selected</string>
+		<key>choiceIdentifier</key>
+		<string>python</string>
 	</dict>
 </array>
 ```
@@ -243,6 +275,14 @@ If we don't want to install the munki admin tools (Currently: makecatalogs, make
 		<key>choiceIdentifier</key>
 		<string>app_usage</string>
 	</dict>
+	<dict>
+		<key>attributeSetting</key>
+		<integer>1</integer>
+		<key>choiceAttribute</key>
+		<string>selected</string>
+		<key>choiceIdentifier</key>
+		<string>python</string>
+	</dict>
 </array>
 ```
 
@@ -290,6 +330,14 @@ We can then add this plist/XML snippet to a pkginfo item. The key is "installer_
 		<string>selected</string>
 		<key>choiceIdentifier</key>
 		<string>app_usage</string>
+	</dict>
+	<dict>
+		<key>attributeSetting</key>
+		<integer>1</integer>
+		<key>choiceAttribute</key>
+		<string>selected</string>
+		<key>choiceIdentifier</key>
+		<string>python</string>
 	</dict>
 </array>
 ```
