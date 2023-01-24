@@ -90,7 +90,7 @@ Where there is a manifest "standard_apps" that contains some, well, standard app
 
 ##### included_manifests and catalogs
 
-Included manifests do not need to have a "catalogs" entry (**and in most cases, should *not* include a "catalogs" list**) -- if a catalog list is not present, the catalogs of the parent manifest will be searched. The primary device manifest **must** contain a catalog list; included manifests **should not**. Note, this implies that a single manifest should not do "double-duty" as both a device manifest and an included manifest. For example, if you have a "site_default" device manifest, it should not also be used as an included manifest in other device manifests. Instead, move the common items into an included manifest that both "site_default" and device-specific manifests include.
+Included manifests do not need to have a "catalogs" array (**and in most cases, should *not* include a "catalogs" array**) -- if a catalogs array is not present, the catalogs of the parent manifest will be searched. The primary device manifest **must** contain a catalogs array; included manifests **should not**. Note this implies that a single manifest should not do "double-duty" as both a device manifest and an included manifest. For example, if you have a "site_default" device manifest, it should not also be used as an included manifest in other device manifests. Instead, move the common items into an included manifest that both "site_default" and device-specific manifests include.
 
 #### managed_installs
 
