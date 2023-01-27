@@ -25,6 +25,8 @@ Germany:
 * [AgenturAdmin](https://www.agenturadmin.de)
 * [Creative IT Service GmbH](http://www.creative-it-service.de)
 * [wycomco](http://www.wycomco.de)
+* [Zentral Pro Services GmbH](https://zentral.pro)
+
 
 Ireland:
 * [dataJAR](https://www.datajar.co.uk)
@@ -75,3 +77,4 @@ Worldwide:
 * [Abelionni](https://www.abelionni.com)
 * [Centrify](https://www.centrify.com)  
     Centrify is a vendor of management products for Mac, Windows, and Linux. Centrify offers and supports "Application Management Powered by Munki". This is a commercially-supported Munki implementation. See [this announcement](https://community.centrify.com/s/question/0D51E00004pIZjDSAW/centrify-delivers-turnkey-solution-for-mac-application-management-with-munki) for more info.
+* [Zentral](https://zentral.io) is a client management suite that bundles Munki, Osquery, Santa and MDM for managing endpoints. [Source available](https://github.com/zentralopensource/zentral) and supplemented by stellar Enterprise Support.
