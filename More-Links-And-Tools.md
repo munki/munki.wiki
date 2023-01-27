@@ -21,7 +21,7 @@ Here you'll find additional links and tools of interest to Munki admins.
   <tr><td>[[MunkiReport-PHP|https://github.com/munkireport/munkireport-php]]</td><td>PHP-based reporting console for Munki clients</td></tr>
   <tr><td>[[Sal|https://github.com/salopensource/sal]]</td><td>Python-based multi-organization reporting console for Munki clients</td></tr>
   <tr><td>[[MunkiWebAdmin2|https://github.com/munki/mwa2]]</td><td>Web-based management interface for Munki. Written in Django (which itself is Python)</td></tr>
-  <tr><td>[[Zentral|https://github.com/zentralopensource/zentral]]</td><td>Django-based endpoint management suite with reporting and dynamic manifests for Munki</td></tr>
+  <tr><td>[[Zentral|https://github.com/zentralopensource/zentral]]</td><td>Django-based endpoint management suite with reporting and dynamic manifests for Munki clients</td></tr>
 </table>
 
 ### Discussion Groups/Maillists/IRC/Slack
