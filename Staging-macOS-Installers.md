@@ -78,6 +78,10 @@ Untested, but these pkginfo keys should work (though maybe not as you might expe
 
 All of those will be processed as part of the "staging" phase; in other words, a preinstall_script would be run right before the "Install macOS" application is copied to /Applications; similarly, a postinstall_script would be run right _after_ the application is copied to /Applications. None of these items would be processed or executed as part of the launching of the staged "Install macOS" application.
 
+#### Update vs Upgrade
+
+Just as with `startosinstall` there is no support for using this method to do minor OS updates (for example: macOS 12.6.2 to macOS 12.6.3). It is intended and supported for major OS _upgrades_ only (for example: macOS 11.x to macOS 13.x).
+
 #### Uninstalling
 
 By default, a `stage_os_installer` item is marked with `uninstallable` = `True` and `uninstall_method` = `remove_copied_items`. This means only that a staged macOS installer application can be removed before the actual install is triggered -- it does not mean that you can downgrade macOS.
