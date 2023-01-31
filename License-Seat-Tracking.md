@@ -106,6 +106,6 @@ The returned results are recorded in `/Library/Managed Installs/InstallInfo.plis
 </dict>
 ```
 
-When Managed Software Update is displaying Optional Software, any item with a `licensed_seats_available` key equal to `false` will have its checkbox greyed out, preventing a user from selecting it for install. Additionally, the Status column will read "No available licensed seats".
+When Managed Software Center is displaying Optional Software, any item with a `licensed_seats_available` key equal to `false` will have its Install button disabled and the text will say "Unavailable", preventing a user from selecting it for install. Additionally, the Status text will read "No licenses available".
 
 Note that there is no explicit mechanism for a client to notify the server that it has installed an item (or will install an item). Instead, the client submits an updated ApplicationInventory.plist to the server. The server uses this information to determine the number of installed seats. (A server other than MunkiWebAdmin is free to use some other method to determine the number of installed seats.)
