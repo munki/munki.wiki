@@ -36,7 +36,7 @@ Once you have MWA functioning with license seat tracking, and you'd updated one 
 http://mwa.example.com:8444/licenses/available/
 ```
 
-### Editting your packages
+### Editing pkginfo
 
 You must mark the pkginfo for any licensed item to say "this one has licensed seat info on the server". Only uninstalled optional installs with this key will be checked for available licensed seats; if there is no response from the server, we act as though the number of available seats is zero. 
 
