@@ -2,7 +2,7 @@ _Options for updating Munki tools on client machines_
 
 ### tl;dr:
 
-Use AutoPkg and run the munkitools5.munki recipe.  
+Use AutoPkg and run the munkitools6.munki recipe.  
 Make sure "munkitools" and optionally "munkitools_app_usage" are in managed_installs in an manifest your clients will use.
 
 ### Details
