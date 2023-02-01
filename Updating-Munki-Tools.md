@@ -143,10 +143,10 @@ The easiest approach is to use AutoPkg: https://github.com/autopkg/autopkg
 Once you've installed the Munkitools recipes (hint: `autopkg repo-add recipes`) you can simply do
 
 ```
-autopkg run munkitools5.munki
+autopkg run munkitools6.munki
 ```
 
-to import the Munki 5 tools into your Munki repo. This recipe does the hard/tedious work of extracting the component packages and importing them with the correct interdependencies.
+to import the Munki 6 tools into your Munki repo. This recipe does the hard/tedious work of extracting the component packages and importing them with the correct interdependencies.
 
 ### munkitools component packages
 
