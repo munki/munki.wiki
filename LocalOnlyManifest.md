@@ -1,6 +1,6 @@
 ### Introduction
 
-In order to more easily integrate Munki with other management systems, Munki supports "LocalOnlyManifests". These are simply manifest files stored locally on the client. They are created/managed/installed by some other management tool, perhaps Puppet, or Chef, or even Jamf Pro.
+In order to more easily integrate Munki with other management systems, Munki supports a "LocalOnlyManifest". This is simply a manifest file stored locally on the client. It is created/managed/installed by some other management tool, perhaps Puppet, or Chef, or even Jamf Pro.
 
 This feature can be safely ignored by most Munki admins.
 
