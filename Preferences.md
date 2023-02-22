@@ -74,7 +74,7 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 | ShowRemovalDetail | boolean | false | This preference is no longer supported. In versions of Munki prior to 2.0: if true, Managed Software Updates.app will display detail for scheduled removals.|
 | MSULogEnabled | boolean | false | Log user actions in the GUI. See [[MSC-Logging]] |
 | MSUDebugLogEnabled | boolean | false | Debug logging for Managed Software Center. See [[MSC-Logging]] |
-| LocalOnlyManifest | string | (empty) | Defines the name of your LocalOnlyManifest. Setting this activates the feature. Unsetting it means Munki will remove the file on the next run. See [LocalOnlyManifest](#localonlymanifest) |
+| LocalOnlyManifest | string | (empty) | Defines the name of your LocalOnlyManifest. Setting this activates the feature. Unsetting it means Munki will remove the file on the next run. See [[LocalOnlyManifest]] |
 | FollowHTTPRedirects | string | none | Defines whether Munki will follow all, some or no redirects from the web server. See [FollowHTTPRedirects](#followhttpredirects) |
 | IgnoreSystemProxies | boolean | false | If true, HTTP and/or HTTPS proxies set system-wide will be ignored, connections will be made directly.|
 | PerformAuthRestarts | boolean | false | (New in Munki 3) If true, Munki will attempt to perform a filevault auth restart. See [[Authorized-Restarts]].|
@@ -133,45 +133,6 @@ This key provides the ability to specify custom HTTP headers to be sent with all
 ```
 
 One could use this to obtain a cookie in a preflight script and update ManagedInstalls.plist with the appropriate header.  However, it is recommended that you use Secure Config for sensitive data (i.e. cookie) since ManagedInstalls.plist is world-readable.
-
-##### LocalOnlyManifest
-
-Defines the name of a locally-installed manifest, typically managed/created/installed by some external management system.
-
-This feature is designed for integrating Munki with a configuration management system like Chef or Puppet, and can be safely ignored by most Munki admins.
-
-Creating a `LocalOnlyManifest` enables administrators to specify additional `managed_installs`,  `managed_uninstalls` or `optional_installs` in a local file that augments those defined on the Munki server. 
-
-For example, if your Munki client is inheriting the `site_default` manifest and you wanted to add a managed_install without editing that server-side manifest, you could define a `LocalOnlyManifest` and populate it with the selected package ...
-
-Define a LocalOnlyManifest:
-
-    sudo defaults write /Library/Preferences/ManagedInstalls LocalOnlyManifest extra_packages
-
-Edit the manifest:
-
-```XML
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-<dict>
-    <key>managed_installs</key>
-    <array>
-        <string>Firefox</string>
-    </array>
-    <key>managed_uninstalls</key>
-    <array>
-        <string>GoogleChrome</string>
-    </array>
-</dict>
-</plist>
-```
-
-Save it as: `/Library/Managed\ Installs/manifests/extra_packages`
-
-This example ensures Firefox remains added to the list of managed_installs, and GoogleChrome remains added to the list of managed_uninstalls. As with any manifests, the admin must be careful not to create contradictions.
-
-**NOTE**: Adding additional `catalogs` to your LocalOnlyManifest will have _no effect_. Packages managed using a LocalOnlyManifest must already be present in the available catalogs.
 
 ##### FollowHTTPRedirects
 
