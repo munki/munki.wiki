@@ -76,6 +76,7 @@
 ### Manifests
 - [[Manifests]]
 - [[Conditional Items]]
+- [LocalOnlyManifests](Preferences#localonlymanifest)
 
 ### Catalogs
 - [[Using Munki Catalogs]]
