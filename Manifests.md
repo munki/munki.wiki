@@ -174,7 +174,11 @@ The value for this key is in the same format as managed_installs. Items in manag
 An item in a managed_updates list that is scheduled for removal (because it appears in a managed_uninstalls list) will not be processed for updates.
 
 Think of this list as meaning "These items must be kept up-to-date if they happen to be installed".
-This is **not** the place to put updates for items that are listed in managed_installs. See the [update_for key in pkginfo files](https://github.com/munki/munki/wiki/Pkginfo-Files#update_for) for how to handle update items.
+This is **not** the place to put updates for items that are listed in managed_installs. See the [update_for key in pkginfo files](Pkginfo-Files#update_for) for how to handle update items.
+
+#### default_installs
+
+Munki 6.1 added support for `default_installs`. Read more about them [here](Default-Installs).
 
 #### conditional_items
 
