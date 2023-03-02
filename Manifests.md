@@ -163,7 +163,7 @@ Manifests may also have a "featured_items" key:
     </array>
 ```
 
-Featured items are a new feature in Munki 3. The list of featured items will replace the "All Items" view in Managed Software Center, if featured_items is present. In order for items to be featured, they must be also included in the optional_installs list.
+The list of featured items will replace the "All Items" view in Managed Software Center, if featured_items is present. In order for items to be featured, they must be also included in the optional_installs list.
 
 For more information on featured items, see [[Featured Items in Managed Software Center]].
 
