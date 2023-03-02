@@ -39,6 +39,8 @@ The first "phase" can take quite some time. It takes time to download a 12+ gig 
 
 Once the installer is staged, Managed Software Center will display the pending macOS upgrade for the user to initiate. If they start the install, Munki will add admin rights to the user's account if needed, and launch the installer app (using a wrapper that removes the added admin rights on exit). Munki additionally sets bootstrapping mode so Munki will at least attempt to run on the first boot of the machine under the upgraded OS.
 
+Note: A `stage_os_installer` cannot be forced to install with `force_install_after_date`.  A staged installer needs to launch the OS installer .app in the user space, so the forced install mechanism of Munki to log the user out to force installations counters that method.
+
 ### Additional info
 
 As mentioned previously, there are two "phases" to a `stage_os_installer` installation flow:
