@@ -47,7 +47,7 @@ Munki does _not_ directly support other third-party installer formats like Insta
 
 #### Q:  Can Munki install Apple Software Updates?
 
-**A**: Yes. See [[Apple Software Updates With Munki|Apple-Software-Updates-With-Munki]] for more information.
+**A**: In some cases, but the trend is towards no. See [[Apple Software Updates With Munki|Apple-Software-Updates-With-Munki]] for more information. Managed Software Center can prompt users to manually install pending Apple updates.
 
 #### Q: Can I deploy Mac App Store apps using Munki?
 
