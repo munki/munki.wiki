@@ -77,9 +77,11 @@ The installcheck_script always exits 1 to indicate no need to install since the 
 
 if [ $(/usr/bin/arch) == "arm64" ] ; then
     if ! /usr/bin/arch -x86_64 /usr/bin/true 2>/dev/null ; then
+        # exit 0 to indicate we need to install
         exit 0
     fi
 fi
+# exit non-zero to indicate no need to install
 exit 1
 ```
 
