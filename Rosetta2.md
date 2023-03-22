@@ -52,7 +52,7 @@ exit 1
 </plist>
 ```
 
-The install_check script deserves some additional explanation:
+The installcheck_script deserves some additional explanation:
 
 ```bash
 #!/bin/sh
