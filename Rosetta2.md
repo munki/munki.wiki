@@ -87,7 +87,7 @@ exit 1
 
 and then add an postinstall_script like so: 
 
-``````bash
+```bash
 #!/bin/sh
 
 /usr/sbin/softwareupdate --install-rosetta --agree-to-license
