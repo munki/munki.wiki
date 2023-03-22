@@ -1,7 +1,7 @@
-# Introduction
+## Introduction
 When managing Apple silicon Macs, it's a common need to ensure that the Rosetta2 Intel translation software is installed in order to run software that has not been re-compiled into native arm64 code.
 
-# nopkg
+## nopkg
 
 Consider using this nopkg item:
 
