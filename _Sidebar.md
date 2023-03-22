@@ -151,6 +151,7 @@
   - [Office 2008](Munki-And-Office-2008)
   - [Office 2011 updates](Munki-And-Office-2011-Updates)
   - [Office 2016](Munki-And-Office-2016)
+- [[Rosetta2]]
 - [[Xcode]]
 - [Installing macOS with Munki](Installing-macOS)
 - [[Updating Munki Tools]]
