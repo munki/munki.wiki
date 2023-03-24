@@ -7,7 +7,7 @@ Munki catalogs are the main mechanism by which a macOS systems administrator can
 Additionally, Munki catalogs allow for filtering which versions of installer items are "visible" to a specific groups of Macintosh machines.  The main intention behind catalogs is to provide a method for implementing a development, testing, and production software package deployment workflow.
 
 This multiple catalog model allows the sysadmin to test updates with a small group of
-test machines before making software updates available to all production macOS client machines in the computing environment. As the Mac OS X systems administrator makes changes to the development and testing catalogs and then finally pushes them out to the production catalog, minimal changes are made to the macOS client manifests.
+test machines before making software updates available to all production macOS client machines in the computing environment. As the macOS systems administrator makes changes to the development and testing catalogs and then finally pushes them out to the production catalog, minimal changes are made to the macOS client manifests.
 
 Munki catalogs are searched in the same order as they are specified in the client
 manifest; if a software item is available in more than one catalog, the version in the earliest listed catalog will be used. Please be aware that development and testing catalog key entries should be placed before the production entry. As such, the earlier catalog entries will take precedence over the later entries in the manifest. Also, if there are no catalog entries in a particular client munki manifest, then the catalog listed in the parent manifest will be used.
@@ -20,7 +20,7 @@ You may name catalogs anything you like, with a single exception: the catalog na
 
 Catalog names take on the case-sensitivity of the underlying filesystem on which they are stored. This can have unexpected consequences. In general, it is best to avoid catalog names that differ only by case.
 
-On a case-insensitive filesystem (like JHFS+, the most commonly used filesystem on Mac OS X, or NTFS, the most commonly used filesystem on Windows), you will have undesired behavior if you have catalog names that differ by case. A catalog named "testing" and one named "Testing" cannot exist at the same time in the same directory of a case-insensitive filesystem. Depending on the Munki version, this can result in one catalog overwriting the other, or may cause `makecatalogs` to display a warning message.
+On a case-insensitive filesystem (like HFS+ or APFS, the default filesystems on macOS, or NTFS, the most commonly used filesystem on Windows), you will have undesired behavior if you have catalog names that differ by case. A catalog named "testing" and one named "Testing" cannot exist at the same time in the same directory of a case-insensitive filesystem. Depending on the Munki version, this can result in one catalog overwriting the other, or may cause `makecatalogs` to display a warning message.
 
 ### Practical Munki catalog examples
 
@@ -29,9 +29,9 @@ in /usr/local/munki/makecatalogs). This tool can be run directly on the munki we
 
 Munki manifests usually have one or more catalog key entries such as "testing" or "production" which point the client manifest to munki catalogs to search for installation packages. This allows you to have a munki manifest named "A-mac" that searches both the "testing" and "production" catalogs, and another munki manifest named "B-mac" that searches only the "production" catalog.  
 
-In this scenario, a new version of a software package is added to the "testing" catalog first. Mac OS X client machines with "testing" catalog entries in their manifests can see and download the new package immediately and can install it via the "Managed Software Updates" interface. Client machines with manifest "B-mac" won't see the new package until it is added to the "production" catalog.
+In this scenario, a new version of a software package is added to the "testing" catalog first. macOS client machines with "testing" catalog entries in their manifests can see and download the new package immediately and can install it via the "Managed Software Updates" interface. Client machines with manifest "B-mac" won't see the new package until it is added to the "production" catalog.
 
-The underlying idea here is that most of the Mac OS X client machines in a given computing environment are configured to use the production catalog only. Here is a simplified example of a production client machine manifest:
+The underlying idea here is that most of the macOS client machines in a given computing environment are configured to use the production catalog only. Here is a simplified example of a production client machine manifest:
 
 ```xml
 <key>catalogs</key>
