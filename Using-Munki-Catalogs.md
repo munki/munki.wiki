@@ -2,12 +2,12 @@ _Using catalogs to implement development/testing/production stages_
 
 ### Munki Catalog Concepts
 
-Munki catalogs are the main mechanism by which a Mac OS X systems administrator can deploy certain software installations and updates to one group of users, while denying those same installs and updates to another group.
+Munki catalogs are the main mechanism by which a macOS systems administrator can deploy certain software installations and updates to one group of users, while denying those same installs and updates to another group.
 
 Additionally, Munki catalogs allow for filtering which versions of installer items are "visible" to a specific groups of Macintosh machines.  The main intention behind catalogs is to provide a method for implementing a development, testing, and production software package deployment workflow.
 
 This multiple catalog model allows the sysadmin to test updates with a small group of
-test machines before making software updates available to all production Mac OS X client machines in the computing environment. As the Mac OS X systems administrator makes changes to the development and testing catalogs and then finally pushes them out to the production catalog, minimal changes are made to the Mac OS X client manifests.
+test machines before making software updates available to all production macOS client machines in the computing environment. As the Mac OS X systems administrator makes changes to the development and testing catalogs and then finally pushes them out to the production catalog, minimal changes are made to the macOS client manifests.
 
 Munki catalogs are searched in the same order as they are specified in the client
 manifest; if a software item is available in more than one catalog, the version in the earliest listed catalog will be used. Please be aware that development and testing catalog key entries should be placed before the production entry. As such, the earlier catalog entries will take precedence over the later entries in the manifest. Also, if there are no catalog entries in a particular client munki manifest, then the catalog listed in the parent manifest will be used.
@@ -24,8 +24,8 @@ On a case-insensitive filesystem (like JHFS+, the most commonly used filesystem 
 
 ### Practical Munki catalog examples
 
-Currently, munki catalogs are created by the Mac OS X systems administrator with a command line tool (written as a Python script) named "makecatalogs" (usually installed
-in /usr/local/munki/makecatalogs). This tool can be run directly on the munki web server (if it is running Mac OS X) or on any machine that has mounted the munki repo storage as a file share. makecatalogs recursively walks the munki repo/pkgsinfo directory and then builds a XML catalog file based on the pkginfo files it finds, complete with relative paths to the appropriate installer items.
+Currently, munki catalogs are created by the macOS systems administrator with a command line tool (written as a Python script) named "makecatalogs" (usually installed
+in /usr/local/munki/makecatalogs). This tool can be run directly on the munki web server (if it is running macOS) or on any machine that has mounted the munki repo storage as a file share. makecatalogs recursively walks the munki repo/pkgsinfo directory and then builds a XML catalog file based on the pkginfo files it finds, complete with relative paths to the appropriate installer items.
 
 Munki manifests usually have one or more catalog key entries such as "testing" or "production" which point the client manifest to munki catalogs to search for installation packages. This allows you to have a munki manifest named "A-mac" that searches both the "testing" and "production" catalogs, and another munki manifest named "B-mac" that searches only the "production" catalog.  
 
@@ -70,7 +70,7 @@ Continuing on with this example, let's say the "in production", supported versio
 </array>
 ```
 
-and are looking only at the production catalog will get Firefox 3.6.3. Mozilla then releases Firefox 3.7.  The Mac OS X systems administrator doesn't want every production client machine to get the new version right away; the update should first go to a subset of test machines and users. So the sysadmin makes a pkginfo file and assigns it only to the testing catalog, and then runs the "makecatalogs" script to update the catalog.
+and are looking only at the production catalog will get Firefox 3.6.3. Mozilla then releases Firefox 3.7.  The macOS systems administrator doesn't want every production client machine to get the new version right away; the update should first go to a subset of test machines and users. So the sysadmin makes a pkginfo file and assigns it only to the testing catalog, and then runs the "makecatalogs" script to update the catalog.
 
 The client machines that have "Firefox" in the managed_installs section of their manifests and have "testing" in their catalogs entry can now "see" Firefox 3.7, so  
 they automatically download and have this new version available for install.  The 
@@ -89,5 +89,5 @@ This is often *not* what is wanted, especially when included manifests are used 
 
 ### Conclusion
 
-In summary, using the multiple munki catalog model is an efficient way for the Mac OS X
+In summary, using the multiple munki catalog model is an efficient way for the macOS
 systems administrator to manage a complete enterprise wide systems and applications software deployment workflow. This method minimizes the need to manually edit client manifest files and allows for a large number of software packages to be tested and brought into production on client Mac machines in a short amount of time.
