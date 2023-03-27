@@ -3,7 +3,7 @@ When managing Apple silicon Macs, it's a common need to ensure that the Rosetta2
 
 ## nopkg
 
-Consider using this nopkg item:
+Consider using this [nopkg](nopkgs) item:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
