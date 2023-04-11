@@ -128,7 +128,7 @@
 - [[Building Munki packages]]
 - [[Munki packages and restarts]]
 - [[Signing Munki]]
-- [[Removing Munki|Removing Munki]]
+- [[Removing Munki, Uninstalling munkitools]]
 - [[More Links And Tools|More Links and Tools]]
 - [[Munki Configuration Script|Munki Configuration Script]]
 - [[Who's Using Munki]]
