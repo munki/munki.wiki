@@ -90,6 +90,8 @@ https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/Predi
 
 Attribute names must be "C style identifiers" -- that means they can contain only letters, digits, and underscores, and must start with a letter or underscore. "Group-A" is not a valid identifier; "Group_A" is a valid identifier.
 
+Attribute names must not be wrapped in quotes inside a predicate string. `arch == "x86_64"` compares the value of the `arch` attribute to "x86_64". `"arch" == "x86_64"` compares the literal string "arch" to the literal string "x86_64" (and that comparison is always false).
+
 Important: since pkginfo files are XML, you must escape the characters `&` and `<` to `&amp;` and `&lt;` if you are hand-editing the predicates. (You may also escape `>` as `&gt;` but it is not necessary.)
 
 #### Literal types in comparisions
