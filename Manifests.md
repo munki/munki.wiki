@@ -197,7 +197,9 @@ For managed_installs, managed_uninstalls and optional_installs, items are typica
     </array>
 ```
 
-In the above example, the catalog(s) will be searched for the latest version of MicrosoftOffice2008, version 3.0.9 of Firefox, and the latest version of Thunderbird. 
+In the above example, the catalog(s) will be searched for the latest version of MicrosoftOffice2008, version 3.0.9 of Firefox, and the latest version of Thunderbird.
+
+If the version contains a dash (-), separate the name and version with two dashes. For example, Firefox version 3.0.9-rc would become Firefox--3.0.9-rc.
 
 Note that Munki generally will not downgrade an existing install from a newer version to an older version, so specifying an older version in the managed_installs list will not downgrade existing installations.
 
