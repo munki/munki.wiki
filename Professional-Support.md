@@ -53,7 +53,6 @@ USA:
 * [The Linde Group](http://www.lindegroup.com)
 * [Mac-MSP](http://mac-msp.com/gruntwork)
 * [MacTechs](http://www.mactechs.com/)
-* [Simply Mac](http://simplymac.com/)
 * [Technology Revealed, LLC.](http://www.technologyrevealed.com)
 * [Technolutionary](http://www.technolutionary.com)
 * [Third Vantage](http://thirdvantage.com)
@@ -71,10 +70,11 @@ Switzerland:
 * [Amaris](http://www.amaris.com)
 
 Worldwide:
-* [AirWatch](https://www.air-watch.com)  
-    AirWatch is set of cross-platform client management tools. AirWatch's Mac software management is powered by Munki: https://support.air-watch.com/articles/360000721788
 * [Amaris](http://www.amaris.com)
 * [Abelionni](https://www.abelionni.com)
 * [Centrify](https://www.centrify.com)  
     Centrify is a vendor of management products for Mac, Windows, and Linux. Centrify offers and supports "Application Management Powered by Munki". This is a commercially-supported Munki implementation. See [this announcement](https://community.centrify.com/s/question/0D51E00004pIZjDSAW/centrify-delivers-turnkey-solution-for-mac-application-management-with-munki) for more info.
+* [SimpleMDM](https://simplemdm.com) is a client management tool that bundles Munki for software management: https://simplemdm.com/features/munki/
+* [VMware Workspace ONE](https://www.air-watch.com)  
+    Workspace ONE is set of cross-platform client management tools. Workspace ONE's Mac software management is powered by Munki: https://docs.vmware.com/en/VMware-Workspace-ONE-UEM/services/Software_Distribution/GUID-AWT-HOWMUNKIDECIDE.html
 * [Zentral](https://zentral.io) is a client management suite that bundles Munki, Osquery, Santa and MDM for managing endpoints. [Source available](https://github.com/zentralopensource/zentral) and supplemented by stellar Enterprise Support.
