@@ -17,7 +17,6 @@ Finland:
 * [mcare pro Oy](https://www.mcare.pro)
 
 France:
-* [Cliczone](http://www.cliczone.fr)
 * [Amaris](http://www.amaris.com)
 * [Abelionni](https://www.abelionni.com)
 
