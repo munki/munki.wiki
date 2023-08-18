@@ -59,7 +59,7 @@ This is a list of all the supported keys for pkginfo files.  See [[Pkginfo Files
 | suppress_bundle_relocation | boolean     | If true, Munki will attempt to suppress the Apple Installer feature that causes it to update applications and other bundle types that have been moved from their default location. Functional _only_ on bundle-style packages; this option has no effect on flat packages at this time.|
 | unattended_install    | boolean          | If true, Munki can attempt to install this item without notifying the user. Note: this is an optional key. Setting it to false is the same as omitting the key altogether.|
 | unattended_uninstall  | boolean          | If true, Munki can attempt to uninstall this item without notifying the user. Note: this is an optional key. Setting it to false is the same as omitting the key altogether.|
-| uninstall_method      | string           | Possible values: `removepackages`, `remove_copied_items`, `remove_app`, `uninstall_script`, `remove_profile`, one of the "Adobe*" removal methods, or the absolute path to a local script. |
+| uninstall_method      | string           | Possible values: `removepackages`, `remove_copied_items`, `remove_app`, `uninstall_script`, `remove_profile`, `uninstall_package`, one of the "Adobe*" removal methods, or the absolute path to a local script. |
 | uninstall_script      | string           | Script that performs an uninstall.|
 | uninstaller_item_location | string       | Used with Adobe removal methods that require an uninstaller package.|
 | uninstallable         | boolean          | If true, this item can be successfully uninstalled by Munki.|
