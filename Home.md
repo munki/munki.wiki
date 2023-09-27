@@ -28,7 +28,7 @@ The current version of Munki is 6.3.3, and can be downloaded at https://github.c
 * Munki 5.2.2 or later is recommended for use on Apple silicon.
 * Munki 5.6 or later is recommended for use on macOS 12.
 * Munki 5.7.2 or later is recommended for macOS 13, but Munki 6.0 or later is recommended even more.
-* Munki 6.3 drops support for macOS 10.11 and 10.12, and is supported on macOS 10.13 - macOS 13.
+* Munki 6.3 drops support for macOS 10.11 and 10.12, and is supported on macOS 10.13 - macOS 14.
 
 #### Requirements:
 
