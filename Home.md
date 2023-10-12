@@ -29,13 +29,14 @@ The current version of Munki is 6.3.3, and can be downloaded at https://github.c
 * Munki 5.6 or later is recommended for use on macOS 12 (Monterey).
 * Munki 6.3 or later is recommended for use on macOS 13 (Ventura).
 * Munki 6.3 drops support for macOS 10.11 and 10.12, and is supported on macOS 10.13 - macOS 14.
+* Munki 6.3.2 or later is recommended for use on macOS 14 (Sonoma).
 
 #### Requirements:
 
 ##### Python
 
 Munki versions 1-3 require Python 2.5 or higher with Objective-C Python bindings, which is included by default in macOS.
-Munki 4, 5, and 6 include their own Python interpreter with all required dependencies.
+Starting with Munki 4, Munki includes its own Python interpreter with all required dependencies.
 
 ##### Web server
 
