@@ -1,0 +1,1 @@
+Munki version 6.3.2 or later is recommended for use with macOS Sonoma. There are no known issues specific to Sonoma.
