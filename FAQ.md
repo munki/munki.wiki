@@ -175,6 +175,10 @@ See [[How Munki Decides What Needs To Be Installed|How-Munki-Decides-What-Needs-
 
 **A**: A Munki preflight script has exited non-zero. This could be intentional on the admin's part: perhaps the preflight is checking for certain conditionals and exiting non-zero to prevent a Munki run. See [here](Preflight-And-Postflight-Scripts) for more information on Munki preflight scripts.
 
+#### Q: Managed Software Center is displaying an alert with the text "A systems configuration issue is preventing Managed Software Center from operating correctly. The reported issue is: Could not update /Users/Shared/.SelfServeManifest" How can I fix this "systems configuration issue"?
+
+**A**: Ensure `/Users/Shared` exists and is writable by all users. (This is the default, but some admins/orgs have removed that directory or changed its permissions for various reasons.) The default is owner: `root`, group: `wheel`, and mode `drwxrwxrwt`.
+
 ***
 ### More
 ***
