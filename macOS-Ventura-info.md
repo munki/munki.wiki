@@ -1,5 +1,5 @@
 ### Munki tools version
-Munki 5.7.2 or later is recommended for macOS Ventura, but Munki 6.0 or later is recommended even more.
+Munki 5.7.2 or later will work with macOS Ventura, but Munki 6.3 or later is recommended.
 
 Releases of Munki are available here: https://github.com/munki/munki/releases
 
