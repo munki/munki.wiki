@@ -16,6 +16,8 @@ See [[Demonstration Setup]] for a walk-through of setting up a functional Munki 
 
 The current version of Munki is 6.3.4, and can be downloaded at https://github.com/munki/munki/releases.
 
+The primary developer tests (and uses) Munki on fairly recent releases of macOS. Little or no testing is done on releases older than N-2. The list below is not guaranteed to be 100% accurate, but is based on information available. If you find a new release of Munki does not work on an older macOS release and that fact isn't here: please let us know.
+
 * Munki 1.x and earlier supported Mac OS X 10.5–10.9.x.
 * Munki 2.x supported Mac OS X 10.6 – 10.11.x
 * Munki 2.3.1 or higher was recommended for use with OS X 10.11 and macOS 10.12.
@@ -30,6 +32,7 @@ The current version of Munki is 6.3.4, and can be downloaded at https://github.c
 * Munki 6.3 or later is recommended for use on macOS 13 (Ventura).
 * Munki 6.3 drops support for macOS 10.11 and 10.12, and is supported on macOS 10.13 - macOS 14.
 * Munki 6.3.2 or later is recommended for use on macOS 14 (Sonoma).
+* Munki 6.3.4: There is a report that Munki 6.3.4 (specifically the Managed Software Center app) does not work with macOS 10.13. This is currently being investigated.
 
 #### Requirements:
 
