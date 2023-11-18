@@ -597,6 +597,9 @@ There may be cases in which you want to force-install an item that is ordinarily
 
 Users who do not want to be forcibly logged out for an otherwise unattended install can use Managed Software Center to install the pending item, and after that installation, Managed Software Center will cancel the forced logout. If the user updates or installs the pending item outside of Managed Software Center, there is no guarantee that the scheduled forced logout will get canceled.
 
+#### Interaction with "SuppressUserNotification"
+The Munki preference `SuppressUserNotification` has no effect on notifications for forced installs.
+
 ### installer_environment
 
 This key allows the admin to specify arbitrary environment variables for use by `/usr/sbin/installer`.
