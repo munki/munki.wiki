@@ -61,11 +61,13 @@
 
 ### Command-line Tools
 - [[Introduction]]
+- [[iconimporter]]
 - [[makepkginfo]]
 - [[munkiimport]]
 - [[managedsoftwareupdate]]
 - [[makecatalogs]]
 - [[manifestutil]]
+- [[repoclean]]
 
 ### Munki configuration
 - [[Preferences]]
