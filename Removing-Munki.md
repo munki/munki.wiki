@@ -22,11 +22,13 @@ While an uninstaller is not provided as a package, you can use the commands belo
     sudo /usr/sbin/pkgutil --forget com.googlecode.munki.app_usage
     sudo /usr/sbin/pkgutil --forget com.googlecode.munki.python
 
-If you currently leverage the app usage code and services described in [[Removal of Unused Software]], the user-specific launchagent/daemon/service may still be running even after the above. When running as sudo or root, you could see if you have success stopping that particular service by detecting the logged in users ID with code like the following:
+If you remove the launchd jobs as shown above, the user launchagents may still be running even after the above.  A simple logout (or even restart) will stop the launch agents. If you'd rather not logout or restart, you might have success stopping the launch agents with code like the following:
 
     loggedInUserID=$( /usr/sbin/scutil <<< "show State:/Users/ConsoleUser" | /usr/bin/awk '/UID :/ { print $3 }' )
     # we're running at the loginwindow or otherwise got an empty var somehow, bail forcing exit zero because meh
     [[ -n "$loggedInUserID" ]] || exit 0
     if [[ "$loggedInUserID" -gt 499 ]]; then
       /bin/launchctl bootout gui/"$loggedInUserID"/com.googlecode.munki.app_usage_monitor
+      /bin/launchctl bootout gui/"$loggedInUserID"/com.googlecode.munki.munki-notifier
+      /bin/launchctl bootout gui/"$loggedInUserID"/com.googlecode.munki.ManagedSoftwareCenter
     fi
