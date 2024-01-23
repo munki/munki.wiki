@@ -8,7 +8,7 @@ Since Munki can use virtually any web server as its server, and since macOS ship
 
 #### Assumptions and requirements
 
-This walk-through assumes the use of a single Mac running macOS 10.10 Yosemite or later. It also assumes you have administrative access, and that Server.app is _not_ installed. It is certainly possible to use Munki on Macs running versions of macOS earlier than 10.10, and to set up a Munki server on a Mac with Server.app, but this guide does not attempt to address those variations.
+This walk-through assumes the use of a single Mac running macOS 10.13 High Sierra or later. It also assumes you have administrative access, and that Server.app is _not_ installed. It is certainly possible to use Munki on Macs running versions of macOS earlier than 10.13, and to set up a Munki server on a Mac with Server.app, but this guide does not attempt to address those variations.
 
 #### Building a "server" repository
 
