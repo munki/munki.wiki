@@ -2,13 +2,7 @@ _Setting up a demonstration Munki Repo and client_
 
 ### Introduction
 
-Since Munki can use virtually any web server as its server, and since macOS ships with Apache 2,  it’s very easy to set up a demonstration Munki server on any available Mac. You can even set up a Munki server on a single machine that is also a Munki client, and that is what we'll do here. We will set up Munki on a machine running macOS without Server.app installed.
-
-**If you attempt this Demonstration Setup on a Mac with Server.app installed you will encounter pain and suffering. For this demonstration, use a Mac that does not have Server.app installed.**
-
-> It is certainly possible to set up a Munki repo on a machine with Server.app installed. A Munki repo is simply a set of files on a web server. The exact configuration details vary from version to version of macOS Server, and are not documented here. See Apple documentation on how to configure the web service for your specific version of macOS Server.  
-Nick McSpadden has published some notes on setting up a Munki repo on Yosemite Server here: https://osxdominion.wordpress.com/2015/02/26/setting-up-munki-with-os-x-yosemite-server/
-
+Since Munki can use virtually any web server as its server, and since macOS ships with Apache 2,  it’s very easy to set up a demonstration Munki server on any available Mac. You can even set up a Munki server on a single machine that is also a Munki client, and that is what we'll do here. We will set up Munki on a machine running a recent release of macOS.
 
 ### Details
 
