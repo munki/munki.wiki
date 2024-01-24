@@ -81,6 +81,8 @@ Currently available built-in attributes for conditional comparison:
 | munki_version | string | Full version of the installed munkitools | munki_version LIKE '`*`0.8.3`*`' |
 | serial_number | string | Machine serial number | serial_number == "W9999999U2P" |
 | date | UTC date string | Date and time. Note the special syntax required to cast a string into an NSDate object. | date > CAST("2013-01-02T00:00:00Z", "NSDate") |
+| board_id | string | New in Munki 6.4.2, replacing a broken `board-id` fact. Intel-only. | board_id IN {"Mac-0CFF9C7C2B63DF8D", "Mac-112818653D3AABFC"} |
+| device_id | string | New in Munki 6.4.2, replacing a broken `device-id` fact. Apple silicon-only. | device_id IN {"J132AP", "J137AP"} |
 
 #### Comparison string syntax
 
