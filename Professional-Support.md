@@ -30,9 +30,6 @@ Germany:
 Ireland:
 * [dataJAR](https://www.datajar.co.uk)
 
-Japan:
-* [mrHappyMac](http://mrhappymac.solutions) (Tokyo)
-
 Netherlands: 
 * [UPTIC.IO](https://www.uptic.io)
 
@@ -43,7 +40,6 @@ Sweden:
 * [Dicom Data](http://www.dicom.se) (Stockholm)
 
 UK:
-* [pebble.it](http://pebbleit.com)
 * [dataJAR](https://www.datajar.co.uk)
 * [Gal](https://www.gal.uk)
 
