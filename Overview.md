@@ -11,7 +11,7 @@ Munki also supports "Optional Software". These are items that are made available
 
 Additionally, Munki can update software it did not install itself. You can specify that certain software should be updated only if some version is found already installed on a user's machine.
 
-Finally, Munki can be configured to install Apple Software Updates. This allows users without admin rights to be able to install available Apple updates. See [here](Apple-Software-Updates-With-Munki) for more information.
+Finally, Munki can be configured to notify users about available Apple Software Updates, so that all info about software updates (Apple and third-party) are in one place. See [here](Apple-Software-Updates-With-Munki) for more information.
 
 ### What Munki Doesn't Do
 
