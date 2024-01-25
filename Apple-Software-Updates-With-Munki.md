@@ -1,6 +1,6 @@
 ### Introduction
 
-Munki can be configured to install available Apple Software Updates, with the benefit that users don't need to be administrators to install updates.
+Munki can be configured to notify users about (and in some increasingly limited cases, _install_) available Apple Software Updates.
 
 ### Recent developments
 
@@ -8,7 +8,7 @@ Due to changes in Apple's softwareupdate, Munki can currently only install a sub
 
 ### Details
 
-To install Apple Software Updates with Munki, set InstallAppleSoftwareUpdates to True in [[Munki's preferences|Preferences]]:
+To notify about/install Apple Software Updates with Munki, set InstallAppleSoftwareUpdates to True in [[Munki's preferences|Preferences]]:
 
 ```xml
 <key>InstallAppleSoftwareUpdates</key>
@@ -33,7 +33,7 @@ defaults write /Library/Preferences/com.apple.SoftwareUpdate CatalogURL "http://
 
 Munki updates and Apple Software updates can appear and be installed in the same Munki session. To prevent possible conflicts, if any item to be installed or removed from the Munki server is identified as an "Apple item", Apple software updates will not be processed in the same Munki session. 
 
-This behavior prevents Munki from displaying a pending upgrade to macOS Catalina that you've imported into Munki _and_ a macOS 10.14.6 Supplemental Update in the same list of pending updates.
+This behavior prevents Munki from displaying a pending upgrade to macOS Sonoma that you've imported into Munki _and_ a macOS 13.6.4 Update in the same list of pending updates, which would be very confusing.
 
 An item from the Munki repo is identified as an Apple item if it has the optional `apple_item` key set to `True` in its pkginfo file. Additionally, an item will be treated as an `apple_item` during an update check if the `apple_item` key is not present and the item contains either a `receipts` array with a `packageid` key that starts with `com.apple` or an `installs` array with a `CFBundleIdentifier` key that starts with `com.apple`.
 
@@ -65,6 +65,8 @@ With the 2.5.0 release of the Munki tools (and on OS X Yosemite or later), setti
 ```
 
 #### Using the Munki tools only to install Apple Software Updates
+
+>NOTE: this is of very limited use today, and of no use at all on Apple silicon Macs.
 
 You can use the Munki tools without any Munki repository to install Apple updates. In /Library/Preferences/ManagedPreferences.plist, set `AppleSoftwareUpdatesOnly` to True. 
 
