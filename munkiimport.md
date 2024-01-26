@@ -126,7 +126,7 @@ makecatalogs
 By default the pkginfo file is opened with the defined pkginfo editor. If you wish to avoid this you can set the pkginfo editor to an empty string (or delete the preference from com.googlecode.munki.munkiimport). If this preference is empty or undefined the pkginfo is not opened in an editor.
 
 #### Preferences
-Preferences set by `--configure` are stored in the OS X preferences domain "com.googlecode.munki.munkiimport", which is has file storage for the current user account in `~/Library/Preferences/com.googlecode.munki.munkiimport.plist`
+Preferences set by `--configure` are stored in the OS X preferences domain "com.googlecode.munki.munkiimport", which is stored for the current user account in `~/Library/Preferences/com.googlecode.munki.munkiimport.plist`
 
 #### Example Repo URLs:
 
