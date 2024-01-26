@@ -137,20 +137,8 @@
 - [[App Store Apps]]
 - Adobe Products
   - [[Adobe Reader]]
-  - [[Adobe Flash Player]]
-  - [Acrobat 9 Pro](Munki-And-Acrobat-9-Pro)
-  - [CS3](Munki-And-Adobe-CS3)
-  - [CS4](Munki-And-Adobe-CS4)
-  - [CS5](Munki-And-Adobe-CS5)
-  - [CS5 updates](Munki-And-Adobe-CS5-Updates)
-  - [CS5 update dependencies](Adobe-CS5-Update-Dependencies)
-  - [CS6](Munki-And-Adobe-CS6)
   - [CC](Munki-And-Adobe-CC)
 - [[GarageBand]]
-- Microsoft Office
-  - [Office 2008](Munki-And-Office-2008)
-  - [Office 2011 updates](Munki-And-Office-2011-Updates)
-  - [Office 2016](Munki-And-Office-2016)
 - [[Rosetta2]]
 - [[Xcode]]
 - [Installing macOS with Munki](Installing-macOS)
@@ -168,3 +156,12 @@
   - [Office 2008](Munki-And-Office-2008)
   - [Office 2011 updates](Munki-And-Office-2011-Updates)
   - [Office 2016](Munki-And-Office-2016)
+- Adobe Products
+  - [[Adobe Flash Player]]
+  - [Acrobat 9 Pro](Munki-And-Acrobat-9-Pro)
+  - [CS3](Munki-And-Adobe-CS3)
+  - [CS4](Munki-And-Adobe-CS4)
+  - [CS5](Munki-And-Adobe-CS5)
+  - [CS5 updates](Munki-And-Adobe-CS5-Updates)
+  - [CS5 update dependencies](Adobe-CS5-Update-Dependencies)
+  - [CS6](Munki-And-Adobe-CS6)
