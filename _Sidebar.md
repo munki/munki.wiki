@@ -86,7 +86,6 @@
 - Upgrading macOS:
   - [[macOS Installer Application support]]
   - [[Staging macOS Installers]]
-  - [Major macOS upgrade notes](major-macos-upgrade-notes)
 
 ### Advanced Munki
 - Securing the Munki repo
@@ -164,5 +163,7 @@
   - [CS5 updates](Munki-And-Adobe-CS5-Updates)
   - [CS5 update dependencies](Adobe-CS5-Update-Dependencies)
   - [CS6](Munki-And-Adobe-CS6)
-- [Installing macOS (Munki 3)](Installing-macOS)
+- Upgrading macOS:
+  - [Installing macOS (legacy)](Installing-macOS)
+  - [Major macOS upgrade notes](major-macos-upgrade-notes)
 
