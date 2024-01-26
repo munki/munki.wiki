@@ -1,3 +1,5 @@
+>This is legacy documentation, not applicable for recent versions of Munki.
+
 ### Introduction
 
 Upgrading to Munki 2 is easy. You don't have to make any changes on your server if you don't want to.
