@@ -146,7 +146,6 @@
 - [[GarageBand]]
 - [[Rosetta2]]
 - [[Xcode]]
-- [Installing macOS with Munki](Installing-macOS)
 - [[Updating Munki Tools]]
 
 ### Legacy Documentation
