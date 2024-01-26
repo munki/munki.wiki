@@ -86,7 +86,8 @@
   - [[Staging macOS Installers]]
 - Apple Updates:
   - [[Apple Software Updates With Munki]]
-  - [Manual Apple Updates](manual-apple-updates-in-Munki-5)
+  - [Manual Apple Updates in Munki 5](manual-apple-updates-in-Munki-5)
+  - [Apple update changes in Munki 6](Munki-6-Apple-update-changes)
 
 ### Advanced Munki
 - Securing the Munki repo
