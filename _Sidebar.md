@@ -40,6 +40,11 @@
 - [[Client Customization|Client customization]]
 - [[Custom Help Content|Custom Help content]]
 - [Featured Items](Featured-Items-in-Managed-Software-Center)
+- Update Notifications:
+  - [[Notification Center Support]]
+  - [Additional update encouragement](additional-update-encouragement-in-munki-5)
+  - [Aggressive update notifications](aggressive-update-notifications-in-munki-5)
+  - [AggressiveUpdateNotificationDays preference](aggressiveupdatenotificationdays-preference)
 
 ### Command-line Tools
 - [[Introduction]]
@@ -79,7 +84,6 @@
 
 ### More Munki Features
 - [[Default Installs]]
-- [[Notification Center Support]]
 - [[Removal of Unused Software]]
 - Upgrading macOS:
   - [[macOS Installer Application support]]
