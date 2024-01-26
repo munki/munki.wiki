@@ -1,5 +1,7 @@
 _Adding additional metadata for use with Apple Software Updates_
 
+>This feature is of very limited use with recent versions of macOS and with Apple silicon, since Munki can no longer reliably install Apple updates using `softwareupdate`. Consider this feature deprecated.
+
 ### Introduction
 
 Munki supports admin-provided additional metadata for Apple Software Updates.
