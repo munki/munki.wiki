@@ -84,7 +84,6 @@
 - [[Notification Center Support]]
 - [[Removal of Unused Software]]
 - Upgrading macOS:
-  - [Installing macOS with Munki](Installing-macOS)
   - [[macOS Installer Application support]]
   - [[Staging macOS Installers]]
   - [Major macOS upgrade notes](major-macos-upgrade-notes)
@@ -165,3 +164,5 @@
   - [CS5 updates](Munki-And-Adobe-CS5-Updates)
   - [CS5 update dependencies](Adobe-CS5-Update-Dependencies)
   - [CS6](Munki-And-Adobe-CS6)
+- [Installing macOS (Munki 3)](Installing-macOS)
+
