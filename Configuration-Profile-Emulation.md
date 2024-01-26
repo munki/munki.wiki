@@ -1,6 +1,8 @@
 ## Introduction
 In macOS Big Sur, the `profiles` command can no longer be used to install configuration profiles. This removes the ability for Munki to install configuration profiles. You should, as much as is possible, move to using MDM to install and manage your configuration profiles for macOS. But there are some scenarios where it would be useful to have _some_ support for managed preferences in Munki.
 
+Munki 5.2 adds support for "Configuration Profile Emulation". This is a feature that you should avoid using for new deployments -- it was intended to help Munki admins transition from using Munki to install and manage configuration profiles to using MDM to install and manage configuration profiles.
+
 ## Scenarios
 
 * Scenario 1: you have configuration profiles that manage preferences for a specific piece of software. You used update_for relationships to cause Munki to install the appropriate configuration profile for Foo when Foo is installed, and to remove the configuration profile for Foo when Foo is removed. Most MDM solutions do not provide a good replacement for this functionality. One option is to just install the configuration profiles on all machines, regardless if the related software is installed or not. But this can cause other issues. If a preference that is managed is related to licensing, you may have now just "licensed" every machine in your org. If you haven't purchased licenses for everyone, that could be a problem. Also, if every machine has the profile installed, it means that _manual_ installs of the software will also have their preferences managed. This may or may not be desired.
