@@ -21,6 +21,7 @@
 
 ### Munki 5
 * [Introduction](Munki-5-Information)
+* [[Managed Software Center in Munki 5.2]]
 * [Manual Apple Updates](manual-apple-updates-in-Munki-5)
 * [force_install_after_date for Apple Updates](force_install_after_date-for-Apple-Updates-in-munki-5)
 * [Additional update encouragement](additional-update-encouragement-in-munki-5)
@@ -160,3 +161,10 @@
 - [Upgrading to Munki 2](Upgrading-To-Munki2)
 - [Building Munki 2](Building-Munki2-Pkgs)
 - [[Workflow Example]]
+- [[Munki 3 Information]]
+- [[Munki 4 Information]]
+- [[macOS Monterey Info]]
+- Microsoft Office
+  - [Office 2008](Munki-And-Office-2008)
+  - [Office 2011 updates](Munki-And-Office-2011-Updates)
+  - [Office 2016](Munki-And-Office-2016)
