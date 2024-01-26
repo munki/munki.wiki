@@ -111,6 +111,7 @@
 - [[Configuration Profile Emulation]]
 
 ### Related tasks
+- [AutoPkg](https://github.com/autopkg/autopkg#autopkg)
 - [[Repackaging]]
 - [[Creating Disk Images]]
 - Stupid Munki Tricks
