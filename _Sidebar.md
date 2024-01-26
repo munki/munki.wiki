@@ -142,7 +142,6 @@
 - [[Updating Munki Tools]]
 
 ### Legacy Documentation
-- [[Workflow Example]]
 - [[Munki 3 Information]]
 - [[Munki 4 Information]]
 - [[macOS Monterey Info]]
