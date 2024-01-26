@@ -19,11 +19,6 @@
 * [[Staging macOS Installers]]
 * [Apple update changes](Munki-6-Apple-update-changes)
 
-### Munki 5.2
-* [Introduction](Munki-5.2-Information)
-* [[Managed Software Center in Munki 5.2]]
-* [[Configuration Profile Emulation]]
-
 ### Munki 5
 * [Introduction](Munki-5-Information)
 * [Manual Apple Updates](manual-apple-updates-in-Munki-5)
@@ -35,20 +30,6 @@
 * [Configuration profile notes](softwareupdate-and-configuration-profile-notes)
 * [Major macOS upgrade notes](major-macos-upgrade-notes)
 * [[Upgrading to Munki 5]]
-
-### Munki 4
-* [Introduction](Munki-4-Information)
-* [[About Munki's Embedded Python]]
-* [[Customizing Python for Munki]]
-* [[Upgrading to Munki 4]]
-
-### Munki 3
-* [Introduction](Munki-3-Information)
-* [[macOS Installer Application support]]
-* [[Notification Center Support]]
-* [[Repo Plugins]]
-* [[Removal of Unused Software]]
-* [[Allowing Untrusted Packages]]
 
 ### Managed Software Center
 - [Introduction](Managed-Software-Center-Introduction)
@@ -97,6 +78,16 @@
 - [[Managing Configuration Profiles]]
 - [[How Munki Decides What Needs To Be Installed]]
 
+### More Munki Features
+- [[Default Installs]]
+- [[Notification Center Support]]
+- [[Removal of Unused Software]]
+- Upgrading macOS:
+  - [Installing macOS with Munki](Installing-macOS)
+  - [[macOS Installer Application support]]
+  - [[Staging macOS Installers]]
+  - [Major macOS upgrade notes](major-macos-upgrade-notes)
+
 ### Advanced Munki
 - Securing the Munki repo
   - [Using SSL client certificates](Using-Munki-With-SSL-Client-Certificates)
@@ -112,8 +103,13 @@
 - [[License Seat Tracking]]
 - [[LaunchD Jobs and Changing When Munki Runs]]
 - [Web Request Middleware](Middleware)
-- [[Authorized Restarts]]
+- [[Repo Plugins]]
 - [[Downgrading Software]]
+- [[Authorized Restarts]]
+- [[Allowing Untrusted Packages]]
+- [[About Munki's Embedded Python]]
+- [[Customizing Python for Munki]]
+- [[Configuration Profile Emulation]]
 
 ### Related tasks
 - [[Repackaging]]
