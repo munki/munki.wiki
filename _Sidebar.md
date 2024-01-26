@@ -75,8 +75,6 @@
 - [[ChoiceChangesXML]]
 - [[CopyFromDMG]]
 - [nopkg items](nopkgs)
-- [[Pkginfo For Apple Software Updates]]
-- [[Managing Configuration Profiles]]
 - [[How Munki Decides What Needs To Be Installed]]
 
 ### More Munki Features
@@ -151,6 +149,8 @@
 - [[Munki 3 Information]]
 - [[Munki 4 Information]]
 - [[macOS Monterey Info]]
+- [[Pkginfo For Apple Software Updates]]
+- [[Managing Configuration Profiles]]
 - Microsoft Office
   - [Office 2008](Munki-And-Office-2008)
   - [Office 2011 updates](Munki-And-Office-2011-Updates)
