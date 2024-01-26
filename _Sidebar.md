@@ -84,6 +84,9 @@
 - Upgrading macOS:
   - [[macOS Installer Application support]]
   - [[Staging macOS Installers]]
+- Apple Updates:
+  - [[Apple Software Updates With Munki]]
+  - [Manual Apple Updates](manual-apple-updates-in-Munki-5)
 
 ### Advanced Munki
 - Securing the Munki repo
