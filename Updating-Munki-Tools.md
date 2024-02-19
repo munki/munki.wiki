@@ -161,7 +161,7 @@ to import the Munki 6 tools into your Munki repo. This recipe does the hard/tedi
 
 These component choices can be also seen if you choose to customize a manual install:
 
-![](https://github.com/munki/munki/wiki/images/munkitools4_pkg.png)
+![](https://github.com/munki/munki/wiki/images/munkitools6_pkg.png)
 
 ### Conclusion
 
