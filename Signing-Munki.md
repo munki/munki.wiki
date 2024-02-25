@@ -1,6 +1,12 @@
+## Signed Munki
+
+In some workflows it's helpful or even required to have signed packages. The official Munki packages are not signed.
+
+Mac Admins Open Source provides signed releases of Munki for each official release: https://github.com/macadmins/munki-builds/releases
+
 ### Signing Munki Packages 
 
-In some workflows it's helpful or even required to have signed packages. The official Munki packages are not signed. If you need them to be signed, you need to get a "Developer ID Installer" signing certificate from Apple and import it into a keychain.  
+If you would like to sign packages with your own certificate, you need to get a "Developer ID Installer" signing certificate from Apple and import it into a keychain.  
 You can then use that signing identity, together with the `productsign` tool, to sign the munkitools package:
 
 ```
