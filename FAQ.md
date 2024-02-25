@@ -83,6 +83,10 @@ Munki does _not_ directly support other third-party installer formats like Insta
 
 **A**: Yes. See the previous question and answer. In this case, you'd set `minimum_os_version` and/or `maximum_os_version` to indicate which item should be installed on which OS version. You can use the `--minimum-os-version` and `--maximum-os-version` options with `munkiimport` and `makepkginfo` to set these.
 
+#### Q: Does Munki need any special macOS permissions?
+
+**A**: Yes. Munki needs to be [granted PPPC/TCC privacy permissions via MDM](https://github.com/munki/munki/wiki/PPPC-Privacy-permissions) to access all macOS files and/or update some applications. 
+
 ***
 ### Munki Behaviors
 ***
