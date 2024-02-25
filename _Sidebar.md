@@ -115,6 +115,7 @@
 - [[About Munki's Embedded Python]]
 - [[Customizing Python for Munki]]
 - [[Configuration Profile Emulation]]
+- [[PPPC Privacy permissions]]
 
 ### Related tasks
 - [AutoPkg](https://github.com/autopkg/autopkg#autopkg)
