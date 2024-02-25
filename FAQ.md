@@ -18,6 +18,8 @@
 
 **A**: Official releases (and release candidates) are here: [Munki Releases](https://github.com/munki/munki/releases)
 
+Signed and notarized builds are provided by Mac Admins Open Source here: [Signed Munki Releases](https://github.com/macadmins/munki-builds/releases)
+
 #### Q: How do I deploy the Munki tools to the Macs I want to manage?
 
 **A**: There are many approaches to this. See [Deploying Munki](Munki-packages-and-restarts#deploying-munki) for some ideas.
