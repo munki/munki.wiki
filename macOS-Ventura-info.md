@@ -8,7 +8,9 @@ Munki 5.x cannot install/upgrade macOS on Apple silicon. This includes upgrades 
 Munki 6 adds support for macOS upgrades on Apple silicon. See [this](Staging-macOS-Installers) for more info.
 
 #### Ventura App Management "Privacy" Protection
-macOS Ventura adds yet another new "Privacy" protection; "App Management". This feature can interfere with Munki's ability to install and update software. With Munki 6.3 and later, it is recommended to use MDM to install a PPPC/TCC profile granting either App Management or Full Disk Access rights to `/usr/local/munki/managedsoftwareupdate`. It's best if `/usr/local/munki/managedsoftwareupdate` is signed by a Developer ID. (If you don't sign the tool, you'll need to update your PPPC/TCC profile every time there's a new release of Munki.) Releases of Munki signed by MacAdmins Open Source are available here: https://github.com/macadmins/munki-builds/releases . Of course you can build and sign Munki with your own identity. See [Building Munki Packages](Building-Munki-packages) for more info.
+macOS Ventura adds yet another new "Privacy" protection; "App Management". This feature can interfere with Munki's ability to install and update software.
+
+To grant Munki the needed permissions deploy a [PPPC configuration profile](https://github.com/munki/munki/wiki/PPPC-Privacy-permissions) via MDM.
 
 #### Limitations
 Due to Apple changes in the `profiles` command, Munki can no longer install configuration profiles on macOS Big Sur or later. Apple's recommendation is to use MDM to install all configuration profiles.
