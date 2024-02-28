@@ -20,9 +20,12 @@ App Management: `SystemPolicyAppBundles`
 
 ## Details needed for building a configuration profile
 
-Path: `/usr/local/munki/managedsoftwareupdate`
+Identifier (Path): `/usr/local/munki/managedsoftwareupdate`
 
-Code Requirement: `identifier munkishim and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = T4SK8ZXCXG`
+You'll need to get the "CodeRequirement" for `/usr/local/munki/managedsoftwareupdate`. This can be generated with `codesign -dr - /usr/local/munki/managedsoftwareupdate`. You want the string following `designated => ` in `codesign`'s output.
+
+If you are using the release signed by MacAdmins Open Source, the CodeRequirement currently is as follows:  
+`identifier munkishim and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = T4SK8ZXCXG`
 
 ## Example custom configuration profile
 
