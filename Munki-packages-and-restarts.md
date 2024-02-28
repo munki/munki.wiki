@@ -1,6 +1,5 @@
 > **NOTE:** As of the Munki 5.7 release, the Munki tools package does not require a restart unless you are upgrading from a very old release of Munki (3.x or earlier). This page remains here for historical documentation.
 
-
 A point of pain for some Munki admins is that the munkitools package requires a restart. Any package that requires a restart can be more difficult to install, as it is more disruptive and often requires end-user cooperation.
 
 #### Why a restart?
@@ -20,11 +19,9 @@ This led to the common strategy used by Munki admins to upgrade Munki on their f
 #### Deploying Munki
 Traditional deployment workflows that utilized NetBoot or booting from an alternate volume, like using NetRestore, NetInstall, DeployStudio or Imagr, or even newer alternatives like Bootstrappr and Installr are not negatively impacted by the need to reboot, since the packages are being installed to volume other than the current boot volume as part of the initial setup process (Installr does have issues with the High Sierra Installer not honoring RestartRequired key in packages). When the machine eventually boots into the newly configured OS volume, the Munki components are already in place and the launchd jobs load and run without need for yet another restart.
 
-#### Deployment changes
-But many organizations have moved or are moving to deployment workflows utilizing DEP and MDM. In these workflows, the Munki tools may be installed during or shortly after the Setup Assistant that appears on first boot of a new machine. These workflows don't really have a UI/UX for installed packages that need a reboot for full functionality. So you either have a partially-broken Munki install until the machine is eventually rebooted, or some script/tool created by the admin has to do the reboot. Neither is an appealing prospect.
+#### MDM/DEP/ADE-triggered deployment
+Many organizations have moved or are moving to deployment workflows utilizing ADE/DEP and MDM. In these workflows, the Munki tools may be installed during or shortly after the Setup Assistant that appears on first boot of a new machine. 
 
-#### DEP-triggered workflow
-Erik Gomez created an alternate Munki package building script for this workflow, which has been incorporated into the [make_munki_mpkg.sh](https://github.com/munki/munki/blob/main/code/tools/make_munki_mpkg.sh) script. It contains scripts to load the Munki LaunchDaemons. Once the GUI user logs in, the appropriate LaunchAgents are loaded as well. This is a better UX for DEP-triggered Munki enrollments. For more information about the `make_munki_mpkg.sh` script, see [[Building Munki packages]].
+Starting with the Munki 5.7 release, the munkitools package should install and activate Munki's launch daemons and launch agents without requiring a restart _on a fresh install_. It should be suitable for most initial deployment scenarios, including those driven by DEP/ADE. 
 
-#### Munki 5.7+
-Starting with the Munki 5.7 release, the provided package should install and activate Munki's launch daemons and launch agents without requiring a restart _on a fresh install_. It should be suitable for most initial deployment scenarios, including those driven by DEP/ADE. A restart is still required if a Munki update changes the launchd pkg (and therefore the launchd jobs themselves).
+A restart is still required if a Munki update changes the launchd pkg (and therefore the launchd jobs themselves).
