@@ -10,7 +10,7 @@ A Munki preference, `LocalOnlyManifest`, defines the name of a locally-installed
 
 Creating a `LocalOnlyManifest` enables administrators to specify additional `managed_installs`,  `managed_uninstalls` or `optional_installs` in a local file that augments those defined on the Munki server. 
 
-For example, if your Munki client is inheriting the `site_default` manifest and you wanted to add a managed_install without editing that server-side manifest, you could define a `LocalOnlyManifest` and populate it with the selected package ...
+For example, if your Munki client is using the `site_default` manifest and you wanted to add a managed_install without editing that server-side manifest, you could define a `LocalOnlyManifest` and populate it with the selected package ...
 
 Define a LocalOnlyManifest:
 
