@@ -75,7 +75,7 @@ or
 
 ```xml
     <key>condition</key>
-    <string>ANY applications.bundleid BEGINSWITH "com.adobe"</string>
+    <string>ANY applications.bundleid BEGINSWITH "com.adobe."</string>
 ```
 
 #### A specific version of an app is installed
