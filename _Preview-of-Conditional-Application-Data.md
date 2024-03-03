@@ -86,7 +86,7 @@ This one is a bit trickier and makes use of the underdocumented "SUBQUERY" featu
     <string>SUBQUERY(applications, $app, $app.bundleid == "com.microsoft.Word" AND $app.version == "16.82").@count > 0</string>
 ```
 
-Since versions are strings, you cannot reliably query for apps that are greater than or less than a certain version, as it will do simple string comparisons and not "version-number-aware" comparisons. Version "16.100" will compare as _less_ than version "16.82", for example, and version "16.9" will compare as _higher_ than version "16.82".
+Since versions are strings, you cannot reliably query for apps that are greater than or less than a certain version, as it will do simple string comparisons and not "version-number-aware" comparisons. Version "16.100" will compare as _lower_ than version "16.82", for example, and version "16.9" will compare as _higher_ than version "16.82".
 
 NSPredicates do support LIKE and MATCHES (for regex) comparisions, so with effort, one might be able to cobble together an expression that works for some needs.
 
