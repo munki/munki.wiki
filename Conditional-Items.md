@@ -120,7 +120,7 @@ Dates in conditions: The date string must be written in UTC format, but is inter
 
 #### Admin Provided Conditions
 
-Administrators may create their own custom conditions (key/value pairs) by way of authoring condition scripts.  Condition scripts should be placed in `/usr/local/munki/conditions` and can be written in any language of your choosing (shell, python, perl, ruby, etc.) and are evaluated each time `managedsoftwareupdate` is executed (command-line or GUI).
+Administrators may create their own custom conditions (key/value pairs) by writing custom condition scripts.  Condition scripts should be placed in `/usr/local/munki/conditions` and can be written in any language of your choosing (shell, Python, Perl, Ruby, etc.) and are evaluated each time `managedsoftwareupdate` is executed (command-line or GUI).
 
 ##### Requirements
 
@@ -175,7 +175,7 @@ exit 0
 This second example, while similar to the built-in 'ipv4_address', generates two key/value pairs; the first is the name of the primary network interface, and the second is its IP address.  Note that they're represented by keys "primary_interface_name" and "primary_ip_address".  Additionally, we're ensuring that we read the `ConditionalItems.plist` and adding our additional key/value pairs prior to writing the plist back out.  Python's 'plistlib' will completely overwrite an existing plist if this is not performed.
 
 ```python
-#!/usr/bin/python
+#!/usr/local/munki/munki-python
 '''This is a basic example of a conditional script which outputs 2 key/value pairs:
 Examples:
 primary_interface_name: en0
