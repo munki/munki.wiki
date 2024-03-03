@@ -93,7 +93,7 @@ NSPredicates do support LIKE and MATCHES (for regex) comparisions, so with effor
 
 ### Usage examples
 
-There are other ways to cause items to be installed if some specific app ins installed. Generally if you want "Foo" to be installed on all machines where "Bar" is present, you mark "Foo" as an [update_for](Pkginfo-Files#update_for) "Bar" (and make "Bar" a [managed_install](Manifests#managed_installs) or [managed_update](Manifests#managed_updates). But this requires "Bar" to actually be in your Munki repo.
+There are other ways to cause items to be installed if some specific app ins installed. Generally if you want "Foo" to be installed on all machines where "Bar" is present, you mark "Foo" as an [update_for](Pkginfo-Files#update_for) "Bar" (and make "Bar" a [managed install](Manifests#managed_installs) or [managed update](Manifests#managed_updates). But this requires "Bar" to actually be in your Munki repo.
 
 Perhaps you've stopped importing Adobe applications into your Munki repo, and instead are having your users use the Adobe Creative Cloud Desktop to install Adobe applications. But you also need machines with, say, Adobe Photoshop 2024 installed to have some special add-on installed as well. One way to handle this with the new "applications" info source:
 
@@ -128,7 +128,7 @@ Or perhaps you want to trigger the removal of some old app once a replacement is
 ```
 This sort of thing is harder to do with Munki's update_for/requires functionality.
 
-You could also use this to make certain items available for optional_install only if a certain app is already present:
+You could also use this to make certain items available for [optional install](Manifests#optional_installs) only if a certain app is already present:
 
 ```xml
 <key>conditional_items</key>
@@ -163,4 +163,4 @@ If you want to offer the Sonoma upgrade to all Macs that don't have some importa
 
 ### More implementation notes
 
-Unlike other conditional "facts", the value of the "applications" data is not written to /Library/Managed Installs/ManagedInstallReport.plist under the `Conditions` key. The same application data (with minor formatting changes) is available in /Libarary/Managed Installs/ApplicationInventory.plist. Adding it also to /Libarary/Managed Installs/ManagedInstallReport.plist would make that plist nearly unreadable and huge in size. It also might have adverse effects on other software that uses the info from ManagedInstallReport.plist -- software like MunkiReport and Sal, for example.
+Unlike other conditional "facts", the value of the "applications" data is not written to /Library/Managed Installs/ManagedInstallReport.plist under the `Conditions` key. The same application data (with minor formatting changes) is available in /Libarary/Managed Installs/ApplicationInventory.plist. Adding it also to /Library/Managed Installs/ManagedInstallReport.plist would make that plist nearly unreadable and huge in size. It also might have adverse effects on other software that uses the info from ManagedInstallReport.plist -- software like MunkiReport and Sal, for example.
