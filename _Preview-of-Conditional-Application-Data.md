@@ -4,7 +4,7 @@ Using installed application information in conditional expressions
 
 ### Details
 
-Munki 6.5 (starting with beta 2) adds a new "built-in" information source that can be used in conditional_items or an installable_condition in a pkginfo: "applications".
+Munki 6.5 (starting with beta 2) adds a new "built-in" information source that can be used in a manifest's [conditional_items](Conditional-Items) or an [installable_condition](Pkginfo-Files#installable_condition) in a pkginfo: "applications".
 
 This is an array of dictionaries decribing currently-installed applications. Each dictionary has the keys `bundleid", 'name', 'path', and 'version', like so:
 
