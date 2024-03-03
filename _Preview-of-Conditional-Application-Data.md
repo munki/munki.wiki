@@ -6,7 +6,7 @@ Using installed application information in conditional expressions
 
 Munki 6.5 (starting with beta 2) adds a new "built-in" information source that can be used in conditional_items or an installable_condition in a pkginfo: "applications".
 
-This is an array of dictionaries decribing currently-installed applications. Each dictionary has the following keys:
+This is an array of dictionaries decribing currently-installed applications. Each dictionary has the keys `bundleid", 'name', 'path', and 'version', like so:
 
 ```xml
 <dict>
@@ -20,6 +20,7 @@ This is an array of dictionaries decribing currently-installed applications. Eac
 	<string>16.82</string>
 </dict>
 ```
+Apart from `path`, the application data comes from the application's Info.plist if available. `name` is `CFBundleName`, `bundleid` is `CFBundleIdentifier`, and version is `CFBundleShortVersionString`.
 
 #### Caution
 
