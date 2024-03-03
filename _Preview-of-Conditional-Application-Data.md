@@ -20,11 +20,11 @@ This is an array of dictionaries decribing currently-installed applications. Eac
 	<string>16.82</string>
 </dict>
 ```
-Apart from `path`, the application data comes from the application's Info.plist if available. `name` is `CFBundleName`, `bundleid` is `CFBundleIdentifier`, and version is `CFBundleShortVersionString`.
+Apart from `path`, the application data comes from the application's Info.plist if available. `name` is `CFBundleName`, `bundleid` is `CFBundleIdentifier`, and `version` is `CFBundleShortVersionString`.
 
 #### Caution
 
-The available application data is _similar_, but not identical, to the data available in `/Library/Managed Installs/ApplicationInventory.plist`. The same application as above in ApplicationInventory.plist is stored like this:
+The available application data is _very similar_, but not identical, to the data available in `/Library/Managed Installs/ApplicationInventory.plist`. The same application as above in ApplicationInventory.plist is stored like this:
 
 ```
 	<dict>
