@@ -66,6 +66,7 @@
 ### Manifests
 - [[Manifests]]
 - [[Conditional Items]]
+  - [[Conditional Application Data]]
 - [[LocalOnlyManifest]]
 
 ### Catalogs
