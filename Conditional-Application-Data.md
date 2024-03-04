@@ -95,7 +95,7 @@ NSPredicates do support LIKE and MATCHES (for regex) comparisions, so with effor
 
 There are other ways to cause items to be installed if some specific app ins installed. Generally if you want "Foo" to be installed on all machines where "Bar" is present, you mark "Foo" as an [update_for](Pkginfo-Files#update_for) "Bar" (and make "Bar" a [managed install](Manifests#managed_installs) or [managed update](Manifests#managed_updates). But this requires "Bar" to actually be in your Munki repo.
 
-Perhaps you've stopped importing Adobe applications into your Munki repo, and instead are having your users use the Adobe Creative Cloud Desktop to install Adobe applications. But you also need machines with, say, Adobe Photoshop 2024 installed to have some special add-on installed as well. One way to handle this with the new "applications" info source:
+Perhaps you've stopped importing Adobe applications into your Munki repo, and instead are having your users use the Adobe Creative Cloud Desktop application to install Adobe applications. But you also need machines with, say, Adobe Photoshop 2024 installed to have some special add-on installed as well. One way to handle this with the new "applications" info source:
 
 ```xml
 <key>conditional_items</key>
