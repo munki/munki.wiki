@@ -10,7 +10,7 @@ When installing an older version of the munkitools package on top of a newer ins
 
 #### Example: Downgrading from 6.5
 
-If you install a version of the Munki tools that contains the Python 3.12 framework (say, Munki 6.5.x), and then later attempt to downgrade by installing an older version of the Munki tools (say, Munki 6.4.2.4634) that contains a Python 3.10 (or earlier) framework, `/usr/local/munki/munki-python` will be broken, so plan and test accordingly.
+If you install a version of the Munki tools that contains the Python 3.12 framework (say, Munki 6.5.x), and then later attempt to downgrade by installing an older version of the Munki tools (say, Munki 6.4.2.4634) that contains a Python 3.10 (or earlier) framework, `/usr/local/munki/munki-python` will be broken.
 
 Apple's installer will leave the `Versions/3.12` directory in the "downgraded" Python framework, and `Versions/Current` will point to `Versions/3.12`. The `/usr/local/munki/munki-python` symlink will be pointing to `Python.framework/Versions/Current/bin/python3`, which is now the Python 3.12 version of the interpreter. Several things will be broken.
 
@@ -20,4 +20,4 @@ You'll also most likely find that Apple's installer has chosen not to downgrade 
 
 ### General advice
 
-If you need to downgrade, to get a clean result, it's probably best to completely remove the Munki tools (See https://github.com/munki/munki/wiki/Removing-Munki) and then install the older version you want. It might be difficult-to-impossible to do this with Munki itself.
+If you need to downgrade, to get a clean result, it's probably best to completely remove the Munki tools (See https://github.com/munki/munki/wiki/Removing-Munki) and then install the older version you want. It might be difficult-to-impossible to do this with Munki itself, so plan and test accordingly.
