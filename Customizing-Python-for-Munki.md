@@ -1,6 +1,6 @@
 ## Customizing Python for Munki
 
-Munki 4+ ships with its own Python 3 interpreter, currently based on the Python.org 3.8.5 release, and adding some additional modules to allow calling Apple's Cocoa frameworks. The additional modules are defined in code/tools/py3_requirements.txt in standard `pip` requirements format, and are intended to support Munki's own Python needs.
+Munki 4+ ships with its own Python 3 interpreter, based on a [Python.org](https://www.python.org) release, and adding some additional modules to allow calling Apple's Cocoa frameworks. The additional modules are defined in code/tools/py3_requirements.txt in standard `pip` requirements format, and are intended to support Munki's own Python needs.
 
 ### Why customize?
 
@@ -12,11 +12,11 @@ The maintainers of the Munki project want to be slow, cautious, and conservative
 
 #### Installing additional Python modules
 
-Additional Python modules can be installed in `/usr/local/munki/Python.framework/Versions/3.8/lib/python3.8/site-packages` (note that path will change if Munki's embedded Python moves in the future).
+Additional Python modules can be installed in `/usr/local/munki/Python.framework/Versions/3.10/lib/python3.10/site-packages` (note that path will change if Munki's embedded Python moves in the future).
 
 `/usr/local/munki/Python.framework/Versions/Current/bin/python3 -m pip install <some_python_module>` would be one way to install modules when developing or testing, though that would not be a good choice for mass-deployment.
 
-For mass-deployment, you could build an Apple installer package that installs the files you need added to the `python3.8/site-packages` directory.
+For mass-deployment, you could build an Apple installer package that installs the files you need added to the `python3.10/site-packages` directory.
 
 #### Building a custom Python framework
 
