@@ -111,6 +111,7 @@
 - [Web Request Middleware](Middleware)
 - [[Repo Plugins]]
 - [[Downgrading Software]]
+- [[Downgrading Munki tools]]
 - [[Authorized Restarts]]
 - [[Allowing Untrusted Packages]]
 - [[About Munki's Embedded Python]]
