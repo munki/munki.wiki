@@ -165,9 +165,9 @@ Other (not-recommended) methods of suppressing this error include:
 If Munki repeatedly presents an item for install after a successful installation, then one or more items in the "installs" array is not being installed, or one or more items in the "receipts" array is not being recorded in the receipts database. You'll need to determine what is not being installed and remove it from the installs or receipts array. (Or in the case of a receipt, mark it as "optional".) Alternately, if there is no installs array, you can often resolve this issue by *adding* an installs array.  
 See [[How Munki Decides What Needs To Be Installed|How-Munki-Decides-What-Needs-To-Be-Installed]] for even more information on this topic.
 
-#### Q:  I just set up Munki and there's nothing available under "Software" or "Categories" and the icons are greyed out. How do I make things available there?
+#### Q:  I just set up Munki and there's nothing available to install in Managed Software Center, and there's no sidebar showing "Software" or "Categories". How do I make things to install show up there?
 
-**A**: Add items to optional_installs in the relevant manifests. Items under "Software" or "Categories" can be installed or removed under the user's control: they aren't enforced as installed, updated, or removed. If there are no items in optional_installs, there's nothing for the user to choose to install (or remove.)
+**A**: Add items to optional_installs in the relevant manifests. Items under "Software" or "Categories" can be installed or removed under the user's control: they aren't enforced as installed, updated, or removed. If there are no items in optional_installs, there's nothing for the user to choose to install (or remove), and so the "Software" and "Categories" are not shown.
 
 #### Q: Managed Software Center is displaying an alert with the text "There is a configuration problem with the managed software installer. Could not start the process. Contact your systems administrator." What is wrong?
 
