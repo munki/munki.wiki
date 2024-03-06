@@ -239,7 +239,8 @@ def getNetworkInfo():
         # CRITICAL!
         if os.path.exists(conditionalitemspath):
             # "ConditionalItems.plist" exists, so read it FIRST (existing_dict)
-            existing_dict = plistlib.readPlist(conditionalitemspath)
+            with open(conditionalitemspath, "rb") as fileobj:
+                existing_dict = plistlib.load(fileobj)
             # Create output_dict which joins new data generated in this script with existing data
             output_dict = dict(existing_dict.items() + netinfo_dict.items())
         else:
@@ -248,10 +249,12 @@ def getNetworkInfo():
             output_dict = netinfo_dict
     
         # Write out data to "ConditionalItems.plist"
-        plistlib.writePlist(output_dict, conditionalitemspath)
+        with open(conditionalitemspath, "wb") as fileobj:
+            plistlib.dump(output_dict, fileobj)
+        
     
 getNetworkInfo()
-````
+```
 
 This last example, shows a custom condition used as a "conditional_item" within a manifest.  It specifically demonstrates that if any of the active hardware ports contain the string "Wi-Fi", the 'managed_install' package, "TestPackage", will be considered for deployment.
 
