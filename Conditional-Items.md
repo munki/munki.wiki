@@ -327,3 +327,49 @@ which is functionally the same as:
 ````
 
 But either style is fine, and either might be easier to maintain/understand in different circumstances.
+
+### Testing
+
+You may find the following Python script helpful when testing predicate expressions for conditional items and installable_condition:
+
+```python
+#!/usr/local/munki/munki-python
+
+import sys
+from Foundation import NSPredicate
+
+sys.path.append("/usr/local/munki")
+from munkilib.info import predicate_info_object
+
+def predicate_evaluates_as_true(predicate_string, info_object):
+    '''Evaluates predicate against our info object'''
+    print(f"Evaluating predicate: {predicate_string}")
+    try:
+        predicate = NSPredicate.predicateWithFormat_(predicate_string)
+        result = predicate.evaluateWithObject_(info_object)
+        print(f"Predicate {predicate_string} is {result}")
+    except Exception as err:
+        print(f"ERROR: Predicate {predicate_string} evaluation error: {err}")
+        result = False
+    return result
+
+# get our info object
+info = predicate_info_object()
+
+# print some values from our info object
+print(f"Info keys: {info.keys()}")
+print()
+print(f"macOS version: {info["os_vers"]}")
+print(f"arch: {info["arch"]}")
+print(f"Machine model: {info["machine_model"]}")
+print(f"Machine type: {info["machine_type"]}")
+print(f"Serial number: {info["serial_number"]}")
+print(f"Board ID: {info["board_id"]}")
+print(f"Device ID: {info["device_id"]}")
+print()
+
+
+# create and test some predicates
+predicate = 'arch = "x86_64" OR arch = "i386"'
+result = predicate_evaluates_as_true(predicate, info)
+```
