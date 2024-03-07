@@ -4,6 +4,16 @@ _Info about Munki manifest files_
 
 Format of Munki manifest files and supported keys
 
+### Supported keys
+- [catalogs](#catalogs)
+- [conditional_items](#conditional_items)
+- [default_installs](#default_installs)
+- [featured_items](#featured_items)
+- [included_manifests](#included_manifests)
+- [managed_installs](#managed_installs)
+- [managed_uninstalls](#managed_uninstalls)
+- [managed_updates](#managed_updates)
+- [optional_installs](#optional_installs)
 
 ### Details
 
@@ -22,14 +32,14 @@ A basic manifest would contain a list of one or more catalogs to be searched for
    </array>
    <key>managed_installs</key>
    <array>
-      <string>Firefox</string>
-      <string>Thunderbird</string>
+      <string>GoogleChrome</string>
+      <string>Zoome</string>
    </array>
 </dict>
 </plist>
 ```
 
-In this example, Munki is told to search the production catalog for Firefox and Thunderbird, and ensure the latest versions of these items are installed. The concept of "catalogs" is an important one. It is possible to have different versions of software available in different catalogs. A very common and powerful configuration is to maintain a "testing" catalog and a "production" catalog. New versions of software are first added to the "testing" catalog. Only a subset of managed machines is configured to use the "testing" catalog, and this subset gets the newer versions of software first. Once you are satisfied there are no major issues with a new version of a piece of software, you can add the new version to the "production" catalog, where the rest of your managed machines will find it and install it.
+In this example, Munki is told to search the production catalog for GoogleChrome and Zoom, and ensure the latest versions of these items are installed. The concept of "catalogs" is an important one. It is possible to have different versions of software available in different catalogs. A very common and powerful configuration is to maintain a "testing" catalog and a "production" catalog. New versions of software are first added to the "testing" catalog. Only a subset of managed machines is configured to use the "testing" catalog, and this subset gets the newer versions of software first. Once you are satisfied there are no major issues with a new version of a piece of software, you can add the new version to the "production" catalog, where the rest of your managed machines will find it and install it.
 
 A useful metaphor to understand how manifests and catalogs interact is that of _a shopping list at a store._ A catalog can be thought of as the products available at the store, while a manifest can be thought of as the shopping list.
 
@@ -46,9 +56,9 @@ The key 'catalogs' defines which catalogs to search for the given items. The cat
         </array>
         <key>managed_installs</key>
         <array>
-            <string>ServerAdminTools</string>
-            <string>TextWrangler</string>
-            <string>Silverlight</string>
+            <string>Firefox</string>
+            <string>AdobeReader</string>
+            <string>Slack</string>
         </array>
     </dict>
 ```
@@ -70,7 +80,7 @@ Manifests support references to other manifests (nested manifests):
         </array>
         <key>managed_installs</key>
         <array>
-            <string>TextWrangler</string>
+            <string>Spotify</string>
         </array>
     </dict>
 ```
@@ -81,9 +91,9 @@ Where there is a manifest "standard_apps" that contains some, well, standard app
     <dict>
         <key>managed_installs</key>
         <array>
-            <string>MicrosoftOffice2008</string>
-            <string>Firefox</string>
-            <string>Thunderbird</string>
+            <string>MicrosoftWord</string>
+            <string>GoogleChrome</string>
+            <string>Slack</string>
         </array>
     </dict>
 ```
@@ -99,9 +109,10 @@ managed_installs contains a list of items you would like to ensure are installed
 ```xml
     <key>managed_installs</key>
     <array>
-        <string>MicrosoftOffice2008</string>
-        <string>Firefox</string>
-        <string>Thunderbird</string>
+        <string>MicrosoftWord</string>
+        <string>GoogleChrome</string>
+        <string>Slack</string>
+        <string>Zoom</string>
     </array>
 ```
 
@@ -116,9 +127,9 @@ You may include a "managed_uninstalls" key:
 ```xml
     <key>managed_uninstalls</key>
     <array>
-        <string>ServerAdminTools</string>
-        <string>TextWrangler</string>
-        <string>Silverlight</string>
+        <string>Thunderbird</string>
+        <string>AdobeReader</string>
+        <string>MicrosoftTeamsClassic</string>
     </array>
 ```
 
@@ -134,9 +145,9 @@ Manifests may also have an "optional_installs" key:
     <key>optional_installs</key>
     <array>
         <string>GoogleChrome</string>
-        <string>GoogleEarth</string>
-        <string>GoogleSketchUp</string>
-        <string>TextWrangler</string>
+        <string>MicrosoftEdge</string>
+        <string>Skype</string>
+        <string>PyCharm</string>
     </array>
 ```
 
@@ -157,9 +168,9 @@ Manifests may also have a "featured_items" key:
 ```xml
     <key>featured_items</key>
     <array>
-        <string>Office2016</string>
+        <string>MicrosoftWord</string>
         <string>Slack</string>
-        <string>SuperSolitaire2017</string>
+        <string>Zoom</string>
     </array>
 ```
 
@@ -191,15 +202,15 @@ For managed_installs, managed_uninstalls and optional_installs, items are typica
 ```xml
     <key>managed_installs</key>
     <array>
-        <string>MicrosoftOffice2008</string>
-        <string>Firefox-3.0.9</string>
-        <string>Thunderbird</string>
+        <string>MicrosoftWord</string>
+        <string>Firefox-123.0</string>
+        <string>Slack</string>
     </array>
 ```
 
-In the above example, the catalog(s) will be searched for the latest version of MicrosoftOffice2008, version 3.0.9 of Firefox, and the latest version of Thunderbird.
+In the above example, the catalog(s) will be searched for the latest version of MicrosoftWord, version 123.0 of Firefox, and the latest version of Slack.
 
-If the version contains a dash (-), separate the name and version with two dashes. For example, Firefox version 3.0.9-rc would become Firefox--3.0.9-rc.
+If the version contains a dash (-), separate the name and version with two dashes. For example, Firefox version 125.0-RC would become Firefox--125.0-RC.
 
 Note that Munki generally will not downgrade an existing install from a newer version to an older version, so specifying an older version in the managed_installs list will not downgrade existing installations.
 
