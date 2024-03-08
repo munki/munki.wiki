@@ -33,7 +33,7 @@ A basic manifest would contain a list of one or more catalogs to be searched for
    <key>managed_installs</key>
    <array>
       <string>GoogleChrome</string>
-      <string>Zoome</string>
+      <string>Zoom</string>
    </array>
 </dict>
 </plist>
