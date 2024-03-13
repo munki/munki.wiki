@@ -45,7 +45,7 @@ Lastly, the uninstall_script makes it easy to delete the queue by using `lpadmin
 1) The `installcheck_script` should check the options of the printer.  Note that we don't have to separately call `lpstat` to determine if the printer is installed, because `lpoptions` will exit non-zero if the print queue name doesn't exist.  If you have no printer options to specify, just leave the printerOptions dictionary empty:  
 
 ```python
-#!/usr/bin/python
+#!/usr/local/munki/munki-python
 import subprocess
 import sys
 
@@ -76,7 +76,7 @@ sys.exit(1)
 2) The postinstall_script is where the print queue is installed.  If it already exists, remove it first and then reinstall:
 
 ```python
-#!/usr/bin/python
+#!/usr/local/munki/munki-python
 import subprocess
 import sys
 
@@ -106,9 +106,9 @@ proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
 (lpadminOut, lpadminErr) = proc.communicate()
 
 if lpadminErr:
-    print "Error: %s" % lpadminErr
+    print("Error: %s" % lpadminErr)
     sys.exit(1)
-print "Results: %s" % lpadminOut    
+print("Results: %s" % lpadminOut)    
 sys.exit(0)
 ```
 
@@ -137,7 +137,7 @@ sys.exit(0)
 	<key>display_name</key>
 	<string>DISPLAY_NAME</string>
 	<key>installcheck_script</key>
-	<string>#!/usr/bin/python
+	<string>#!/usr/local/munki/munki-python
 import subprocess
 import sys
 
@@ -170,7 +170,7 @@ sys.exit(1)</string>
 	<key>name</key>
 	<string>AddPrinter-PRINTERNAME</string>
 	<key>postinstall_script</key>
-	<string>#!/usr/bin/python
+	<string>#!/usr/local/munki/munki-python
 import subprocess
 import sys
 
@@ -200,9 +200,9 @@ proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
 (lpadminOut, lpadminErr) = proc.communicate()
 
 if lpadminErr:
-    print "Error: %s" % lpadminErr
+    print("Error: %s" % lpadminErr)
     sys.exit(1)
-print "Results: %s" % lpadminOut    
+print("Results: %s" % lpadminOut)    
 sys.exit(0)</string>
 	<key>unattended_install</key>
 	<true/>
