@@ -13,11 +13,11 @@ This is a list of all the supported keys for pkginfo files.  See [[Pkginfo Files
 | autoremove            | boolean          | See [Munki and AutoRemove](https://github.com/munki/munki/wiki/Munki-and-AutoRemove). Defaults to false. | 
 | blocking_applications | array of strings | See [Blocking Applications](https://github.com/munki/munki/wiki/Blocking-Applications) |
 | catalogs              | array of strings | See MunkiCatalogDocumentation |
-| category              | string           | Optional, available in Munki2 |
+| category              | string           | Optional. The Category the item should appear under in Managed Software Center. |
 | copy_local            | boolean          | Adobe CS5 install items only. Copy update to /tmp before installing. Optional. |
 | description           | string           | Description of the item being installed. May contain (escaped) HTML for links (in standard `<a href="https://web.link">link</a>` format) and/or [images](https://github.com/munki/munki/wiki/Screenshots-In-Product-Descriptions)|
-| developer             | string           | Optional, available in Munki2 |
-| display_name          | string           | "Pretty" display name that is used in MSC.app |
+| developer             | string           | Optional. Used for grouping software by Developer in Managed Software Center. |
+| display_name          | string           | "User-facing" display name that is used in Managed Software Center. |
 | force_install_after_date | date | yyyy-mm-ddThh:mm:ssZ (evaluated in local time)   |
 | forced_install        | boolean          | This is Deprecated.  Use unattended_install |
 | forced_uninstall      | boolean          | This is Deprecated.  Use unattended_uninstall |
@@ -34,19 +34,19 @@ This is a list of all the supported keys for pkginfo files.  See [[Pkginfo Files
 | items_to_copy         | array of dictionaries | A list of items to copied from a disk image. See [items_to_copy](#items_to_copy). |
 | installer_choices_xml | array of dictionaries | See [installer_choices_xml](#installer_choices_xml). |
 | installer_environment | dictionary | See [installer_environment](#installer_environment). |
-| localized_strings     | dictionary       | Optional key to localize pkgsinfo strings, available in Munki3.2. See [localized_strings](https://github.com/munki/munki/wiki/Pkginfo-Files#localized_strings)   
+| localized_strings     | dictionary       | Optional key to localize pkgsinfo strings. See [localized_strings](https://github.com/munki/munki/wiki/Pkginfo-Files#localized_strings)   
 | minimum_munki_version | string           | Lowest version of the Munki tools that must be running before attempting to install this item. |
-| minimum_os_version    | string           | Lowest OS version with which this item is compatible. Defaults to 10.4.0 for bundle packages and 10.5.0 for flat packages |
+| minimum_os_version    | string           | Lowest OS version with which this item is compatible. Defaults to 10.4.0 for bundle packages and 10.5.0 for flat packages. |
 | maximum_os_version    | string           | Highest OS version with which this item is compatible.|
 | name                  | string           | Mandatory. The single most important key. This is the name for the item, referred to in manifest files and in `requires` and `update_for` arrays. |
 | notes                 | string           | Arbitrary admin notes. Not included in catalogs when built with makecatalogs. |
 | PackageCompleteURL    | string           | Optional key to redirect actual package download to arbitrary location. Useful to offload bandwidth from location of munki repo/server |
 | PackageURL            | string           | PackageInfo-level key that overrides the value of PackageURL in Munki's global preferences. An alternate way to redirect download of a specific package to an alternate server. |
 | package_path          | string           | Relative path to the package from the root of a mounted disk image. Useful if there are multiple packages on a disk image or the package you'd like to install is not located at the root of the mounted disk image.|
-| OnDemand              | boolean          | Whether this item should be treated as an "OnDemand" install, available in Munki2.3. [More info](https://github.com/munki/munki/wiki/On-Demand-Items)|
+| OnDemand              | boolean          | Whether this item should be treated as an "OnDemand" install. [More info](https://github.com/munki/munki/wiki/On-Demand-Items)|
 | postinstall_script    | string           | A script to be executed after a successful install.|
 | postuninstall_script  | string           | A script to be executed after a successful uninstall.|
-| precache              | boolean          | Whether to precache a download for an optional install item, available in Munki3.5. See [here](Pkginfo-Files#precache) for more details.|
+| precache              | boolean          | Whether to precache a download for an optional install item. See [here](Pkginfo-Files#precache) for more details.|
 | preinstall_alert      | dictionary       | An alert dialog to be shown to the user before an attempted install. [More info](https://github.com/munki/munki/wiki/Pkginfo-Files#preinstall_alertpreuninstall_alert)|
 | preuninstall_alert    | dictionary       | An alert dialog to be shown to the user before an attempted uninstall. [More info](https://github.com/munki/munki/wiki/Pkginfo-Files#preinstall_alertpreuninstall_alert)|
 | preupgrade_alert      | dictionary       | An alert dialog to be shown to the user before an attempted upgrade. [More info](https://github.com/munki/munki/wiki/Pkginfo-Files#preinstall_alertpreuninstall_alert)|
