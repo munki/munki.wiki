@@ -29,18 +29,6 @@ currentUser=$( echo "show State:/Users/ConsoleUser" | scutil | awk '/Name :/ { p
 uid=$(id -u "$currentUser" 2> /dev/null)
 currentUserID="$uid"
 
-# convenience function to run a command as the current user
-# usage:
-#   runAsUser command arguments...
-runAsUser() {  
-  if [ "$currentUser" != "loginwindow" ] && [ ! -z "$currentUser" ]; then
-    launchctl asuser "$uid" sudo -u "$currentUser" "$@"
-  else
-    echo "No user logged in"
-    exit 0
-  fi
-}
-
 # we're running at the loginwindow or otherwise got an empty var somehow, bail forcing exit zero because meh
 [[ -n "$currentUserID" ]] || exit 0
 if [[ "$currentUserID" -gt 499 ]]; then
