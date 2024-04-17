@@ -10,7 +10,6 @@ Canada:
 * [Clicpomme](http://www.Clicpomme.com) (Québec)
 
 Czech Republic
-
 * [Etnetera Logicworks, s.r.o.](https://logicworks.cz) (Prague)
 
 Finland:
@@ -26,10 +25,6 @@ Germany:
 * [wycomco](http://www.wycomco.de)
 * [Zentral Pro Services GmbH](https://zentral.pro)
 
-
-Ireland:
-* [dataJAR](https://www.datajar.co.uk)
-
 Netherlands: 
 * [UPTIC.IO](https://www.uptic.io)
 
@@ -40,7 +35,6 @@ Sweden:
 * [Dicom Data](http://www.dicom.se) (Stockholm)
 
 UK:
-* [dataJAR](https://www.datajar.co.uk)
 * [Gal](https://www.gal.uk)
 
 USA:
@@ -58,7 +52,6 @@ Russia:
 * [Forward Media Group](http://www.forwardmg.ru)
 
 Spain:
-
 * [@LcTrKiD](mailto:info@macadmin.ninja)
 
 Switzerland:
