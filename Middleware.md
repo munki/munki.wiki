@@ -1,6 +1,6 @@
 ### Important note
 
-This is a new feature requires Munki version 2.7.0 or greater!
+This feature requires Munki version 2.7.0 or greater.
 
 
 ### Introduction
