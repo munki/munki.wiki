@@ -332,6 +332,9 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 2013-2017
 [Munki Mistakes Made Right](http://macadmins.psu.edu/files/2017/07/psumac2017-155-Munki-Mistakes-Made-Right-1rgtg4i.pdf)
 
+## Thumbtack
+2023 [Beta Buddies: Testing With Friends](https://www.youtube.com/watch?v=CnBjyzkW7UM)
+
 ## University of Bergen
 2017
 [Mac OS X: Managed Software Center](https://it.uib.no/en/Mac_OS_X:_Managed_Software_Center)
