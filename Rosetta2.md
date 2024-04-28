@@ -19,7 +19,7 @@ Consider using this [nopkg](nopkgs) item:
     <key>category</key>
     <string>Systems Administration</string>
     <key>description</key>
-    <string>Install's Apple's Rosetta2 Intel instruction translation software for Apple silicon</string>
+    <string>Installs Apple's Rosetta2 Intel instruction translation software for Apple silicon</string>
     <key>developer</key>
     <string>Apple</string>
     <key>display_name</key>
