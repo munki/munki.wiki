@@ -12,53 +12,6 @@ If you're using munki to distribute licensed software, you'll want to restrict a
 
 #### Restricting Access to the Repository
 
-#### Using Mac OS X Server 10.6
-
-I will assume that you already have a repository set up that clients can connect to - if not, refer to the [10.6 Web Technologies Administration guide](http://images.apple.com/server/macosx/docs/Web_Tech_Admin_v10.6.pdf). I strongly recommend that you use SSL for your munki repository, with a signed server certificate. If you don't have one, refer to the [10.6 Getting Started guide](http://images.apple.com/server/macosx/docs/Getting_Started_v10.6.pdf).
-
-Since you can't edit the Apache configuration files directly (well you can, but they will get overwritten by Server Admin), you have to enable [overrides](http://httpd.apache.org/docs/2.2/mod/core.html#allowoverride).
-
-1. Launch Server Admin and connect to your server.
-1. Select the Web service, and switch to the Sites tab.
-1. Select the site that hosts your munki repository.
-1. Select the Options tab, and enable Allow All Overrides.
-  - NB: Your repository has to live under the Web Folder root, and not under an Alias. Overrides (.htaccess files) will not be enabled for folders under Aliases.
-1. Click Save.
-
-You then have to create a [.htaccess](http://httpd.apache.org/docs/2.2/howto/htaccess.html) file in the root of your munki repository:
-
-1. Launch Terminal.app and cd to your repo_root.
-1. Create a user that will be used to access the repository using htpasswd (here `munki` is used as an example):
-
-    ```bash
-    $ htpasswd -c .htpasswd munki
-    New password: 
-    Re-type new password: 
-    Adding password for user munki
-    ```
-
-1. You can add more users to the `.htpasswd` file using `htpasswd .htpasswd ANOTHERUSER` if you don't want to use the same username and password for all clients.
-1. Using vi, emacs, pico or nano, create a new file called `.htaccess` (including the leading dot, making the file hidden).
-1. Enable basic authentication with:
-
-    ```
-    AuthType Basic
-    AuthName "Munki Repository"
-    AuthUserFile /path/to/your/munki/repo_root/.htpasswd
-    Require valid-user
-    ```
-
-1. While you're at it, you might want to restrict access based on IP address as well:
-
-    ```
-    Order Deny,Allow
-    Deny from all
-    Allow from 192.168.0.0/16
-    ```
-
-1. Save the file and exit.
-
-
 ### Using an Apache Server
 
 I will assume that you already have a repository set up that clients can connect to.
@@ -101,7 +54,7 @@ I will assume that you already have a repository set up that clients can connect
 
 #### Verify the Configuration
 
-1. Verify that you get an authentication prompt if you try to view a catalog file in a web browser (e.g. `https://your.munki.server:8043/repo_root/catalogs/testing`).
+1. Verify that you get an authentication prompt if you try to view a catalog file in a web browser (e.g. `https://your.munki.server/repo/catalogs/testing`).
 1. Verify that you can authenticate as the user you created in step #2.
 1. Verify that if you run `/usr/local/munki/managedsoftwareupdate --checkonly` on a client you get an error message saying that it can't access its manifest.
 
