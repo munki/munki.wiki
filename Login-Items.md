@@ -4,7 +4,7 @@ In addition, the user will be notified when these items are initially installed,
 
 As an administrator you need to ensure management tools remain operational, so you will need to prevent Munki items from being disabled intentionally or accidentally. 
 
-To prevent users from disabling these "Login Items", you will need to deploy a profile from your MDM which manages the com.apple.servicemanagement payload. https://support.apple.com/guide/deployment/managed-login-items-payload-settings-dep07b92494/web
+To prevent users from disabling these "Login Items", you will need to deploy a profile from your MDM which manages the `com.apple.servicemanagement` payload. 
 
 How to configure the profile will vary between MDM vendors, so we will keep this as generic as possible. If your MDM has a payload type for "Login Items" or "Background Applications" (naming will vary), you should use that. Otherwise, you could use a "custom" payload as shown below. 
 
@@ -31,5 +31,7 @@ Although Munki has around a half dozen login items, they can all be configured w
 If/when all Munki components are signed, we will be able to use the preferred setting of `BundleID` for this setting. Check back on this page as updates become available to the MunkiTools. 
 
 ## More Information
+
+https://support.apple.com/guide/deployment/managed-login-items-payload-settings-dep07b92494/web
 
 https://n8felton.wordpress.com/2022/10/24/login-and-background-item-management-in-macos-ventura-13/
