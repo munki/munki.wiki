@@ -129,6 +129,9 @@
   - [[Managing Admin Rights With Munki]]
   - [[Execute Munki With a LogoutHook]]
 
+### App Management
+- [[Login Items]]
+
 ### More
 - [[Troubleshooting]]
 - [[Professional Support]]
