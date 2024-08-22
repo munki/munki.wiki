@@ -28,7 +28,7 @@ How to configure the profile will vary between MDM vendors, so we will keep this
 
 Although Munki has around a half dozen login items, they can all be configured with a single setting via the `LabelPrefix` of `com.googlecode.munki`. 
 
-If/when Munki is ever signed, we will be able to use the preferred setting of `BundleID` for this setting. Check back on this page as updates become available to the MunkiTools. 
+If/when all Munki components are signed, we will be able to use the preferred setting of `BundleID` for this setting. Check back on this page as updates become available to the MunkiTools. 
 
 ## More Information
 
