@@ -1,0 +1,35 @@
+As of macOS Ventura, there is a section in System Settings called "Login Items". Its purpose is to show which apps may have processes that either run in the background, or perform any task at a certain interval. Apple's intention here is to notify the user of items that are added to their system, and provide the option to disable those items. The problem with this is that most of these items are not labeled in a meaningful way, or described with any detail so users may be tempted to disable them. 
+
+In addition, the user will be notified when these items are initially installed, or updated, which will likely result in the user curiously looking at these login items and possibly disabling them.
+
+As an administrator you need to ensure management tools remain operational, so you will need to prevent Munki items from being disabled intentionally or accidentally. 
+
+To prevent users from disabling these "Login Items", you will need to deploy a profile from your MDM which manages the com.apple.servicemanagement payload. https://support.apple.com/guide/deployment/managed-login-items-payload-settings-dep07b92494/web
+
+How to configure the profile will vary between MDM vendors, so we will keep this as generic as possible. If your MDM has a payload type for "Login Items" or "Background Applications" (naming will vary), you should use that. Otherwise, you could use a "custom" payload as shown below. 
+
+```
+<dict>
+	<key>PayloadType</key>
+	<string>com.apple.servicemanagement</string>
+	<key>Rules</key>
+	<array>
+		<dict>
+			<key>Comment</key>
+			<string>Munki</string>
+			<key>RuleType</key>
+			<string>LabelPrefix</string>
+			<key>RuleValue</key>
+			<string>com.googlecode.munki</string>
+		</dict>
+	</array>
+</dict>
+```
+
+Although Munki has around a half dozen login items, they can all be configured with a single setting via the `LabelPrefix` of `com.googlecode.munki`. 
+
+If/when Munki is ever signed, we will be able to use the preferred setting of `BundleID` for this setting. Check back on this page as updates become available to the MunkiTools. 
+
+## More Information
+
+https://n8felton.wordpress.com/2022/10/24/login-and-background-item-management-in-macos-ventura-13/
