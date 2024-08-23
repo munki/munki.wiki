@@ -164,3 +164,4 @@ Here are some middleware modules to try:
 | Backblaze B2         | https://github.com/sphen13/B2-Middleware                      |
 | Google Cloud storage | https://github.com/waderobson/gcs-auth                        |
 | Azure Blob Storage   | https://github.com/okieselbach/Munki-Middleware-Azure-Storage |
+| Bunny.net CDN        | https://github.com/ofirgalcon/bunny.net-middleware |
