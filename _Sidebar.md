@@ -11,6 +11,10 @@
 * [[Contributing to Munki]]
 * [[Release Notes]]
 
+### Future plans
+* [[Deprecation Notes]]
+* [[Python removal]]
+
 ### Munki 6.1
 * [[Default Installs]]
 
