@@ -1,3 +1,4 @@
+### [[macOS Sequoia info]]
 ### [[macOS Sonoma info]]
 ### [[macOS Ventura info]]
 
