@@ -1,6 +1,6 @@
 A future Munki release (current target: version 7.0) will remove the dependency on Python and will stop including a Python framework.
 
-**Q: What might this mean for [Munki preflight and postflight scripts](Preflight-And-Postflight-Scripts)?
+**Q: What might this mean for [Munki preflight and postflight scripts](Preflight-And-Postflight-Scripts)?**  
 A: If your preflight and/or postflight scripts rely on Munki's included Python (/usr/local/munki/munki-python or /usr/local/munki/Python.framework), you should transition to using a Python install managed separately. ([MacAdmins Python](https://github.com/macadmins/python) might be a good choice.)
 
 **Q: What might this mean for ["admin-provided conditional item"](Conditional-Items#admin-provided-conditions) scripts?**  
