@@ -1,4 +1,4 @@
-Munki version 6.6 or later is recommended for use with macOS Sequoia.
+Munki version 6.6.1 or later is recommended for use with macOS Sequoia.
 
 ## Sequoia Local Network Privacy Restriction
 
