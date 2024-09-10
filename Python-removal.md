@@ -1,6 +1,6 @@
 A future Munki release (current target: version 7.0) will remove the dependency on Python and will stop including a Python framework.
 
-**Q: What might this mean for ["admin-provided conditional item"](admin-provided-conditions) scripts?**  
+**Q: What might this mean for ["admin-provided conditional item"](Conditional-Items#admin-provided-conditions) scripts?**  
 A: Such scripts have always been language-agnostic and can be written in any scripting language, or could be compiled executables. If your scripts rely on Munki's included Python (/usr/local/munki/munki-python or /usr/local/munki/Python.framework), you should transition to using a Python install managed separately. ([MacAdmins Python](https://github.com/macadmins/python) might be a good choice.)
 
 **Q: How will this affect [middleware](Middleware)?**  
