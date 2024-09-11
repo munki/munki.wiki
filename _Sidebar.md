@@ -70,7 +70,7 @@
 
 ### Manifests
 - [[Manifests]]
-  - [[OpinionatedGuide]]
+  - [An Opinionated Guide](An-opinionated-guide-to-Munki-manifests)
 - [[Conditional Items]]
   - [[Conditional Application Data]]
 - [[LocalOnlyManifest]]
