@@ -221,5 +221,5 @@ managed_updates should list the item only without a version number.
 For managed_installs, managed_uninstalls, optional_installs, and managed_updates, the name used in the manifest will be matched against the "name" field in each item in each catalog listed in the catalogs attribute of the manifest.
 
 #### See Also
-[https://groob.io/posts/manifest-guide/](https://groob.io/posts/manifest-guide/)  
+[https://groob.io/posts/manifest-guide/](An-opinionated-guide-to-Munki-manifests)  
 [https://www.alansiu.net/2016/10/19/another-opinionated-guide-to-munki-manifests/](https://www.alansiu.net/2016/10/19/another-opinionated-guide-to-munki-manifests/)
