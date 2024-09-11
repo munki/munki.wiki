@@ -30,4 +30,4 @@ If all your machines are different (or have the potential to be), leave ClientId
 
 ### See Also
 [https://groob.io/posts/manifest-guide/](https://groob.io/posts/manifest-guide/)  
-[https://technology.siprep.org/another-opinionated-guide-to-munki-manifests/](https://technology.siprep.org/another-opinionated-guide-to-munki-manifests/)
+[https://www.alansiu.net/2016/10/19/another-opinionated-guide-to-munki-manifests/](https://www.alansiu.net/2016/10/19/another-opinionated-guide-to-munki-manifests/)
