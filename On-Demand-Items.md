@@ -6,7 +6,7 @@ If the "OnDemand" key is present and set to True:
     * In managed_installs: Munki will try to install the item over and over and over (since it is never considered installed)
     * In managed_updates: It will never be updated (since it is never considered installed)
     * In managed_uninstalls: It will never be removed (since it is never considered installed)
-    * In optional_installs: The only functional choice
+    * In optional_installs: This is the only functional choice.
 1. If chosen by the user for optional install, the item will be installed and then removed from the local SelfServeManifest--thus making it available for a future re-install
 
 To illustrate one possible workflow around adding an OnDemand item, please see the use case documented by Shea Craig:
