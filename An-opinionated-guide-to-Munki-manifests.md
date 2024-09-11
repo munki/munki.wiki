@@ -1,4 +1,4 @@
-> This is a copy of a blog post from 2016 originally at https://groob.io/posts/manifest-guide/
+> This is a copy of a blog post from 2016 by @groob originally at https://groob.io/posts/manifest-guide/  The blog is gone, but the ideas here are still useful.
 
 I've been using [Munki](https://github.com/munki/munki) to manage Macs in enterprise environments for at least three years now, and frequently hang out in the #munki channel on the MacAdmins Slack. A few times a week there's someone new who comes in to ask about Munki, and inevitably, the question of how to structure manifests comes up. What follows is an opinionated list of "best practices" that you should follow as a Munki beginner.
 
