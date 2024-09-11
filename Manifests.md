@@ -222,4 +222,4 @@ For managed_installs, managed_uninstalls, optional_installs, and managed_updates
 
 #### See Also
 [https://groob.io/posts/manifest-guide/](https://groob.io/posts/manifest-guide/)  
-[https://technology.siprep.org/another-opinionated-guide-to-munki-manifests/](https://technology.siprep.org/another-opinionated-guide-to-munki-manifests/)
+[https://www.alansiu.net/2016/10/19/another-opinionated-guide-to-munki-manifests/](https://www.alansiu.net/2016/10/19/another-opinionated-guide-to-munki-manifests/)
