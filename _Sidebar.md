@@ -70,6 +70,7 @@
 
 ### Manifests
 - [[Manifests]]
+  - [[OpinionatedGuide]]
 - [[Conditional Items]]
   - [[Conditional Application Data]]
 - [[LocalOnlyManifest]]
