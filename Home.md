@@ -32,6 +32,7 @@ The primary developer tests (and uses) Munki on fairly recent releases of macOS.
 * Munki 6.3 or later is recommended for use on macOS 13 (Ventura).
 * Munki 6.3 drops support for macOS 10.11 and 10.12, and is supported on macOS 10.13 - macOS 14.
 * Munki 6.3.2 or later is recommended for use on macOS 14 (Sonoma).
+* Munki 6.6.1 or later is recommended for use on macOS 15 (Sequoia).
 
 #### Requirements:
 
