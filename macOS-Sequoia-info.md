@@ -39,4 +39,5 @@ You should be able to specify a rule that matches Managed Software Center's CFBu
 
 macOS Sequoia drops support for bundle-style packages: Installer.app and `/usr/sbin/installer` will no longer install this style of package. (Bundle-style packages are packages that are actually a directory or folder, as opposed to a single file.)
 Munki does not (and will not) have any particular mitigation for this issue: you'll need to find any bundle-style packages in your repo and, if you still need to install the software in these packages, repackage the software into a flat package. [munki-pkg](https://github.com/munki/munki-pkg) can help with some simple conversions here as it can import simple bundle packages and create a new package project, which you can then use to create a flat package.
+[Here](https://github.com/munki/macadmin-scripts/blob/main/munki_bundle_pkg_finder.py) is a script you can use to help you find bundle-style packages in your repo.
 ```
