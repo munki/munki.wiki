@@ -141,6 +141,7 @@ Authoring condition scripts is a great way to extend your Munki administrative c
 - A condition script may output more than one key/value pair.  Perhaps you'd like to collate all of your custom conditions into one script or keep each condition organized in its own separate script - the choice is yours.
 - Build in an "exit strategy" so that your condition script doesn't hang indefinitely or stall for a lengthy period of time.  Since scripts are executed on each `managedsoftwareupdate` run, the potential exists to bog down overall execution.  Those familiar with preflight/postflight script usage should understand this.
 - If you're troubleshooting and looking for `ConditionalItems.plist` after a `managedsoftwareupdate` run, you won't find it.  Look for the 'Conditions' dictionary in `/Library/Managed Installs/ManagedInstallReport.plist` for a full list of any conditions your scripts generated.
+- The [Munki Facts](https://github.com/munki/munki-facts) framework is one way administrators can manage multiple conditions, and this framework helps mitigate some of the items mentioned above. Consider using Munki Facts if you plan to use multiple admin-provided conditions in your Munki setup.
 
 #### Examples (condition scripts)
 
