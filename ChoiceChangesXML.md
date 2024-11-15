@@ -5,11 +5,11 @@ Munki supports embedding metapackage ChoiceChangesXML information into a pkginfo
 ### Details
 
 It's possible to customize package installs with Apple's installer using a "ChoiceChangesXML" file.
-This is a snippet of plist-compatible XML that modifies package selection choices when installing a package. See `man installer` for more information. The installer that ships with Mac OS X 10.6.6 or later contains more and better information than earlier versions on ChoiceChangesXML files.
+This is a snippet of plist-compatible XML that modifies package selection choices when installing a package. See `man installer` for more information.
 
 Munki supports embedding ChoiceChangesXML information into a pkginfo item to customize the installation of a metapackage.
 
-Previously, generating a working ChoiceChangesXML was difficult. With 10.6.6 or later's `/usr/sbin/installer`, you can generate a template ChoiceChangesXML file like so:
+With `/usr/sbin/installer`, you can generate a template ChoiceChangesXML file like so:
 
 ```bash
 installer -showChoiceChangesXML -pkg /path/to/pkg -target /
