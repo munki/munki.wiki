@@ -4,7 +4,7 @@ Milestone releases of the Munki tools are made available here: https://github.co
 
 ### Building it yourself
 
-You can also build a Munki installer package yourself.
+You can also build a Munki installer package yourself. This might be useful if you want to test changes that have not yet made it into an official release, or if you want or need to sign the executables and/or package with your organization's developer ID. It might also be useful if you want to include other options in the package, like an optional component package to enable bootstrapping mode.
 
 #### Requirements
 
@@ -36,13 +36,17 @@ If the script runs successfully, it will tell you where to find the Installer pa
 
 `Distribution package created at /Users/Shared/munki-git/munki/munkitools-3.0.0.3333.pkg.`
 
-#### Building other versions of Munki
+#### Building specific versions of Munki
 
-You can also build other versions of Munki using the `make_munki_mpkg_from_git.sh` script.
+Running `make_munki_mpkg.sh` from a branch (like the "main" branch) merely builds Munki from whatever code is current in that branch. This is not guaranteed to be the same code that was used to build a specific version of Munki (and in most cases, will not be the same).
 
-`./code/tools/make_munki_mpkg_from_git.sh -b <tagname>` will build a Munki release pointed to by the tag name. `% git tag` will show you the available tags.
+You can use `git checkout` to checkout a specific branch or tag (HINT: all released versions have a tag) and then run `make_munki_mpkg.sh`.
 
-You may need an older version of Xcode to successfully build the applications included with older versions of Munki, and/or access to older OS X SDKs. Almost certainly this is not worth the effort and you should stick with a pre-built package from the Releases section.
+You can also build specific versions of Munki using the `make_munki_mpkg_from_git.sh` script.
+
+`./code/tools/make_munki_mpkg_from_git.sh -b <tagname>` will build a Munki release pointed to by the tag name. `git tag` will show you the available tags.
+
+You may need an older version of Xcode to successfully build the applications included with older versions of Munki, and/or access to older macOS/OS X SDKs. Almost certainly this is not worth the effort and you should stick with a pre-built package from the Releases section.
 
 `./code/tools/make_munki_mpkg_from_git.sh -b BRANCHNAME` will build Munki based on the code in BRANCHNAME.
 
