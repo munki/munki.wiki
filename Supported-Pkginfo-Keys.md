@@ -12,7 +12,7 @@ This is a list of all the supported keys for pkginfo files.  See [[Pkginfo Files
 | apple_item            | boolean          | Should this item be considered as an Apple update item? See [Apple-Software-Updates-With-Munki](Apple-Software-Updates-With-Munki#apple-update-behavior-notes) Defaults to false. |
 | autoremove            | boolean          | See [Munki and AutoRemove](https://github.com/munki/munki/wiki/Munki-and-AutoRemove). Defaults to false. | 
 | blocking_applications | array of strings | See [Blocking Applications](https://github.com/munki/munki/wiki/Blocking-Applications) |
-| catalogs              | array of strings | See MunkiCatalogDocumentation |
+| catalogs              | array of strings | See [[Using Munki Catalogs]] |
 | category              | string           | Optional. The Category the item should appear under in Managed Software Center. |
 | copy_local            | boolean          | Adobe CS5 install items only. Copy update to /tmp before installing. Optional. |
 | description           | string           | Description of the item being installed. May contain (escaped) HTML for links (in standard `<a href="https://web.link">link</a>` format) and/or [images](https://github.com/munki/munki/wiki/Screenshots-In-Product-Descriptions)|
