@@ -74,3 +74,35 @@ Swedish:
 /* Software updates available message */
 "Software updates available" = "Programuppdateringar finns";
 ```
+
+### MDM Specific Keys to Allow
+
+In order to 'force-on' the ability to send these notifications for your users, set the following keys as per the [com.apple.notificationsettings spec, as documented by Apple](https://github.com/apple/device-management/blob/release/mdm/profiles/com.apple.notificationsettings.yaml):
+
+```
+<key>NotificationSettings</key>
+<array>
+    <dict>
+        <key>BadgesEnabled</key>
+        <true/>
+        <key>BundleIdentifier</key>
+        <string>com.googlecode.munki.ManagedSoftwareCenter</string>
+    </dict>
+    <dict>
+        <key>AlertType</key>
+        <integer>2</integer>
+        <key>BundleIdentifier</key>
+        <string>com.googlecode.munki.munki-notifier</string>
+        <key>CriticalAlertEnabled</key>
+        <true/>
+        <key>NotificationsEnabled</key>
+        <true/>
+        <key>ShowInLockScreen</key>
+        <true/>
+        <key>ShowInNotificationCenter</key>
+        <true/>
+        <key>SoundsEnabled</key>
+        <true/>
+    </dict>
+</array>
+```
