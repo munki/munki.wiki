@@ -3,7 +3,11 @@ While you can define ClientIdentifier in Munki's preferences to cause Munki to r
 
 ### Details
 
-ClientIdentifier is undefined or empty, Munki asks for a manifest named after the fully-qualified hostname of the machine:
+If ClientIdentifier is defined and non-empty, Munki asks for a manifest named after the ClientIdentifier:
+
+    http://webserver/repo/manifests/SomeArbitraryIdentifier
+
+If ClientIdentifier is undefined or empty, Munki asks for a manifest named after the fully-qualified hostname of the machine:
 
     http://webserver/repo/manifests/hostname.mycompany.com
 
