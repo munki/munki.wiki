@@ -7,6 +7,8 @@ If ClientIdentifier is defined and non-empty, Munki asks for a manifest named af
 
     http://webserver/repo/manifests/SomeArbitraryIdentifier
 
+If that fails, no further requests are made and the managedsoftwareudpate run is ended with an error.
+
 If ClientIdentifier is undefined or empty, Munki asks for a manifest named after the fully-qualified hostname of the machine:
 
     http://webserver/repo/manifests/hostname.mycompany.com
