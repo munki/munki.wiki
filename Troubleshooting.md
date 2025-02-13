@@ -31,7 +31,7 @@ Munki can be configured to check for and install Apple software updates; in that
 
 #### Server troubleshooting
 
-The Munki client talks to the Munki server via normal web protocols -- you may be able to troubleshoot by using a web browser to download the same info from the relevant URLs:
+The Munki client talks to the Munki server via normal web protocols -- you may be able to troubleshoot by using a web browser or `curl` to download the same info from the relevant URLs:
 
 ```
 http://(yourmunkiserver)/repo/manifests/name_of_client_manifest
