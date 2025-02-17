@@ -72,6 +72,6 @@ sudo managedsoftwareupdate -vvv --checkonly --munkipkgsonly --id=testonly
 This let's you add your package to a custom manifest like `testonly`, and then use it on the client to install that package just once, without changing any settings.
 
 ### Watch this video
-[Getting Started with Munki - Greg Neagle](http://macdevops.ca/MDO2015/greg/NewStandardPlayer.html?plugin=HTML5)
+[Getting Started with Munki - Greg Neagle](https://youtu.be/rWWzaqM-LHU)
 
 Greg Neagle does a great intro to Munki and goes into details into `manifests`,`catalogs` and `pkgsinfos`. Munki will save you 1000s of hours over ARD, Casper or other poor software management tools you use, so this 30 minutes is definitely worth your time :)
