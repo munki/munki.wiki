@@ -106,7 +106,7 @@ We have three images, `"custom/resources/Apple.png"`, `"custom/resources/Chrome.
 
 There are two optional attributes that can be added to each `img` element: `target` and `href`. `href` is a link -- it can point to any full or relative URL. if `target="_blank"`, the URL will be forwarded to the user's default browser; otherwise Managed Software Center.app will attempt to display the contents of the URL.
 
-Notice the special links for the second and third images. These are URLs internal to Managed Software Center.app to cause it to display specific content. `"munki://detail-GoogleChrome.html"` links to the detail view for GoogleChrome; `"munki://developer-Google.html"` shows all items whose developer is "Google". More documentation on these internal links will be available in the future.
+Notice the special links for the second and third images. These are URLs internal to Managed Software Center.app to cause it to display specific content. `"munki://detail-GoogleChrome.html"` links to the detail view for GoogleChrome; `"munki://developer-Google.html"` shows all items whose developer is "Google". More documentation on these internal links is available [here](Munki-Links).
 
 #### sidebar_template.html example
 
