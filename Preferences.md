@@ -64,7 +64,7 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 | SoftwareRepoCACertificate | string | /Library/Managed Installs/certs/ca.pem | Absolute path to your CA Certificate.|
 | ClientCertificatePath | string | /Library/Managed Installs/certs/[munki.pem\|client.pem\|cert.pem] | Absolute path to a client certificate. There are 3 defaults for this key. Concatenated cert/key PEM file accepted.|
 | ClientKeyPath | string | (empty) | Absolute path to a client private key.|
-| AdditionalHttpHeaders | array | (empty) | This key provides the ability to specify custom HTTP headers to be sent with all curl() HTTP requests. AdditionalHttpHeaders must be an array of strings with valid HTTP header format.|
+| AdditionalHttpHeaders | array | (empty) | This key provides the ability to specify custom HTTP headers to be sent with all HTTP requests. AdditionalHttpHeaders must be an array of strings with valid HTTP header format.|
 | PackageVerificationMode | string | hash | Controls how Munki verifies the integrity of downloaded packages. Possible values are: *none*: No integrity check is performed. *hash*: Integrity check is performed if package info contains checksum information. *hash_strict*: Integrity check is performed, and fails if package info does not contain checksum information.|
 | SuppressUserNotification | boolean | false | If true, Managed Software Center will never notify the user of available updates. Managed Software Center can still be manually invoked to discover and install updates.|
 | SuppressAutoInstall | boolean | false | If true, Munki will not automatically install or remove items.|
