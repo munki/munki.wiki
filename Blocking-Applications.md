@@ -50,3 +50,22 @@ If there is no blocking_applications array, and there is an installs array conta
 
 #### --installonly flag also ignores blocking_applications
 Blocking applications works when you run `managedsoftwareupdate --auto` or use Managed Software Center.app. If you run `managedsoftwareupdate --installonly`, Munki will ignore any blocking applications.
+
+
+#### Deep dive on implementation
+
+Here are some notes on the current implementation of blocking applications. With this additional knowledge, you may be use the blocking applications feature to block on non-application processes, or (more likely) prevent unintentional matching against processes that share a name with the the apps you do want to block against.
+
+blocking_applications is an array of strings. `managedsoftwareupdate` uses `ps -axo comm=` to get a list of the full paths of currently-running processes.
+
+For each string in the blocking_applications array:
+
+If the string starts with "/", `managedsoftwareupdate` looks for an _exact match_ in that list of currently-running process paths. In other words, If the string is "/usr/sbin/softwareupdate", the list is checked for that exact string.
+
+Otherwise, if the string ends with ".app", it looks for items containing `"/" + appname + "/Contents/MacOS/"` in the list. In other words, a string of "Firefox.app" would cause it to look at the list of running items, looking for a path containing "/Firefox.app/Contents/MacOS/".
+
+If the string does not start with a "/" and does not end with ".app", `managedsoftwareupdate` first tries to match as though the string is an executable name. The list is searched to find any item that ends with "/" + appname. A blocking_applications item of "softwareupdate" would trigger a search through the list of paths of running processes for a path that ends with "/softwareupdate" (and therefore match if "/usr/sbin/softwareupdate" is in the list of paths of running processes.
+
+If that search fails to find anything, `managedsoftwareupdate` does one last check before giving up. It searches the list for anything containing `"/" + appname + ".app/Contents/MacOS/"`. This means a blocking_applications item of "Firefox" would end up searching for `"/Firefox.app/Contents/MacOS/"`.
+
+Knowing these details may help you avoid accidentally matching on unexpected processes, like background helper processes that might live in the main application's bundle.
