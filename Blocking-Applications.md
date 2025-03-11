@@ -68,4 +68,31 @@ If the string does not start with a "/" and does not end with ".app", `managedso
 
 If that search fails to find anything, `managedsoftwareupdate` does one last check before giving up. It searches the list for anything containing `"/" + appname + ".app/Contents/MacOS/"`. This means a blocking_applications item of "Firefox" would end up searching for `"/Firefox.app/Contents/MacOS/"`.
 
+In the case where there is no "blocking_applications" array, and `managedsoftwareupdate` uses applications found in the "installs" array, it uses the "basename" of the path of each application item in the installs array. For example, given this installs array:
+```xml
+	<key>installs</key>
+	<array>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>org.mozilla.firefox</string>
+			<key>CFBundleName</key>
+			<string>Firefox</string>
+			<key>CFBundleShortVersionString</key>
+			<string>136.0.1</string>
+			<key>CFBundleVersion</key>
+			<string>13625.3.10</string>
+			<key>minosversion</key>
+			<string>10.15.0</string>
+			<key>path</key>
+			<string>/Applications/Firefox.app</string>
+			<key>type</key>
+			<string>application</string>
+			<key>version_comparison_key</key>
+			<string>CFBundleShortVersionString</string>
+		</dict>
+	</array>
+```
+
+The string "Firefox.app" would be used as a virtual blocking_application.
+
 Knowing these details may help you avoid accidentally matching on unexpected processes, like background helper processes that might live in the main application's bundle.
