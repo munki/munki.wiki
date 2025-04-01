@@ -24,7 +24,7 @@ Like the Notification Center notifications, these notifications will appear appr
 
 ### More aggressive notification
 
-If one or more updates have been pending for more than 14 days (again, by default, controllable via the AggressiveUpdateNotificationDays preference), the notifications get more aggressive still. Managed Software Center is launched, and access to anything other than Managed Software Center is blocked:
+If one or more updates have been pending for more than 14 days (again, by default, controllable via the [AggressiveUpdateNotificationDays](aggressiveupdatenotificationdays-preference) preference), the notifications get more aggressive still. Managed Software Center is launched, and access to anything other than Managed Software Center is blocked:
 
 ![](https://github.com/munki/munki/wiki/images/aggressive_notification.png)
 
