@@ -46,6 +46,7 @@
 - [[Custom Help Content|Custom Help content]]
 - [Featured Items](Featured-Items-in-Managed-Software-Center)
 - Update Notifications:
+  - [Overview](update-notifications-overview)
   - [[Notification Center Support]]
   - [Additional update encouragement](additional-update-encouragement-in-munki-5)
   - [Aggressive update notifications](aggressive-update-notifications-in-munki-5)
