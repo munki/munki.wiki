@@ -14,7 +14,7 @@ See [[Demonstration Setup]] for a walk-through of setting up a functional Munki 
 #### Munki Versions
 > NOTE: only the current/latest version of Munki is actively supported. This list is mostly for historical purposes. If you are running an old version of macOS not supported by the current version of Munki, use this list to find an older (but no-longer supported) version that will work with your OS.
 
-The current version of Munki is 6.6.3, and can be downloaded at https://github.com/munki/munki/releases.
+The current version of Munki is 6.6.5, and can be downloaded at https://github.com/munki/munki/releases.
 
 The primary developer tests (and uses) Munki on fairly recent releases of macOS. Little or no testing is done on releases older than N-2. The list below is not guaranteed to be 100% accurate, but is based on information available. If you find a new release of Munki does not work on an older macOS release and that fact isn't here: please let us know.
 
