@@ -23,12 +23,6 @@ defaults write /Library/Preferences/ManagedInstalls InstallAppleSoftwareUpdates 
 
 or via equivalent configuration profile.
 
-To set a custom CatalogURL for Apple Software Updates, you can use `defaults` or a configuration profile to manage `com.apple.SoftwareUpdate`:
-
-```bash
-defaults write /Library/Preferences/com.apple.SoftwareUpdate CatalogURL "http://applesus.myorg.org:8088/index-leopard-snowleopard.merged-1.sucatalog"
-```
-
 #### Apple items in the Munki repo
 
 Munki updates and Apple Software updates can appear and be installed in the same Munki session. To prevent possible conflicts, if any item to be installed or removed from the Munki server is identified as an "Apple item", Apple software updates will not be processed in the same Munki session. 
