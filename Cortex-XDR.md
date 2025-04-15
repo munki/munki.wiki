@@ -3,7 +3,9 @@
 Cortex XDR is bundled as a .zip file which includes three items:
 1. `Cortex XDR.pkg`, the installer package itself
 1. `Cortex XDR Uninstaller.app`, an uninstaller app. Please note, the the uninstaller must match the exact version installed on the client.
-1. `Config.xml`, the required configuration settings. This file must be in the same directory as the .pkg file when it is run.
+1. `Config.xml`, the required configuration settings. **This file must be in the same directory as the .pkg file when it is run.**
+
+_Because the `Config.xml` file is required to be located in the same directory as the `Cortex XDR.pkg` installer, XDR must be packaged as a DMG file for Munki to properly handle the installation._
 
 ### Downloading the .zip file
 
