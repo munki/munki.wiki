@@ -158,6 +158,7 @@
 - [[Rosetta2]]
 - [[Xcode]]
 - [[Updating Munki Tools]]
+- [Cortex XDR](Cortex-XDR)
 
 ### Legacy Documentation
 - [[Munki 3 Information]]
