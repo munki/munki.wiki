@@ -45,8 +45,9 @@ A useful metaphor to understand how manifests and catalogs interact is that of _
 
 #### catalogs
 
-The key 'catalogs' defines which catalogs to search for the given items. The catalogs are searched in order, but any valid match stops the search, so in the below example, a matching item in the testing catalog would stop the search - the production catalog would not be searched.
+The key 'catalogs' defines which catalogs to search for the given items.
 
+It is important to understand that catalog order is important. The catalogs are searched in order, but any valid match stops the search, so in the below example, a matching item in the testing catalog would stop the search - the production catalog would not be searched.
 ```xml
     <dict>
         <key>catalogs</key>
@@ -62,6 +63,7 @@ The key 'catalogs' defines which catalogs to search for the given items. The cat
         </array>
     </dict>
 ```
+This means that if you listed "production" _before_ "testing", a new version of Firefox in the testing catalog would almost certainly be ignored in favor of the latest version of Firefox in the production catalog.
 
 #### included_manifests
 
