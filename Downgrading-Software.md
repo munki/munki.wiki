@@ -6,7 +6,7 @@ Munki's default behavior when an item on the local machine has a _higher_ versio
 
 But occasionally you may have a need to downgrade an item. Perhaps a new version has issues and you need to downgrade until the vendor fixes them in a newer release.
 
-Munki doesn't have a built-in mechanism to downgrade software. Apple's installer (and installer packages) do not natively support that functionality. Installing an older version of a package over a newer install may or may not result in the desired outcome.
+Munki doesn't have a built-in mechanism to downgrade software. Apple's installer (and installer packages) do not natively support that functionality (and in some ways, described later, actively fight _against_ it). Installing an older version of a package over a newer install may or may not result in the desired outcome.
 
 But it is possible to downgrade software using Munki. Note that this is not, strictly speaking, "downgrading". It's really _forcing a specific version_. Machines with a lower version will be upgraded to this version; machines with a newer version will be downgraded to this version.
 
