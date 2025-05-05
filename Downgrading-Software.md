@@ -18,7 +18,7 @@ If an item in an [installs array](Pkginfo-Files#installs-array) is a [file](Pkgi
 
 This will be useful for this task, because instead of Munki being able to tell that an older version is installed and therefore it needs to be updated, it can only tell that the wrong version is installed and therefore the “right” version needs to be installed.
 
-In order to make use of this, you’ll need to find a file (or files) that consistently changes for every single release of the software. For application bundles, a good candidate for this file is usually the binary executable located in the Contents/MacOS directory inside the application bundle.
+In order to make use of this, you’ll need to find a file (or files) that consistently changes for every single release of the software (or at least a file that can be used to accurately identify the desired version of the software). For application bundles, a good candidate for this file is usually the binary executable located in the Contents/MacOS directory inside the application bundle.
 
 You can generate the appropriate installs array with `makepkginfo -f /Applications/Foo.app/Contents/MacOS/Foo`, which will output something that looks like this:
 
