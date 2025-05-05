@@ -12,7 +12,7 @@ Note that this is not, strictly speaking, "downgrading". It's really forcing a s
 
 See [How Munki Decides What Needs To Be Installed](How-Munki-Decides-What-Needs-To-Be-Installed) to see how Munki decides if a given item needs to be installed (or not). Most of the mechanisms involve comparing versions of receipts or bundles or plists, but there are a couple of mechanisms that don’t rely on version comparisons.
 
-If an item in an [installs array](Pkginfo-Files#installs-array) is a file (instead of an application, bundle, or plist), Munki has no version information to work with. It uses either the mere existence of the file, or, if available, compares md5checksums to verify the file contents are the same.
+If an item in an [installs array](Pkginfo-Files#installs-array) is a [file](Pkginfo-Files#installs-array-item-file) (instead of an application, bundle, or plist), Munki has no version information to work with. It uses either the mere existence of the file, or, if available, compares md5checksums to verify the file contents are the same.
 
 This will be useful for this task, because instead of Munki being able to tell that an older version is installed and therefore it needs to be updated, it can only tell that the wrong version is installed and therefore the “right” version needs to be installed.
 
