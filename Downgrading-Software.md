@@ -1,3 +1,5 @@
+### Introduction
+
 A core feature of Munki is keeping software up-to-date. Every time it runs, it compares the versions it has on the server against the versions installed on the local machine and updates any software at a lower version than it has on the server.
 
 Munki's default behavior when an item on the local machine has a _higher_ version than that on the server is to leave it alone. This is great when you have users that for whatever reason need to test newer versions (or perhaps they are actually _developing_ the newer version of the software), or some other process like a vendor auto-updater updates an item before you get the new version into Munki.
@@ -6,9 +8,9 @@ But occasionally you may have a need to downgrade an item. Perhaps a new version
 
 Munki doesn't have a built-in mechanism to downgrade software. Apple's installer (and installer packages) do not natively support that functionality. Installing an older version of a package over a newer install may or may not result in the desired outcome.
 
-But it is possible to downgrade software using Munki.
+But it is possible to downgrade software using Munki. Note that this is not, strictly speaking, "downgrading". It's really _forcing a specific version_. Machines with a lower version will be upgraded to this version; machines with a newer version will be downgraded to this version.
 
-Note that this is not, strictly speaking, "downgrading". It's really forcing a specific version. Machines with a lower version will be upgraded to this version; machines with a newer version will be downgraded to this version.
+### Creative use of the installs array
 
 See [How Munki Decides What Needs To Be Installed](How-Munki-Decides-What-Needs-To-Be-Installed) to see how Munki decides if a given item needs to be installed (or not). Most of the mechanisms involve comparing versions of receipts or bundles or plists, but there are a couple of mechanisms that don’t rely on version comparisons.
 
@@ -44,11 +46,19 @@ You can generate the appropriate installs array with `makepkginfo -f /Applicatio
 </plist>
 ```
 
-You'd then copy the installs array into the pkginfo for the version you want to downgrade to.
+You'd then copy the installs array into the pkginfo for the version you want to downgrade to, possibly replacing the existing `installs` array.
+
+### Blocking applications
+
+If the item you are modifying to support downgrading had an `installs` array containing one or more application entries, you'll probably want to add those applications to the `blocking_applications` array, creating one if needed. Munki will use any applications in an `installs` array as "virtual" blocking_applications if there is no `blocking_applications` array. If your modifications remove those application entries from the `installs` array, you'll need to explictly add them to `blocking_applications` if you want Munki to avoid updating an application that is in use.
+
+### Catalog considerations
 
 Next, you'd make sure that this version is the highest/latest version available in one or more catalogs. If you want to downgrade everyone, perhaps that means making sure this is the latest version available in the "production" catalog. If you are intending to downgrade only some clients, you might need to create a new catalog, and assign that new catalog to some subset of manifests.
 
-When Munki processes this item for install, since it has no version information to use for comparison, it can only see  if the currently-installed app has the same checksum for the executable file (or not). If not, Munki will decide it needs to install this item.
+### Problem solved...
+
+When Munki processes this item for install, since it has no version information to use for comparison, it can only see  if the currently-installed app has the same checksum for the executable file (or not). If the checksums do not match, Munki will decide it needs to install this item.
 
 ### One more thing
 
