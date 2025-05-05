@@ -58,13 +58,13 @@ Next, you'd make sure that this version is the highest/latest version available 
 
 ### Problem solved...
 
-When Munki processes this item for install, since it has no version information to use for comparison, it can only see  if the currently-installed app has the same checksum for the executable file (or not). If the checksums do not match, Munki will decide it needs to install this item.
+When Munki processes this item for install, since it has no version information to use for comparison, it can only see  if the currently-installed software has the same checksum for the `installs` file (or not). If the checksums do not match, Munki will decide it needs to install this item.
 
 ### One more thing
 
-If the installer item is a `copy_from_dmg` style item, you probably will be successful with just the new installs array. If, however, the installation uses an Apple package (and the `installer_type` is not defined in the pkginfo), you will probably run into an under-documented feature of Apple's installer that you must work around.
+If the installer item is a `copy_from_dmg` style item, you probably will be successful with just the new `installs` array. If, however, the installation uses an Apple package (and the `installer_type` is not defined in the pkginfo), you will probably run into an under-documented feature of Apple's installer that you must work around.
 
-By default, Apple's installer will refuse to downgrade application bundles. It will seem to install the package, but the installed application bundle will remain unchanged. You can see some indications of this behavior in the installer log at `/var/log/install.log`, where you might see lines like this:
+By default, Apple's installer will refuse to downgrade application bundles. It will seem to install the package, but the installed application bundle will remain unchanged. You can see some indication of this behavior in the installer log at `/var/log/install.log`, where you might see lines like this:
 
 ```
 Mar 14 14:44:08 hostname installer[61528]: PackageKit: Skipping component "org.bar.foo" (59.0.0) because the version 60.0.0 is already installed at /Applications/Foo.app.
@@ -79,6 +79,8 @@ An easy way to side-step this behavior is to _remove_ the application bundle bef
 exit 0
 </string>
 ```
+
+If the newer version of the application is not present on-disk when Apple's installer attempts to install the older package, there will be no newer component to trigger this behavior.
 
 ### See also
 
