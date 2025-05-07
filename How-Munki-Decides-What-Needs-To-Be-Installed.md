@@ -2,7 +2,7 @@ _Overview of the check phase and the use of receipts/installs_
 
 ### Introduction
 
-When checking to see what needs to be installed, Munki uses information in the pkginfo items to decide whether or not a given item is installed. A Munki admin must understand how this works in order to create functional pkginfo items.
+When checking to see what needs to be installed (or removed), Munki uses information in the pkginfo items to decide whether or not a given item is installed. A Munki admin must understand how this works in order to create functional pkginfo items.
 
 ### Details
 
