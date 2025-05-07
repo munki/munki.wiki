@@ -195,7 +195,7 @@ https://github.com/munki/munki/wiki/Pkginfo-Files#installs-array
 
 #### Receipts
 
-When an Apple-style package is installed, it leaves a receipt on the machine. Metapackages leave multiple receipts. `makepkginfo` and `munkiimport` add the names and versions of those receipts to a "receipts" array in the pkginfo for a package.
+When an Apple installer package is installed, it leaves a receipt on the machine. Distribution packages, or metapackages, can leave multiple receipts. `makepkginfo` and `munkiimport` add the names and versions of those receipts to a "receipts" array in the pkginfo for a package.
 
 Here's is a receipts array for the Avid LE QuickTime codecs, version 2.3.4:
 
@@ -228,9 +228,9 @@ No receipt for 'com.avid.avidcodecsle' found at '/'.
 
 In this case, the receipt for the Avid LE QuickTime codecs was not found on this machine.
 
-A common complication with receipts is this: with many metapackages, the installation logic results in only a subset of the subpackages being installed. Generally, the "receipts" list contains a receipt for every subpackage in a metapackage (and needs this info if Munki is asked to remove the software based on package receipts). But if it is normal and expected that not every subpackage will actually be installed, Munki will continually mark the item as not currently installed and offer to install it again and again.
+A common complication with receipts is this: with many distribution packages, the installation logic results in only a subset of the component packages being installed. Generally, the "receipts" list contains a receipt for every component package in a distribution package (and needs this info if Munki is asked to remove the software based on package receipts). But if it is normal and expected that not every component package will actually be installed, Munki will continually decide the item is not currently installed and offer to install it again and again.
 
-One solution for this issue is to add an "optional" key with the value of "true" to the receipts that are optionally installed. Munki will then not consider these receipts when determining installation status.
+One solution for this issue is to add an "optional" key with the value of "true" to the receipts that are optionally installed. Munki will then not consider these receipts when determining installation status. This is preferred to _removing_ the receipts that may not be installed from the list of receipts, as if a component is actually installed, Munki may need that receipt info in order to remove it.
 
 ```xml
 <key>receipts</key>
