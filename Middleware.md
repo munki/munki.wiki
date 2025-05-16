@@ -1,10 +1,6 @@
-### Important note
-
-This feature requires Munki version 2.7.0 or greater.
-
 ### Introduction
 
-This optional feature allows a Munki admin to use third party code, or create their own code to manipulate Munki's HTTP requests. The primary use case for this feature is to provide interaction with APIs, although it is not limited to that. Middleware is activated by the presence of a Python file. If it's there it gets called, if it's not it won't, it's as simple as that.
+This optional feature, introduced in Munki 2.7, allows a Munki admin to use third party code, or create their own code to manipulate Munki's HTTP requests. The primary use case for this feature is to provide interaction with APIs, although it is not limited to that. Middleware is activated by the presence of a Python file. If it's there it gets called, if it's not it won't, it's as simple as that.
 
 ### Details
 
