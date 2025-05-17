@@ -19,9 +19,9 @@ _Because the `Config.xml` file is required to be located in the same directory a
 ### Create a DMG
 
 1. Unzip the downloaded file
-1. Open Disk Utility and choose `File` -> `New Image` -> New Image From Folder` (⌘⇧N)
+1. Open Disk Utility and choose `File` -> `New Image` -> `New Image From Folder` (⌘⇧N)
 1. Choose the folder of the extracted archive
-1. Set Encryption to `read-only`
+1. Leave Encryption set to `None` and set Image Format to `read-only`
 1. Click Save
 
 ![Screen Recording 2025-04-15 at 12 53 35 PM](https://github.com/user-attachments/assets/63833b37-1b2a-40ca-80d6-bb05cb06a496)
