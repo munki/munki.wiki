@@ -36,8 +36,9 @@ While it is possible to customize any of the other template files, it's possible
 
 When customizing the showcase_template.html, you will typically want to provide your own banner images.
 
-Banner images may be any format that WebKit can display natively; png might be a good choice.
-Images should be 1158x200 (or at least look good when resized to that resolution). Since the main window can be resized, you should test the images to make sure they don't hide any important information when the window is sized smaller than 1158 pixels wide. (The window can be as small as 1000px wide, so the displayed part of the image will be even smaller than that: it's approximately 960px wide on Mavericks, but exact measurements might vary on different OS versions.)
+Banner images may be any format that WebKit can display natively; jpg and png are good choices.
+Images should be 200 pixels high (or 400 if you want the images to look their best on a Retina display). Width should be at least 1158px (2316px if your image is 400px high). For Munki 7, the ideal image width is 1600px (3200px for Retina).
+You should test your images so that they look good and no important information is hidden when the window is resized to the smallest size it supports: currently that shows approximately 775px (1550px for Retina) wide. (Exact width of the displayed image might vary a bit on different macOS versions due to differing width and placement of window "chrome").
 
 If you provide custom banner images, even if they share the same names as the stock/default images, you must also provide a customized showcase_template.html to refer to the custom images, which will be at a different _path_ from the stock images.
 
@@ -110,7 +111,7 @@ Notice the special links for the second and third images. These are URLs interna
 
 #### sidebar_template.html example
 
-> **NOTE:** Managed Software Center prior to version 5.3 (included with Munki 5.2) displayed a sidebar of links on the right side of the window. With Managed Software Center 5.2, these links are now displayed in a strip below the banner images. The html template continues to be called "sidebar_template.html".
+> **NOTE:** Managed Software Center prior to version 5.3 (included with Munki 5.2) displayed a sidebar of links on the right side of the window. With Managed Software Center 5.2, these links are now displayed in a strip below the banner images. The html template continues to be called "sidebar_template.html" so as not to break existing deployments.
 
 Here's an example of a customized sidebar_template.html showing some of the possibilities:
 
