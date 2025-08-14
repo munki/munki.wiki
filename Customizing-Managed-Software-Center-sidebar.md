@@ -65,9 +65,9 @@ Sidebar customization information takes the form of a standard Apple plist item.
 ```
 
 `CustomSidebarItems` is an array of dictionaries. Each dictionary defines a single sidebar item. There are three required keys, all of which specify strings:
-  - `title` - string - The title or label for the item
-  - `icon` - string - The name of the icon for the item. Valid values include the included images named "AllItemsTemplate", "CategoriesTemplate", "MyStuffTemplate", and "UpdatesTemplate", or, more usefully for custom items, the name of any SFSymbols icon. (The use of SFSymbols limits the customization feature to macOS 11 and later)
-  - `page`: a URL to the page to be displayed. You may use munki:// URLs to display specific MSC views, or you can link to any external http/https page. It's the admin's responsibility to ensure the http/https page looks and behaves appropriately in the MSC web view (MSC is not a full web browser).
+  - `title`: string - The title or label for the item
+  - `icon`: string - The name of the icon for the item. Valid values include the included images named "AllItemsTemplate", "CategoriesTemplate", "MyStuffTemplate", and "UpdatesTemplate", or, more usefully for custom items, the name of any SFSymbols icon. (The use of SFSymbols limits the customization feature to macOS 11 and later)
+  - `page`: string - a URL to the page to be displayed. You may use munki:// URLs to display specific MSC views, or you can link to any external http/https page. It's the admin's responsibility to ensure the http/https page looks and behaves appropriately in the MSC web view (MSC is not a full web browser).
 
 There is one optional key: `localized_strings`.
 
@@ -105,5 +105,146 @@ The above example demonstrates localized titles and pages for English and German
 
 ### Deploying the customization
 
+The `CustomSidebarItems` key (and value) can be deployed to clients in one of two ways:
 
+#### Preferences
+
+You can add this key and value to the ManagedInstalls preferences; either in the local file at `/Library/Preferences/ManagedInstalls.plist`, or by including it in a configuration profile. 
+
+For local testing, it's easy to just add it to the local `/Library/Preferences/ManagedInstalls.plist` file. An example:
+
+```
+defaults write /Library/Preferences/ManagedInstalls.plist CustomSidebarItems '
+<array>
+    <dict>
+        <key>title</key>
+        <string>Software</string>
+        <key>icon</key>
+        <string>star</string>
+        <key>page</key>
+        <string>munki://category-all</string>
+    </dict>
+    <dict>
+        <key>title</key>
+        <string>Apple</string>
+        <key>icon</key>
+        <string>desktopcomputer</string>
+        <key>page</key>
+        <string>https://apple.com</string>
+    </dict>
+    <dict>
+        <key>title</key>
+        <string>Google</string>
+        <key>icon</key>
+        <string>book.pages</string>
+        <key>page</key>
+        <string>https://google.com</string>
+    </dict>
+    <dict>
+        <key>icon</key>
+        <string>MyStuffTemplate</string>
+        <key>page</key>
+        <string>munki://myitems</string>
+        <key>title</key>
+        <string>My Items</string>
+    </dict>
+    <dict>
+        <key>title</key>
+        <string>Updates</string>
+        <key>icon</key>
+        <string>square.and.arrow.down</string>
+        <key>page</key>
+        <string>munki://updates</string>
+    </dict>
+</array>'
+```
+
+#### Client configuration resources
+
+You can also deploy the `CustomSidebarItems` configuration by including a plist file in a custom client configuration archive like those described [here](Client-Customization).
+You'd add a plist named exactly "sidebar.plist" at the top level of the archive. Note the file must be a valid plist file and not just a text file containing a plist fragment. An example:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CustomSidebarItems</key>
+	<array>
+		<dict>
+			<key>icon</key>
+			<string>AllItemsTemplate</string>
+			<key>page</key>
+			<string>munki://category-all</string>
+			<key>title</key>
+			<string>Software</string>
+		</dict>
+		<dict>
+			<key>icon</key>
+			<string>desktopcomputer</string>
+			<key>page</key>
+			<string>https://portal.manage.microsoft.com/devices/c319a32f-6f50-48c1-b1ca-953b42178648</string>
+			<key>title</key>
+			<string>My Device</string>
+		</dict>
+		<dict>
+			<key>icon</key>
+			<string>questionmark.circle</string>
+			<key>page</key>
+			<string>https://portal.manage.microsoft.com/helpdesk</string>
+			<key>title</key>
+			<string>Helpdesk</string>
+		</dict>
+		<dict>
+			<key>icon</key>
+			<string>book.pages</string>
+			<key>page</key>
+			<string>https://umb.ch</string>
+			<key>title</key>
+			<string>My Homepage</string>
+		</dict>
+		<dict>
+			<key>icon</key>
+			<string>UpdatesTemplate</string>
+			<key>page</key>
+			<string>munki://updates</string>
+			<key>title</key>
+			<string>Updates</string>
+		</dict>
+	</array>
+</dict>
+</plist>
+```
+
+The customization archive can contain _only_ the plist:
+
+```
+% unzip -l site_default.zip
+Archive:  site_default.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+     1601  08-14-2025 10:13   sidebar.plist
+---------                     -------
+     1601                     1 file
+```
+
+or it can contain additional customization resources as described [here](Client-Customization):
+
+```
+% unzip -l site_default.zip 
+Archive:  site_default.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  08-14-2025 13:33   resources/
+   104982  08-14-2025 13:33   resources/branding.png
+   232535  08-14-2025 13:33   resources/branding1.png
+    61665  08-14-2025 13:33   resources/branding2.png
+        0  08-14-2025 13:33   templates/
+      281  08-14-2025 13:33   templates/footer_template.html
+     1580  08-14-2025 13:33   templates/showcase_template.html
+     1628  08-14-2025 13:33   templates/sidebar_template.html
+     1601  08-14-2025 13:33   sidebar.plist
+---------                     -------
+   404272                     9 files
+```
 
