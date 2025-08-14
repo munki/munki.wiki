@@ -27,7 +27,7 @@ Now open MSC.app. Go to the product page you are debugging. Control-click inside
 While you *can* customize anything in `Managed Software Center.app/Contents/Resources/templates/`, the most common customizations (and the only ones officially supported) are for these template files:
 
 - `showcase_template.html` -- controls the banner images and any links
-- `sidebar_template.html` -- the right-side sidebar displayed in the main Software view
+- `sidebar_template.html` -- a row of links directly below the banner images (Formerly a sidebar displayed on the right alongside the main Software view)
 - `footer_template.html` -- the page footer
 
 While it is possible to customize any of the other template files, it's possible (or even likely) that a future release of Managed Software Center.app will include changes to the default/included versions of these template files. This could lead to unexpected/undesired behavior if you did not also update your versions of the customized files. Therefore, when you make your archive of customized files, include ONLY those files you actually customize. Do not include any other template files.
