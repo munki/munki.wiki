@@ -1,3 +1,5 @@
+(New in Munki 7)
+
 > **NOTE:**  
 > In an earlier design of Managed Software Center, icons for Software, Categories, My Items, and Updates were along the top of the window in a toolbar, and there was a sidebar in the main web view. Admins could customize this "sidebar" by providing a custom `sidebar_template.html` in client customization resources (see https://github.com/munki/munki/wiki/Client-Customization#sidebar_templatehtml-example).
 
