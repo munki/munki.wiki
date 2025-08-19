@@ -67,6 +67,7 @@ Sidebar customization information takes the form of a standard Apple plist item.
 `CustomSidebarItems` is an array of dictionaries. Each dictionary defines a single sidebar item. There are three required keys, all of which specify strings:
   - `title`: string - The title or label for the item
   - `icon`: string - The name of the icon for the item. Valid values include the included images named "AllItemsTemplate", "CategoriesTemplate", "MyStuffTemplate", and "UpdatesTemplate", or, more usefully for custom items, the name of any SFSymbols icon. (The use of SFSymbols limits the customization feature to macOS 11 and later)
+    - Specific SFSymbols have their own macOS version requirements as well, so be sure to only include SFSymbols that are available in the oldest version of macOS you have in your environment.
   - `page`: string - a URL to the page to be displayed. You may use munki:// URLs to display specific MSC views, or you can link to any external http/https page. It's the admin's responsibility to ensure the http/https page looks and behaves appropriately in the MSC web view (MSC is not a full web browser).
 
 There is one optional key: `localized_strings`.
