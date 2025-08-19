@@ -41,7 +41,7 @@ Sidebar customization information takes the form of a standard Apple plist item.
 			<key>icon</key>
 			<string>CategoriesTemplate</string>
 			<key>page</key>
-			<string>munki://categories>
+			<string>munki://categories</string>
 			<key>title</key>
 			<string>Categories</string>
 		</dict>
