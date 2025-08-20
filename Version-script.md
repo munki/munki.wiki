@@ -8,8 +8,7 @@ The expected value for this key is a string, containing a script that outputs th
 ### Example
 ```xml
 <key>version_script</key>
-<string>
-#!/bin/sh
+<string>#!/bin/sh
 
 /usr/local/munki/managedsoftwareupdate -V
 </string>
