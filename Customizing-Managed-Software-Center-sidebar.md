@@ -3,9 +3,9 @@
 > **NOTE:**  
 > In an earlier design of Managed Software Center, icons for Software, Categories, My Items, and Updates were along the top of the window in a toolbar, and there was a sidebar in the main web view. Admins could customize this "sidebar" by providing a custom `sidebar_template.html` in client customization resources (see https://github.com/munki/munki/wiki/Client-Customization#sidebar_templatehtml-example).
 >
-> Munki 5.2 moved the content displayed in a sidebar to a strip directly below the banner images. But the HTML template file kept its original name (`sidebar_template.html`) so as not to break existing customizations.
+> Munki 5.2 moved the content displayed in the "sidebar" to a strip directly below the banner images. But the HTML template file kept its original name (`sidebar_template.html`) so as not to break existing customizations.
 >
-> At the same time the former sidebar content got moved, the icons for Software, Categories, My Items, and Updates moved from a "toolbar" positioning to a new macOS sidebar on the leading side of the window, to match a redesign of the App Store app.
+> At the same time the former "sidebar" content got moved, the icons for Software, Categories, My Items, and Updates moved from a "toolbar" positioning to a new macOS sidebar on the leading side of the window, to match a redesign of the App Store app.
 >
 > The term "sidebar" in the rest of this page refers to the macOS-style sidebar on the leading side ("left" for left-to-right languages) of the window.
 
@@ -17,7 +17,7 @@ Managed Software Center in Munki 7 supports customization of the sidebar. Prior 
   - My Items
   - Updates
 
-Clicking on any of these items caused specific views to be displayed in Managed Software Center.
+Clicking on any of these items causes specific views to be displayed in Managed Software Center.
 
 In Munki 7 (as of beta 9), admins can customize this sidebar.
 
