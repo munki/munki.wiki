@@ -23,6 +23,8 @@ Clicking on any of these items causes specific views to be displayed in Managed 
 
 In Munki 7 (as of beta 9), admins can customize this sidebar.
 
+<img width="800" alt="Managed Software Center 7 image" src="https://github.com/user-attachments/assets/93b84852-ccf3-4e23-9b71-6d0a3de52075" />
+
 Customization information can be in one of two places:
   - Munki's preferences (which includes preferences delivered via configuration profile)
   - A client customization archive file (https://github.com/munki/munki/wiki/Client-Customization)
