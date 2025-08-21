@@ -23,7 +23,7 @@ Managed Software Center in Munki 7 supports customization of the sidebar. Prior 
 
 Clicking on any of these items causes specific views to be displayed in Managed Software Center.
 
-In Munki 7 (as of beta 9), admins can customize this sidebar.
+In Munki 7 (as of beta 9), the sidebar still defaults to those four items, but now admins can customize the items.
 
 <img width="800" alt="Managed Software Center 7 image" src="https://github.com/user-attachments/assets/93b84852-ccf3-4e23-9b71-6d0a3de52075" />
 
