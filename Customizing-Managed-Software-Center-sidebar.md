@@ -251,3 +251,4 @@ Archive:  site_default.zip
    404272                     9 files
 ```
 
+(Note the presence of `templates/sidebar_template.html`, which customizes the strip of links between the banner images and the software items. This was previously styled as a sidebar of links in the web view.)
