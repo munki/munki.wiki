@@ -12,12 +12,14 @@
 * [[Contributing to Munki]]
 * [[Release Notes]]
 
+### Future Plans
+* [[Deprecation Notes]]
+
 ### Munki 7 (in beta)
 * [Customizing Managed Software Center's sidebar](Customizing-Managed-Software-Center-sidebar)
 * [version_script](version-script)
 * [[Python removal]]
 * [Removed features](munki-7-removed-features)
-* [[Deprecation Notes]]
 
 ### Munki 6.1
 * [[Default Installs]]
