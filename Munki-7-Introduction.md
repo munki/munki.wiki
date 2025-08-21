@@ -5,3 +5,6 @@ Munki 7 is a major new release of the Munki tools. All of the command-line tools
 ### Compatibility
 
 Munki 7 is compatible with Intel and Apple silicon. So far, it's been tested largely on Sonoma, Sequoia, and the Tahoe betas. It is planned (hoped?) that the final release will be compatible with macOS 10.15 - macOS 26.
+
+### More information
+
