@@ -22,13 +22,11 @@
 * [[Python removal]]
 * [Removed features](munki-7-removed-features)
 
-### Munki 6.1
-* [[Default Installs]]
-
 ### Munki 6
 * [Introduction](Munki-6-Information)
 * [[Staging macOS Installers]]
 * [Apple update changes](Munki-6-Apple-update-changes)
+* [[Default Installs]]
 
 ### Munki 5
 * [Introduction](Munki-5-Information)
