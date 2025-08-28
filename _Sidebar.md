@@ -26,7 +26,8 @@
 * [Introduction](Munki-6-Information)
 * [[Staging macOS Installers]]
 * [Apple update changes](Munki-6-Apple-update-changes)
-* [[Default Installs]]
+* [[Default Installs]] (Munki 6.1)
+* [[Conditional Application Data]] (Munki 6.5)
 
 ### Munki 5
 * [Introduction](Munki-5-Information)
