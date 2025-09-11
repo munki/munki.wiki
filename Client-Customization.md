@@ -158,7 +158,7 @@ Finally, an example of a customized footer_template.html:
     <ul class="list" role="presentation">
         <li><a target="_blank" href="http://www.apple.com">Apple</a></li>
         <li><a target="_blank" href="http://www.google.com">Google</a></li>
-        <li><a href="updates.html">Updates</a></li>
+        <li><a href="munki://updates.html">Updates</a></li>
     </ul>
 </div>
 ```
