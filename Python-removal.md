@@ -20,4 +20,7 @@ Munki 7, currently in beta, will remove the dependency on Python and will stop i
 **Q: How will this affect [AutoPkg processors](https://github.com/autopkg/autopkg/wiki/Developing-Custom-Processors) that import modules from Munki?**  
 **A:** AutoPkg processor authors should transition away from importing modules from Munki. A common dependency in public recipe repositories is `MunkiLooseVersion`, for which the [`APLooseVersion` class](https://github.com/autopkg/autopkg/blob/7fcfa6d1efd5489436f2794ce02074845b40f365/Code/autopkglib/__init__.py#L896) should be an acceptable drop-in replacement. An example of APLooseVersion usage within a custom processor is [here](https://github.com/autopkg/grahampugh-recipes/blob/2f684bd78167b01ee0d954926e839fe9dc4bfb6d/JamfUploaderProcessors/JamfUploaderLib/JamfPackageRecalculatorBase.py#L92).
 
+**Q: We install Munki 6's Python tools on our Linux-based Munki server so that we can run `makecatalogs` locally. What should we do when Munki 7 is released?**
+**A:** You should continue to use Munki 6's `makecatalogs`. In Munki 7, `makecatalogs` is a binary compiled for macOS. It will not run on Linux as-is.
+
 More info to come.
