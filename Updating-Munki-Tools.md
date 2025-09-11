@@ -2,7 +2,7 @@ _Options for updating Munki tools on client machines_
 
 ## Current Recommendation
 
-As of the release of Munki 6.6, the former recommended strategy which involved installing only certain components to avoid the need for a restart (and therefore slowing the deployment of the update) is no longer recommended.
+As of the release of Munki 6.6, the former recommended strategy which involved installing only certain components to avoid the need for a restart (and therefore slowing the deployment of the update) is no longer recommended. As of Munki 6.6, the installer package no longer requires a restart even if it is installing/updating the launchd plists.
 
 The current recommendation when updating to Munki 6.6 or later: just import the munkitools package into your repo and handle it like any other software you manage with Munki.
 
