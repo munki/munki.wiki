@@ -216,39 +216,6 @@ On launch, Managed Software Center.app checks for the existence of this file. If
 
 You can open these same files (the ones in `~/Library/Caches/com.googlecode.munki.ManagedSoftwareCenter/html`) in Safari (and use Safari's web inspector, etc) to debug if things aren't behaving as you'd expect.
 
-### Managed Software Center 5/Munki 3.6 notes
+### Managed Software Center 7 additional customization options
 
-Munki 3.6 includes a brand-new version of Managed Software Center, rewritten in Swift. It also swaps out the old (and deprecated) WebKit WebView with the new WebKit WKWebView.
-
-One of the consequences of this change is that all of the JavaScript integration between the (WK)WebView and the rest of the app has changed.
-
-This can affect any HTML template customization you may have done for Managed Software Center.
-
-This sort of change is one of the reasons that you should avoid customizing html templates other than showcase_template.html, sidebar_template.html, and footer_template.html. 
-
-But even if your customizations are limited to those files, you may have to update your showcase_template.html customizations to work with the changes in Managed Software Center version 5.
-
-Specifically there are changes to the javascript embedded in the default showcase_template.html, and even more specifically the "stageClicked()" function has changed to deal with the changes in MSC.app 5:
-
-```javascript
-function stageClicked() {
-    var slide = slides()[currentSlide];
-    var target = slide.getAttribute('target');
-    var link = slide.getAttribute('href')
-    if (target == '_blank') {
-        if ('AppController' in window) {
-            // MSC < version 5 with WebView
-            window.AppController.openExternalLink_(link);
-        } else {
-            // MSC version 5+ with WKWebView
-            window.webkit.messageHandlers.openExternalLink.postMessage(link);
-        }
-    } else {
-        window.location.href = link;
-    }
-}
-```
-
-Note the conditional branching to deal with different object/method calls for MSC 4 and MSC 5.
-
-If you have made customizations to any of the other HTML templates, it's likely you'll find broken button functionality and other undesired behavior. You'll need to either update your customizations or remove them.
+With Munki 7, it is possible to customize the sidebar that by default has controls for Software, Categories, My Items, and Updates. See [[Customizing Managed Software Center sidebar]] for details.
