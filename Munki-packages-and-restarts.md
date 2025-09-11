@@ -1,4 +1,4 @@
-> **NOTE:** As of the Munki 5.7 release, the Munki tools package does not require a restart unless you are upgrading from a very old release of Munki (3.x or earlier). This page remains here for historical documentation.
+> **NOTE** As of the Munki 6.6 release, the Munki tools package does not require a restart in any install scenario. This page remains here for historical documentation.
 
 A point of pain for some Munki admins is that the munkitools package requires a restart. Any package that requires a restart can be more difficult to install, as it is more disruptive and often requires end-user cooperation.
 
