@@ -1,5 +1,3 @@
-
-
 macOS Ventura added yet another new "Privacy" protection; "App Management". This feature can interfere with Munki's ability to install and update software.
 
 With Munki 6.3 and later, it is recommended to use MDM to install a PPPC/TCC profile granting either App Management or Full Disk Access rights to: `/usr/local/munki/managedsoftwareupdate`. It is currently recommended to grant *Full Disk Access* rights, as that should cover almost every PPPC protection third-party installers might trigger, now, and for the foreseeable future.
@@ -24,12 +22,23 @@ Identifier (Path): `/usr/local/munki/managedsoftwareupdate`
 
 You'll need to get the "CodeRequirement" for `/usr/local/munki/managedsoftwareupdate`. This can be generated with `codesign -dr - /usr/local/munki/managedsoftwareupdate`. You want the string following `designated => ` in `codesign`'s output.
 
-If you are using the release signed by MacAdmins Open Source, the CodeRequirement currently is as follows:  
+#### Munki 6.x
+If you are using the release signed by MacAdmins Open Source, the CodeRequirement currently is as follows (for Munki 6.x):
+
 `identifier munkishim and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = T4SK8ZXCXG`
+
+#### Munki 7
+Munki 7 changes the identifier for `/usr/local/munki/managedsoftwareupdate`, and the CodeRequirement for the release signed by MacAdmins Open Source is:
+
+`identifier managedsoftwareupdate and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = T4SK8ZXCXG`
+
+A CodeRequirement that should work for both Munki 6 and Munki 7 would be:
+
+`(identifier munkishim or identifier managedsoftwareupdate) and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = T4SK8ZXCXG`
 
 ## Example custom configuration profile
 
-The following is an example custom configuration profile to grant Munki Full Disk Access:
+The following is an example custom configuration profile to grant Munki Full Disk Access that should work with both Munki 6.x and Munki 7:
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -75,7 +84,7 @@ The following is an example custom configuration profile to grant Munki Full Dis
 						<key>Allowed</key>
 						<true/>
 						<key>CodeRequirement</key>
-						<string>identifier munkishim and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = T4SK8ZXCXG</string>
+						<string>(identifier munkishim or identifier managedsoftwareupdate) and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = T4SK8ZXCXG</string>
 						<key>Identifier</key>
 						<string>/usr/local/munki/managedsoftwareupdate</string>
 						<key>IdentifierType</key>
