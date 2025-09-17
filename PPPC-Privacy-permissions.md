@@ -2,11 +2,11 @@ macOS Ventura added yet another new "Privacy" protection; "App Management". This
 
 With Munki 6.3 and later, it is recommended to use MDM to install a PPPC/TCC profile granting either App Management or Full Disk Access rights to: `/usr/local/munki/managedsoftwareupdate`. It is currently recommended to grant *Full Disk Access* rights, as that should cover almost every PPPC protection third-party installers might trigger, now, and for the foreseeable future.
 
-It's best if `managedsoftwareupdate` is signed by a Developer ID. (If you don't sign the tool, you'll need to update your PPPC/TCC profile every time there's a new release of Munki.)
+It's best if `managedsoftwareupdate` is signed by a Developer ID. (If it's not signed, you'll need to update your PPPC/TCC profile every time there's a new release of Munki, as the `cdhash` will change.)
 
 Releases of Munki signed by MacAdmins Open Source are available here: https://github.com/macadmins/munki-builds/releases Using these signed releases will avoid the need to update the PPPC/TCC profile for each release.
 
-You can also build and sign Munki with your own identity. See [Building Munki Packages](Building-Munki-packages) for more info.
+You can also build and sign Munki with your own developer identity. See [Building Munki Packages](Building-Munki-packages) for more info.
 
 ## Permission types
 
