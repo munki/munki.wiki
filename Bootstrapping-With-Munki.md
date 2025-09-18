@@ -8,7 +8,10 @@ With "modern" deployment methods like Apple's Device Enrollment Protocol (DEP) o
 
 If the user sets up their own user account in the Setup Assistant, when the Setup Assistant exits, the Mac directly logs into that newly created user account, skipping the loginwindow, and Munki's bootstrapping mode is less useful.
 
-### Modular imaging (legacy documentation 
+To take advantage of bootstrapping mode during DEP/ADE, you'll need to have your MDM install the Munki configuration, the Munki tools package, configure bootstrapping mode, and suppress creation of the initial user. (Often this requires creating a local admin user).
+
+
+### Modular imaging (legacy documentation)
 
 Many Mac administrators have adapted a modular approach to imaging using tools like InstaDMG or Apple's System Image Utility. The "modules" of the modular approach are Apple packages, and these tools build installation images using these packages.
 
