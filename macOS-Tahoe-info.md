@@ -1,0 +1,1 @@
+Munki 6.7 or later is recommended for use with macOS 26 (Tahoe). There are currently no known issues specific to macOS 26.
