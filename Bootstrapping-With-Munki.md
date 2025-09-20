@@ -1,6 +1,6 @@
 ### Introduction
 
-"Bootstrapping" is mode intended for initial deployment scenarios. When Munki is set to "bootstrap", when the Mac is at the loginwindow, it will check and install repeatedly until a check finds nothing to install.
+"Bootstrapping" mode is intended for initial deployment scenarios. When Munki is set to "bootstrap", when the Mac is at the loginwindow, it will check and install repeatedly until a check finds nothing to install.
 
 Bootstrapping was originally designed and intended for a time when a common way to deploy a new Mac was to "image" it -- that is, to wipe the internal disk and restore a pre-configured disk image, which might contain, among other things, the Munki tools set to bootstrapping mode. On first boot after "imaging", the Mac would then contact the Munki server, check for updates, and install anything and everything defined in its manifests.
 
