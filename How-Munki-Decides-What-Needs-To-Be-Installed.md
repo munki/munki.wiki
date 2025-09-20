@@ -91,8 +91,10 @@ echo $(/usr/local/bin/python3 -c 'import argparse;print(argparse.__version__)' 2
 or embedded in a pkginfo (note the XML escaping of the ">" character):
 
 ```xml
-<key>version_script</key>
-<string>echo $(/usr/local/bin/python3 -c 'import argparse;print(argparse.__version__)' 2&gt;/dev/null)</string>
+    <key>version_script</key>
+    <string>#!/bin/sh
+echo $(/usr/local/bin/python3 -c 'import argparse;print(argparse.__version__)' 2&gt;/dev/null)
+    </string>
 ```
 
 You can see the `version_script` is much simpler than the `installcheck_script`. It is also more _useful_ in that a pkginfo item with `version_script` can be used as a managed_update.
