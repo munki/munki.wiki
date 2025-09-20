@@ -26,4 +26,4 @@ The following features, supported in earlier versions of Munki, are no longer su
 
   - The `suppress_bundle_relocation` pkginfo key is no longer supported. This only ever worked for bundle-style packages.
 
-  - The `report_broken_client` script is no longer supported by `managedsoftwareupdate` (See [[Report Broken Client]])
+  - The `report_broken_client` script is no longer supported by `managedsoftwareupdate`. This script was used to report certain issues with the Python interpreter, and so is no longer relevant. (See [[Report Broken Client]])
