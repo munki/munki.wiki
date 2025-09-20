@@ -25,3 +25,5 @@ The following features, supported in earlier versions of Munki, are no longer su
   - The `appdmg` installer_type is no longer supported (this has been deprecated for well over a decade): https://github.com/munki/munki/wiki/App-Dmg-Package-Notes
 
   - The `suppress_bundle_relocation` pkginfo key is no longer supported. This only ever worked for bundle-style packages.
+
+  - The `report_broken_client` script is no longer supported by `managedsoftwareupdate` (See [[Report Broken Client]])
