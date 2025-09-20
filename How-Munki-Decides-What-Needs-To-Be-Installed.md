@@ -12,7 +12,8 @@ Listed below, in order of precedence, are the methods used by munki to determine
 The order is as follows:
 - OnDemand
 - installcheck_script
-- Configuration Profiles
+- version_script (new in Munki 7)
+- Configuration Profiles (removed in Munki 7)
 - installs items
 - receipts
 
@@ -41,7 +42,7 @@ Here's an example "installcheck_script" illustrating a check to determine if the
 #!/bin/sh
     
 # Grab current version of installed python module
-version="$(python -c 'import argparse;print argparse.__version__' 2>/dev/null)"
+version="$(python -c 'import argparse;print(argparse.__version__)' 2>/dev/null)"
     
 # Compare with the version we want to install
 if [ ${version:-0} < 1.2.1 ]; then
@@ -51,14 +52,14 @@ else
 fi
 ```
 
-*Same script, embedded in a pkginfo file...*
+Same script, embedded in a pkginfo file (note the XML escaping of the ">" and "<" characters):
 
 ```xml
     <key>installcheck_script</key>
     <string>#!/bin/sh
 
 # Grab current version of installed python module
-version="$(python -c 'import argparse;print argparse.__version__' 2&gt;/dev/null)"
+version="$(python -c 'import argparse;print(argparse.__version__)' 2&gt;/dev/null)"
 
 # Compare with the version we want to install
 if [ ${version:-0} &lt; 1.2.1 ]; then
@@ -76,7 +77,32 @@ Inversely, if an item that included an "installcheck_script" were to be a "manag
 
 Optionally, an explicit "uninstallcheck_script" can be provided to determine whether or not an item should be removed.  In this case, the script would provide an exit code of 0 to indicate that the item is currently installed and that removal should occur.  All non-zero exit codes indicate that the item in question is **not** installed.
 
+#### Version Script
+
+"version_script" is a new feature of Munki 7.
+
+This script simply returns a version number, and Munki can then use its version comparison logic to determine if an item needs to be installed or not. An example similar to the one above for `installcheck_script` that returns the version of the argparse module installed for a Python 3 installation at /usr/local/bin/python3:
+
+```sh
+#!/bin/sh
+echo $(/usr/local/bin/python3 -c 'import argparse;print(argparse.__version__)' 2>/dev/null)
+```
+
+or embedded in a pkginfo (note the XML escaping of the ">" character):
+
+```xml
+<key>version_script</key>
+<string>echo $(/usr/local/bin/python3 -c 'import argparse;print(argparse.__version__)' 2&gt;/dev/null)</string>
+```
+
+You can see the `version_script` is much simpler than the `installcheck_script`. It is also more _useful_ in that a pkginfo item with `version_script` can be used as a managed_update.
+
+https://github.com/munki/munki/wiki/version-script
+
 #### Configuration Profiles
+
+> Note: Apple dropped support for non-MDM/non-interactive install of configuration profiles in macOS 11 (Big Sur). Munki 7 drops all support for configuration profile installation and removal.
+
 Pkginfo items with the `installer_type` of `profile` will use the following conditions to determine whether to install the profile. They are checked, in order, and if any of these conditions is true, Munki will install the profile. Please see [Managing Configuration Profiles](https://github.com/munki/munki/wiki/Managing-Configuration-Profiles) for more information.
 
 1. _Is the profile's identifier in the output of `profiles -C`?_ 
