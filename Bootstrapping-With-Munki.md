@@ -6,10 +6,11 @@ Bootstrapping was originally designed and intended for a time when a common way 
 
 With "modern" deployment methods like Apple's Device Enrollment Protocol (DEP) or Automated Device Enrollment (ADE), where a Mac enrolls in your organization's MDM at first boot, Munki and bootstrapping mode can still be useful in the scenario where initial user creation during the Setup Assistant is suppressed (because the initial user is created via AD/LDAP/Cloud IdP login). In this scenario, after the Setup Assistant exits, the machine is then at the login window. If MDM has installed the Munki tools and set bootstrap mode, Munki can then take over and install additional software.
 
-If the user sets up their own user account in the Setup Assistant, when the Setup Assistant exits, the Mac directly logs into that newly created user account, skipping the loginwindow, and Munki's bootstrapping mode is less useful.
+If the user sets up their own user account in the Setup Assistant, when the Setup Assistant exits, the Mac directly logs into that newly created user account, skipping the loginwindow, and Munki's bootstrapping mode is less useful, because the bootstrapping runs happen only at the loginwindow.
 
 To take advantage of bootstrapping mode during DEP/ADE, you'll need to have your MDM install the Munki configuration, the Munki tools package, configure bootstrapping mode, and suppress creation of the initial user. (Often this requires creating a local admin user).
 
+If instead, the initial user account is created in the Setup Assistant, you might want to look into triggering a `managedsoftwareupdate --auto` run after Munki is installed, as that will happen in the background even with a logged-in user.
 
 ### Modular imaging (legacy documentation)
 
