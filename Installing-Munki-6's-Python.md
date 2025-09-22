@@ -7,12 +7,12 @@ Here is a method to create an Apple package that installs Munki 6's Python.
 
 ### Steps
 1. Download the installer package for a recent release of Munki 6. The following steps are for the Munki 6.7 release.  
-2. Assuming the download is in ~/Downloads, at the command line:
+2. Assuming the download is in `~/Downloads`, at the command line:
 ```
 % cd ~/Downloads
 % pkgutil --expand munkitools-6.7.0.4731.pkg munkitools_expanded
 ```
-This creates a new directory in ~/Downloads, containing the expanded contents of the `munkitools-6.7.0.4731.pkg` distribution package. You can view the contents of that new directory like so:
+This creates a new directory in `~/Downloads`, containing the expanded contents of the `munkitools-6.7.0.4731.pkg` distribution package. You can view the contents of that new directory like so:
 ```
 % ls munkitools_expanded
 Distribution                    munkitools_app.pkg              munkitools_python.pkg
@@ -26,3 +26,9 @@ munkitools_app_usage.pkg        munkitools_launchd.pkg
 This creates a new component package named "munkitools_python.pkg" in your current working directory (in this example, `~/Downloads`)
 
 4. You can now install this package, or import it into your Munki repo to assign to machines.
+```
+% sudo installer -pkg munkitools_python.pkg -target /
+```
+```
+% munkiimport munkitools_python.pkg
+```
