@@ -1,5 +1,5 @@
 ### Introduction
-Munki 7 no longer includes a Python interpreter. If you have scripts or other tools that currently depend on Munki's Python, and you have not yet had time to update them or replace them with alternatives that do not depend on Munki's Python, you might be looking for a way to continue to use Munki 6's Python for a limited time.
+Munki 7 no longer includes a Python interpreter. If you have scripts or other tools that currently depend on Munki's Python, and you have not yet had time to update them or replace them with alternatives that do not depend on Munki's Python, you might be looking for a way to continue to use Munki 6's Python for a limited time as you address these dependencies.
 
 Clients that are upgraded from Munki 6 to Munki 7 will _not_ have Munki's Python removed, but machines that have never had a previous version of Munki installed won't have the Python from Munki unless you do extra work.
 
