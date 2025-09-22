@@ -32,3 +32,7 @@ This creates a new component package named "munkitools_python.pkg" in your curre
 ```
 % munkiimport munkitools_python.pkg
 ```
+
+### Additional info
+- The Python package you create this way will not be signed or notarized.
+- If you start with the signed package, the package you create **will** install a signed Python interpreter.
