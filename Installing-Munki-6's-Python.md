@@ -36,3 +36,4 @@ This creates a new component package named "munkitools_python.pkg" in your curre
 ### Additional info
 - The Python package you create this way will not be signed or notarized.
 - If you start with the signed package, the package you create **will** install a signed Python interpreter.
+- munki-python will never be updated past 3.12.2, so if you need a Python interpreter long-term, you'll need to investigate other options.
