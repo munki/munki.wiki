@@ -27,4 +27,4 @@ Munki 7, currently in beta, will remove the dependency on Python and will stop i
 **A:** You should continue to use Munki 6's `makecatalogs`. In Munki 7, `makecatalogs` is a binary compiled for macOS. It will not run on Linux as-is.
 
 #### Q: If I need Munki 6's Python installed on my managed clients for a limited time while I work to eliminate the dependencies, what can I do?
-***A:** See [[Installing Munki 6's Python]].
+**A:** See [[Installing Munki 6's Python]].
