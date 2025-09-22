@@ -19,8 +19,9 @@
 * [Introduction](Munki-7-Introduction)
 * [Customizing Managed Software Center's sidebar](Customizing-Managed-Software-Center-sidebar)
 * [version_script](version-script)
-* [[Python removal]]
 * [Removed features](munki-7-removed-features)
+* [[Python removal]]
+* [[Installing Munki 6's Python]]
 
 ### Munki 6
 * [Introduction](Munki-6-Information)
