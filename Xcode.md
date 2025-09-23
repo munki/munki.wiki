@@ -2,7 +2,7 @@
 
 #### Xcode 11-26
 
-No deployment changes of note. `postinstall_script` still works.
+No deployment changes of note. `postinstall_script` shown below in the Xcode 5 section still works.
 
 #### Xcode 10
 
