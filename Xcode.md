@@ -1,5 +1,9 @@
 ### Deploying Xcode with Munki
 
+#### Xcode 11-26
+
+No deployment changes of note. `postinstall_script` still works.
+
 #### Xcode 10
 
 Nothing appears to have changed between Xcode 9 and 10 for deployment. As before, strongly recommended you download the package from the developer site and not use the AppStore version. The previous install script that was used for Xcode 5 still works fine. Use `munkiimport` to import the Xcode.app you have downloaded from the developer site and then for postinstall scripts use the [script](#postinstall_script) detailed in the Xcode 5 section. 
