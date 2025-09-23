@@ -1,5 +1,24 @@
 ### Introduction
 
+Munki supports middleware modules that can alter an HTTP(S) request to work with servers (often cloud-based) that require specific headers, keys, or encrypted/signed requests.
+
+### Munki 7 Notes
+
+Middleware for Munki 7 must be implemented as a loadable dylib.
+
+Several popular middleware modules have been ported to Swift using Munki 7's middleware protocol, and are believed to work:
+
+- https://github.com/munki/DemoMiddleware (this one does nothing useful other than to demonstrate how a middleware module has access to the request details)
+- https://github.com/munki/AzureStorageMiddleware
+- https://github.com/munki/BunnyNetMiddleware
+- https://github.com/munki/CloudFrontMiddleware
+- https://github.com/munki/GCSMiddleware
+- https://github.com/munki/S3Middleware
+
+Though these ported middleware modules are believed to work, they are not officially supported at this time. My preference would be for others who actually use the modules to take over development, support, and maintenance.
+
+### Munki 2.7 - 6.7 Notes
+
 This optional feature, introduced in Munki 2.7, allows a Munki admin to use third party code, or create their own code to manipulate Munki's HTTP requests. The primary use case for this feature is to provide interaction with APIs, although it is not limited to that. Middleware is activated by the presence of a Python file. If it's there it gets called, if it's not it won't, it's as simple as that.
 
 ### Details
