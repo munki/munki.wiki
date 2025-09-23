@@ -4,6 +4,10 @@
 
 No deployment changes of note. `postinstall_script` shown below in the Xcode 5 section still works.
 
+One thing that has been noticed is that after an OS update, the tasks the `postinstall_script` does seem to need to be repeated. This manifests itself as a dialog that appears at launch of Xcode prompting to install additional components.
+
+Ideally, we'd want to find a method to determine if the Xcode setup has to be "re-done", and do it in the background during a Munki run. It's not clear what to look for.
+
 #### Xcode 10
 
 Nothing appears to have changed between Xcode 9 and 10 for deployment. As before, strongly recommended you download the package from the developer site and not use the AppStore version. The previous install script that was used for Xcode 5 still works fine. Use `munkiimport` to import the Xcode.app you have downloaded from the developer site and then for postinstall scripts use the [script](#postinstall_script) detailed in the Xcode 5 section. 
