@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is a historical reference and may contain deprecated or outdated information.
+
 ## Munki 4
 
 Munki 4 is a major release of the Munki tools.
