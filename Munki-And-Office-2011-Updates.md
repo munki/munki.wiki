@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is a historical reference and may contain deprecated or outdated information.
+
 _Munki and Office 2011 updates_
 
 ### Introduction
