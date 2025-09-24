@@ -4,7 +4,8 @@ _Built-in support for the import and use of macOS Installer applications to perf
 
 Munki 3 adds "native" support for using the `startosinstall` tool – included inside the macOS installer application since 10.11 – to install macOS upgrades. This allows you to use Munki to upgrade a Mac from one "major" macOS release to a newer one. It is not supported for doing "minor" updates.
 
-Munki's support for `startosinstall` is limited to Intel Macs. To upgrade macOS on Apple silicon, use the [`stage_os_installer` method](Staging-macOS-Installers), introduced in Munki 6.
+> [!NOTE]
+> Support for `startosinstall` is limited to Intel Macs. To upgrade macOS on Apple silicon, or for a unified approach that works on both Intel and Apple silicon, use the [`stage_os_installer` method](Staging-macOS-Installers), introduced in Munki 6.
 
 ### Background
 
@@ -26,7 +27,7 @@ Add the item to a manifest as you would any other Munki item.
 
 #### Avoiding Unsupported Hardware
 
-Munki will gladly offer the OS install on hardware that is not capable of running that particular release, if you add the item to managed_installs or optional_installs. You can use logic like the one found [here for Mojave](https://github.com/hjuutilainen/adminscripts/blob/master/check-10.14-mojave-compatibility.py) to do a [conditional item](https://github.com/munki/munki/wiki/Conditional-Items) and prevent this from looping at the worst, or polluting logs with errors and warnings at the least. An alternative implementation is here: https://github.com/munki/munki-facts/blob/master/facts/mojave_upgrade_supported.py
+Munki will gladly offer the OS install on hardware that is not capable of running that particular release, if you add the item to managed_installs or optional_installs. You can use compatibility checking scripts from the [hjuutilainen/adminscripts repository](https://github.com/hjuutilainen/adminscripts) to create [conditional items](https://github.com/munki/munki/wiki/Conditional-Items) and prevent this from looping at the worst, or polluting logs with errors and warnings at the least. An alternative implementation can be found in the [munki-facts](https://github.com/munki/munki-facts) or [bash-facts](https://github.com/MagerValp/bash-facts) repositories.
 
 #### Munki 3.1 changes
 
