@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is a historical reference and may contain deprecated or outdated information.
+
 _Using Munki to manage configuration profiles_
 
 ### Introduction
