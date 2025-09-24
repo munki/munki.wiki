@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is a historical reference and may contain deprecated or outdated information.
+
 _Notes on installing/removing Adobe CS3 apps with Munki_
 
 ### Details
