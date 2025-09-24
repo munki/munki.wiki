@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is a historical reference and may contain deprecated or outdated information.
+
 ### Introduction
 
 Version 0.6.0.640.0 of the munki tools supports deployment of Adobe CS5 products packaged using the Adobe Application Manager, Enterprise Edition (AAMEE). munki attempts to work around some of the outstanding issues with AAMEE 1.0-generated packages.
