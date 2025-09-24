@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is a historical reference and may contain deprecated or outdated information.
+
 ### Munki tools version
 Munki 5.6 or later is recommended for macOS Monterey.
 
