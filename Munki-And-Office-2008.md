@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is a historical reference and may contain deprecated or outdated information.
+
 _How to deploy Microsoft Office 2008 using Munki._
 
 #### Fix invalid values in original  Office 2008 installer
