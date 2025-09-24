@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is a historical reference and may contain deprecated or outdated information.
+
 _Notes on using munki with the Adobe CS4 apps_
 
 ### Introduction
