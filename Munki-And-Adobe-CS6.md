@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is a historical reference and may contain deprecated or outdated information.
+
 ### Introduction
 
 Info on installing and removing Adobe CS6 products with Munki.
