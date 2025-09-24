@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is a historical reference and may contain deprecated or outdated information.
+
 _Suppressing Self-Heal for Acrobat 9 Pro installs._
 
 ### Introduction
