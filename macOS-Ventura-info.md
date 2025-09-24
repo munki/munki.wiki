@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is a historical reference and may contain deprecated or outdated information.
+
 ### Munki tools version
 Munki 5.7.2 or later will work with macOS Ventura, but Munki 6.3 or later is recommended.
 
