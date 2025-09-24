@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is a historical reference and may contain deprecated or outdated information.
+
 ### Introduction
 
 Information on using munki with Adobe CS5 updates
