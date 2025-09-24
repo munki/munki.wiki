@@ -1,4 +1,5 @@
->(This is legacy documentation preserved for reference purposes)
+> [!NOTE]
+> This page is a historical reference and may contain deprecated or outdated information.
 
 ### Introduction
 
