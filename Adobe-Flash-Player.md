@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is a historical reference and may contain deprecated or outdated information.
+
 ### Current Recommendation
 
 Use [AutoPkg](https://autopkg.github.io/autopkg/).
