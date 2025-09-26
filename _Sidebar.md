@@ -22,6 +22,7 @@
 * [Removed features](munki-7-removed-features)
 * [[Python removal]]
 * [[Installing Munki 6's Python]]
+* [PPPC/TCC for Munki 7](PPPC-Privacy-permissions#munki-7)
 
 ### Munki 6
 * [Introduction](Munki-6-Information)
