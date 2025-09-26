@@ -11,4 +11,6 @@ Munki 7 is compatible with Intel and Apple silicon. Initial development and test
 * [version_script](version-script)
 * [[Python removal]]
 * [Removed features](munki-7-removed-features)
+* [PPPC/TCC for Munki 7](PPPC-Privacy-permissions#munki-7)
+* [Middleware for Munki 7](Middleware#munki-7-notes)
 
