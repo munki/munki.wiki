@@ -23,6 +23,7 @@
 * [[Python removal]]
 * [[Installing Munki 6's Python]]
 * [PPPC/TCC for Munki 7](PPPC-Privacy-permissions#munki-7)
+* [Middleware for Munki 7](Middleware#munki-7-notes)
 
 ### Munki 6
 * [Introduction](Munki-6-Information)
