@@ -5,7 +5,7 @@ Apple's installer may not do what you expect when installing an older munkitools
 
 ### Details
 Apple's installer has some undocumented/underdocumented features around package installs that include frameworks and app bundles.  
-The munkitools packages contain a Python framework, and several application bundles (Managed Software Center being the most obvious example).
+The munkitools packages for version 4 through 6 contain a Python framework, and several application bundles (Managed Software Center being the most obvious example).
 When installing an older version of the munkitools package on top of a newer install, the Python framework and GUI apps may not be properly downgraded, leading to unexpected issues and behavior.
 
 #### Example: Downgrading from 6.5
