@@ -1,6 +1,6 @@
 ## Customizing Python for Munki
 
-Munki 4+ ships with its own Python 3 interpreter, based on a [Python.org](https://www.python.org) release, and adding some additional modules to allow calling Apple's Cocoa frameworks. The additional modules are defined in code/tools/py3_requirements.txt in standard `pip` requirements format, and are intended to support Munki's own Python needs.
+Munki 4 through 6 shipped with its own Python 3 interpreter, based on a [Python.org](https://www.python.org) release, and adding some additional modules to allow calling Apple's Cocoa frameworks. The additional modules are defined in code/tools/py3_requirements.txt in standard `pip` requirements format, and are intended to support Munki's own Python needs. See [[About Munki's Embedded Python]] for details.
 
 ### Why customize?
 
