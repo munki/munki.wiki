@@ -1,4 +1,5 @@
-Please see the Releases page [here](https://github.com/munki/munki/releases) for current release notes. This page will remain as a historical record for releases prior to 2.0.
+> [!NOTE]
+> Please see the Releases page [here](https://github.com/munki/munki/releases) for current release notes. This page will remain as a historical record for releases prior to 2.0.
 
 #### 2.0.0 Build 2212 release notes - 17 Sep 2014
 
