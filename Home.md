@@ -41,7 +41,10 @@ The primary developer tests (and uses) Munki on fairly recent releases of macOS.
 ##### Python
 
 Munki versions 1-3 require Python 2.5 or higher with Objective-C Python bindings, which is included by default in macOS.
+
 Starting with Munki 4, Munki includes its own Python interpreter with all required dependencies.
+
+Munki 7 no longer includes a Python interpreter, as all components have been rewritten in Swift.
 
 ##### Web server
 
