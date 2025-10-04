@@ -14,7 +14,7 @@ See [[Demonstration Setup]] for a walk-through of setting up a functional Munki 
 #### Munki Versions
 > NOTE: only the current/latest version of Munki is actively supported. This list is mostly for historical purposes. If you are running an old version of macOS not supported by the current version of Munki, use this list to find an older (but no-longer supported) version that will work with your OS.
 
-The current version of Munki is 6.7, and can be downloaded at https://github.com/munki/munki/releases.
+The current version of Munki can be downloaded at https://github.com/munki/munki/releases/latest.
 
 The primary developer tests (and uses) Munki on fairly recent releases of macOS. Little or no testing is done on releases older than N-2. The list below is not guaranteed to be 100% accurate, but is based on information available. If you find a new release of Munki does not work on an older macOS release and that fact isn't here: please let us know.
 
@@ -34,7 +34,7 @@ The primary developer tests (and uses) Munki on fairly recent releases of macOS.
 * Munki 6.3.2 or later is recommended for use on macOS 14 (Sonoma).
 * Munki 6.6.1 or later is recommended for use on macOS 15 (Sequoia).
 * Munki 6.7 or later is recommended for use on macOS 26 (Tahoe).
-* Munki 7.0 (currently in beta) drops support for macOS 10.13 and macOS 10.14, and will be supported on macOS 10.15 - macOS 26.
+* Munki 7.0 dropped support for macOS 10.13 and macOS 10.14, and is supported on macOS 10.15 - macOS 26.
 
 #### Requirements:
 
