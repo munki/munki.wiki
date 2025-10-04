@@ -1,4 +1,7 @@
-Munki 7, currently in beta, will remove the dependency on Python and will stop including a Python framework.
+Munki 7 has removed the dependency on Python and does not include a Python framework.
+
+> [!NOTE]
+> The Munki 7 installer does not remove the Munki framework previously installed by Munki 6 and earlier.
 
 #### Q: What might this mean for [Munki preflight and postflight scripts](Preflight-And-Postflight-Scripts)?
 **A:** If your preflight and/or postflight scripts rely on Munki's included Python (/usr/local/munki/munki-python or /usr/local/munki/Python.framework), you should transition to using a Python install managed separately. ([MacAdmins Python](https://github.com/macadmins/python) might be a good choice.)
@@ -21,9 +24,9 @@ Munki 7, currently in beta, will remove the dependency on Python and will stop i
 **A:** AutoPkg processor authors should transition away from importing Python modules from Munki. A common dependency in public recipe repositories is `MunkiLooseVersion`, for which the [`APLooseVersion` class](https://github.com/autopkg/autopkg/blob/7fcfa6d1efd5489436f2794ce02074845b40f365/Code/autopkglib/__init__.py#L896) should be an acceptable drop-in replacement. An example of APLooseVersion usage within a custom processor is [here](https://github.com/autopkg/grahampugh-recipes/blob/2f684bd78167b01ee0d954926e839fe9dc4bfb6d/JamfUploaderProcessors/JamfUploaderLib/JamfPackageRecalculatorBase.py#L92).
 
 #### Q: How will this affect other tools that import modules from Munki?
-**A:** Again, developers for tools that integrate with Munki should transition away from importing Python modules from Munki. As a transition aid, the installer package for the initial releases of Munki 7 will contain a component package that installs the Python libraries used by Munki 6.7 (aka "munkilib"). This should be considered a temporary accommodation that will be removed in the future.
+**A:** Again, developers for tools that integrate with Munki should transition away from importing Python modules from Munki. As a transition aid, the installer package for the initial releases of Munki 7 contains a component package that installs the Python libraries used by Munki 6.7 (aka "munkilib"). This should be considered a temporary accommodation that will be removed in the future.
 
-#### Q: We install Munki 6's Python tools on our Linux-based Munki server so that we can run `makecatalogs` locally. What should we do when Munki 7 is released?
+#### Q: We install Munki 6's Python tools on our Linux-based Munki server so that we can run `makecatalogs` locally. What should we do now that Munki 7 is released?
 **A:** You should continue to use Munki 6's `makecatalogs`. In Munki 7, `makecatalogs` is a binary compiled for macOS. It will not run on Linux as-is.
 
 #### Q: If I need Munki 6's Python installed on my managed clients for a limited time while I work to eliminate the dependencies, what can I do?
