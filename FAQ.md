@@ -9,16 +9,20 @@
 
 #### Q:  Does Munki stand for something?
 
-**A**: Nope.  Just a fun name that evokes "helper monkeys."
+**A**: Nope. Just a fun name that evokes "helper monkeys."
 
 ***
 ### Munki Installation
 ***
 #### Q: Where do I get the latest release of the Munki tools?
 
-**A**: Official releases (and release candidates) are here: [Munki Releases](https://github.com/munki/munki/releases)
+**A**: Official releases (and release candidates) are here: [Munki Releases](https://github.com/munki/munki/releases).
 
-Signed and notarized builds are provided by Mac Admins Open Source here: [Signed Munki Releases](https://github.com/macadmins/munki-builds/releases)
+#### Q: Where can I find signed or notarized releases?
+
+**A**: The official releases of Munki 7, linked above, are already signed and notarized by [Mac Admins Open Source](https://macadmins.io). For Munki version 6, signed and notarized releases are available here: [Signed Munki 6 Releases](https://github.com/macadmins/munki-builds/releases)
+
+If you use you AutoPkg to import new versions of Munki into your Munki repo, create an override for the [munkitools7.munki recipe](https://github.com/autopkg/recipes/blob/master/munkitools/munkitools7.munki.recipe), which downloads the signed and notarized official releases.
 
 #### Q: How do I deploy the Munki tools to the Macs I want to manage?
 
@@ -100,7 +104,7 @@ Munki does _not_ directly support other third-party installer formats like Insta
 
 #### Q: Will Munki pop up notifications if a user is doing a presentation in front of an audience?
 
-**A**: Yes, it might.  
+**A**: Yes, it might. 
 There is no reliable way to detect that a user is "doing a presentation", so Munki can't automagically not notify when a presentation is happening. There are many, many possible presentation applications. Here are a few: Keynote, PowerPoint, Preview, Prezi, Acrobat, Acrobat Reader, Safari, Chrome, Firefox -- even the Finder by using the full-screen slideshow feature. There are multiple ways for an app to display content full-screen, and not all of them are "detectable" by other apps.
 
 Apple provides a mechanism: Notification Center's "Do Not Disturb" setting. It is designed to temporarily suppress all Notification Center notifications. Munki uses Notification Center and respects Do Not Disturb. But your users must remember to activate it.
@@ -117,7 +121,7 @@ Do note that if a user ignores pending updates for too long (default: 3 days; ad
 
 #### Q: How does Munki determine if the correct version of an application is installed?
 
-**A**: If the path to the application appears in the "installs" array, Munki will first check that path.  If the application is found at the given path, its CFBundleShortVersionString string is checked.  If it matches what's listed in the manifest, Munki knows the correct version is installed.  If the application isn't found at the given path, LaunchServices and Spotlight are consulted to gather a list of all installed applications.  If the application is listed with the correct version number, Munki knows the correct version is installed.  If it's not listed, or it has an earlier version number, Munki knows the application must be installed.
+**A**: If the path to the application appears in the "installs" array, Munki will first check that path. If the application is found at the given path, its CFBundleShortVersionString string is checked. If it matches what's listed in the manifest, Munki knows the correct version is installed. If the application isn't found at the given path, LaunchServices and Spotlight are consulted to gather a list of all installed applications. If the application is listed with the correct version number, Munki knows the correct version is installed. If it's not listed, or it has an earlier version number, Munki knows the application must be installed.
 
 If there is no "installs" list, Munki relies on package receipts listed in the "receipts" array to determine installation status.
 
@@ -136,9 +140,9 @@ See also [[Troubleshooting|Troubleshooting]].
 
 #### Q: I keep getting 'Can't install Foo-1.0 because the integrity check failed.'
 
-**A**: "integrity check failed" means the SHA-256 hash of the downloaded item does not match the SHA-256 hash stored in the pkginfo under the "installer_item_hash" key.  
-This will happen if you replace or edit the installer item without updating the associated pkginfo (and rebuilding catalogs).  
-Another scenario that triggers this is when the disk image containing Foo-1.0 is a read/write disk image. Convert the disk image to read-only and reimport the item.  
+**A**: "integrity check failed" means the SHA-256 hash of the downloaded item does not match the SHA-256 hash stored in the pkginfo under the "installer_item_hash" key. 
+This will happen if you replace or edit the installer item without updating the associated pkginfo (and rebuilding catalogs). 
+Another scenario that triggers this is when the disk image containing Foo-1.0 is a read/write disk image. Convert the disk image to read-only and reimport the item. 
 Other (not-recommended) methods of suppressing this error include:  
 - Deleting the "installer_item_hash" key from the pkginfo for that item. Munki will not verify the integrity hash.
 - Configure Munki to not verify package checksums (not recommended). See the PackageVerificationMode key in https://github.com/munki/munki/wiki/Preferences.
@@ -157,8 +161,8 @@ Other (not-recommended) methods of suppressing this error include:
 
 #### Q: Munki *successfully* installed some software, but now each time Munki runs, it wants to install the software again. Why is this?
 
-**A**: Munki usually uses one of two arrays in the pkginfo to determine if an item is installed. If the "installs" array exists, each item in the array is checked; if it does not exist or the currently installed version is older than the one described in the pkginfo, Munki will attempt to install the item. If there is no "installs" array, Munki will use the "receipts" array, again installing if any receipt is missing or is an older version that that described in the pkginfo.  
-If Munki repeatedly presents an item for install after a successful installation, then one or more items in the "installs" array is not being installed, or one or more items in the "receipts" array is not being recorded in the receipts database. You'll need to determine what is not being installed and remove it from the installs or receipts array. (Or in the case of a receipt, mark it as "optional".) Alternately, if there is no installs array, you can often resolve this issue by *adding* an installs array.  
+**A**: Munki usually uses one of two arrays in the pkginfo to determine if an item is installed. If the "installs" array exists, each item in the array is checked; if it does not exist or the currently installed version is older than the one described in the pkginfo, Munki will attempt to install the item. If there is no "installs" array, Munki will use the "receipts" array, again installing if any receipt is missing or is an older version that that described in the pkginfo. 
+If Munki repeatedly presents an item for install after a successful installation, then one or more items in the "installs" array is not being installed, or one or more items in the "receipts" array is not being recorded in the receipts database. You'll need to determine what is not being installed and remove it from the installs or receipts array. (Or in the case of a receipt, mark it as "optional".) Alternately, if there is no installs array, you can often resolve this issue by *adding* an installs array. 
 See [[How Munki Decides What Needs To Be Installed|How-Munki-Decides-What-Needs-To-Be-Installed]] for even more information on this topic.
 
 #### Q:  I just set up Munki and there's nothing available to install in Managed Software Center, and there's no sidebar showing "Software" or "Categories". How do I make things to install show up there?
