@@ -62,7 +62,8 @@ With the 2.5.0 release of the Munki tools (and on OS X Yosemite or later), setti
 
 #### Using the Munki tools only to install Apple Software Updates
 
->NOTE: this is of very limited use today, and of no use at all on Apple silicon Macs.
+> [!NOTE]
+> This is of very limited use today, and of no use at all on Apple silicon Macs.
 
 You can use the Munki tools without any Munki repository to install Apple updates. In /Library/Preferences/ManagedPreferences.plist, set `AppleSoftwareUpdatesOnly` to True. 
 
