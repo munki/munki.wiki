@@ -11,8 +11,6 @@
 
 ## General questions
 
----
-
 #### Q: How do you pronounce Munki?
 
 **A**: Same as "monkey."
@@ -24,8 +22,6 @@
 ---
 
 ## Munki Installation
-
----
 
 #### Q: Where do I get the latest release of the Munki tools?
 
@@ -52,8 +48,6 @@ If you use you AutoPkg to import new versions of Munki into your Munki repo, cre
 ---
 
 ## Munki Capabilities
-
----
 
 #### Q: What installer formats does Munki support?
 
@@ -109,8 +103,6 @@ If it's something that must be done at the user level, you may need to look at o
 
 ## Munki Behaviors
 
----
-
 #### Q: How often do Munki clients check for updates?
 
 **A**: In Munki 7, the client checks once per hour. The exact tine it checks depends on when the Mac started up and/or when it last work from sleep. In earlier versions of Munki, it checked once an hour on average. The exact time between checks was randomized somewhat to prevent every client from hitting the Munki server all at once.  
@@ -153,8 +145,6 @@ See [[How Munki Decides What Needs To Be Installed|How-Munki-Decides-What-Needs-
 ---
 
 ## Troubleshooting
-
----
 
 #### Q: How do I get more information about what is happening when Munki runs?
 
@@ -216,8 +206,6 @@ See [[How Munki Decides What Needs To Be Installed|How-Munki-Decides-What-Needs-
 ---
 
 ## More
-
----
 
 #### Q: I really like Munki for managing software on macOS. Is there a Windows version?
 
