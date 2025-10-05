@@ -6,6 +6,8 @@ Munki can be configured to notify users about (and in some increasingly limited 
 
 Due to changes in Apple's softwareupdate, Munki can currently only install a subset of Apple updates on Intel, and no updates at all on Apple silicon. See https://github.com/munki/munki/wiki/manual-apple-updates-in-Munki-5 for some of the changes that affect Mojave+ on Intel.
 
+Munki 7 drops all support for _installing_ Apple updates on Intel and Apple silicon. It can still _notifiy_ users of available Apple updates.
+
 ### Details
 
 To notify about/install Apple Software Updates with Munki, set InstallAppleSoftwareUpdates to True in [[Munki's preferences|Preferences]]:
