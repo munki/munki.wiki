@@ -73,6 +73,9 @@
 - [[Default Manifest Resolution]]
 - [[Managed Preferences Support In Munki]]
 - [[Apple Software Updates With Munki]]
+- Additional macOS configuration for Munki:
+  - [Login Items and Extensions](login-items)
+  - [[PPPC Privacy permissions]]
 
 ### Manifests
 - [[Manifests]]
@@ -129,7 +132,6 @@
 - [[About Munki's Embedded Python]]
 - [[Customizing Python for Munki]]
 - [[Configuration Profile Emulation]]
-- [[PPPC Privacy permissions]]
 
 ### Related tasks
 - [AutoPkg](https://github.com/autopkg/autopkg#autopkg)
@@ -140,9 +142,6 @@
   - [[Managing Printers With Munki]]
   - [[Managing Admin Rights With Munki]]
   - [[Execute Munki With a LogoutHook]]
-
-### App Management
-- [[Login Items]]
 
 ### More
 - [[Troubleshooting]]
