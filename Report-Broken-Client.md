@@ -1,4 +1,4 @@
-> NOTE  
+> [!NOTE]
 > Munki 7 no longer calls the "report_broken_client" script for any reason.
 
 ### Introduction
