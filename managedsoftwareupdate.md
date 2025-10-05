@@ -26,7 +26,7 @@ This is the main client tool. It functions in a similar manner to Apple's `softw
 | | --id=ID | Use ID string as ClientIdentifer for this run only. |
 | | --set-bootstrap-mode | Set up 'bootstrapping' mode for managedsoftwareupdate and exit. See [Bootstrapping with Munki](https://github.com/munki/munki/wiki/Bootstrapping-With-Munki) for more details. |
 | | --clear-bootstrap-mode | Clear 'bootstrapping' mode for managedsoftwareupdate and exit. |
-| -a | --auto | Used by launchd LaunchDaemon for scheduled/background runs. No user feedback or intervention. Not tested or supported with other options. Safer than `--installonly` to install pending updates since only unattended updates are installed if there is an active user. No progress feedback at the command-line. |
+| -a | --auto | Used by launchd LaunchDaemon for scheduled/background runs. In Munki 6 and early, no user feedback or intervention. In Munki 7, you can suppress user feedback by appending the --quiet option as well. Not tested or supported with other options. Safer than `--installonly` to install pending updates since only unattended updates are installed if there is an active user. No progress feedback at the command-line. |
 | -l | --logoutinstall | Used by launchd LaunchAgent when running at the loginwindow. Not for general use. |
 | | --installwithnologout | Used by Managed Software Update.app when user triggers an install without logging out. Not for general use. |
 | | --manualcheck  | Used by launchd LaunchAgent when checking manually. Not for general use. |
