@@ -12,9 +12,6 @@
 * [[Contributing to Munki]]
 * [[Release Notes]]
 
-### Future Plans
-* [[Deprecation Notes]]
-
 ### Munki 7
 * [Introduction](Munki-7-Introduction)
 * [Customizing Managed Software Center's sidebar](Customizing-Managed-Software-Center-sidebar)
