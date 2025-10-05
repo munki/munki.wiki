@@ -8,7 +8,7 @@ Munki 3 adds the ability to perform FileVault 2 Authorized Restarts. If the need
 
 ### Munki
 
-You'll need a version of Munki version 3 or higher that supports this feature. The current release of Munki is recommended.
+You'll need a version of Munki that supports this feature (version 3 or higher). The current release of Munki is recommended.
 
 New Munki [[Preferences]] controlling authorized restart behavior:
 
