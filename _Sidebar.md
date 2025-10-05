@@ -108,6 +108,7 @@
   - [[Apple Software Updates With Munki]]
   - [Manual Apple Updates in Munki 5](manual-apple-updates-in-Munki-5)
   - [Apple update changes in Munki 6](Munki-6-Apple-update-changes)
+  - [[Apple update changes in Munki 7]]
 
 ### Advanced Munki
 - Securing the Munki repo
