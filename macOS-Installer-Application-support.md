@@ -1,7 +1,7 @@
 _Built-in support for the macOS Installer `startosinstall` tool to perform macOS upgrades_
 
 > [!NOTE]
-> Support for `startosinstall` was removed from Munki 7. To use Munki to upgrade macOS, use the `stage_os_installer` method detailed [here](macOS-Installer-Application-support).
+> Support for `startosinstall` was removed from Munki 7. To use Munki to upgrade macOS, use the `stage_os_installer` method detailed [here](Staging-macOS-Installers).
 
 ### Introduction
 
