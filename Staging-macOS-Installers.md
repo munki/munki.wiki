@@ -8,7 +8,7 @@ It's not uncommon for Mac admins to use various tools to block macOS upgrades by
 
 ### Other macOS upgrade strategies
 
-Munki 3 added support for Apple's `startosinstall` tool to initiate macOS upgrades. This is still supported in Munki 6, but as with Munki 5, it currently works only on Intel Macs. Learn more [here](macOS-Installer-Application-support).
+Munki 3 added support for Apple's `startosinstall` tool to initiate macOS upgrades. This is supported through Munki 6, but works only on Intel Macs. Support for the `startosinstall` tool was dropped in Munki 7. Learn more [here](macOS-Installer-Application-support).
 
 ### munkiimport changes
 
