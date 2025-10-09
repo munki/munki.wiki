@@ -32,4 +32,4 @@ Other Munki logs can be extracted from the unified logging using alternate subsy
 ```
 sudo log show --predicate 'subsystem=="com.googlecode.munki.appusaged"'
 ```
-The general format for the subsystem is "com.googlecode.munki.<logname>" where <logname> is the name of the log (minus the filename extension) in `/Library/Managed Installs/Logs`.
+The general format for the subsystem is "com.googlecode.munki.\<logname>" where \<logname> is the name of the log (minus the filename extension) in `/Library/Managed Installs/Logs`.
