@@ -1,6 +1,6 @@
 Munki 7 has a few logging changes to note.
 
-### Date format
+### Timestamp format
 
 Logs in `/Library/Managed Installs/Logs` are now written with each line having an RFC 3339 date format like `2024-07-01T17:30:32-08:00`:
 ```
