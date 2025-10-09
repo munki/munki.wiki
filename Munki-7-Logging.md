@@ -2,7 +2,7 @@ Munki 7 has a few logging changes to note.
 
 ### Timestamp format
 
-Logs in `/Library/Managed Installs/Logs` are now written with each line having an [RFC 3339](https://datatracker.ietf.org/doc/html/rfc3339) date format like `2024-07-01T17:30:32-08:00`:
+Logs in `/Library/Managed Installs/Logs` are now written with each line having an [RFC 3339](https://datatracker.ietf.org/doc/html/rfc3339) date format like `2024-07-01T 7:30:32-08:00`:
 ```
 2025-10-09 09:25:34.175-07:00 Finishing...
 2025-10-09 09:25:34.181-07:00 Saving application inventory...
