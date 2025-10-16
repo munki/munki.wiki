@@ -22,6 +22,7 @@
 * [PPPC/TCC for Munki 7](PPPC-Privacy-permissions#munki-7)
 * [Middleware for Munki 7](Middleware#munki-7-notes)
 * [Logging](Munki-7-Logging)
+* [Package changes](Munki-7-package-changes)
 
 ### Munki 6
 * [Introduction](Munki-6-Information)
