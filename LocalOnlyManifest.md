@@ -14,7 +14,7 @@ For example, if your Munki client is using the `site_default` manifest and you w
 
 Define a LocalOnlyManifest:
 
-    sudo defaults write /Library/Preferences/ManagedInstalls LocalOnlyManifest extra_packages
+    sudo defaults write /Library/Preferences/ManagedInstalls.plist LocalOnlyManifest extra_packages
 
 Contents of `/Library/Managed Installs/manifests/extra_packages`:
 
