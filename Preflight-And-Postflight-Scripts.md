@@ -27,8 +27,6 @@ Both scripts are passed a single parameter - the "runtype". This allows the scri
 
 - custom - None of the above.
 
-Note that since the pre and postflight scripts are in the same directory as `managedsoftwareupdate`, if they are written in python, they can easily import any of the modules in munkilib, including munkistatus, which would allow the scripts to provide user feedback in a manner similar to the other Munki tools.
-
 The postflight script is an ideal place to parse the logs from the current `managedsoftwareupdate` run and forward errors or warnings to a central location, via email or a web cgi, or perhaps code that adds records to a database.
 
 ### Reporting consoles
