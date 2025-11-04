@@ -20,4 +20,11 @@ But if you manage a bunch of machines that are configured to start up at the sam
 
 Possible options might include replacing the launchd job with one of your own, or implementing a Munki preflight script that sleeps a random time.
 
+#### Replacement LaunchDaemon
+
 (Details to be added in the near future)
+
+#### Munki prefligt
+
+Munki pre- and postflight scripts are documented [here](Preflight-And-Postflight-Scripts).  
+You might implement a preflight script that slept a random number of seconds before continuing. In order for the random sleep to happen only when the automatic background run is triggered, you may want to check the value of the first argument given to the script (in sh/bash/zsh that would be stored in `$1`) -- when the automatic background job is triggered, that argument is "auto".
