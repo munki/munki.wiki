@@ -18,4 +18,6 @@ But if you manage a bunch of machines that are configured to start up at the sam
 
 ### Options
 
-(To be added in the near future)
+Possible options might include replacing the launchd job with one of your own, or implementing a Munki preflight script that sleeps a random time.
+
+(Details to be added in the near future)
