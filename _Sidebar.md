@@ -23,6 +23,7 @@
 * [Middleware for Munki 7](Middleware#munki-7-notes)
 * [Logging](Munki-7-Logging)
 * [Installation package changes](Munki-7-package-changes)
+* [Launchd job changes](Munki7-launchd-job-changes)
 
 ### Munki 6
 * [Introduction](Munki-6-Information)
