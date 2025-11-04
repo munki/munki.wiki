@@ -24,7 +24,7 @@ Possible options might include replacing the launchd job with one of your own, o
 
 (Details to be added in the near future)
 
-#### Munki prefligt
+#### Preflight script
 
 Munki pre- and postflight scripts are documented [here](Preflight-And-Postflight-Scripts).  
 You might implement a preflight script that slept a random number of seconds before continuing. In order for the random sleep to happen only when the automatic background run is triggered, you may want to check the value of the first argument given to the script (in sh/bash/zsh that would be stored in `$1`) -- when the automatic background job is triggered, that argument is "auto".
