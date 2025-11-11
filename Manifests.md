@@ -148,8 +148,8 @@ Manifests may also have an "optional_installs" key:
     <array>
         <string>GoogleChrome</string>
         <string>MicrosoftEdge</string>
-        <string>Skype</string>
         <string>PyCharm</string>
+        <string>Zoom</string>
     </array>
 ```
 
@@ -182,7 +182,7 @@ For more information on featured items, see [[Featured Items in Managed Software
 
 #### managed_updates
 
-The value for this key is in the same format as managed_installs. Items in managed_updates are each checked to see if **some** version of the item is already installed; if so, the item is processed just as if it was in the managed_installs list. You could use managed_updates to tell Munki to update software that is not in a managed_installs list; for example, if you have machines that may or may not have Adobe Photoshop CS5 and you do not want to add Adobe Photoshop CS5 to a managed_installs list, but would still like Munki to apply any applicable updates, you could add Adobe Photoshop CS5 to the managed_updates list.
+The value for this key is in the same format as managed_installs. Items in managed_updates are each checked to see if **some** version of the item is already installed; if so, the item is processed just as if it was in the managed_installs list. You could use managed_updates to tell Munki to update software that is not in a managed_installs list; for example, if you have machines that may or may not have Google Chrome installed and you do not want to add Google Chrome to a managed_installs list (because you don't want to install Google Chrome on machines that don't currently have it installed), but would still like Munki to apply any applicable updates, you could add Google Chrome to the managed_updates list.
 
 An item in a managed_updates list that is scheduled for removal (because it appears in a managed_uninstalls list) will not be processed for updates.
 
