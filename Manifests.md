@@ -189,7 +189,7 @@ An item in a managed_updates list that is scheduled for removal (because it appe
 Think of this list as meaning "These items must be kept up-to-date if they happen to be installed".
 This is **not** the place to put updates for items that are listed in managed_installs. See the [update_for key in pkginfo files](Pkginfo-Files#update_for) for how to handle update items.
 
-For a managed_update to actually work, Munki must be able to distinguish between "item is not present" and "item is present, but an older version in need of an update". Items that use installcheck_scripts do not distinquish between these two states, as an installcheck_script can only return one of two values: one that means "this item needs to be installed", and another that means "this item doesn't need to be installed". If you must use a script as your installation check mechanism, and you want to be able to use an item in managed_installs. consider using a version_script, introduced in Munki 7. 
+For a managed_update to actually work, Munki must be able to distinguish between "item is not present" and "item is present, but is an older version in need of an update" (as managed_updates apply only to the latter). Items that use installcheck_scripts do not distinquish between these two states, as an installcheck_script can only return one of two values: one that means "this item needs to be installed", and another that means "this item doesn't need to be installed". If you must use a script as your installation check mechanism, and you want to be able to use an item in managed_installs. consider using a version_script, introduced in Munki 7. 
 
 #### default_installs
 
