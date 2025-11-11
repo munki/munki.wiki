@@ -72,6 +72,7 @@ fi
 
 Inversely, if an item that included an "installcheck_script" were to be a "managed_uninstall", this same script would be used to determine if the item is installed so that a removal can be processed.  This is similar to how removals are processed, based on "installs" items.
 
+**NOTE:** "installcheck_script" and "managed_updates" do not play well together. This is because managed_updates must be able to distinguish between "item is not installed" and "item is installed, but is an older version in need of an update". An "installcheck_script" does not distinguish between these two states.
 
 #### Uninstall Check Script
 
@@ -97,7 +98,7 @@ echo $(/usr/local/bin/python3 -c 'import argparse;print(argparse.__version__)' 2
     </string>
 ```
 
-You can see the `version_script` is much simpler than the `installcheck_script`. It is also more _useful_ in that a pkginfo item with `version_script` can be used as a managed_update.
+You can see the `version_script` is much simpler than the `installcheck_script`. It is also generally more _useful_ in that a pkginfo item with `version_script` can be used as a managed_update, as Munki can distinguish between "item is not installed" and "item is installed, but is an older version in need of update."
 
 https://github.com/munki/munki/wiki/version-script
 
