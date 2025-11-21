@@ -42,74 +42,79 @@ Lastly, the uninstall_script makes it easy to delete the queue by using `lpadmin
 
 #### How the "nopkg" Pkginfo Works
 
-1) The `installcheck_script` should check the options of the printer.  Note that we don't have to separately call `lpstat` to determine if the printer is installed, because `lpoptions` will exit non-zero if the print queue name doesn't exist.  If you have no printer options to specify, just leave the printerOptions dictionary empty:  
+1) The `installcheck_script` should check the options of the printer.
 
-```python
-#!/usr/local/munki/munki-python
-import subprocess
-import sys
+Note that we could avoid the explicit call to `lpstat` to determine if the printer is installed, because `lpoptions` will exit non-zero if the print queue name doesn't exist. However, we do the extra call to keep the steps inside the script explicit. If you have no printer options to specify, just leave the MANAGEDOPTIONS array empty:  
 
-printerOptions = { }
+```zsh
+#!/bin/zsh --no-rcs
+managedPrinter="PRINTERNAME"
 
-cmd = ['/usr/bin/lpoptions', '-p', 'PRINTERNAME', '-l']
-proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-(lpoptOut, lpoptErr) = proc.communicate()
+# Build the associative array for managed options
+declare -A MANAGEDOPTIONS
+MANAGEDOPTIONS[printer-is-shared]="false"
+MANAGEDOPTIONS[printer-error-policy]="abort-job"
 
-if lpoptErr:
-    sys.exit(0)
+# Check if the printer exists
+if ! /usr/bin/lpstat -p $managedPrinter > /dev/null 2>&1 ;then
+    echo "Printer not found."
+    echo "Need to install printer \"$managedPrinter\""
+    exit 0
+fi
 
-for option in lpoptOut.splitlines():
-    for myOption in printerOptions.keys():
-        optionName = option.split("/", 1)[0]
-        optionValues = option.split("/",1)[1].split(":")[1].strip().split(" ")
-        for opt in optionValues:
-            if "*" in opt:
-                actualOptionValue = opt.replace('*', '')
-                break
-        if optionName == myOption:
-            if not printerOptions[myOption] == actualOptionValue:
-                sys.exit(0)
-                
-sys.exit(1)
+# Build an associative array for local options
+declare -A localOptions
+while IFS= read -r line; do
+
+    optionName="$(echo $line | awk -F'/' '{print $1}')" # Eg: CNColorMode/Color Mode: *color -> CNColorMode
+    optionSelected="$(echo $line | awk -F'*' '{print $2}' | cut -d' ' -f1)" # Eg: CNColorMode/Color Mode: *color -> color
+    localOptions[$optionName]="$optionSelected"
+
+done < <(lpoptions -p $managedPrinter -l)
+
+for key value in ${(kv)MANAGEDOPTIONS}; do
+    if [[ -v localOptions[$key] ]]; then
+        if [[ "$value" != "${localOptions[$key]}" ]];then
+            echo "Values are not the same:"
+            echo "Managed - $key: $value"
+            echo "Local -  $key: ${localOptions[$key]}"
+            echo "Need to install printer \"$managedPrinter\""
+            exit 0
+        fi
+    fi
+done
+
+echo "Values are identical. No need to install printer \"$managedPrinter\""
+exit 1
 ```
 
 2) The postinstall_script is where the print queue is installed.  If it already exists, remove it first and then reinstall:
 
-```python
-#!/usr/local/munki/munki-python
-import subprocess
-import sys
+```zsh
+#!/bin/zsh --no-rcs
 
-# Populate these options if you want to set specific options for the printer. E.g. duplexing installed, etc.
-printerOptions = { OPTIONS }
+# Default printer
+printer_options="printer-is-shared=false "\
+"printer-error-policy=abort-job"
 
-cmd = [ '/usr/sbin/lpadmin', '-x', 'PRINTERNAME' ]
-proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-(lpadminxOut, lpadminxErr) = proc.communicate()
+if /usr/bin/lpstat -p | cut -d ' ' -f2 | grep -q "PRINTERNAME";then
+    /bin/echo "Deleting PRINTERNAME"
+    /usr/sbin/lpadmin -x "PRINTERNAME"
+fi
 
-# Install the printer
-cmd = [ '/usr/sbin/lpadmin',
-        '-p', 'PRINTERNAME',
-        '-L', 'LOCATION',
-        '-D', 'DISPLAY_NAME',
-        '-v', 'lpd://ADDRESS',
-        '-P', '/Library/Printers/PPDs/Contents/Resources/DRIVER',
-        '-E',
-        '-o', 'printer-is-shared=false',
-        '-o', 'printer-error-policy=abort-job' ]
+/bin/echo "Adding PRINTERNAME"
+/usr/sbin/lpadmin \
+    -p "PRINTERNAME"  \
+    -L "LOCATION"  \
+    -D "DISPLAY_NAME"  \
+    -v "lpd://ADDRESS" \
+    -P "/Library/Printers/PPDs/Contents/Resources/DRIVER"  \
+    -E \
+    -o "$printer_options"
 
-for option in printerOptions.keys():
-    cmd.append("-o")
-    cmd.append(str(option) + "=" +  str(printerOptions[option]))
+/bin/echo "Setting default printer: PRINTERNAME"
+/usr/bin/lpoptions -d "PRINTERNAME"
 
-proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-(lpadminOut, lpadminErr) = proc.communicate()
-
-if lpadminErr:
-    print("Error: %s" % lpadminErr)
-    sys.exit(1)
-print("Results: %s" % lpadminOut)    
-sys.exit(0)
 ```
 
 3) The uninstall_script is very simple:
@@ -137,32 +142,45 @@ sys.exit(0)
 	<key>display_name</key>
 	<string>DISPLAY_NAME</string>
 	<key>installcheck_script</key>
-	<string>#!/usr/local/munki/munki-python
-import subprocess
-import sys
+	<string>#!/bin/zsh --no-rcs
+managedPrinter="PRINTERNAME"
 
-printerOptions = { OPTIONS }
+# Build the associative array for managed options
+declare -A MANAGEDOPTIONS
+MANAGEDOPTIONS[printer-is-shared]="false"
+MANAGEDOPTIONS[printer-error-policy]="abort-job"
 
-cmd = ['/usr/bin/lpoptions', '-p', 'PRINTERNAME', '-l']
-proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-(lpoptOut, lpoptErr) = proc.communicate()
+# Check if the printer exists
+if ! /usr/bin/lpstat -p $managedPrinter &gt; /dev/null 2&gt;&amp;1 ;then
+    echo "Printer not found."
+    echo "Need to install printer \"$managedPrinter\""
+    exit 0
+fi
 
-if lpoptErr:
-    sys.exit(0)
+# Build an associative array for local options
+declare -A localOptions
+while IFS= read -r line; do
 
-for option in lpoptOut.splitlines():
-    for myOption in printerOptions.keys():
-        optionName = option.split("/", 1)[0]
-        optionValues = option.split("/",1)[1].split(":")[1].strip().split(" ")
-        for opt in optionValues:
-            if "*" in opt:
-                actualOptionValue = opt.replace('*', '')
-                break
-        if optionName == myOption:
-            if not printerOptions[myOption] == actualOptionValue:
-                sys.exit(0)
-                
-sys.exit(1)</string>
+    optionName="$(echo $line | awk -F'/' '{print $1}')" # Eg: CNColorMode/Color Mode: *color -&gt; CNColorMode
+    optionSelected="$(echo $line | awk -F'*' '{print $2}' | cut -d' ' -f1)" # Eg: CNColorMode/Color Mode: *color -&gt; color
+    localOptions[$optionName]="$optionSelected"
+
+done &lt; &lt;(lpoptions -p $managedPrinter -l)
+
+for key value in ${(kv)MANAGEDOPTIONS}; do
+    if [[ -v localOptions[$key] ]]; then
+        if [[ "$value" != "${localOptions[$key]}" ]];then
+            echo "Values are not the same:"
+            echo "Managed - $key: $value"
+            echo "Local -  $key: ${localOptions[$key]}"
+            echo "Need to install printer \"$managedPrinter\""
+            exit 0
+        fi
+    fi
+done
+
+echo "Values are identical. No need to install printer \"$managedPrinter\""
+exit 1</string>
 	<key>installer_type</key>
 	<string>nopkg</string>
 	<key>minimum_os_version</key>
@@ -170,40 +188,30 @@ sys.exit(1)</string>
 	<key>name</key>
 	<string>AddPrinter-PRINTERNAME</string>
 	<key>postinstall_script</key>
-	<string>#!/usr/local/munki/munki-python
-import subprocess
-import sys
+	<string>#!/bin/zsh --no-rcs
 
-# Populate these options if you want to set specific options for the printer. E.g. duplexing installed, etc.
-printerOptions = { OPTIONS }
+# Default printer
+printer_options="printer-is-shared=false "\
+"printer-error-policy=abort-job"
 
-cmd = [ '/usr/sbin/lpadmin', '-x', 'PRINTERNAME' ]
-proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-(lpadminxOut, lpadminxErr) = proc.communicate()
+if /usr/bin/lpstat -p | cut -d ' ' -f2 | grep -q "PRINTERNAME";then
+    /bin/echo "Deleting PRINTERNAME"
+    /usr/sbin/lpadmin -x "PRINTERNAME"
+fi
 
-# Install the printer
-cmd = [ '/usr/sbin/lpadmin',
-        '-p', 'PRINTERNAME',
-        '-L', 'LOCATION',
-        '-D', 'DISPLAY_NAME',
-        '-v', 'lpd://ADDRESS',
-        '-P', '/Library/Printers/PPDs/Contents/Resources/DRIVER',
-        '-E',
-        '-o', 'printer-is-shared=false',
-        '-o', 'printer-error-policy=abort-job' ]
+/bin/echo "Adding PRINTERNAME"
+/usr/sbin/lpadmin \
+    -p "PRINTERNAME"  \
+    -L "LOCATION"  \
+    -D "DISPLAY_NAME"  \
+    -v "lpd://ADDRESS" \
+    -P "/Library/Printers/PPDs/Contents/Resources/DRIVER"  \
+    -E \
+    -o "$printer_options"
 
-for option in printerOptions.keys():
-    cmd.append("-o")
-    cmd.append(str(option) + "=" +  str(printerOptions[option]))
-
-proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-(lpadminOut, lpadminErr) = proc.communicate()
-
-if lpadminErr:
-    print("Error: %s" % lpadminErr)
-    sys.exit(1)
-print("Results: %s" % lpadminOut)    
-sys.exit(0)</string>
+/bin/echo "Setting default printer: PRINTERNAME"
+/usr/bin/lpoptions -d "PRINTERNAME"
+</string>
 	<key>unattended_install</key>
 	<true/>
 	<key>uninstall_method</key>
@@ -217,7 +225,7 @@ sys.exit(0)</string>
 	<string>VERSION</string>
 </dict>
 </plist>
-``` 
+```
 
 This pkginfo makes it an unattended_install, which means it'll trigger even if a user is logged in, without requiring the GUI to activate. It's also an unattended_uninstall, so it can also be removed without user intervention.
 
@@ -230,7 +238,7 @@ The important parts to change:
 * **LOCATION** - The location of the printer as displayed in the System Preferences.
 * **ADDRESS** - The IP or DNS address of the printer to add.
 * **DRIVER** - The name of the driver file used for this printer.
-* **OPTIONS** - A dictionary of options to configure the printer with on creation.  Since this is a Python dictionary, it should look like "HPOptionDuplexer":"True" for each option you want to specify, comma-separated. See the section below for more details.
+* **MANAGEDOPTIONS** - A dictionary of options to configure the printer with on creation.
 
 5) Throw your pkginfo into your Munki repo and run `makecatalogs`.  Add it to a manifest, and test it out!
 
@@ -263,8 +271,12 @@ BRMonoColor/Color/Grayscale: *Color Mono
 BRSlowDrying/Slow Drying Paper: *OFF ON
 ```
 You could set the options variables in the above script to look like this:
-```python
-printerOptions = { "BRMonoColor":"Color", "BRSlowDrying":"OFF" }
+```zsh
+declare -A MANAGEDOPTIONS
+MANAGEDOPTIONS[BRMonoColor]="Color"
+MANAGEDOPTIONS[BRSlowDrying]="OFF"
+printer_options="BRMonoColor=Color"\
+"BRSlowDrying=OFF"
 ```
 
 
@@ -290,7 +302,7 @@ To install and remove a printer using Munki, do the following:
 **II. Prepare the Printer Install Script**
 
 1. Create a postflight script for a package that will be installed using Munki. This simple shell
-script can be modified as necessary:
+   script can be modified as necessary:
 
     ```bash
     #!/bin/sh
@@ -412,7 +424,7 @@ E.g:
             <string>PRINT_DRIVER_INSTALLER.pkg</string>
         </array>
     ```
-Here is an example pkginfo file: http://pastebin.com/uwakXxVH
+    Here is an example pkginfo file: http://pastebin.com/uwakXxVH
 
     ```xml
     <?xml version="1.0" encoding="UTF-8"?>
