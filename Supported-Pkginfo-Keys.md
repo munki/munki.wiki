@@ -65,6 +65,7 @@ This is a list of all the supported keys for pkginfo files.  See [[Pkginfo Files
 | uninstaller_item_location | string       | Used with Adobe removal methods that require an uninstaller package.|
 | update_for            | array of strings | List of other Munki-managed packages that this should be considered an update for. [More info](Pkginfo-Files#update_for)|
 | version               | string           | Version number string. Examples: `1.0`, `3.6.10`|
+| version_script        | string           | If present, this script is executed to determine the version of the installed item. In most cases, using a version_script (if possible) will be superior to using an installcheck_script. [More info](https://github.com/munki/munki/wiki/Version-script)|
 
 #### receipts
 
