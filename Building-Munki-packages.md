@@ -14,7 +14,7 @@ You can also build a Munki installer package yourself. This might be useful if y
 #### Catalina(+) note
 New privacy protections introduced in Catalina might cause parts of the build process to fail mysteriously if your local git clone of the Munki code is in a directory affected by these protections (for example, ~/Desktop, ~/Documents, ~/Downloads, or a network volume). /Users/Shared is a writeable space on most Macs that is not (currently) affected by these new privacy protections. (A common failure symptom caused by this is inability to read `code/client/munkilib/version.plist`)
 
-#### Procedure
+#### Procedure to build Munki 7
 
 In a directory you can write to and that is not affected by macOS privacy protections (for example, /Users/Shared), run:
 
@@ -28,7 +28,7 @@ Change into the directory:
 
 Run the build script:
 
-`./code/tools/make_munki_mpkg.sh`
+`./code/tools/make_swift_munki_pkg.sh`
 
 Provide your password when requested (certain steps require sudo).
 
@@ -38,9 +38,9 @@ If the script runs successfully, it will tell you where to find the Installer pa
 
 #### Building specific versions of Munki
 
-Running `make_munki_mpkg.sh` from a branch (like the "main" branch) merely builds Munki from whatever code is current in that branch. This is not guaranteed to be the same code that was used to build a specific version of Munki (and in most cases, will not be the same).
+Running `make_swift_munki_pkg.sh` from a branch (like the "main" branch) merely builds Munki from whatever code is current in that branch. This is not guaranteed to be the same code that was used to build a specific version of Munki (and in most cases, will not be the same).
 
-You can use `git checkout` to checkout a specific branch or tag (HINT: all released versions have a tag) and then run `make_munki_mpkg.sh`.
+You can use `git checkout` to checkout a specific branch or tag (HINT: all released versions have a tag) and then run `make_swift_munki_pkg.sh`.
 
 You can also build specific versions of Munki using the `make_munki_mpkg_from_git.sh` script.
 
@@ -56,4 +56,4 @@ You may need an older version of Xcode to successfully build the applications in
 
 #### More info on the build scripts
 
-Both `make_munki_mpkg.sh` and `make_munki_mpkg_from_git.sh` support the `-h` option for help on the various options.
+Both `make_swift_munki_pkg.sh` and `make_munki_mpkg_from_git.sh` support the `-h` option for help on the various options.
