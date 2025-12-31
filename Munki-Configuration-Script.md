@@ -1,5 +1,8 @@
 _An example script to configure Munki_
 
+> [!NOTE]
+> This is legacy documentation. Rather than using a script to configure Munki, consider using an MDM-delivered configuration profile to manage Munki's configuration.
+
 ### Overview
 
 Below you will find a script to configure Munki. While this script can be used in a "thin imaging" environment, pay attention to the context in which the script is running or it will fail.
