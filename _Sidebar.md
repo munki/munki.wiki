@@ -132,7 +132,6 @@
   - [Introduction](What-Are-Stupid-Munki-Tricks)
   - [[Managing Printers With Munki]]
   - [[Managing Admin Rights With Munki]]
-  - [[Execute Munki With a LogoutHook]]
 
 ### More
 - [[Troubleshooting]]
@@ -142,8 +141,8 @@
 - [[Munki packages and restarts]]
 - [[Signing Munki]]
 - [[Removing Munki]]
-- [[More Links And Tools|More Links and Tools]]
-- [[Munki Configuration Script|Munki Configuration Script]]
+- [[More Links And Tools]]
+- [[Munki Configuration Script]]
 - [[Who's Using Munki]]
 
 ### Product-specific notes
