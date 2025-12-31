@@ -36,9 +36,6 @@
 * [Introduction](Munki-5-Information)
 * [Manual Apple Updates](manual-apple-updates-in-Munki-5)
 * [force_install_after_date for Apple Updates](force_install_after_date-for-Apple-Updates-in-munki-5)
-* [Additional update encouragement](additional-update-encouragement-in-munki-5)
-* [Aggressive update notifications](aggressive-update-notifications-in-munki-5)
-* [AggressiveUpdateNotificationDays preference](aggressiveupdatenotificationdays-preference)
 * [[Additional Munki 5 changes]]
 * [Configuration profile notes](softwareupdate-and-configuration-profile-notes)
 * [Major macOS upgrade notes](major-macos-upgrade-notes)
