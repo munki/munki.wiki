@@ -43,17 +43,12 @@ In order to prevent such a blackout the admin has two options:
 
 For additional notes on the `apple_item` key see [this section](https://github.com/munki/munki/wiki/Installing-macOS#pkginfo-notes) of the Munki wiki.
 
-#### Apple Update Metadata
-
-Munki supports admin-provided additional metadata for Apple updates, which allows admins to better control the timing and conditions of Apple updates.  **Adding metadata information for an Apple update cannot cause Munki to offer any update Apple Software Update will not offer.** It can only change *how* the update, if available from Apple Software Update, is installed. It can allow Munki to install an Apple update in an unattended manner; it can require a logout or restart even if the update normally would not require these, or it can be force installed after a certain date. Again, if Software Update is not offering the item to the client, Apple Update Metadata cannot force it to do so.
-
-More info on Apple Update Metadata is [[Pkginfo For Apple Software Updates|Pkginfo-For-Apple-Software-Updates]].
-
 #### Unattended Apple Updates
 
-The most common use for Apple Update Metadata has been to mark updates as unattended so that Munki will install them in the background.
+> [!NOTE]
+> This setting has no effect/is no loner supported in Munki 7.
 
-With the 2.5.0 release of the Munki tools (and on OS X Yosemite or later), setting UnattendedAppleUpdates to true in Munki's preferences will cause Munki to automatically install all possible Apple updates in the background without notifying the user, such as iTunes, Safari, and Command Line Tools updates.  Updates requiring a reboot will be ignored by this setting, and blocking applications are automatically extracted from the update's distribution file.  This generally alleviates the need to create the metadata specified above unless there is a need for using `force_install_by_date`
+Setting UnattendedAppleUpdates to true in Munki's preferences will cause Munki to automatically install all possible Apple updates in the background without notifying the user, such as iTunes, Safari, and Command Line Tools updates.  Updates requiring a reboot will be ignored by this setting, and blocking applications are automatically extracted from the update's distribution file.  This generally alleviates the need to create the metadata specified above unless there is a need for using `force_install_by_date`
 
 ```xml
 <key>UnattendedAppleUpdates</key>
