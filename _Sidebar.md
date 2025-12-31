@@ -34,7 +34,6 @@
 
 ### Munki 5
 * [Introduction](Munki-5-Information)
-* [[Managed Software Center in Munki 5.2]]
 * [Manual Apple Updates](manual-apple-updates-in-Munki-5)
 * [force_install_after_date for Apple Updates](force_install_after_date-for-Apple-Updates-in-munki-5)
 * [Additional update encouragement](additional-update-encouragement-in-munki-5)
