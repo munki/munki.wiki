@@ -32,10 +32,6 @@
 * [[Default Installs]] (Munki 6.1)
 * [[Conditional Application Data]] (Munki 6.5)
 
-### Munki 5
-* [Introduction](Munki-5-Information)
-* [force_install_after_date for Apple Updates](force_install_after_date-for-Apple-Updates-in-munki-5)
-
 ### Managed Software Center
 - [Introduction](Managed-Software-Center-Introduction)
 - [[Munki Links]]
