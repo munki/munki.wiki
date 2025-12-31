@@ -35,7 +35,6 @@
 ### Munki 5
 * [Introduction](Munki-5-Information)
 * [force_install_after_date for Apple Updates](force_install_after_date-for-Apple-Updates-in-munki-5)
-* [Configuration profile notes](softwareupdate-and-configuration-profile-notes)
 * [Major macOS upgrade notes](major-macos-upgrade-notes)
 * [[Upgrading to Munki 5]]
 
@@ -169,6 +168,7 @@
 - [[macOS Ventura info]]
 - [[Pkginfo For Apple Software Updates]]
 - [[Managing Configuration Profiles]]
+- [softwareupdate and Configuration profile notes](softwareupdate-and-configuration-profile-notes)
 - [[Modular Imaging with Munki]]
 - Microsoft Office
   - [Office 2008](Munki-And-Office-2008)
