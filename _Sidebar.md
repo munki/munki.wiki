@@ -34,7 +34,6 @@
 
 ### Munki 5
 * [Introduction](Munki-5-Information)
-* [Manual Apple Updates](manual-apple-updates-in-Munki-5)
 * [force_install_after_date for Apple Updates](force_install_after_date-for-Apple-Updates-in-munki-5)
 * [Configuration profile notes](softwareupdate-and-configuration-profile-notes)
 * [Major macOS upgrade notes](major-macos-upgrade-notes)
