@@ -16,3 +16,7 @@ Munki 7 is compatible with Intel and Apple silicon. Initial development and test
 * [Logging changes](Munki-7-logging)
 * [Installation package changes](Munki-7-package-changes)
 * [Launchd job changes](Munki-7-launchd-job-changes)
+
+### Upgrading to Munki 7
+* [MacSysAdmin 2025: Introducing Munki 7](https://www.youtube.com/watch?v=cNFnIPLltlg)
+* [Alan Siu: Upgrading from Munki 6 to Munki 7 - Don't be Scared!](https://www.alansiu.net/2025/12/15/upgrading-from-munki-6-to-munki-7-dont-be-scared/)
