@@ -41,7 +41,7 @@ This is a list of all the supported keys for pkginfo files.  See [[Pkginfo Files
 | notes                 | string           | Arbitrary admin notes. Not included in catalogs when built with makecatalogs. |
 | OnDemand              | boolean          | Whether this item should be treated as an "OnDemand" install. [More info](https://github.com/munki/munki/wiki/On-Demand-Items)|
 | package_path          | string           | Relative path to the package from the root of a mounted disk image. Useful if there are multiple packages on a disk image or the package you'd like to install is not located at the root of the mounted disk image.|
-| PackageCompleteURL    | string           | Optional key to redirect actual package download to arbitrary location. Useful to offload bandwidth from location of munki repo/server |
+| PackageCompleteURL    | string           | Optional key to redirect actual package download to arbitrary location. Useful to offload bandwidth from location of munki repo/server. `installer_item_location` is still required even though `PackageCompleteURL` overrides its value. |
 | PackageURL            | string           | PackageInfo-level key that overrides the value of PackageURL in Munki's global preferences. An alternate way to redirect download of a specific package to an alternate server. |
 | postinstall_script    | string           | A script to be executed after a successful install.|
 | postuninstall_script  | string           | A script to be executed after a successful uninstall.|
