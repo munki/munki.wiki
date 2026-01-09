@@ -16,8 +16,10 @@ This is a list of all the supported keys for pkginfo files.  See [[Pkginfo Files
 | category              | string           | Optional. The Category the item should appear under in Managed Software Center. |
 | copy_local            | boolean          | Adobe CS5 install items only. Copy update to /tmp before installing. Optional. |
 | description           | string           | Description of the item being installed. May contain (escaped) HTML for links (in standard `<a href="https://web.link">link</a>` format) and/or [images](https://github.com/munki/munki/wiki/Screenshots-In-Product-Descriptions)|
+| description_staged    | string           | Specific to `stage_os_installer` type items. Description used in Managed Software Center after the OS installer is staged and ready to be launched. |
 | developer             | string           | Optional. Used for grouping software by Developer in Managed Software Center. |
 | display_name          | string           | "User-facing" display name that is used in Managed Software Center. |
+| display_name_staged   | string           | Specific to `stage_os_installer` type items. Display name used in Managed Software Center after the OS installer is staged and ready to be launched. |
 | force_install_after_date | date | yyyy-mm-ddThh:mm:ssZ (evaluated in local time)   |
 | forced_install        | boolean          | This is Deprecated.  Use unattended_install |
 | forced_uninstall      | boolean          | This is Deprecated.  Use unattended_uninstall |
