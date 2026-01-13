@@ -464,7 +464,7 @@ These are executed as root. Assume nothing about the environment, including comm
 Failure of the **preinstall_script** will abort the installation attempt.
 Failure of the **postinstall_script** will log errors, but the install will be considered complete.
 
-### preuninstall_script/postuninstall_script
+### preuninstall_script and postuninstall_script
 
 pkginfo items can optionally contain a **preuninstall_script** and/or a **postuninstall_script**. These are embedded shell scripts that are similar to the optional embedded **uninstall_script**.
 
@@ -473,7 +473,7 @@ These are executed as root. Assume nothing about the environment, including comm
 Failure of the **preuninstall_script** will abort the removal attempt.
 Failure of the **postuninstall_script** will log errors, but the removal will be considered complete.
 
-### preinstall_alert preuninstall_alert
+### preinstall_alert and preuninstall_alert
 
 pkginfo files can optionally contain preinstall_alert, preupgrade_alert and preuninstall_alert keys. This allows an admin to prompt the user with a message from which the user can confirm or cancel after they click **Install** or **Remove** on an optional install. Confirming will continue the install/uninstall action, cancelling will cancel the install/uninstall action. The default action on the alert is **Cancel**
 
