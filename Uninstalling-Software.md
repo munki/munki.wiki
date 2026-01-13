@@ -8,24 +8,25 @@ Munki supports several methods of uninstalling software. In many cases, it will 
 - [`uninstallable`](#uninstallable)
 - [`uninstall_method`](#uninstall_method)
 - [`uninstall_script`](#uninstall_script)
-- `preuninstall_script`
-- `postuninstall_script`
-- `uninstallcheck_script`
-- `preuninstall_alert`
+- [`preuninstall_script`](#preuninstall_script)
+- [`postuninstall_script`](#postuninstall_script)
+- [`uninstallcheck_script`](#uninstallcheck_script)
+- [`preuninstall_alert`](#preuninstall_alert)
 - `unattended_uninstall`
+- `uninstaller_item_location`
 
-### `uninstallable`
+### uninstallable
 The value for this key is boolean. Set it to `false` if the software cannot be removed, you do not want to be removed via Munki, or you have no reliable method for removing the software. If you set the value to `true`, there must be a functional `uninstall_method`. If this key is missing, the value defaults to `false`.
 
-### `uninstall_method`
+### uninstall_method
 The value for this key is a string. The supported values are:
 - [`removepackages`](#removepackages)
 - [`remove_copied_items`](#remove_copied_items)
-- `uninstall_script`(#uninstall_script)
-- `uninstall_package`
+- [`uninstall_script`](#uninstall_script)
+- [`uninstall_package`](#uninstall_package)
 - The absolute path to a locally-installed script or executable (not recommended; use `uninstall_script` instead)
 
-#### `removepackages`
+#### removepackages
 An `uninstall_method` of `removepackages` attempts to perform an uninstall by using data from installed package receipts to determine a list of files installed by the item to be removed (and not by any other package) and remove those. This method is typically used with items installed via Apple Installer packages. In order to work:
 1) The pkginfo must contain a `receipts` array listing the package identifiers for the component packages that are installed
 2) The local receipts database on the local machine must contain entries for those package identifiers
@@ -33,10 +34,10 @@ If these conditions are met, `managedsoftwareupdate` can compile a list of files
 
 The `removepackages` uninstall method can fail to have the expected results if the installer package installs files not present in the package payload; for example if it does significant installation work in a package preinstall or postinstall script. A primary example would be packages for Adobe products created via tha Adobe Admin Console. Such packages don't actually make use of the traditional Apple package payload, but instead serve as a wrapper for several proprietary Adobe installation tools. 
 
-#### `remove_copied_items`
+#### remove_copied_items
 This uninstall method is typically used with `copy_from_dmg` installer_types. It simply uses the `items_to_copy` array in the pkginfo to determine what was copied from the disk image to the local disk, and then removes those items.
 
-#### `uninstall_script`
+#### uninstall_script
 This is the most flexible uninstall method, but also the most complex to implement: _you_ provide a script to perform the uninstall. If you use this, the `uninstall_method` must be "uninstall_script" _and_ there must be an `uninstall_script` key in the pkginfo. The (string) value for that key is a script that will be run to perform the uninstall.
 ```xml
 <key>uninstallable</key>
@@ -48,4 +49,33 @@ This is the most flexible uninstall method, but also the most complex to impleme
 /bin/rm -r /Applications/Foo.app
 /bin/rm -f /Library/Application\ Support/Foo
 </string>
+```
+If the script returns a non-zero exit code, the attempted uninstall will report as failed, though the next install check may or may not consider the item still installed.
+
+#### uninstall_package
+Use this method if the vendor provides an Apple installer package to uninstall the software. The key `uninstaller_item_location` contains the repo path to the uninstaller pkg. This can be provided to `makepkginfo` or `munkiimport` using the `--uninstalleritem` option.
+
+### preuninstall_script
+The (string) value for this key is a script to be run _before_ the main uninstall_method. This can be used to run some code before performing a `removepackages` or `remove_copied_items` uninstall -- perhaps to quit certain processes before starting the uninstall.
+
+### postuninstall_script
+The (string) value for this key is a script to be run _after_ the main uninstall_method. This can be used to run some code after performing a `removepackages` or `remove_copied_items` uninstall -- perhaps to do some additional cleanup or removing items the main uninstall method misses (perhaps because the items aren't part of the install "payload").
+
+### uninstallcheck_script
+The (string) value for this key is a script to be run to determine if the item needs to be uninstalled. A return code of 0 means uninstall is needed; any other return code causes uninstall to be skipped. This can be used if the `receipts` array and/or `installs` array is not present or isn't useful for determining if an item is present and needs to be uninstalled.
+
+### preuninstall_alert
+This dictionary specifies an alert dialog to be shown to the user before an attempted uninstall. [More info](Pkginfo-Files#preinstall_alertpreuninstall_alert)
+```xml
+    <key>preuninstall_alert</key> 
+    <dict>
+        <key>alert_title</key>
+        <string>Important Information</string>
+        <key>alert_detail</key>
+        <string>If you remove this software, you won't be able to do this important thing!</string>
+        <key>ok_label</key>
+        <string>OK</string>
+        <key>cancel_label</key>
+        <string>Cancel</string>
+    </dict>
 ```
