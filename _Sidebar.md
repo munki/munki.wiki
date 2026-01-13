@@ -88,6 +88,10 @@
 - [nopkg items](nopkgs)
 - [[How Munki Decides What Needs To Be Installed]]
 
+### Common Munki operations
+- [[Installing Software]]
+- [[Uninstalling Software]]
+
 ### More Munki Features
 - [[Default Installs]]
 - [[Removal of Unused Software]]
