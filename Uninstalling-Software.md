@@ -83,17 +83,17 @@ The (string) value for this key is a script to be run to determine if the item n
 ### preuninstall_alert
 This dictionary specifies an alert dialog to be shown to the user before an attempted uninstall. [More info](Pkginfo-Files#preuninstall_alert)
 ```xml
-    <key>preuninstall_alert</key> 
-    <dict>
-        <key>alert_title</key>
-        <string>Important Information</string>
-        <key>alert_detail</key>
-        <string>If you remove this software, you won't be able to do this important thing!</string>
-        <key>ok_label</key>
-        <string>OK</string>
-        <key>cancel_label</key>
-        <string>Cancel</string>
-    </dict>
+<key>preuninstall_alert</key> 
+<dict>
+    <key>alert_title</key>
+    <string>Important Information</string>
+    <key>alert_detail</key>
+    <string>If you remove this software, you won't be able to do this important thing!</string>
+    <key>ok_label</key>
+    <string>OK</string>
+    <key>cancel_label</key>
+    <string>Cancel</string>
+</dict>
 ```
 
 ### unattended_uninstall
