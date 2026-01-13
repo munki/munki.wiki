@@ -1,6 +1,6 @@
 ## Introduction
 
-Munki supports several methods of uninstalling software. In many cases, it will propose a reasonable method based on the installer_type of an item. But just as you, the admin, should test that installation via Munki works before adding an item to a manifest, if you intend also to support uninstallation of an item, you should test that as well.
+Munki supports several methods of uninstalling software. When creating a pkginfo with `makepkginfo`, or importing an item with `munkiimport`, in many cases it will propose a reasonable method based on the installer_type of an item. But just as you, the admin, should test that installation via Munki works before adding an item to a manifest, if you intend also to support uninstallation of an item, you should test that as well. This is especially important for items you add to `optional_installs`.
 
 ## Relevant pkginfo keys
 - [`uninstallable`](#uninstallable)
