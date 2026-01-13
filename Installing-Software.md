@@ -1,0 +1,1 @@
+This page is a placeholder for a new page describing the various ways Munki can install software and how admins can take advantage of them.
