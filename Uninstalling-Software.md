@@ -78,7 +78,7 @@ Failure (non-zero exit code) of the `postuninstall_script` will log errors, but 
 ```
 
 ### uninstallcheck_script
-The (string) value for this key is a script to be run to determine if the item needs to be uninstalled. A return code of 0 means uninstall is needed; any other return code causes uninstall to be skipped. This can be used if the `receipts` array and/or `installs` array is not present or isn't useful for determining if an item is present and needs to be uninstalled.
+The (string) value for this key is a script to be run to determine if the item needs to be uninstalled. An exit code of 0 means uninstall is needed; any other return code causes uninstall to be skipped. This can be used if the `receipts` array and/or `installs` array is not present or isn't useful for determining if an item is present and needs to be uninstalled.
 
 ### preuninstall_alert
 This dictionary specifies an alert dialog to be shown to the user before an attempted uninstall. [More info](Pkginfo-Files#preinstall_alert--preuninstall_alert)
@@ -100,4 +100,4 @@ This dictionary specifies an alert dialog to be shown to the user before an atte
 The value for this key is boolean. Set it to `true` if you'd like Munki to attempt to do removals without notifying the user. [More info](Pkginfo-Files#unattended-installs-and-uninstalls)
 
 ### uninstaller_item_location
-The value for this key is a string that specifies the (repo pkg directory) relative path to an Apple installer package that when installed, performs an uninstall. See [here](#uninstall_package) for more info.
+The value for this key is a string that specifies the (repo pkg directory) relative path to an Apple installer package that when installed, performs an uninstall. [More info](#uninstall_package)
