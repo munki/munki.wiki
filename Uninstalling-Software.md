@@ -37,7 +37,7 @@ The `removepackages` uninstall method can fail to have the expected results if t
 This uninstall method is typically used with `copy_from_dmg` installer_types. It simply uses the `items_to_copy` array in the pkginfo to determine what was copied from the disk image to the local disk, and then removes those items.
 
 #### `uninstall_script`
-This is the most flexible uninstall method. If you use this, the `uninstall_method` must be "uninstall_script" _and_ there must be an `uninstall_script` key in the pkginfo. The (string) value for that key is a script that will be run to perform the uninstall.
+This is the most flexible uninstall method, but also the most complex to implement: _you_ provide a script to perform the uninstall. If you use this, the `uninstall_method` must be "uninstall_script" _and_ there must be an `uninstall_script` key in the pkginfo. The (string) value for that key is a script that will be run to perform the uninstall.
 ```xml
 <key>uninstallable</key>
 <true/>
