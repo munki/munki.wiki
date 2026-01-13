@@ -58,8 +58,19 @@ Use this method if the vendor provides an Apple installer package to uninstall t
 ### preuninstall_script
 The (string) value for this key is a script to be run _before_ the main uninstall_method. This can be used to run some code before performing a `removepackages` or `remove_copied_items` uninstall -- perhaps to quit certain processes before starting the uninstall.
 
+Failure (non-zero exit code) of the `preuninstall_script` will abort the removal attempt.
+
+```xml
+<key>preuninstall_script</key>
+<string>#!/bin/sh
+/usr/bin/killall SomeSpecificProcessName
+</string>
+```
+
 ### postuninstall_script
 The (string) value for this key is a script to be run _after_ the main uninstall_method. This can be used to run some code after performing a `removepackages` or `remove_copied_items` uninstall -- perhaps to do some additional cleanup or removing items the main uninstall method misses (perhaps because the items aren't part of the install "payload").
+
+Failure (non-zero exit code) of the `postuninstall_script` will log errors, but the removal will be considered complete.
 
 ### uninstallcheck_script
 The (string) value for this key is a script to be run to determine if the item needs to be uninstalled. A return code of 0 means uninstall is needed; any other return code causes uninstall to be skipped. This can be used if the `receipts` array and/or `installs` array is not present or isn't useful for determining if an item is present and needs to be uninstalled.
