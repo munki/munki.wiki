@@ -38,6 +38,8 @@ This uninstall method is typically used with `copy_from_dmg` installer_types. It
 
 #### uninstall_script
 This is the most flexible uninstall method, but also the most complex to implement: _you_ provide a script to perform the uninstall. If you use this, the `uninstall_method` must be "uninstall_script" _and_ there must be an `uninstall_script` key in the pkginfo. The (string) value for that key is a script that will be run to perform the uninstall.
+
+This script could simply do a set of `rm -r`s to remove files, or it could execute a vendor-supplied tool that performs the uninstall.
 ```xml
 	<key>uninstall_method</key>
 	<string>uninstall_script</string>
