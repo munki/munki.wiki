@@ -1,5 +1,3 @@
-This page is under development and is a work-in-progress.
-
 ## Introduction
 
 Munki supports several methods of uninstalling software. In many cases, it will propose a reasonable method based on the installer_type of an item. But just as you, the admin, should test that installation via Munki works before adding an item to a manifest, if you intend also to support uninstallation of an item, you should test that as well.
