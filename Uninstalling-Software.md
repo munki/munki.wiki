@@ -97,7 +97,7 @@ This dictionary specifies an alert dialog to be shown to the user before an atte
 ```
 
 ### unattended_uninstall
-The value for this key is boolean. Set it to `true` if you'd like Munki to attempt to do removals without notifying the user.
+The value for this key is boolean. Set it to `true` if you'd like Munki to attempt to do removals without notifying the user. [More info](Pkginfo-Files#unattended-installs-and-uninstalls)
 
 ### uninstaller_item_location
 The value for this key is a string that specifies the (repo pkg directory) relative path to an Apple installer package that when installed, performs an uninstall. See [here](#uninstall_package) for more info.
