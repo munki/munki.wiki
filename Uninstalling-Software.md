@@ -27,7 +27,8 @@ The value for this key is a string. The supported values are:
 #### removepackages
 An `uninstall_method` of `removepackages` attempts to perform an uninstall by using data from installed package receipts to determine a list of files installed by the item to be removed (and not by any other package) and remove those. This method is typically used with items installed via Apple Installer packages. In order to work:
 1) The pkginfo must contain a `receipts` array listing the package identifiers for the component packages that are installed
-2) The local receipts database on the local machine must contain entries for those package identifiers
+2) The local receipts database on the local machine must contain entries for those package identifiers  
+
 If these conditions are met, `managedsoftwareupdate` can compile a list of files to remove and attempt to remove them, and thus uninstall the software.  
 
 The `removepackages` uninstall method can fail to have the expected results if the installer package installs files not present in the package payload; for example if it does significant installation work in a package preinstall or postinstall script. A primary example would be packages for Adobe products created via tha Adobe Admin Console. Such packages don't actually make use of the traditional Apple package payload, but instead serve as a wrapper for several proprietary Adobe installation tools. 
