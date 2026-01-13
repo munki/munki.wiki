@@ -12,6 +12,7 @@ Munki supports several methods of uninstalling software. In many cases, it will 
 - `postuninstall_script`
 - `uninstallcheck_script`
 - `preuninstall_alert`
+- `unattended_uninstall`
 
 ### `uninstallable`
 The value for this key is boolean. Set it to `false` if the software cannot be removed, you do not want to be removed via Munki, or you have no reliable method for removing the software. If you set the value to `true`, there must be a functional `uninstall_method`. If this key is missing, the value defaults to `false`.
