@@ -81,7 +81,7 @@ Failure (non-zero exit code) of the `postuninstall_script` will log errors, but 
 The (string) value for this key is a script to be run to determine if the item needs to be uninstalled. A return code of 0 means uninstall is needed; any other return code causes uninstall to be skipped. This can be used if the `receipts` array and/or `installs` array is not present or isn't useful for determining if an item is present and needs to be uninstalled.
 
 ### preuninstall_alert
-This dictionary specifies an alert dialog to be shown to the user before an attempted uninstall. [More info](Pkginfo-Files#preuninstall_alert)
+This dictionary specifies an alert dialog to be shown to the user before an attempted uninstall. [More info](https://github.com/munki/munki/wiki/Pkginfo-Files#preuninstall_alert)
 ```xml
 <key>preuninstall_alert</key> 
 <dict>
