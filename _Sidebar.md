@@ -38,6 +38,7 @@
 - [[Product Icons|Product icons]]
 - [[Screenshots In Product Descriptions|Screenshots in Product Descriptions]]
 - [[Client Customization|Client customization]]
+- [Customizing the sidebar](Customizing-Managed-Software-Center-sidebar)
 - [[Custom Help Content|Custom Help content]]
 - [Featured Items](Featured-Items-in-Managed-Software-Center)
 - Update Notifications:
