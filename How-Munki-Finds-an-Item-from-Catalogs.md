@@ -82,7 +82,7 @@ Related messages in the log or in the verbose output of `managedsoftwareupdate`:
 
 ### Final item selection
 
-If all of the tests above pass, the currently-considered item is the one chosen for further processing for install (in the case of managed_installs, managed_updates, or optional_installs).
+If all of the tests above pass, the currently-considered item is the one chosen for further processing for install (in the case of managed_installs, managed_updates, or optional_installs). Learn more about that process [here](How-Munki-Decides-What-Needs-To-Be-Installed).
 
 If after considering all the items it has found in a given catalog it does not find an item that is applicable for the current Mac, it proceeds to the next catalog in the list of catalogs. If it exhausts all provided catalogs without finding an applicable item, it treats this as an error. (You, the admin, have specified that `managedsoftwareupdate` must do something with "Foo" and yet it could not find any applicable item "Foo".)
 
