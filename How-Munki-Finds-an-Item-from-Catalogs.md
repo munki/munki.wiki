@@ -44,37 +44,37 @@ All of these are considered if present.
 The value of this key is a string like "10.15" or "15.5" or "26.0". If this key is present and the current Mac is running a version of macOS lower than the given minimum_os_version, the item is skipped, and `managedsoftwareupdate` moves on to the next item in the list (if any).
 
 Related messages in the log or in the verbose output of `managedsoftwareupdate`:
-- "Considering item Foo, version 1.0 with minimum os version required 26.0"
-- Rejected item Foo, version 1.0 with minimum os version required 26.0. Our OS version is 15.7.2."
+- `Considering item Foo, version 1.0 with minimum os version required 26.0`
+- `Rejected item Foo, version 1.0 with minimum os version required 26.0. Our OS version is 15.7.2.`
 
 #### maximum_os_version
 If this key is present and the current Mac is running a version of macOS higher than the given maximum_os_version, the item is skipped, and `managedsoftwareupdate` moves on to the next item in the list (if any).
 
 Related messages in the log or in the verbose output of `managedsoftwareupdate`:
-- "Considering item Foo, version 1.0 with maximum os version required 15.99."
-- "Rejected item Foo, version 1.0 with maximum os version required 15.99. Our OS version is 26.2."
+- `Considering item Foo, version 1.0 with maximum os version required 15.99.`
+- `Rejected item Foo, version 1.0 with maximum os version required 15.99. Our OS version is 26.2.`
 
 #### minimum_munki_version
 If this key is present and the current Mac is running a version of Munki lower than the given minimum_munki_version, the item is skipped, and `managedsoftwareupdate` moves on to the next item in the list (if any). This is mainly useful when a new version of Munki is required to support a feature needed by the specific pkginfo. For example, an `installer_type` of "stage_os_installer" is supported only in Munki 6.0 or later. By marking the pkginfo for such an item with a `minimum_munki_version` of "6.0", you can prevent a client still running an older version of Munki from attempting to use this item (and failing).
 
 Related messages in the log or in the verbose output of `managedsoftwareupdate`:
-- "Considering item Foo, version 1.0 with minimum Munki version required: 6.0"
-- "Rejected item Foo, version 1.0 with minimum Munki version required 6.0. Our Munki version is 5.7.0."
+- `Considering item Foo, version 1.0 with minimum Munki version required: 6.0`
+- `Rejected item Foo, version 1.0 with minimum Munki version required 6.0. Our Munki version is 5.7.0.`
 
 #### supported_architectures
 The value for this key is an array of strings. Currently, the supported values for these strings are "x86_64" and "arm64", the same strings output by `/usr/bin/arch` or `/usr/bin/uname -m` on Intel Macs and Apple silicon Macs. (In the past, other values were supported when Macs could have 32-bit Intel or PowerPC processors.) If this key is present, and the processor architecture of the current Mac is not listed in `supported_architectures`, the item is skipped, and `managedsoftwareupdate` moves on to the next item in the list (if any).
 
 Related messages in the log or in the verbose output of `managedsoftwareupdate`:
-- "Considering item Foo, version 1.0 with supported architectures: ["arm64"]"
-- "Rejected item Foo, version 1.0 with supported architectures ["arm64"]. Our architecture is x86_64."
+- `Considering item Foo, version 1.0 with supported architectures: ["arm64"]`
+- `Rejected item Foo, version 1.0 with supported architectures ["arm64"]. Our architecture is x86_64.`
 
 #### installable_condition
 This key's value is an NSPredicate string. It can be used to specify other requirements not covered by the above keys. If evaluating the predicate returns `false`, the item is skipped, and `managedsoftwareupdate` moves on to the next item in the list (if any). Learn more about installable_conditions [here](Pkginfo-Files#installable_condition).
 
 Related messages in the log or in the verbose output of `managedsoftwareupdate`:
-- "Rejected item Foo, version 1.0 with installable_condition machine_type == "laptop""
+- `Rejected item Foo, version 1.0 with installable_condition machine_type == "laptop"`
 
-If all of the tests above pass, the currently-considered item is the one chosen for further processing.
+If all of the tests above pass, the currently-considered item is the one chosen for further processing for install (in the case of managed_installs or optional_installs).
 
 If after considering all the items it has found in a given catalog it does not find an item that is applicable for the current Mac, it proceeds to the next catalog in the list of catalogs. If it exhausts all provided catalogs without finding an applicable item, it treats this as an error. (You, the admin, have specified that `managedsoftwareupdate` must do something with "Foo" and yet it could not find any applicable item "Foo".)
 
