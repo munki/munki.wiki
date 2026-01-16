@@ -87,6 +87,7 @@
 - [[ChoiceChangesXML]]
 - [[CopyFromDMG]]
 - [nopkg items](nopkgs)
+- [[How Munki Finds an Item from Catalogs]]
 - [[How Munki Decides What Needs To Be Installed]]
 
 ### Common Munki operations
