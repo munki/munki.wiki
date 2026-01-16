@@ -29,6 +29,12 @@ This is important to understand, because this means that `managedsoftwareupdate`
 
 `managedsoftwareupdate` finds a list of items matching the given name in a given catalog. It then sorts those in descending version order -- in other words, the highest version first, and the lowest version last (remember this is only for items within a single catalog). `managedsoftwareupdate` then considers each item in order, starting with the highest version.
 
+### Installs vs removals
+
+For removals, `managedsoftwareupdate` simply checks each item in order for "evidence" that it is installed (using some of the strategies [here](How-Munki-Decides-What-Needs-To-Be-Installed)). If there is evidence that the item is installed, then the current pkginfo is recorded for removal.
+
+For installs (managed_installs, managed_updates, or optional_installs), further testing for "applicability" is done as listed below.
+
 ### Testing for 'applicability'
 
 As it considers each item in turn, there are several keys that can act as "filters" to help Munki determine if a specific item is applicable for the current Mac:
