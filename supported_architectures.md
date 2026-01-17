@@ -40,3 +40,10 @@ If the key is absent, the item is treated as compatible with all processor archi
 </array>
 ```
 
+### Historical note
+This feature has existed in Munki since Macs were using PowerPC processors, and so one used "Power Macintosh" for the PowerPC architecture. Early Intel Macs used 32-bit Intel processors, and the architecture string was "i386". If Apple introduces a new processor architecture in the the future, you can use the value returned by `/usr/bin/arch` to see what string you'd use to match the current architecture.
+```bash
+bash-3.2$ /usr/bin/arch
+arm64
+```
+
