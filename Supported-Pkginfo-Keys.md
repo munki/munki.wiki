@@ -54,7 +54,7 @@ This is a list of supported keys for pkginfo files.  See [[Pkginfo Files]] for e
 | preuninstall_script   | string           | A script to be executed before an attempted uninstall.|
 | preupgrade_alert      | dictionary       | An alert dialog to be shown to the user before an attempted upgrade. [More info](Pre-Action-Alerts)|
 | receipts              | array of dictionaries | A list of package receipts left by this item. See [Receipts](#receipts). |
-| requires              | array of strings | A list of other Munki-managed packages that are required to be installed before this item can be installed. [More info](Pkginfo-Files#requires) |
+| requires              | array of strings | A list of other Munki-managed packages that are required to be installed before this item can be installed. [More info](Defining-Item-Dependencies-or-Relationships#requires) |
 | RestartAction         | string           | Possible values: `RequireShutdown`, `RequireRestart`, `RecommendRestart`, `RequireLogout`, `None`|
 | supported_architectures | array of strings | Likely values: `arm64` or `x86_64`. Matches are done against the value of `os.uname()[4]`, which should be the same as the value returned by `/usr/bin/arch`. | 
 | suppress_bundle_relocation | boolean     | Deprecated. If true, Munki will attempt to suppress the Apple Installer feature that causes it to update applications and other bundle types that have been moved from their default location. Functional _only_ on bundle-style packages; this option has no effect on flat packages at this time.|
@@ -65,7 +65,7 @@ This is a list of supported keys for pkginfo files.  See [[Pkginfo Files]] for e
 | uninstallable         | boolean          | If true, this item can be successfully uninstalled by Munki.|
 | uninstallcheck_script | string           | If present, this script is executed to determine if an item needs to be uninstalled. A return code of 0 means uninstall is needed; any other return code causes uninstall to be skipped.|
 | uninstaller_item_location | string       | Used with Adobe removal methods that require an uninstaller package.|
-| update_for            | array of strings | List of other Munki-managed packages that this should be considered an update for. [More info](Pkginfo-Files#update_for)|
+| update_for            | array of strings | List of other Munki-managed packages that this should be considered an update for. [More info](Defining-Item-Dependencies-or-Relationships#update_for)|
 | version               | string           | Version number string. Examples: `1.0`, `3.6.10`|
 | version_script        | string           | If present, this script is executed to determine the version of the installed item. In most cases, using a version_script (if possible) will be superior to using an installcheck_script. [More info](Version-script)|
 
