@@ -1,6 +1,6 @@
 ### installable_condition
 
-This key takes a string in the NSPredicate format, and is an expression that must evaluate true for the package to be considered "installable" on the host. It can be used to support more sophisticated OS X version requirements than can be provided by the `minimum/maximum_os_version keys`, but can take advantage of any built-in conditions provided by Munki (`machine_type`, `machine_model`, etc.) or admin-provided conditions.
+This key takes a string in the NSPredicate format, and is an expression that must evaluate true for the package to be considered "installable" on the host. It can be used to support more sophisticated macOS version requirements than can be provided by the `minimum/maximum_os_version keys`, but can take advantage of any built-in conditions provided by Munki (`machine_type`, `machine_model`, etc.) or admin-provided conditions.
 
 A couple scenarios where this may be useful:
 
@@ -11,7 +11,7 @@ This is only a filtering mechanism; Munki does *not* use this expression to dete
 
 For more examples on conditional items in the context of manifests, see [[Conditional Items]].
 
-Here's an example that specifies that a package requires a minimum OS X version of 10.7.5 *or* 10.8.2:
+Here's an example that specifies that a package requires a minimum macOS version of 10.7.5 *or* 10.8.2:
 
 ```xml
     <key>installable_condition</key>
