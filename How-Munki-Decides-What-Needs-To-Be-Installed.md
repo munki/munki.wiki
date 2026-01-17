@@ -220,7 +220,7 @@ If you'd like Munki to only check for the existence of a file and do not care ab
 </array>
 ```
 
-https://github.com/munki/munki/wiki/Pkginfo-Files#installs-array
+https://github.com/munki/munki/wiki/installs-array
 
 #### Receipts
 
