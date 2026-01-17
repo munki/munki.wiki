@@ -47,7 +47,7 @@ This is a list of supported keys for pkginfo files.  See [[Pkginfo Files]] for e
 | PackageURL            | string           | PackageInfo-level key that overrides the value of PackageURL in Munki's global preferences. An alternate way to redirect download of a specific package to an alternate server. |
 | postinstall_script    | string           | A script to be executed after a successful install.|
 | postuninstall_script  | string           | A script to be executed after a successful uninstall.|
-| precache              | boolean          | Whether to precache a download for an optional install item. See [here](Pkginfo-Files#precache) for more details.|
+| precache              | boolean          | Whether to precache a download for an optional install item. See [here](Precache) for more details.|
 | preinstall_alert      | dictionary       | An alert dialog to be shown to the user before an attempted install. [More info](Pre-Action-Alerts)|
 | preinstall_script     | string           | A script to be executed before an attempted install.|
 | preuninstall_alert    | dictionary       | An alert dialog to be shown to the user before an attempted uninstall. [More info](Pre-Action-Alerts)|
