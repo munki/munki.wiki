@@ -132,7 +132,7 @@ Let's tear it apart:
 </array>
 ```
 
-The (optional) *installs* key is interesting.  This must be created by the administrator.  It is a list of dictionaries; each dictionary item describes something that is installed by the installation package.  Currently supported items:
+The (optional) *installs* key is interesting.  For Apple package installer items, this must be created by the administrator. For drag-and-drop disk images, `makepkginfo`/`munkimport` can generate an `installs` array for you. It is a list of dictionaries; each dictionary item describes something that is installed by the installation package or disk image.  Supported items:
 
 ##### installs array item: application
 
@@ -210,9 +210,11 @@ Once again, if (optional) *minimum_update_version* is supplied, only installed v
 
 The attribute *path* is checked for existence.  If the key *md5checksum* exists, the checksum of the *file* on disk is compared with the provided checksum.
 
-The easiest way to create the *installs* item keys is using the [[makepkginfo]] tool, and providing paths to the items:
+The easiest way to create the *installs* item keys is to install the software, and then use the [[makepkginfo]] tool providing paths to the items:
 
-`makepkginfo /path/to/TextWrangler.pkg.dmg -f /Applications/TextWrangler.app`
+`makepkginfo -f /Applications/Adobe\ Photoshop\ 2026/Adobe\ Photoshop\ 2026.app`
+
+This creates a partial pkginfo containing an installs array you can then copy and paste into another (full) pkginfo.
 
 #### receipts array
 
@@ -249,7 +251,7 @@ Returning to the catalogitem:
     <string>10.5.0</string>
 ```
 
-When managedsoftwareupdate is looking for valid items to install, it checks the OS version of the current machine against this key. installitems that require a later OS version than the OS on the current machine are skipped.  Note this can cause errors in the log if a manifest refers to "MyGreatApp" for a machine, but all the pkginfo items for various versions of "MyGreatApp" require a later version of the OS than the current machine.  managedsoftwareinstall will complain that it cannot find info for MyGreatApp.
+When `managedsoftwareupdate` is looking for valid items to install, it checks the OS version of the current machine against this key. installitems that require a later OS version than the OS on the current machine are skipped.  Note this can cause errors in the log if a manifest refers to "MyGreatApp" for a machine, but all the pkginfo items for various versions of "MyGreatApp" require a later version of the OS than the current machine.  `managedsoftwareupdate` will complain that it cannot find info for MyGreatApp.
 
 **maximum_os_version** can also be specified, using the same format as **minimum_os_version**.
 
@@ -271,7 +273,7 @@ This is the relative path to the installer item on the repo web server.
 </plist>
 ```
 
-These optional keys determine if ManagedInstaller can attempt to uninstall this item.  Supported **uninstall_methods** include **removepackages** and a full path to an executable script that does the uninstall, for example from the catalogitem for XcodeTools:
+These optional keys determine if Munki can attempt to uninstall this item.  Supported **uninstall_methods** include **removepackages** and a full path to an executable script that does the uninstall, for example from the catalogitem for XcodeTools:
 
 ```xml
     <key>uninstallable</key>
