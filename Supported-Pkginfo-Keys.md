@@ -1,38 +1,38 @@
-_A list of all the supported keys for pkginfo files._
+_A list of supported keys for pkginfo files._
 
 ### Introduction
 
-This is a list of all the supported keys for pkginfo files.  See [[Pkginfo Files]] for examples of the proper use of these keys.
+This is a list of supported keys for pkginfo files.  See [[Pkginfo Files]] for examples of the proper use of these keys.
 
 #### Keys
 
 | Key                   | Type             | Notes                                   |
 | ----------------------|------------------|-----------------------------------------|
-| additional_startosinstall_options | array of strings | (Support removed in Munki 7) For macOS installers only. Uses the `startosinstall` binary in the macOS installer application to specify additional options, like `--eraseinstall`. More details [here](https://github.com/munki/munki/wiki/macOS-Installer-Application-support#munki-31-changes). |
+| additional_startosinstall_options | array of strings | (Support removed in Munki 7) For macOS installers only. Uses the `startosinstall` binary in the macOS installer application to specify additional options, like `--eraseinstall`. |
 | apple_item            | boolean          | Should this item be considered as an Apple update item? See [Apple-Software-Updates-With-Munki](Apple-Software-Updates-With-Munki#apple-update-behavior-notes) Defaults to false. |
-| autoremove            | boolean          | See [Munki and AutoRemove](https://github.com/munki/munki/wiki/Munki-and-AutoRemove). Defaults to false. | 
-| blocking_applications | array of strings | See [Blocking Applications](https://github.com/munki/munki/wiki/Blocking-Applications) |
+| autoremove            | boolean          | See [Munki and AutoRemove](Munki-and-AutoRemove). Defaults to false. | 
+| blocking_applications | array of strings | See [Blocking Applications](Blocking-Applications) |
 | catalogs              | array of strings | See [[Using Munki Catalogs]] |
 | category              | string           | Optional. The Category the item should appear under in Managed Software Center. |
-| copy_local            | boolean          | Adobe CS5 install items only. Copy update to /tmp before installing. Optional. |
-| description           | string           | Description of the item being installed. May contain (escaped) HTML for links (in standard `<a href="https://web.link">link</a>` format) and/or [images](https://github.com/munki/munki/wiki/Screenshots-In-Product-Descriptions)|
+| copy_local            | boolean          | (Support removed in Munki 7) Adobe CS5 install items only. Copy update to /tmp before installing. |
+| description           | string           | Description of the item being installed. May contain (escaped) HTML for links (in standard `<a href="https://web.link">link</a>` format) and/or [images](Screenshots-In-Product-Descriptions)|
 | description_staged    | string           | Specific to `stage_os_installer` type items. Description used in Managed Software Center after the OS installer is staged and ready to be launched. See [[Staging macOS Installers]] for details. |
 | developer             | string           | Optional. Used for grouping software by Developer in Managed Software Center. |
 | display_name          | string           | "User-facing" display name that is used in Managed Software Center. |
 | display_name_staged   | string           | Specific to `stage_os_installer` type items. Display name used in Managed Software Center after the OS installer is staged and ready to be launched. See [[Staging macOS Installers]] for details. |
-| force_install_after_date | date | yyyy-mm-ddThh:mm:ssZ (evaluated in local time)   |
+| force_install_after_date | date | yyyy-mm-ddThh:mm:ssZ (evaluated in local time) |
 | forced_install        | boolean          | This is Deprecated.  Use unattended_install |
 | forced_uninstall      | boolean          | This is Deprecated.  Use unattended_uninstall |
-| icon_name             | string           | Specify the name of the icon file to be used. Defaults to value of 'name' key + '.png'. |
+| icon_name             | string           | Specify the name of the icon file to be used. If not present, defaults to value of 'name' key + '.png'. |
 | installable_condition | string           | NSPredicate string that must evaluate true for this item to be allowed to install. Same format as used in [[Conditional Items]], but is used only to filter whether the item *can* be installed on the client, not to decide whether it *will* be installed. See [here](Pkginfo-Files#installable_condition) for more details.|
-| installcheck_script   | string           | If present, this script is executed to determine if an item needs to be installed. A return code of 0 means install is needed; any other return code causes install to be skipped. More information [here](https://github.com/munki/munki/wiki/How-Munki-Decides-What-Needs-To-Be-Installed#install-check-script)|
+| installcheck_script   | string           | If present, this script is executed to determine if an item needs to be installed. A return code of 0 means install is needed; any other return code causes install to be skipped. More information [here](How-Munki-Decides-What-Needs-To-Be-Installed#install-check-script)|
 | installed_size        | integer          | Size of the installed item in kbytes.  Used to determine if there is enough free space before install. Typically generated by makepkginfo/munkiimport.|
 | installer_choices_xml | array of dictionaries | See [installer_choices_xml](#installer_choices_xml). |
 | installer_environment | dictionary | See [installer_environment](#installer_environment). |
 | installer_item_hash   | string           | SHA-256 hash of item to ensure integrity at install time. Typically generated by makepkginfo/munkiimport. Can also generate with `shasum -a 256 <filepath>`|
 | installer_item_location | string         | Relative path (from the pkgs directory) to the installer item. Typically auto generated. |
 | installer_item_size   | integer          | Size of the installer item in kbytes. Typically auto generated.|
-| installer_type        | string           | This key may be absent, in which case an installer item type of Apple package is assumed. Possible values include `copy_from_dmg`, `nopkg`, `profile`, `startosinstall`, `stage_os_installer`, `appdmg` (deprecated), `AdobeSetup`, `AdobeUberInstaller`, `AdobeAcrobatUpdater`, `AdobeCS5AAMEEPackage`, `AdobeCS5PatchInstaller`, and `AdobeCCPInstaller` (all of the Adobe\* types are deprecated). This key is typically auto-generated.|
+| installer_type        | string           | This key may be absent, in which case an installer item type of Apple package is assumed. Possible values include `copy_from_dmg`, `nopkg`, `profile`, `startosinstall`, `stage_os_installer`, `appdmg` (deprecated), `AdobeSetup`, `AdobeUberInstaller`, `AdobeAcrobatUpdater`, `AdobeCS5AAMEEPackage`, `AdobeCS5PatchInstaller`, and `AdobeCCPInstaller` (all of the Adobe\* types are no longer supported in Munki 7). This key is typically auto-generated.|
 | installs              | array of dictionaries | A list of files/bundles/applications installed by this item. See [Installs](#installs). |
 | items_to_copy         | array of dictionaries | A list of items to copied from a disk image. See [items_to_copy](#items_to_copy). |
 | localized_strings     | dictionary       | Optional key to localize pkgsinfo strings. See [localized_strings](https://github.com/munki/munki/wiki/Pkginfo-Files#localized_strings)   
@@ -41,7 +41,7 @@ This is a list of all the supported keys for pkginfo files.  See [[Pkginfo Files
 | minimum_os_version    | string           | Lowest OS version with which this item is compatible. Defaults to 10.4.0 for bundle packages and 10.5.0 for flat packages. |
 | name                  | string           | Mandatory. The single most important key. This is the name for the item, referred to in manifest files and in `requires` and `update_for` arrays. |
 | notes                 | string           | Arbitrary admin notes. Not included in catalogs when built with makecatalogs. |
-| OnDemand              | boolean          | Whether this item should be treated as an "OnDemand" install. [More info](https://github.com/munki/munki/wiki/On-Demand-Items)|
+| OnDemand              | boolean          | Whether this item should be treated as an "OnDemand" install. [More info](On-Demand-Items)|
 | package_path          | string           | Relative path to the package from the root of a mounted disk image. Useful if there are multiple packages on a disk image or the package you'd like to install is not located at the root of the mounted disk image.|
 | PackageCompleteURL    | string           | Optional key to redirect actual package download to arbitrary location. Useful to offload bandwidth from location of munki repo/server. `installer_item_location` is still required even though `PackageCompleteURL` overrides its value. |
 | PackageURL            | string           | PackageInfo-level key that overrides the value of PackageURL in Munki's global preferences. An alternate way to redirect download of a specific package to an alternate server. |
@@ -50,11 +50,11 @@ This is a list of all the supported keys for pkginfo files.  See [[Pkginfo Files
 | precache              | boolean          | Whether to precache a download for an optional install item. See [here](Pkginfo-Files#precache) for more details.|
 | preinstall_alert      | dictionary       | An alert dialog to be shown to the user before an attempted install. [More info](https://github.com/munki/munki/wiki/Pkginfo-Files#preinstall_alertpreuninstall_alert)|
 | preinstall_script     | string           | A script to be executed before an attempted install.|
-| preuninstall_alert    | dictionary       | An alert dialog to be shown to the user before an attempted uninstall. [More info](https://github.com/munki/munki/wiki/Pkginfo-Files#preinstall_alertpreuninstall_alert)|
+| preuninstall_alert    | dictionary       | An alert dialog to be shown to the user before an attempted uninstall. [More info](Pkginfo-Files#preinstall_alertpreuninstall_alert)|
 | preuninstall_script   | string           | A script to be executed before an attempted uninstall.|
-| preupgrade_alert      | dictionary       | An alert dialog to be shown to the user before an attempted upgrade. [More info](https://github.com/munki/munki/wiki/Pkginfo-Files#preinstall_alertpreuninstall_alert)|
+| preupgrade_alert      | dictionary       | An alert dialog to be shown to the user before an attempted upgrade. [More info](Pkginfo-Files#preinstall_alertpreuninstall_alert)|
 | receipts              | array of dictionaries | A list of package receipts left by this item. See [Receipts](#receipts). |
-| requires              | array of strings | A list of other Munki-managed packages that are required to be installed before this item can be installed. [More info](https://github.com/munki/munki/wiki/Pkginfo-Files#requires) |
+| requires              | array of strings | A list of other Munki-managed packages that are required to be installed before this item can be installed. [More info](Pkginfo-Files#requires) |
 | RestartAction         | string           | Possible values: `RequireShutdown`, `RequireRestart`, `RecommendRestart`, `RequireLogout`, `None`|
 | supported_architectures | array of strings | Likely values: `arm64` or `x86_64`. Matches are done against the value of `os.uname()[4]`, which should be the same as the value returned by `/usr/bin/arch`. | 
 | suppress_bundle_relocation | boolean     | Deprecated. If true, Munki will attempt to suppress the Apple Installer feature that causes it to update applications and other bundle types that have been moved from their default location. Functional _only_ on bundle-style packages; this option has no effect on flat packages at this time.|
@@ -67,7 +67,7 @@ This is a list of all the supported keys for pkginfo files.  See [[Pkginfo Files
 | uninstaller_item_location | string       | Used with Adobe removal methods that require an uninstaller package.|
 | update_for            | array of strings | List of other Munki-managed packages that this should be considered an update for. [More info](Pkginfo-Files#update_for)|
 | version               | string           | Version number string. Examples: `1.0`, `3.6.10`|
-| version_script        | string           | If present, this script is executed to determine the version of the installed item. In most cases, using a version_script (if possible) will be superior to using an installcheck_script. [More info](https://github.com/munki/munki/wiki/Version-script)|
+| version_script        | string           | If present, this script is executed to determine the version of the installed item. In most cases, using a version_script (if possible) will be superior to using an installcheck_script. [More info](Version-script)|
 
 #### receipts
 
@@ -77,10 +77,10 @@ Most keys are automatically generated by makepkginfo or munkiimport when importi
 
 | Receipt Key | Type |	Description	|
 |---------------|--------|----------------------|
-|filename|string| | 
-|installed_size|integer| |
-|name|string| |
-|packageid|string| |
+|filename|string| Legacy field generally no longer used | 
+|installed_size|integer| Size in Kbytes |
+|name|string| Legacy field generally no longer used |
+|packageid|string| Package identifier |
 |version|string| |
 |optional|boolean| If set to true, Munki won't use this receipt to determine installation state, but will use its information (if present) when removing an installed package |
 
@@ -101,7 +101,7 @@ Not all keys appear in every entry. Use `makepkginfo -f /path/to/item` to genera
 |minimum_update_version|string|Optionally limit matching applications to versions of the app greater than or equal to this version.|
 |path|string|Path to the item installed.|
 |type|string|One of 'application', 'bundle', 'plist' or 'file'.|
-|version_comparison_key|string|When install item is any type but 'file', this is the name of the key to be used for version comparison logic. If unspecified, 'CFBundleShortVersionString' is used. The key and its value must always be included in this install item so that this item can be compared with the version on disk.|
+|version_comparison_key|string|When install item is any type but 'file', this is the name of the plist key to be used for version comparison logic. If unspecified, 'CFBundleShortVersionString' is used.|
 
 #### items_to_copy
 
@@ -111,11 +111,11 @@ Used with **copy_from_dmg** installer_type to tell Munki what and where to copy.
 
 |	items_to_copy key | Type |	Description	|
 |---------------------------|--------|------------------|
-|destination_path|string|Destination directory for the item, required. Since 2.2.0, Either this or destination_item (containing a full path) must be present. |
+|destination_path|string|Destination directory for the item, required. Either this or destination_item (containing a full path) must be present. |
 |group|string|Optional. Group for copied item. Defaults to admin.|
 |mode|string|Optional. Mode for copied item (see `man chmod` for valid formats). Defaults to 'o-w'|
 |source_item|string|Required. Relative path from the root of the disk image to the item to be copied. |
-|destination_item|string| Copy item as name specified. Used if you want to rename the item as it is copied. Since 2.2.0 you can specify a full path to the destination item when you omit destination_path. |
+|destination_item|string| Copy item as name specified. Used if you want to rename the item as it is copied. You can specify a full path to the destination item when you omit destination_path. |
 |user|string|Optional. Owner for copied item. Defaults to root.|
 
 #### installer_choices_xml
@@ -140,28 +140,3 @@ Used to specify arbitrary environment variables for use by /usr/sbin/installer. 
 |---------------|-----------------------|-----------------------|
 |VARIABLE_NAME|string| |
 
-## Adobe related items
-
-These keys are automatically generated by makepkginfo/munkiimport when importing an Adobe CS3/4/5/6 installer package.
-
-|	Key	|	Type |	Notes	|
-|---------------|-----------------------|-----------------------|
-|AdobeSetupType|string| |
-|payloads|array of dictionaries| |
-
-#### adobe_install_info
-
-**Dictionary**
-
-These keys are automatically generated by makepkginfo/munkiimport when importing an Adobe CS3/4/5/6 installer package.
-
-| adobe_install_info keys | Type |	Description	|
-|-----------------------------|----------|----------------------|
-|serialnumber|string| |
-|installxml|string| |
-|uninstallxml|string| |
-|media_signature|string| |
-|media_digest|string| |
-|payload_count|integer| |
-|suppress_registration|boolean| |
-|suppress_updates|boolean| |
