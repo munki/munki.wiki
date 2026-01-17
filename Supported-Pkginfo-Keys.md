@@ -103,6 +103,8 @@ Not all keys appear in every entry. Use `makepkginfo -f /path/to/item` to genera
 |type|string|One of 'application', 'bundle', 'plist' or 'file'.|
 |version_comparison_key|string|When install item is any type but 'file', this is the name of the plist key to be used for version comparison logic. If unspecified, 'CFBundleShortVersionString' is used.|
 
+More info on installs arrays is [here](installs-array).
+
 #### items_to_copy
 
 **Array of Dictionaries**
