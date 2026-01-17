@@ -87,7 +87,7 @@ Rejected item Foo, version 1.0 with supported architectures ["arm64"]. Our archi
 ```
 
 #### installable_condition
-This key's value is an NSPredicate string. It can be used to specify other requirements not covered by the above keys. If evaluating the predicate returns `false`, the item is rejected, and `managedsoftwareupdate` moves on to the next item in the list (if any). Learn more about installable_conditions [here](Pkginfo-Files#installable_condition).
+This key's value is an NSPredicate string. It can be used to specify other requirements not covered by the above keys. If evaluating the predicate returns `false`, the item is rejected, and `managedsoftwareupdate` moves on to the next item in the list (if any). Learn more about installable_conditions [here](Installable-Condition).
 
 Related messages in the log or in the verbose output of `managedsoftwareupdate`:
 ```
