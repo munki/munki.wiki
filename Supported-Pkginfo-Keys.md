@@ -20,7 +20,7 @@ This is a list of supported keys for pkginfo files.  See [[Pkginfo Files]] for e
 | developer             | string           | Optional. Used for grouping software by Developer in Managed Software Center. |
 | display_name          | string           | "User-facing" display name that is used in Managed Software Center. |
 | display_name_staged   | string           | Specific to `stage_os_installer` type items. Display name used in Managed Software Center after the OS installer is staged and ready to be launched. See [[Staging macOS Installers]] for details. |
-| force_install_after_date | date | yyyy-mm-ddThh:mm:ssZ (evaluated in local time) See [[Force Install After Date]] |
+| force_install_after_date | date | yyyy-mm-ddThh:mm:ssZ (evaluated in local time). See [[Force Install After Date]] |
 | forced_install        | boolean          | This is Deprecated.  Use unattended_install |
 | forced_uninstall      | boolean          | This is Deprecated.  Use unattended_uninstall |
 | icon_name             | string           | Specify the name of the icon file to be used. If not present, defaults to value of 'name' key + '.png'. |
@@ -60,7 +60,7 @@ This is a list of supported keys for pkginfo files.  See [[Pkginfo Files]] for e
 | suppress_bundle_relocation | boolean     | Deprecated. If true, Munki will attempt to suppress the Apple Installer feature that causes it to update applications and other bundle types that have been moved from their default location. Functional _only_ on bundle-style packages; this option has no effect on flat packages at this time.|
 | unattended_install    | boolean          | If true, Munki can attempt to install this item without notifying the current GUI user. Note: this is an optional key. Setting it to false is the same as omitting the key altogether.|
 | unattended_uninstall  | boolean          | If true, Munki can attempt to uninstall this item without notifying the current GUI user. Note: this is an optional key. Setting it to false is the same as omitting the key altogether.|
-| uninstall_method      | string           | Possible values: `removepackages`, `remove_copied_items`, `remove_app` (deprecated), `uninstall_script`, `remove_profile`, `uninstall_package`, one of the "Adobe*" removal methods (deprecated), or the absolute path to a local script. |
+| uninstall_method      | string           | Possible values: `removepackages`, `remove_copied_items`, `remove_app` (deprecated), `uninstall_script`, `remove_profile`, `uninstall_package`, one of the "Adobe*" removal methods (deprecated), or the absolute path to a local script. See [[Uninstalling Software]]. |
 | uninstall_script      | string           | Script that performs an uninstall.|
 | uninstallable         | boolean          | If true, this item can be successfully uninstalled by Munki.|
 | uninstallcheck_script | string           | If present, this script is executed to determine if an item needs to be uninstalled. A return code of 0 means uninstall is needed; any other return code causes uninstall to be skipped.|
