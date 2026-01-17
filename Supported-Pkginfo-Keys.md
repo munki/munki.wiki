@@ -61,7 +61,7 @@ This is a list of supported keys for pkginfo files.  See [[Pkginfo Files]] for e
 | unattended_install    | boolean          | If true, Munki can attempt to install this item without notifying the current GUI user. Note: this is an optional key. Setting it to false is the same as omitting the key altogether.|
 | unattended_uninstall  | boolean          | If true, Munki can attempt to uninstall this item without notifying the current GUI user. Note: this is an optional key. Setting it to false is the same as omitting the key altogether.|
 | uninstall_method      | string           | Possible values: `removepackages`, `remove_copied_items`, `remove_app` (deprecated), `uninstall_script`, `remove_profile`, `uninstall_package`, one of the "Adobe*" removal methods (deprecated), or the absolute path to a local script. See [[Uninstalling Software]]. |
-| uninstall_script      | string           | Script that performs an uninstall.|
+| uninstall_script      | string           | Script that performs an uninstall. See [[Uninstalling Software]]. |
 | uninstallable         | boolean          | If true, this item can be successfully uninstalled by Munki.|
 | uninstallcheck_script | string           | If present, this script is executed to determine if an item needs to be uninstalled. A return code of 0 means uninstall is needed; any other return code causes uninstall to be skipped.|
 | uninstaller_item_location | string       | Used with Adobe removal methods that require an uninstaller package.|
