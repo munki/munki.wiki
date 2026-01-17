@@ -48,11 +48,11 @@ This is a list of supported keys for pkginfo files.  See [[Pkginfo Files]] for e
 | postinstall_script    | string           | A script to be executed after a successful install.|
 | postuninstall_script  | string           | A script to be executed after a successful uninstall.|
 | precache              | boolean          | Whether to precache a download for an optional install item. See [here](Pkginfo-Files#precache) for more details.|
-| preinstall_alert      | dictionary       | An alert dialog to be shown to the user before an attempted install. [More info](https://github.com/munki/munki/wiki/Pkginfo-Files#preinstall_alertpreuninstall_alert)|
+| preinstall_alert      | dictionary       | An alert dialog to be shown to the user before an attempted install. [More info](Pre-Action-Alerts)|
 | preinstall_script     | string           | A script to be executed before an attempted install.|
-| preuninstall_alert    | dictionary       | An alert dialog to be shown to the user before an attempted uninstall. [More info](Pkginfo-Files#preinstall_alertpreuninstall_alert)|
+| preuninstall_alert    | dictionary       | An alert dialog to be shown to the user before an attempted uninstall. [More info](Pre-Action-Alerts)|
 | preuninstall_script   | string           | A script to be executed before an attempted uninstall.|
-| preupgrade_alert      | dictionary       | An alert dialog to be shown to the user before an attempted upgrade. [More info](Pkginfo-Files#preinstall_alertpreuninstall_alert)|
+| preupgrade_alert      | dictionary       | An alert dialog to be shown to the user before an attempted upgrade. [More info](Pre-Action-Alerts)|
 | receipts              | array of dictionaries | A list of package receipts left by this item. See [Receipts](#receipts). |
 | requires              | array of strings | A list of other Munki-managed packages that are required to be installed before this item can be installed. [More info](Pkginfo-Files#requires) |
 | RestartAction         | string           | Possible values: `RequireShutdown`, `RequireRestart`, `RecommendRestart`, `RequireLogout`, `None`|
