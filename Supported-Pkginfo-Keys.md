@@ -20,7 +20,7 @@ This is a list of supported keys for pkginfo files.  See [[Pkginfo Files]] for e
 | developer             | string           | Optional. Used for grouping software by Developer in Managed Software Center. |
 | display_name          | string           | "User-facing" display name that is used in Managed Software Center. |
 | display_name_staged   | string           | Specific to `stage_os_installer` type items. Display name used in Managed Software Center after the OS installer is staged and ready to be launched. See [[Staging macOS Installers]] for details. |
-| force_install_after_date | date | yyyy-mm-ddThh:mm:ssZ (evaluated in local time) |
+| force_install_after_date | date | yyyy-mm-ddThh:mm:ssZ (evaluated in local time) See [[Force Install After Date]] |
 | forced_install        | boolean          | This is Deprecated.  Use unattended_install |
 | forced_uninstall      | boolean          | This is Deprecated.  Use unattended_uninstall |
 | icon_name             | string           | Specify the name of the icon file to be used. If not present, defaults to value of 'name' key + '.png'. |
