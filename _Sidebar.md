@@ -90,6 +90,7 @@
   - [`installer_environment`](installer_environment)
   - [`installs`](installs-array)
   - [`localized_strings`](Pkginfo-Localized-Strings)
+  - [`OnDemand`](On-Demand-Items)
   - [`preinstall_script`, `postinstall_script`](Pre-and-Postinstall-Scripts)
   - [`version_script`](Version-Script)
 - Installer type details:
@@ -134,6 +135,7 @@
 - [[Downgrading Munki tools]]
 - [[Authorized Restarts]]
 - [[Allowing Untrusted Packages]]
+- [[On Demand Items]]
 
 ### Related tasks
 - [AutoPkg](https://github.com/autopkg/autopkg#autopkg)
@@ -152,9 +154,9 @@
 - [[Munki packages and restarts]]
 - [[Signing Munki]]
 - [[Removing Munki]]
-- [[More Links And Tools]]
 - [[Munki Configuration Script]]
 - [[Who's Using Munki]]
+- [[More Links And Tools]]
 
 ### Product-specific notes
 - [[App Store Apps]]
