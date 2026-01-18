@@ -114,7 +114,6 @@
   - [Introduction](Preflight-And-Postflight-Scripts)
   - [[Dynamic Client Configurations Via Preflight Scripting]]
   - [[WPKG like Dynamic Manifests Without CGI]]
-- [[Report Broken Client]]
 - [[MSC Logging]]
 - [[Munki With Git]]
 - [[Bootstrapping With Munki]]
@@ -169,6 +168,7 @@
 - [[About Munki's Embedded Python]]
 - [[Customizing Python for Munki]]
 - [[Modular Imaging with Munki]]
+- [[Report Broken Client]]
 - Microsoft Office
   - [Office 2008](Munki-And-Office-2008)
   - [Office 2011 updates](Munki-And-Office-2011-Updates)
