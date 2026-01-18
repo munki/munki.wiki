@@ -82,7 +82,7 @@
 - [[Pkginfo Files|Pkginfo Files]]
 - [[Supported Pkginfo Keys|Supported Pkginfo Keys]]
 - Detail on specific keys:
-  - [`AutoRemove`](AutoRemove)
+  - [`autoremove`](AutoRemove)
   - [`blocking_applications`](Blocking-Applications)
   - [`ChoiceChangesXML`](ChoiceChangesXML)
   - [`force_install_after_date`](Force-Install-After-Date)
