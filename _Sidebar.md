@@ -81,19 +81,7 @@
 ### Pkginfo
 - [Introduction to Pkginfo Files](Pkginfo-Files)
 - [[Supported Pkginfo Keys]]
-- Important pkginfo features:
-  - [Unattended Installs or Removals of Software](Unattended-Installs-and-Removals)
-  - [[AutoRemove]]
-  - [[Blocking Applications]]
-  - [[Defining Item Dependencies or Relationships]]
-  - [[Force Install After Date]]
-  - [[Installs Array]]
-  - [Localizing Strings to Support Multiple Languages](Pkginfo-Localized-Strings)
-  - [Making Items Available "On Demand"](On-Demand-Items)
-  - [Performing Actions Before or After an Install](Pre-and-Postinstall-Scripts)
-  - [Pre-action Alerts](Pre-Action-Alerts)
-  - [Precaching Items](Precache)
-  - [Supporting uninstalls](Uninstalling-Software)
+- [[Important Pkginfo Features]]
 - Installer type details:
   - [[CopyFromDMG]]
   - [nopkg items](nopkgs)
