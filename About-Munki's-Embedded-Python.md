@@ -1,6 +1,7 @@
 ## About Munki's Embedded Python
 
-> NOTE: Munki 7 no longer includes a Python interpreter. See [Python Removal](Python-removal) for more information.
+> [!NOTE]
+> Munki 7 no longer includes a Python interpreter. See [Python Removal](Python-removal) for more information.
 
 Munki 4 through Munki 6 embedded its own Python 3 framework and did not rely on Apple's `/usr/bin/python` installation, which was removed starting in macOS 12.3.
 
