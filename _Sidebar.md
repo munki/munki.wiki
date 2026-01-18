@@ -89,12 +89,10 @@
   - [[Installs Array]]
   - [Localizing Strings to Support Multiple Languages](Pkginfo-Localized-Strings)
   - [Making Items Available "On Demand"](On-Demand-Items)
+  - [Performing Actions Before or After an Install](Pre-and-Postinstall-Scripts)
   - [Pre-action Alerts](Pre-Action-Alerts)
   - [Precaching Items](Precache)
-  - Scripts in pkginfo:
-    - [Installcheck Script](How-Munki-Decides-What-Needs-To-Be-Installed#install-check-script)
-    - [Pre- and Postinstall Scripts](Pre-and-Postinstall-Scripts)
-    - [[Version-Script]]
+  - [Supporting uninstalls](Uninstalling Software)
 - Installer type details:
   - [[CopyFromDMG]]
   - [nopkg items](nopkgs)
