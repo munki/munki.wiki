@@ -10,8 +10,8 @@ This is a list of supported keys for pkginfo files.  See [[Pkginfo Files]] for e
 | ----------------------|------------------|-----------------------------------------|
 | additional_startosinstall_options | array of strings | (Support removed in Munki 7) For macOS installers only. Uses the `startosinstall` binary in the macOS installer application to specify additional options, like `--eraseinstall`. |
 | apple_item            | boolean          | Should this item be considered as an Apple update item? See [Apple-Software-Updates-With-Munki](Apple-Software-Updates-With-Munki#apple-update-behavior-notes) Defaults to false. |
-| autoremove            | boolean          | See [Munki and AutoRemove](Munki-and-AutoRemove). Defaults to false. | 
-| blocking_applications | array of strings | See [Blocking Applications](Blocking-Applications) |
+| autoremove            | boolean          | See [[AutoRemove]]. Defaults to false. | 
+| blocking_applications | array of strings | See [[Blocking Applications]] |
 | catalogs              | array of strings | See [[Using Munki Catalogs]] |
 | category              | string           | Optional. The Category the item should appear under in Managed Software Center. |
 | copy_local            | boolean          | (Support removed in Munki 7) Adobe CS5 install items only. Copy update to /tmp before installing. |
