@@ -4,7 +4,7 @@ This feature should be used with care. Installs may occur while the user is runn
 
 This is not a way to hide software that will be installed or removed from users; it's merely a hint to Munki that it should attempt install or removal without first prompting the user.
 
-**unattended_install** applies to managed_installs and managed_updates, and **unattended_uninstalls** applies to managed_uninstalls.
+`unattended_install` applies to managed_installs and managed_updates, and `unattended_uninstall` applies to managed_uninstalls.
 
 Below is an example of the unattended pkginfo keys, where the install would not be unattended (the user will be notified as normal), and the uninstall is unattended (package will be uninstalled in the background).
 
