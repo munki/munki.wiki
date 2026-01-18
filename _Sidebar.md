@@ -82,12 +82,14 @@
 - [[Pkginfo Files|Pkginfo Files]]
 - [[Supported Pkginfo Keys|Supported Pkginfo Keys]]
 - Detail on specific keys:
-  - [[AutoRemove]]
-  - [[Blocking Applications]]
-  - [[ChoiceChangesXML]]
-  - [[Force Install After Date]]
-  - [Installs Array](installs-array)
-  - [[Pre And Postinstall Scripts|Pre and Postinstall Scripts]]
+  - [[`AutoRemove`]]
+  - [`blocking_applications`](Blocking-Applications)
+  - [[`ChoiceChangesXML`]]
+  - [`force_install_after_date`](Force Install After Date)
+  - [`installable_condition`](Installable-Condition)
+  - [`installs`](installs-array)
+  - [`preinstall_script`, `postinstall_script`](Pre-and-Postinstall-Scripts)
+  - [`version_script`](Version-Script)
 - Installer type details:
   - [[CopyFromDMG]]
   - [nopkg items](nopkgs)
