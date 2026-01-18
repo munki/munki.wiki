@@ -81,20 +81,20 @@
 ### Pkginfo
 - [[Pkginfo Files|Pkginfo Files]]
 - [[Supported Pkginfo Keys|Supported Pkginfo Keys]]
-- Detail on specific keys:
-  - [`autoremove`](AutoRemove)
-  - [`blocking_applications`](Blocking-Applications)
-  - [`force_install_after_date`](Force-Install-After-Date)
-  - [`installable_condition`](Installable-Condition)
-  - [`installer_choices_xml`](ChoiceChangesXML)
-  - [`installer_environment`](installer_environment)
-  - [`installs`](installs-array)
-  - [`localized_strings`](Pkginfo-Localized-Strings)
-  - [`OnDemand`](On-Demand-Items)
-  - [`preinstall_alert`, `preuninstall_alert`, `preupgrade_alert`](Pre-Action-Alerts)
-  - [`precache`](Precache)
-  - [`preinstall_script`, `postinstall_script`](Pre-and-Postinstall-Scripts)
-  - [`version_script`](Version-Script)
+- Important pkginfo features:
+  - [[AutoRemove]]
+  - [[Blocking Applications]]
+  - [[Defining Item Dependencies or Relationships]]
+  - [[Force Install After Date]]
+  - [[Installs Array]]
+  - [Localizing Strings to Support Multiple Languages](Pkginfo-Localized-Strings)
+  - [Making Items Available "On Demand"](On-Demand-Items)
+  - [Pre-action Alerts](Pre-Action-Alerts)
+  - [Precaching Items](Precache)
+  - Scripts in pkginfo:
+    - [Installcheck Script]
+    - [Pre- and Postinstall Scripts](Pre-and-Postinstall-Scripts)
+    - [[Version-Script]]
 - Installer type details:
   - [[CopyFromDMG]]
   - [nopkg items](nopkgs)
