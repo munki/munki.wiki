@@ -79,7 +79,7 @@
 - [[Using Munki Catalogs]]
 
 ### Pkginfo
-- [Intro to Pkginfo Files(Pkginfo-Files)
+- [Introduction to Pkginfo Files](Pkginfo-Files)
 - [[Supported Pkginfo Keys]]
 - Important pkginfo features:
   - [[AutoRemove]]
