@@ -10,12 +10,12 @@ Each time `managedsoftwareupdate` runs (except when in --installonly mode), it c
 
 Listed below, in order of precedence, are the methods used by munki to determine if a given item should be installed. (The check for removals is similar, but not 100% identical.)
 The order is as follows:
-- OnDemand
-- installcheck_script
-- version_script (new in Munki 7)
-- Configuration Profiles (removed in Munki 7)
-- installs items
-- receipts
+- [`OnDemand`](#OnDemand)
+- [`installcheck_script`](#Install-Check-Script)
+- [`version_script` (new in Munki 7)](#Version-Script)
+- [Configuration Profiles (removed in Munki 7)](#Configuration-Profiles)
+- [`installs`](#Installs)
+- [`receipts`](#Receipts)
 
 When combining these methods, **only** the highest priority method is used.  For example, if a given pkginfo item has both an "installs" list and a "receipts" list, the receipts will be ignored for purposes of determining installation status. Even in this case, though, receipts may be used when removing an item, as they help Munki determine exactly which files were installed.
 
