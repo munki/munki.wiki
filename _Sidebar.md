@@ -89,6 +89,7 @@
   - [`installer_choices_xml`](ChoiceChangesXML)
   - [`installer_environment`](installer_environment)
   - [`installs`](installs-array)
+  - [`localized_strings`](Pkginfo-Localized-Strings)
   - [`preinstall_script`, `postinstall_script`](Pre-and-Postinstall-Scripts)
   - [`version_script`](Version-Script)
 - Installer type details:
