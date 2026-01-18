@@ -114,7 +114,7 @@
   - [Introduction](Preflight-And-Postflight-Scripts)
   - [[Dynamic Client Configurations Via Preflight Scripting]]
   - [[WPKG like Dynamic Manifests Without CGI]]
-- [[MSC Logging]]
+- [Managed Software Center Logging](MSC Logging)
 - [[Munki With Git]]
 - [[Bootstrapping With Munki]]
 - [[License Seat Tracking]]
