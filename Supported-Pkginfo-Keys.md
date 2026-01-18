@@ -62,12 +62,12 @@ This is a list of supported keys for pkginfo files.  See [[Pkginfo Files]] for e
 | unattended_uninstall  | boolean          | If true, Munki can attempt to uninstall this item without notifying the current GUI user. Note: this is an optional key. Setting it to false is the same as omitting the key altogether.|
 | uninstall_method      | string           | Possible values: `removepackages`, `remove_copied_items`, `remove_app` (deprecated), `uninstall_script`, `remove_profile`, `uninstall_package`, one of the "Adobe*" removal methods (deprecated), or the absolute path to a local script. See [[Uninstalling Software]]. |
 | uninstall_script      | string           | Script that performs an uninstall. See [[Uninstalling Software]]. |
-| uninstallable         | boolean          | If true, this item can be successfully uninstalled by Munki.|
-| uninstallcheck_script | string           | If present, this script is executed to determine if an item needs to be uninstalled. A return code of 0 means uninstall is needed; any other return code causes uninstall to be skipped.|
-| uninstaller_item_location | string       | Used with Adobe removal methods that require an uninstaller package.|
+| uninstallable         | boolean          | If true, Munki can attempt to uninstall this item. See [[Uninstalling Software]]. |
+| uninstallcheck_script | string           | If present, this script is executed to determine if an item needs to be uninstalled. A return code of 0 means uninstall is needed; any other return code causes uninstall to be skipped. See [[Uninstalling Software]].|
+| uninstaller_item_location | string       | Used with Adobe removal methods that require an uninstaller package. See [[Uninstalling Software]]. |
 | update_for            | array of strings | List of other Munki-managed packages that this should be considered an update for. [More info](Defining-Item-Dependencies-or-Relationships#update_for)|
 | version               | string           | Version number string. Examples: `1.0`, `3.6.10`|
-| version_script        | string           | If present, this script is executed to determine the version of the installed item. In most cases, using a version_script (if possible) will be superior to using an installcheck_script. [More info](Version-script)|
+| version_script        | string           | If present, this script is executed to determine the version of the installed item. In most cases, using a version_script (if possible) will be superior to using an installcheck_script. [More info](Version-script) |
 
 #### receipts
 
