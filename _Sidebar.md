@@ -92,7 +92,7 @@
   - [Performing Actions Before or After an Install](Pre-and-Postinstall-Scripts)
   - [Pre-action Alerts](Pre-Action-Alerts)
   - [Precaching Items](Precache)
-  - [Supporting uninstalls](Uninstalling Software)
+  - [Supporting uninstalls](Uninstalling-Software)
 - Installer type details:
   - [[CopyFromDMG]]
   - [nopkg items](nopkgs)
