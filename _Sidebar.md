@@ -91,6 +91,7 @@
   - [`installs`](installs-array)
   - [`localized_strings`](Pkginfo-Localized-Strings)
   - [`OnDemand`](On-Demand-Items)
+  - [`preinstall_alert`, `preuninstall_alert`, `preupgrade_alert`](Pre-Action-Alerts)
   - [`preinstall_script`, `postinstall_script`](Pre-and-Postinstall-Scripts)
   - [`version_script`](Version-Script)
 - Installer type details:
