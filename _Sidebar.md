@@ -84,9 +84,9 @@
 - Detail on specific keys:
   - [`autoremove`](AutoRemove)
   - [`blocking_applications`](Blocking-Applications)
-  - [`ChoiceChangesXML`](ChoiceChangesXML)
   - [`force_install_after_date`](Force-Install-After-Date)
   - [`installable_condition`](Installable-Condition)
+  - [`installer_choices_xml`](ChoiceChangesXML)
   - [`installs`](installs-array)
   - [`preinstall_script`, `postinstall_script`](Pre-and-Postinstall-Scripts)
   - [`version_script`](Version-Script)
