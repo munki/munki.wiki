@@ -87,10 +87,10 @@
   - [[ChoiceChangesXML]]
   - [Installs Array](installs-array)
   - [[Pre And Postinstall Scripts|Pre and Postinstall Scripts]]
-- Installer type details
+- Installer type details:
   - [[CopyFromDMG]]
   - [nopkg items](nopkgs)
-- Pkginfo in Operation
+- Pkginfo in Operation:
   - [[How Munki Finds an Item from Catalogs]]
   - [[How Munki Decides What Needs To Be Installed]]
 
