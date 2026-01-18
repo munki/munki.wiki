@@ -92,7 +92,7 @@
   - [Pre-action Alerts](Pre-Action-Alerts)
   - [Precaching Items](Precache)
   - Scripts in pkginfo:
-    - [Installcheck Script]
+    - [Installcheck Script](How-Munki-Decides-What-Needs-To-Be-Installed#install-check-script)
     - [Pre- and Postinstall Scripts](Pre-and-Postinstall-Scripts)
     - [[Version-Script]]
 - Installer type details:
