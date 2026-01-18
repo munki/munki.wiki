@@ -85,6 +85,7 @@
   - [[AutoRemove]]
   - [[Blocking Applications]]
   - [[ChoiceChangesXML]]
+  - [[Force Install After Date]]
   - [Installs Array](installs-array)
   - [[Pre And Postinstall Scripts|Pre and Postinstall Scripts]]
 - Installer type details:
