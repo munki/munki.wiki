@@ -81,12 +81,12 @@
 ### Pkginfo
 - [[Pkginfo Files|Pkginfo Files]]
 - [[Supported Pkginfo Keys|Supported Pkginfo Keys]]
-  - Detail on specific keys:
-    - [[AutoRemove]]
-    - [[Blocking Applications]]
-    - [[ChoiceChangesXML]]
-    - [Installs Array](installs-array)
-    - [[Pre And Postinstall Scripts|Pre and Postinstall Scripts]]
+- Detail on specific keys:
+  - [[AutoRemove]]
+  - [[Blocking Applications]]
+  - [[ChoiceChangesXML]]
+  - [Installs Array](installs-array)
+  - [[Pre And Postinstall Scripts|Pre and Postinstall Scripts]]
 - Installer type details
   - [[CopyFromDMG]]
   - [nopkg items](nopkgs)
