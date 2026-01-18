@@ -126,9 +126,6 @@
 - [[Downgrading Munki tools]]
 - [[Authorized Restarts]]
 - [[Allowing Untrusted Packages]]
-- [[About Munki's Embedded Python]]
-- [[Customizing Python for Munki]]
-- [[Configuration Profile Emulation]]
 
 ### Related tasks
 - [AutoPkg](https://github.com/autopkg/autopkg#autopkg)
@@ -167,7 +164,10 @@
 - [[macOS Ventura info]]
 - [[Pkginfo For Apple Software Updates]]
 - [[Managing Configuration Profiles]]
+- [[Configuration Profile Emulation]]
 - [softwareupdate and Configuration profile notes](softwareupdate-and-configuration-profile-notes)
+- [[About Munki's Embedded Python]]
+- [[Customizing Python for Munki]]
 - [[Modular Imaging with Munki]]
 - Microsoft Office
   - [Office 2008](Munki-And-Office-2008)
