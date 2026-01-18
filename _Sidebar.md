@@ -81,15 +81,18 @@
 ### Pkginfo
 - [[Pkginfo Files|Pkginfo Files]]
 - [[Supported Pkginfo Keys|Supported Pkginfo Keys]]
-  - [[AutoRemove]]
-  - [[Blocking Applications]]
-  - [[ChoiceChangesXML]]
-  - [Installs Array](installs-array)
-- [[Pre And Postinstall Scripts|Pre and Postinstall Scripts]]
-- [[CopyFromDMG]]
-- [nopkg items](nopkgs)
-- [[How Munki Finds an Item from Catalogs]]
-- [[How Munki Decides What Needs To Be Installed]]
+  - Detail on specific keys:
+    - [[AutoRemove]]
+    - [[Blocking Applications]]
+    - [[ChoiceChangesXML]]
+    - [Installs Array](installs-array)
+    - [[Pre And Postinstall Scripts|Pre and Postinstall Scripts]]
+- Installer type details
+  - [[CopyFromDMG]]
+  - [nopkg items](nopkgs)
+- Pkginfo in Operation
+  - [[How Munki Finds an Item from Catalogs]]
+  - [[How Munki Decides What Needs To Be Installed]]
 
 ### Common Munki operations
 - [[Installing Software]]
