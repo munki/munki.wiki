@@ -6,7 +6,7 @@ Here are some important Munki features enabled by via various pkginfo keys:
 - [Defining relationships or dependencies between items](Defining-Item-Dependencies-or-Relationships)
 - [Forcing software to install by a deadline](Force-Install-After-Date)
 - [Describing items that are installed by an installer item](Installs-Array)
-- [Localizing Strings to Support Multiple Languages](Pkginfo-Localized-Strings)
+- [Localizing strings to support multiple languages](Pkginfo-Localized-Strings)
 - [Making items available "On Demand"](On-Demand-Items)
 - [Performing actions before or after an install](Pre-and-Postinstall-Scripts)
 - [Alerting the user to important information before installing or removing an item](Pre-Action-Alerts)
