@@ -79,8 +79,8 @@
 - [[Using Munki Catalogs]]
 
 ### Pkginfo
-- [[Pkginfo Files|Pkginfo Files]]
-- [[Supported Pkginfo Keys|Supported Pkginfo Keys]]
+- [Intro to Pkginfo Files(Pkginfo-Files)
+- [[Supported Pkginfo Keys]]
 - Important pkginfo features:
   - [[AutoRemove]]
   - [[Blocking Applications]]
