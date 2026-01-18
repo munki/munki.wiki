@@ -81,11 +81,11 @@
 ### Pkginfo
 - [[Pkginfo Files|Pkginfo Files]]
 - [[Supported Pkginfo Keys|Supported Pkginfo Keys]]
+  - [[AutoRemove]]
   - [[Blocking Applications]]
   - [[ChoiceChangesXML]]
   - [Installs Array](installs-array)
 - [[Pre And Postinstall Scripts|Pre and Postinstall Scripts]]
-- [[Munki And AutoRemove]]
 - [[CopyFromDMG]]
 - [nopkg items](nopkgs)
 - [[How Munki Finds an Item from Catalogs]]
