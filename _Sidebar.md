@@ -82,6 +82,7 @@
 - [Introduction to Pkginfo Files](Pkginfo-Files)
 - [[Supported Pkginfo Keys]]
 - Important pkginfo features:
+  - [Unattended Installs or Removals of Software](Unattended-Installs-and-Removals)
   - [[AutoRemove]]
   - [[Blocking Applications]]
   - [[Defining Item Dependencies or Relationships]]
