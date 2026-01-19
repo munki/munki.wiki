@@ -1,3 +1,5 @@
+`RestartAction` is a pkginfo key that tells Munki that a logout or restart is required after the item is installed. If a user is logged in, any items with a `RestartAction` other than "None" will cause Managed Software Center to prompt for confirmation to install. If the user confirms the install (or removal), the user is logged out before the install or removal proceeds. After the install/removal session is complete, if one or more of the items were marked as requiring a restart, Munki will then restart the Mac.
+
 `makepkginfo/munkiimport` will extract the RestartAction from an Apple installer package and include it in the pkginfo, so you rarely need to manually create or specify this value.
 
 If you have an item installed by a method other than Apple pacakge, and it needs a logout or restart, you will have to specify this key manually.
