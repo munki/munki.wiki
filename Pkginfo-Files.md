@@ -204,3 +204,6 @@ You may also specify "uninstall_script" as the uninstall_method; in that case yo
 
 ### More pkginfo keys
 Learn more about pkginfo files and supported keys [here](Supported-Pkginfo-Keys).
+
+### Important Pkginfo Features
+Important features supported by or enabled by pkginfo keys can be found [here](Important-Pkginfo-Features).
