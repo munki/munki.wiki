@@ -55,7 +55,7 @@ This is a list of supported keys for pkginfo files.  See [[Pkginfo Files]] for e
 | preupgrade_alert      | dictionary       | An alert dialog to be shown to the user before an attempted upgrade. [More info](Pre-Action-Alerts)|
 | receipts              | array of dictionaries | A list of package receipts left by this item. See [Receipts](#receipts). |
 | requires              | array of strings | A list of other Munki-managed packages that are required to be installed before this item can be installed. [More info](Defining-Item-Dependencies-or-Relationships#requires) |
-| RestartAction         | string           | Possible values: `RequireShutdown`, `RequireRestart`, `RecommendRestart`, `RequireLogout`, `None`|
+| RestartAction         | string           | Possible values: `RequireShutdown`, `RequireRestart`, `RecommendRestart`, `RequireLogout`, `None`. See [[RestartAction]]. |
 | supported_architectures | array of strings | Likely values: `arm64` or `x86_64`. See [[supported_architectures]]. | 
 | suppress_bundle_relocation | boolean     | Deprecated. If true, Munki will attempt to suppress the Apple Installer feature that causes it to update applications and other bundle types that have been moved from their default location. Functional _only_ on bundle-style packages; this option has no effect on flat packages at this time.|
 | unattended_install    | boolean          | If true, Munki can attempt to install this item without notifying the current GUI user. Note: this is an optional key. Setting it to false is the same as omitting the key altogether.|
