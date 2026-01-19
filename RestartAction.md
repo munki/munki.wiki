@@ -17,6 +17,15 @@ Note that Apple packages technically can have values like "RecommendRestart" and
     <string>RequireLogout</string>
 ```
 
+> [!NOTE]
+> The name "RestartAction" and the possible keys come from Apple.  
+> `/usr/sbin/installer -query RestartAction -pkg <some.pkg>` will return one of the following:  
+>     None  
+>     RecommendRestart  
+>     RequireLogout  
+>     RequireRestart  
+>     RequireShutdown
+
 A non-existent `RestartAction` and a `RestartAction` of "None" are equivalent.
 
 If an Apple package actually requires a logout or restart, and you "override" the value in the pkginfo, the user experience will be poor: the item will be installed (possibly in the background without user notification) and then a logout or restart will be triggered. So for Apple packages, think of this key as giving a hint to Munki to:
