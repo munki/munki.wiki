@@ -13,7 +13,7 @@ See [[Supported Pkginfo Keys]] for an exhaustive list of valid pkginfo keys.
 
 ### Details
 
-pkginfo files are XML-formatted Apple Property Lists, also known as "plists".
+Munki pkginfo files are XML-formatted Apple Property Lists, also known as "plists".
 
 Here's an example pkginfo file:
 
