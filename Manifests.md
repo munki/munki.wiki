@@ -2,7 +2,7 @@ _Info about Munki manifest files_
 
 ### Introduction
 
-Format of Munki manifest files and supported keys
+Munki manifest files are XML-formatted Apple Property Lists, also known as "plists".
 
 ### Supported keys
 - [catalogs](#catalogs)
