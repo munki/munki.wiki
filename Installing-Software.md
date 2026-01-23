@@ -254,3 +254,7 @@ The "uninstall_method" is set to "remove_copied_items", which simply means Munki
 Note also that `munkiimport` in this case managed to detect the "minimum_os_version".
 
 Once the item is imported, you'd use the same techniques used for "Zoom" above to test the install and removal. In this case, there was a previous (older) version already in the repo. If Munki could install and remove that item, it's likely it can do the same with the new item, as it's using the same installation method.
+
+### More complex examples
+
+More complex examples, and examples of installing software that does _not_ come in Apple Installer package or disk image formats, are to come.
