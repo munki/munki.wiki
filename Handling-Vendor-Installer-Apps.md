@@ -15,7 +15,7 @@ I start by importing the disk image, telling Munki to copy the installer app to 
 munkiimport ~/Downloads/Maxon_ZBrush_2026.1.1_Installer.dmg -i "Maxon ZBrush 2026.1.1 Installer.app" -d /tmp
 ```
 
-### items_to_copy
+#### items_to_copy
 We can look at a portion of the resulting pkg info:
 ```xml
 	<key>items_to_copy</key>
