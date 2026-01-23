@@ -20,9 +20,86 @@ But if you manage a bunch of machines that are configured to start up at the sam
 
 Possible options might include replacing the launchd job with one of your own, or implementing a Munki preflight script that sleeps a random time.
 
-#### Replacement LaunchDaemon
+**Replacement LaunchDaemon**  
+  
+> ***This isn’t part of the official Munki 7 tools and is therefore not supported by the Munki dev team***  
+  
+**Warning:** This example only works if Munki 7 is already installed.  Running it with Munki 6 will damage the “com.googlecode.munki.managedsoftwareupdate-check” LaunchDaemon. This prevents Munki clients from automatically checking for updates. To avoid this, add Munki 7 as a required item.  
+  
+One way to replace the "com.googlecode.munki.managedsoftwareupdate-check" LaunchDaemon is to create a “nopkg” item with an “install_check” and “postinstall” script.  
+You can replace the default key `StartInterval` for a `StartCalendarInterval` key with a random number.   
+The install_check script will check if the default key is used and if true it will run the “postinstall script”.  
+  
+When you update new Munki 7 updates in the second Munki run it will replace the default key `StartInterval` for a `StartCalendarInterval` key with a random number again.  
+  
+install_check script:  
+```
+#!/bin/zsh --no-rcs
 
-(Details to be added in the near future)
+#########################
+### General arguments ###
+#########################
+
+LaunchDaemonPath="/Library/LaunchDaemons/com.googlecode.munki.managedsoftwareupdate-check.plist"
+
+###################
+### Main script ###
+###################
+
+# Validate if a random minute is set in custom LaunchDaemon
+if [[ -f "${LaunchDaemonPath}" ]]; then
+	Minute="$(/usr/bin/plutil -convert json -o - "${LaunchDaemonPath}" | /usr/bin/jq -r '.StartCalendarInterval[0].Minute // empty')"
+fi
+
+if [[ -z "${Minute}" ]]; then
+	/bin/echo "A random minute to run Munki is currently not set."
+	exit 0
+fi
+
+/bin/echo "The random minute to run Munki is currently set to "${Minute}"."
+
+# Validate if the current random minute is valid
+if ! (( "${Minute}" >= 5 && "${Minute}" <= 59 )); then
+	/bin/echo "Will be reset, as this is not between 5 and 59."
+	exit 0
+fi
+
+exit 1
+
+```
+  
+postinstall script:  
+```
+#!/bin/zsh --no-rcs
+
+#########################
+### General arguments ###
+#########################
+
+LaunchDaemonLabel="com.googlecode.munki.managedsoftwareupdate-check"
+LaunchDaemonPath="/Library/LaunchDaemons/com.googlecode.munki.managedsoftwareupdate-check.plist"
+
+###################
+### Main script ###
+###################
+
+echo "Edit Munki 7 auto launchd item for clients to run at random start times using managedsoftwareupdate --auto"
+# Create custom LaunchDaemon
+RandomMinute="$(/usr/bin/jot -r 1 5 59)"
+
+
+/usr/libexec/PlistBuddy -c "Delete :StartInterval" "$LaunchDaemonPath" 2>/dev/null
+/usr/libexec/PlistBuddy -c "Add :StartCalendarInterval array" "$LaunchDaemonPath"
+/usr/libexec/PlistBuddy -c "Add :StartCalendarInterval:0 dict" "$LaunchDaemonPath"
+/usr/libexec/PlistBuddy -c "Add :StartCalendarInterval:0:Minute integer $RandomMinute" "$LaunchDaemonPath"
+
+
+# this postinstall should run installhelper in the background, with it then waiting until
+# managedsoftwareupdate isn't running and then (re)load Munki's launchd items as needed
+
+/usr/local/munki/libexec/installhelper launchd
+
+```
 
 #### Preflight script
 
