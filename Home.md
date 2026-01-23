@@ -34,7 +34,7 @@ The primary developer tests (and uses) Munki on fairly recent releases of macOS.
 * Munki 6.3.2 or later is recommended for use on macOS 14 (Sonoma).
 * Munki 6.6.1 or later is recommended for use on macOS 15 (Sequoia).
 * Munki 6.7 or later is recommended for use on macOS 26 (Tahoe).
-* Munki 7.0 dropped support for macOS 10.13 and macOS 10.14, and is supported on macOS 10.15 - macOS 26.
+* Munki 7.0 drops support for macOS 10.13 and macOS 10.14, and is supported on macOS 10.15 - macOS 26.
 
 #### Requirements:
 
