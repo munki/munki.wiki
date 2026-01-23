@@ -68,7 +68,7 @@ rc=$?
 exit $rc
 	</string>
 ```
-In this case, the script calls the command-line tool (which was installed by the ZBrush installer), and then does a final cleanup by removing the "/Applications/Maxon ZBrush 2026" directory.
+This `uninstall_script` calls a command-line tool (which was installed by the ZBrush installer), and then does a final cleanup by removing the "/Applications/Maxon ZBrush 2026" directory.
 
 #### installs array
 When you originally import the disk image using `munkiimport`:
