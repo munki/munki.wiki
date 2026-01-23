@@ -257,4 +257,6 @@ Once the item is imported, you'd use the same techniques used for "Zoom" above t
 
 ### More complex examples
 
-More complex examples, and examples of installing software that does _not_ come in Apple Installer package or disk image formats, are to come.
+- Customizing package choices (coming soon)
+- Customizing installation via Pre and PostInstall Scripts (coming soon)
+- [Vendor Installer Applications](Handling-Vendor-Installer-Apps)
