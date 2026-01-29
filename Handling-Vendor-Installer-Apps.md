@@ -136,6 +136,8 @@ $ makepkginfo -f /Applications/Maxon\ ZBrush\ 2026/ZBrush.app
 ```
 We can then replace the installs array in the pkginfo for ZBrush 2026.1.1 with one pointing to the app at `/Applications/Maxon ZBrush 2026/ZBrush.app`.
 
+Learn more about `installs` arrays [here](installs-array).
+
 While we're at it, we might as well add the `minimum_os_version` detected here to the pkginfo. (It finds this info inside the app bundle.)
 
 #### Final pkginfo
