@@ -1,6 +1,6 @@
 ### Introduction
 
-A particularly problematic software distribution mechanism is the use of a custom installer application. Instead of providing a standard Apple installer package, some vendors provide an "Install Foo.app" application. (If you think about it, Apple has done this, too, with their applications that install macOS.) Generally these applications are designed for interactive use. A user launches the application, then interacts with it (clicking buttons, typing info) in order to install the vendor software. The user must generally be an admin, as well.
+A particularly problematic software distribution mechanism is the use of a custom installer application. Instead of providing a standard Apple installer package, some vendors provide an "Install Foo.app" application. (If you think about it, Apple has done this, too, with their applications that install macOS.) Generally these applications are designed for interactive use. A user launches the application, then interacts with it (clicking buttons, typing info) in order to install the vendor software. The user must generally be an admin (or at least know an admin's credentials), as well.
 
 Munki cannot run such an application to perform an install. (Technically, yes, Munki could _launch_ such an application, but it could not interact with it to actually perform the install.) Fortunately, at least in some cases, the vendors also provide a command-line method to invoke the application or tools within it to perform the install.
 
