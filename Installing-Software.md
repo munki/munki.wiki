@@ -112,7 +112,7 @@ Once the item is imported into Munki, you can test the install. For a test machi
     <string>Zoom</string>
 </array>
 ```
-You could then run `managedsoftwareupdate` or Managed Software Center.app on the test machine and verify that Zoom installs (and optionally _uninstalls_ as expected).
+You could then run `managedsoftwareupdate` or Managed Software Center.app on the test machine and verify that Zoom installs (and optionally _uninstalls_) as expected.
 
 #### Disk image
 
