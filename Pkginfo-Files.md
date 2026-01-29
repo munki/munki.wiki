@@ -2,7 +2,7 @@ _Details on the format of pkginfo files_
 
 ### Introduction
 
-Much (most?) of the things Munki can do are enabled or controlled via metadata made available through the catalogs, which are in turn made from data in pkginfo files.  Pkginfo files can be generated with the [`makepkginfo`](makepkginfo) tool, though they are more commonly created as a side-effect of running [`munkiimport`](munkiimport). 
+Many of the things Munki can do when installing or removing software are enabled or controlled via metadata made available through the catalogs, which are in turn made from data in pkginfo files.  Pkginfo files can be generated with the [`makepkginfo`](makepkginfo) tool, though they are more commonly created as a side-effect of running [`munkiimport`](munkiimport). 
 
 > [!NOTE]
 > It's important to remember that Munki clients never use pkginfo files directly -- they only query catalogs.   Catalogs are constructed from pkginfo files. Therefore, any changes to pkginfo files (adding a new one, deleting one, or editing one) require rebuilding the catalogs using the `makecatalogs` tool.
