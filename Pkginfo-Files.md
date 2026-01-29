@@ -101,7 +101,7 @@ Let's tear it apart:
     <string>Server Administration Software</string>
 ```
 
-*name*, *version*, and *description* should be easy to understand.  *display_name* is an optional key, used to provide a "pretty" display name in the ManagedSoftwareUpdate app.
+`name`, `version`, and `description` should be easy to understand.  `display_name` is an optional key, used to provide a "pretty" display name in the Managed Software Center application.
 
 ##### installs array
 
@@ -135,7 +135,7 @@ Let's tear it apart:
 </array>
 ```
 
-The (optional) *installs* key is interesting.  For Apple package installer items, this must be created by the administrator. For drag-and-drop disk images, `makepkginfo`/`munkimport` can generate an `installs` array for you. It is a list of dictionaries; each dictionary item describes something that is installed by the installation package or disk image. Munki uses this information to determine installation status. More info on installs arrays is [here](installs-array).
+The (optional) `installs` key is interesting.  For Apple package installer items, this must be created by the administrator. For drag-and-drop disk images, `makepkginfo`/`munkimport` can generate an `installs` array for you. It is a list of dictionaries; each dictionary item describes something that is installed by the installation package or disk image. Munki uses this information to determine installation status. More info on installs arrays is [here](installs-array).
 
 #### receipts array
 
@@ -159,11 +159,11 @@ Back to the original catalogitem:
 </array>
 ```
 
-**receipts** is a list of packageids installed by the installer item.  The tool does its best to figure out what packageids are in a given installer item.
+`receipts` is a list of packageids installed by the installer item.  `makepkginfo` and `munkiimport` do their best to figure out what packageids are in a given installer item.
 
-**receipts** are used two ways:
-1. If there is no *installs* key, catalogcheck uses the receipts list to determine if a given item is installed or not.
-1. If the package is marked as *uninstallable* and the uninstall method is *removepackages*, this is the list of packages to remove.
+`receipts` are used two ways:
+1. If there is no `installs` key, `managedsoftwareupdate` uses the receipts list to determine if a given item is installed or not.
+1. If the package is marked as `uninstallable` and the uninstall method is "removepackages", this is the list of packages to remove.
 
 Returning to the catalogitem:
 
@@ -174,7 +174,7 @@ Returning to the catalogitem:
 
 When `managedsoftwareupdate` is looking for valid items to install, it checks the OS version of the current machine against this key. installitems that require a later OS version than the OS on the current machine are skipped.  Note this can cause errors in the log if a manifest refers to "MyGreatApp" for a machine, but all the pkginfo items for various versions of "MyGreatApp" require a later version of the OS than the current machine.  `managedsoftwareupdate` will complain that it cannot find info for MyGreatApp.
 
-**maximum_os_version** can also be specified, using the same format as **minimum_os_version**.
+`maximum_os_version` can also be specified, using the same format as `minimum_os_version`.
 
 ```xml
     <key>installer_item_location</key>
@@ -194,7 +194,7 @@ This is the relative path to the installer item on the repo web server.
 </plist>
 ```
 
-These optional keys determine if Munki can attempt to uninstall this item.  Supported **uninstall_methods** include **removepackages** and a full path to an executable script that does the uninstall, for example from the catalogitem for XcodeTools:
+These optional keys determine if Munki can attempt to uninstall this item.  Supported `uninstall_method`s include "removepackages" and a full path to an executable script that does the uninstall, for example from the pkginfo for XcodeTools:
 
 ```xml
     <key>uninstallable</key>
@@ -203,7 +203,7 @@ These optional keys determine if Munki can attempt to uninstall this item.  Supp
     <string>/Developer/Library/uninstall-devtools</string>
 ```
 
-You may also specify "uninstall_script" as the uninstall_method; in that case you must supply the uninstall_script as the value of the "uninstall_script" key.
+You may also specify "uninstall_script" as the `uninstall_method`; in that case you must supply the uninstall script as the value of the `uninstall_script` key.
 
 ### More pkginfo keys
 Learn more about pkginfo files and supported keys [here](Supported-Pkginfo-Keys).
