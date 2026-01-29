@@ -38,6 +38,7 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 
 | Key | Type | Default | Description |
 | --- | -------- | ------- | ----------- |
+| AppleSoftwareUpdatesIncludeMajorOSUpdates | boolean | false | If true (and InstallAppleSoftwareUpdates is true), include Major OS updates when displaying/notifying about Apple updates. |
 | AppleSoftwareUpdatesOnly | boolean | false | If true, only install updates from an Apple Software Update server. No Munki repository is needed or used.|
 | AggressiveUpdateNotificationDays| integer | 14 | Munki 5's more aggressive update behaviors begin when one or more updates have been pending for more than 14 days by default. Set it to 0 to never trigger the aggressive behavior.|
 | InstallAppleSoftwareUpdates | boolean | false | If true, install updates from an Apple Software Update server, in addition to "regular" Munki updates.|
