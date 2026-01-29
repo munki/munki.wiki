@@ -2,7 +2,7 @@
 
 The most common task Munki is asked to perform is installing software. Munki has excellent support for two of primary ways third-party software is distributed for macOS: via Apple Installer packages, and via disk images. 
 > [!NOTE]
-> Via the App Store is yet another common distribution mechanism for software on macOS, but Munki does not support triggering installs from the App Store. See [[App Store Apps]] for some possible alternatives.)
+> Via the App Store is yet another common distribution mechanism for software on macOS, but Munki does not support triggering installs from the App Store. See [[App Store Apps]] for some possible alternatives.
 
 ### Simple examples
 
