@@ -47,6 +47,7 @@
   - [Additional update encouragement](additional-update-encouragement-in-munki-5)
   - [Aggressive update notifications](aggressive-update-notifications-in-munki-5)
   - [AggressiveUpdateNotificationDays preference](aggressiveupdatenotificationdays-preference)
+- [[Managed Software Center Logging]]
 
 ### Command-line Tools
 - [[Introduction]]
