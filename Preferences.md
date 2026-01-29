@@ -161,7 +161,6 @@ With Munki 3.1 or later you can use `sudo managedsoftwareupdate --show-config` t
 - ManagedInstallDir
 - InstallAppleSoftwareUpdates
 - AppleSoftwareUpdatesOnly
-- ShowRemovalDetail
 - InstallRequiresLogout
 - HelpURL
 
