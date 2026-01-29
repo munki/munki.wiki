@@ -1,6 +1,6 @@
 (New in Munki 7)
 
-> **NOTE:**  
+> [!NOTE]  
 > In an earlier design of Managed Software Center, icons for Software, Categories, My Items, and Updates were along the top of the window in a toolbar, and there was a sidebar in the main web view.  
 >  
 > <img width="600" alt="Managed Software Center image" src="https://github.com/user-attachments/assets/1181acdb-2942-4906-975b-e27f52b50c44" />  
