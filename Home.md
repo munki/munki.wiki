@@ -12,7 +12,8 @@ To search this wiki use the "Search or jump to..." field in the GitHub navigatio
 See [[Demonstration Setup]] for a walk-through of setting up a functional Munki client and server on a single machine; no separate web server needed. This is a quick and easy way to get started with Munki, and is a recommended starting point for people new to Munki.
 
 #### Munki Versions
-> NOTE: only the current/latest version of Munki is actively supported. This list is mostly for historical purposes. If you are running an old version of macOS not supported by the current version of Munki, use this list to find an older (but no-longer supported) version that will work with your OS.
+> [!NOTE] 
+> Only the current/latest version of Munki is actively supported. This list is mostly for historical purposes. If you are running an old version of macOS not supported by the current version of Munki, use this list to find an older (but no-longer supported) version that will work with your OS.
 
 The current version of Munki can be downloaded at https://github.com/munki/munki/releases/latest.
 
