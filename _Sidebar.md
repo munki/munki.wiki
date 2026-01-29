@@ -14,11 +14,12 @@
 
 ### Munki 7
 * [Introduction](Munki-7-Introduction)
-* [Customizing Managed Software Center's sidebar](Customizing-Managed-Software-Center-sidebar)
-* [version_script](version-script)
+* New features
+  * [Customizing Managed Software Center's sidebar](Customizing-Managed-Software-Center-sidebar)
+  * [version_script](version-script)
 * [Removed features](munki-7-removed-features)
 * [[Python removal]]
-* [[Installing Munki 6's Python]]
+  * [[Installing Munki 6's Python]]
 * [PPPC/TCC for Munki 7](PPPC-Privacy-permissions#munki-7)
 * [Middleware for Munki 7](Middleware#munki-7-notes)
 * [Logging](Munki-7-Logging)
