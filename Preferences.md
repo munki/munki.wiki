@@ -63,8 +63,8 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 | LogToSyslog | boolean | false | If true, log to syslog in addition to ManagedSoftwareUpdate.log.|
 | ManagedInstallDir | string | /Library/Managed Installs | Folder where Munki keeps its data on the client.|
 | ManifestURL | string | `<SoftwareRepoURL>`/manifests | Base URL for Munki manifests. Useful if your manifests are served from a different server than your catalogs or packages.|
-| MSUDebugLogEnabled | boolean | false | Debug logging for Managed Software Center. See [[MSC-Logging]] |
-| MSULogEnabled | boolean | false | Log user actions in the GUI. See [[MSC-Logging]] |
+| MSUDebugLogEnabled | boolean | false | Debug logging for Managed Software Center. See [[Managed Software Center Logging]] |
+| MSULogEnabled | boolean | false | Log user actions in the GUI. See [[Managed Software Center Logging]] |
 | PackageURL | string | `<SoftwareRepoURL>`/pkgs | Base URL for Munki pkgs. Useful if your packages are served from a different server than your catalogs or manifests.|
 | PackageVerificationMode | string | hash | Controls how Munki verifies the integrity of downloaded packages. Possible values are: *none*: No integrity check is performed. *hash*: Integrity check is performed if package info contains checksum information. *hash_strict*: Integrity check is performed, and fails if package info does not contain checksum information.|
 | PerformAuthRestarts | boolean | false | (New in Munki 3) If true, Munki will attempt to perform a filevault auth restart. See [[Authorized-Restarts]].|
