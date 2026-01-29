@@ -22,7 +22,8 @@ Possible options might include replacing the launchd job with one of your own, o
 
 **Replacement LaunchDaemon**  
   
-> ***This isn’t part of the official Munki 7 tools and is therefore not supported by the Munki dev team***  
+> [!NOTE]
+> This isn’t part of the official Munki 7 tools and is therefore not supported by the Munki dev team.
   
 **Warning:** This example only works if Munki 7 is already installed.  Running it with Munki 6 will damage the “com.googlecode.munki.managedsoftwareupdate-check” LaunchDaemon. This prevents Munki clients from automatically checking for updates. To avoid this, add Munki 7 as a required item.  
   
