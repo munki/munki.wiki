@@ -247,7 +247,7 @@ In this pkginfo, we see the "installer_type" is "copy_from_dmg", which means tha
 
 In this "items_to_copy" array, we can see that `munkiimport` identified a "Google Chrome.app" at the top-level of the disk image, and made the assumption that you wanted it copied to "/Applications" (these assumptions can be modified with additional options given to `munkimport`, but most of the time this is what you want with disk images).
 
-We can also see it created an "installs" array listing the application. Learn more about installs arrays [here](Supported-Pkginfo-Keys#installs).
+We can also see it created an "installs" array listing the application. Learn more about installs arrays [here](installs-array).
 
 The "uninstall_method" is set to "remove_copied_items", which simply means Munki will remove the items it copied in the "items_to_copy" array.
 
