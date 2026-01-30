@@ -10,9 +10,9 @@ These scripts can be in nearly any scripting language with an interpreter on the
 
 ### Details
 
-BBEdit, a popular text editor, is distributed as a "drag-n-drop" disk image containing the BBEdit application. But on first launch of the BBEdit application, the user is prompted for admin credentials so some command-line tools can be installed. One approach to avoid this prompt is to repackage BBEdit so that the applications and command-line tools are installed up front. But this can quickly become tedious as newer versions of BBEdit are released.
+BBEdit, a popular text editor, is distributed as a "drag-n-drop" disk image containing the BBEdit application. The application has an option to install some command-line tools. If you choose this, you are prompted for admin credentials, which your users may not have. One approach to avoid this prompt is to repackage BBEdit so that the application _and_ command-line tools are installed up front. But repackaging can quickly become tedious as newer versions of BBEdit are released.
 
-An alternative is to implement a postinstall_script that copies the command-line tools from the BBEdit bundle to their intended locations.  Here's an example of such a postinstall_script embedded into the pkginfo for BBEdit 15.5.4:
+An alternative is to implement a postinstall_script that symlinks the command-line tools from the BBEdit bundle to their intended locations.  Here's an example of such a postinstall_script embedded into the pkginfo for BBEdit 15.5.4:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
