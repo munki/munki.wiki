@@ -258,6 +258,6 @@ Once the item is imported, you'd use the same techniques used for "Zoom" above t
 
 ### More complex examples
 
-- Customizing package choices (coming soon)
+- [Customizing package choices](ChoiceChangesXML)
 - Customizing installation via Pre and PostInstall Scripts (coming soon)
 - [Vendor Installer Applications](Handling-Vendor-Installer-Apps)
