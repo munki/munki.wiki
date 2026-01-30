@@ -4,7 +4,7 @@ _Using pre and postinstall_scripts to avoid repackaging_
 
 A common reason to repackage software is to perform additional configuration tasks or install additional items. You can often avoid repackaging by creating a separate package with your changes or additions and marking that package as an update_for the original package.
 
-Another technique to avoid repackaging is to add a preinstall_script and/or a postinstall_script to the pkginfo for an item. These scripts can take care of some of the tasks you may have previously needed to resort to repackaging to implement.
+Another technique to avoid repackaging is to add a preinstall_script and/or a postinstall_script to the pkginfo for an item. These scripts can take care of some of the tasks you may have previously needed to resort to repackaging to implement. You can use pre and postinstall_scripts with Apple packages and with drag-n-drop disk images. (And in other installation scenarios as well.)
 
 These scripts can be in nearly any scripting language with an interpreter on the target systems. A "shebang line" to specify the script interpreter is mandatory. (You cannot use AppleScript "as-is", though you may be able to call some AppleScript by using `osascript`)
 
