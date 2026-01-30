@@ -205,6 +205,11 @@ Inside that Distribution file we can see
     </choice>
 ```
 
+- "installer_choice_1" is "GoogleUpdater"  
+- "installer_choice_2" is "Google Drive Intel"  
+- "installer_choice_3" is "Google Drive Arm"  
+- "installer_choice_4" is "GSuite Shortcuts"
+
 If we don't want to install the GSuite Shortcuts (for example) we'd change the `attributeSetting` to 0 for `choiceAttribute` "selected" for `choiceIdentifier` "installer_choice_4":
 
 ```xml
