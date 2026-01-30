@@ -7,7 +7,16 @@ Munki supports embedding distribution package ChoiceChangesXML information into 
 It's possible to customize (some) package installs with Apple's installer using a "ChoiceChangesXML" file.
 This is a snippet of plist-compatible XML that modifies package selection choices when installing a package. See `man installer` for more information.
 
-Munki supports embedding ChoiceChangesXML information into a pkginfo item to customize the installation of a distribution package.
+In the GUI Installer.app, you may sometimes see packages that offer customization:
+<img width="620" height="448" alt="image" src="https://github.com/user-attachments/assets/e75794e3-a974-4f35-a122-8fe3af1bf047" />
+
+Clicking the Customize... button gives you a view where you can customize which components are installed:
+
+<img width="620" height="448" alt="image" src="https://github.com/user-attachments/assets/8973bd8d-89f5-43ba-a08d-1d8424ccc2ab" />
+
+Many distribution packages can be customized even if the option is not available via the GUI. You can generate a "ChoiceChangesXML" file and provide it to the command-line installer to customize the install.
+
+Munki supports embedding this ChoiceChangesXML information into a pkginfo item to customize the package install.
 
 With `/usr/sbin/installer`, you can generate a template ChoiceChangesXML file like so:
 
