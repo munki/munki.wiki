@@ -10,87 +10,108 @@ These scripts can be in nearly any scripting language with an interpreter on the
 
 ### Details
 
-TextWrangler, a popular text editor, is distributed as a "drag-n-drop" disk image containing the TextWrangler application. But on first launch of the TextWrangler application, the user is prompted for admin credentials so some command-line tools can be installed. One approach to avoid this prompt is to repackage TextWrangler so that the applications and command-line tools are installed up front. But this can quickly become tedious as newer versions of TextWrangler are released.
+BBEdit, a popular text editor, is distributed as a "drag-n-drop" disk image containing the BBEdit application. But on first launch of the BBEdit application, the user is prompted for admin credentials so some command-line tools can be installed. One approach to avoid this prompt is to repackage BBEdit so that the applications and command-line tools are installed up front. But this can quickly become tedious as newer versions of BBEdit are released.
 
-An alternative is to implement a postinstall_script that copies the command-line tools from the TextWrangler bundle to their intended locations.  Here's an example of such a postinstall_script embedded into the pkginfo for TextWrangler 3.5.3:
+An alternative is to implement a postinstall_script that copies the command-line tools from the BBEdit bundle to their intended locations.  Here's an example of such a postinstall_script embedded into the pkginfo for BBEdit 15.5.4:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-    <key>autoremove</key>
-    <false/>
-    <key>catalogs</key>
-    <array>
-        <string>production</string>
-    </array>
-    <key>description</key>
-    <string>Free text editor from the makers of BBEdit</string>
-    <key>display_name</key>
-    <string>TextWrangler</string>
-    <key>installer_item_hash</key>
-    <string>4102747e33d6af3bfe19a1d4eaf9792d65bdf98952cefa9afcf1a008e5fda965</string>
-    <key>installer_item_location</key>
-    <string>apps/TextWrangler_3.5.3.dmg</string>
-    <key>installer_item_size</key>
-    <integer>12675</integer>
-    <key>installer_type</key>
-    <string>copy_from_dmg</string>
-    <key>installs</key>
-    <array>
-        <dict>
-            <key>CFBundleIdentifier</key>
-            <string>com.barebones.textwrangler</string>
-            <key>CFBundleName</key>
-            <string>TextWrangler</string>
-            <key>CFBundleShortVersionString</key>
-            <string>3.5.3</string>
-            <key>minosversion</key>
-            <string>10.5</string>
-            <key>path</key>
-            <string>/Applications/TextWrangler.app</string>
-            <key>type</key>
-            <string>application</string>
-        </dict>
-    </array>
-    <key>items_to_copy</key>
-    <array>
-        <dict>
-            <key>destination_path</key>
-            <string>/Applications</string>
-            <key>source_item</key>
-            <string>TextWrangler.app</string>
-        </dict>
-    </array>
-    <key>minimum_os_version</key>
-    <string>10.4.0</string>
-    <key>name</key>
-    <string>TextWrangler</string>
-    <key>postinstall_script</key>
-    <string>#!/bin/sh
+	<key>_metadata</key>
+	<dict>
+		<key>created_by</key>
+		<string>gneagle</string>
+		<key>creation_date</key>
+		<date>2026-01-30T01:48:17Z</date>
+		<key>munki_version</key>
+		<string>7.0.7.5468</string>
+		<key>os_version</key>
+		<string>26.2</string>
+	</dict>
+	<key>autoremove</key>
+	<false/>
+	<key>catalogs</key>
+	<array>
+		<string>testing</string>
+	</array>
+	<key>installer_item_hash</key>
+	<string>18c3e09d3d782fb6d343c5e552557cb32aeca56d66cd4b3ccb2aabd78f0d2eaf</string>
+	<key>installer_item_location</key>
+	<string>BBEdit_15.5.4.dmg</string>
+	<key>installer_item_size</key>
+	<integer>27376</integer>
+	<key>installer_type</key>
+	<string>copy_from_dmg</string>
+	<key>installs</key>
+	<array>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>com.barebones.bbedit</string>
+			<key>CFBundleName</key>
+			<string>BBEdit</string>
+			<key>CFBundleShortVersionString</key>
+			<string>15.5.4</string>
+			<key>CFBundleVersion</key>
+			<string>430000114</string>
+			<key>minosversion</key>
+			<string>12.0</string>
+			<key>path</key>
+			<string>/Applications/BBEdit.app</string>
+			<key>type</key>
+			<string>application</string>
+			<key>version_comparison_key</key>
+			<string>CFBundleShortVersionString</string>
+		</dict>
+	</array>
+	<key>items_to_copy</key>
+	<array>
+		<dict>
+			<key>destination_path</key>
+			<string>/Applications</string>
+			<key>source_item</key>
+			<string>BBEdit.app</string>
+		</dict>
+	</array>
+	<key>minimum_os_version</key>
+	<string>12.0</string>
+	<key>name</key>
+	<string>BBEdit</string>
+	<key>postinstall_script</key>
+	<string>#!/bin/sh
 
-mkdir -p -m 775 /usr/local/bin
-cp /Applications/TextWrangler.app/Contents/MacOS/edit /usr/local/bin/
-cp /Applications/TextWrangler.app/Contents/MacOS/twdiff /usr/local/bin/
-cp /Applications/TextWrangler.app/Contents/MacOS/twfind /usr/local/bin/
+# make sure destination directories exist
+[ -d /usr/local/bin ] || /bin/mkdir -m 775 /usr/local/bin
+[ -d /usr/local/share ] || /bin/mkdir -m 775 /usr/local/share
+[ -d /usr/local/share/man ] || /bin/mkdir -m 775 /usr/local/share/man
+[ -d /usr/local/share/man/man1 ] || /bin/mkdir -m 775 /usr/local/share/man/man1
 
-mkdir -p -m 775 /usr/local/share/man/man1
-cp /Applications/TextWrangler.app/Contents/Resources/edit.1 /usr/local/share/man/man1/
-cp /Applications/TextWrangler.app/Contents/Resources/twdiff.1 /usr/local/share/man/man1/
-cp /Applications/TextWrangler.app/Contents/Resources/twfind.1 /usr/local/share/man/man1/
+# make symlinks to binaries and manpages
+for TOOL in bbdiff bbfind bbresults; do
+    /bin/ln -sf /Applications/BBEdit.app/Contents/Helpers/$TOOL /usr/local/bin/
+    /bin/ln -sf /Applications/BBEdit.app/Contents/Resources/$TOOL.1 /usr/local/share/man/man1/
+done
 
-exit 0
-    </string>
-    <key>uninstall_method</key>
-    <string>remove_copied_items</string>
-    <key>uninstallable</key>
-    <true/>
-    <key>version</key>
-    <string>3.5.3</string>
+# have to rename the symlink for bbedit_tool
+/bin/ln -sf /Applications/BBEdit.app/Contents/Helpers/bbedit_tool /usr/local/bin/bbedit
+/bin/ln -sf /Applications/BBEdit.app/Contents/Resources/bbedit.1 /usr/local/share/man/man1/
+	</string>
+	<key>uninstall_method</key>
+	<string>remove_copied_items</string>
+	<key>uninstallable</key>
+	<true/>
+	<key>version</key>
+	<string>15.5.4</string>
 </dict>
 </plist>
 ```
+
+Most of this pkginfo was auto-generated by `munkiimport`; the `postinstall_script` was added manually.
+
+pre and postinstall scripts are run as root; the parent process is `managedsoftwareupdate`. Don't assume much about the environment.
+
+#### XML Escaping
 
 Since these scripts are embedded in XML, you must escape certain characters that are special to the XML parser.
 Specifically, the following characters and their corresponding XML entities:
@@ -100,6 +121,8 @@ Specifically, the following characters and their corresponding XML entities:
 * `>` is replaced with `&gt;`
 
 You may want to use `makepkginfo` to do the escaping for you.
+
+#### Importing a script from a text file
 
 If your pre- or postinstall_script is in a file, you can generate the embedded version of the script, complete with proper escaping, with `makepkginfo` like so:
 
@@ -113,6 +136,10 @@ Additionally, GUI editing tools like MunkiAdmin, MunkiWebAdmin, and the like don
 Failure of the preinstall_script will abort the installation attempt. 
 Failure of the postinstall_script will log errors, but the install will be considered complete.
 
-### Logging
+#### Extra credit
 
-```echo``` statements (or anything else that outputs to stdout) will be logged to ```/Library/Managed Installs/Logs/ManagedSoftwareUpdate.log```
+You might also want to implement a `postuninstall_script` to remove the command-line symlinks if BBEdit is uninstalled. That's an exercise left to the reader.
+
+#### Logging
+
+```echo``` statements (or anything else that outputs to stdout) will be logged to Munki's log (Default location is ```/Library/Managed Installs/Logs/ManagedSoftwareUpdate.log```).
