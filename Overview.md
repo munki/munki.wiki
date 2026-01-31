@@ -29,7 +29,7 @@ Most of the data munki needs to function is stored on a web server. Munki uses t
 
 **Manifests**: A manifest is essentially a list of what software should be installed on or removed from a given machine. You could have a different manifest for every machine, or one manifest for all of your machines. Manifests can include the contents of other manifests, allowing you to group software for easy addition to client manifests. For example, you could create a manifest listing all of the software every machine in your organization must have. The manifest for a client could then include the common-software manifest, and additionally have software unique to that client. Learn more about manifests [here](Manifests).
 
-Manifests and catalogs are stored on the web server as standard Apple plist files in text format. pkginfo files are also plist-formatted files. If you've administered macOS machines, you've almost certainly encountered plist files. They are a well-understood way to store structured data in a text format.
+Manifests and catalogs are stored on the web server as standard Apple plist files in XML (text) format. pkginfo files are also plist-formatted files. If you've administered macOS machines, you've almost certainly encountered plist files. They are a well-understood way to store structured data in a text format.
 
 ### Munki Behaviors
 
