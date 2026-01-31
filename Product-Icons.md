@@ -13,11 +13,11 @@ Product artwork is typically stored in an "icons" directory in your Munki repo. 
 
 `managedsoftwareupdate` attempts to download product artwork for all optional items and any managed_installs or removals that are currently applicable.
 
-When looking for product artwork, `managedsoftwareupdate` checks for an 'icon_name" key in the item's pkginfo. If this exists and has a file extension, the filename is requested. Otherwise, ".png" is appended to the name to be requested. If the pkginfo does *not* have an  'icon_name" key, the pkginfo "name" key plus ".png" will be requested.
+When looking for product artwork, `managedsoftwareupdate` checks for an `icon_name` key in the item's pkginfo. If this exists and has a file extension, the filename is requested. Otherwise, ".png" is appended to the name to be requested. If the pkginfo does *not* have an  `icon_name` key, the pkginfo `name` key plus ".png" will be requested.
 
 **Example:**
 
-For a pkginfo item with the name "Firefox" that has no "icon_name" defined, `managedsoftwareupdate` might request "http://munki/repo/icons/Firefox.png" (Exact URL depends on Munki's SoftwareRepoURL and **IconURL** preferences.)
+For a pkginfo item with the `name` "Firefox" that has no `icon_name` defined, `managedsoftwareupdate` might request "http://munki/repo/icons/Firefox.png" (Exact URL depends on Munki's SoftwareRepoURL and **IconURL** preferences.)
 
 If for some reason you wish to store your icons under an alternative URL, you can set Munki's **IconURL** to your desired base URL. This follows the pattern of ManifestURL, CatalogURL and PackageURL as alternate base URLs.
 
