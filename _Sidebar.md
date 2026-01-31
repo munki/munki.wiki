@@ -140,7 +140,6 @@
 ### More
 - [[Troubleshooting]]
 - [[Professional Support]]
-- [[Known Issues and Workarounds]]
 - [[Building Munki packages]]
 - [[Munki packages and restarts]]
 - [[Signing Munki]]
