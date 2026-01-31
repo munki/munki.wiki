@@ -2,11 +2,11 @@ _Introduction to Managed Software Center_
 
 ### Introduction
 
-Managed Software Center was introduced in Munki 2.
+Managed Software Center is the primary user-facing component of Munki.
 
 It features a customizable, App Store-like user interface.
 
-Optional installs are front-and-center. Instead of being buried in a hard-to-notice list, they are now the first thing your users see when launching Managed Software Center. Take user empowerment and self-service to the next level by making more items available for self-install.
+Managed Software Center can notify users of pending updates, and you can also make optional items available for self-install without needing to give the user admin rights.
 
 ![](https://github.com/munki/munki/wiki/images/managed_software_center.png)
 
