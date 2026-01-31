@@ -2,7 +2,7 @@ _Documentation on munki:// links_
 
 ### Details
 
-Managed Software Center supports a custom protocol: munki://
+Managed Software Center supports a custom protocol: `munki://`
 
 You can use this to link to specific pages and items within Managed Software Center, perhaps from an internal documentation page.
 
