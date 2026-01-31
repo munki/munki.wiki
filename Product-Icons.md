@@ -29,7 +29,7 @@ There is a tool available to assist with the process of generating product icons
 
 `/usr/local/munki/iconimporter /path/to/repo_root`
 
-...will find the latest versions of every item in your Munki repo and attempt to extract application icons from each item, convert the icons to png files and save them under `repo_root/icons` as `name.png`, where 'name' is the value of the name key in the relevant pkginfo.
+...will find the latest versions of every item in your Munki repo and attempt to extract application icons from each item, convert the icons to png files and save them under `repo_root/icons` as `name.png`, where 'name' is the value of the `name` key in the relevant pkginfo.
 
 Some packages will contain multiple application icons. In this case, `iconimporter` extracts them all, saving them as `name_1.png`, `name_2.png`, `name_3.png`. It's up to you to look at the icons, rename the one you want to use, and delete the remainder.
 
