@@ -1,8 +1,9 @@
 ## Signed Munki
 
-In some workflows it's helpful or even required to have signed packages. The official Munki packages are not signed.
+In some workflows it's helpful or even required to have signed packages. If you build your own packages from source, you might need to sign them.
 
-Mac Admins Open Source provides signed releases of Munki for each official release: https://github.com/macadmins/munki-builds/releases
+> [!NOTE]
+> Prior to the release of Munki 7, the packages available at https://github.com/munki/munki/releases were not signed. Signed packages for most Munki 6 releases were available at https://github.com/macadmins/munki-builds/releases. Munki 7 releases at https://github.com/munki/munki/releases _are_ signed.
 
 ### Signing Munki Packages 
 
@@ -10,12 +11,12 @@ If you would like to sign packages with your own certificate, you need to get a 
 You can then use that signing identity, together with the `productsign` tool, to sign the munkitools package:
 
 ```
-% productsign --sign "Developer ID Installer: Some Developer (12ABCDE3FG)" ~/Downloads/munkitools-3.2.0.3476.pkg ~/Downloads/munkitools_signed-3.2.0.3476.pkg 
+% productsign --sign "Developer ID Installer: Some Developer (12ABCDE3FG)" ~/Desktop/munkitools-3.2.0.3476.pkg ~/Desktop/munkitools_signed-3.2.0.3476.pkg 
 productsign: using timestamp authority for signature
 productsign: signing product with identity "Developer ID Installer: Some Developer (12ABCDE3FG)" from keychain /Users/sdeveloper/Library/Keychains/login.keychain-db
 productsign: adding certificate "Developer ID Certification Authority"
 productsign: adding certificate "Apple Root CA"
-productsign: Wrote signed product archive to /Users/sdeveloper/Downloads/munkitools_signed-3.2.0.3476.pkg
+productsign: Wrote signed product archive to /Users/sdeveloper/Desktop/munkitools_signed-3.2.0.3476.pkg
 ```
 
 Some information about Apple Developer IDs can be found here:  
