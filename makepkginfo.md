@@ -2,26 +2,22 @@ _Tool for making pkginfo files_
 
 ### Introduction
 
-Well-crafted pkginfo files are the key to munki's functionality. Creating these by hand is tedious and error-prone. The makepkginfo tool can help.
+Well-crafted pkginfo files are the key to munki's functionality. Creating these by hand is tedious and error-prone. The `makepkginfo` tool can help.
 
+> [!NOTE]
+> The `munkiimport` tool also generates pkginfo files, and uploads those and the installer items to your Munki repo. You may find that you use `makepkginfo` only rarely.
 
 ### Details
 
 Tool: makepkginfo
 
 Creates a managed install pkginfo plist given an Installer item:
-a .pkg, a .mpkg, a .mobileconfig profile, or a .dmg containing a .pkg or .mpkg at the root of the mounted disk image.
+a .pkg, a .mpkg, or a .dmg containing a .pkg or .mpkg at the root of the mounted disk image.
 
-makepkginfo now also supports a few other dmg types:
-  1. Drag-and-drop application dmgs
-  1. Adobe CS4 Update installer dmgs
-  1. DMGs containing Adobe CS4 Deployment Toolkit packages and install files
-  1. (Adobe CS5/CS6/CC products are also supported, but generally must be repackaged with AAMEE or CCP. See [[Munki And Adobe CS5]], [[Munki And Adobe CS6]] and other wiki documentation for more info.)
+`makepkginfo` also supports drag-and-drop application disk images.
 
 You may also pass items that are installed by the package using the '-f' flag. 
-These are added to the 'installs' key of the catalog item plist and are used when 
-processing the catalog to check if the package needs to be installed or 
-reinstalled.
+These are added to the 'installs' key of the catalog item plist and are used when processing the catalog to check if the package needs to be installed or reinstalled.
 
 You can leave off the installer item, and just pass "-f" items to build a list of items to add to an existing pkginfo file.
 
