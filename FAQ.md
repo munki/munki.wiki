@@ -203,7 +203,7 @@ See [[How Munki Decides What Needs To Be Installed|How-Munki-Decides-What-Needs-
 
 **A**: Ensure `/Users/Shared` exists and is writable by all users. (This is the default, but some admins/orgs have removed that directory or changed its permissions for various reasons.) The default is owner: `root`, group: `wheel`, and mode `drwxrwxrwt`.
 
-#### On macOS 14 or later, Munki sometimes fails to complete installations or modify certain files, and there are messages about "Operation not permitted". What's happening?
+#### Q: On macOS 14 or later, Munki sometimes fails to complete installations or modify certain files, and there are messages about "Operation not permitted". What's happening?
 
 **A**: Starting with macOS Ventura, Munki may need PPPC/TCC privacy permissions to modify some files and update some applications.  
 To grant Munki the needed permissions deploy a [PPPC configuration profile](PPPC-Privacy-permissions) via MDM.
