@@ -2,9 +2,9 @@
 A nopkg is a pkginfo item that isn't associated with a .pkg or .dmg "installer." Typically nopkgs will have an `installcheck_script` to see if the item is "installed" or not, and then will run a `postinstall_script` if the item is not "installed."
 
 ## How does a nopkg differ from a payload-free .pkg?
-A payload-free .pkg will leave a receipt (as a normal .pkg would, too) indicating it ran/installed, and it can be deployed via methods other than Munki. So if you can see yourself running a script once and/or using it in non-Munki contexts, you may want to use a payload-free .pkg.
+A payload-free .pkg may leave a receipt (as a normal .pkg would, too) indicating it ran/installed, and it can be deployed via methods other than Munki. So if you can see yourself running a script once and/or using it in non-Munki contexts, you may want to use a payload-free .pkg.
 
-A nopkg, with every Munki run on the client, will keep checking to see if the "installed" state has changed and then will run the script again if necessary.
+A nopkg item, with every Munki run on the client, will keep checking to see if the "installed" state has changed and then will run the script again if necessary.
 
 ## How do you make a nopkg?
 One way to make one is to create an `installcheck_script`, a `postinstall_script`, and an `uninstall_script`, save them all to files, and then run this command:
