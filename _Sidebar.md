@@ -5,7 +5,7 @@
 ### Introduction
 * [Getting Started](Home)
 * [[Overview]]
-* [[Discussion Group]]
+* [[Discussion Groups]]
 * [[Demonstration Setup]]
 * [[Glossary]]
 * [Frequently Asked Questions](FAQ)
