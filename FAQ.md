@@ -205,8 +205,7 @@ See [[How Munki Decides What Needs To Be Installed|How-Munki-Decides-What-Needs-
 
 #### Q: On macOS 14 or later, Munki sometimes fails to complete installations or modify certain files, and there are messages about "Operation not permitted". What's happening?
 
-**A**: Starting with macOS Ventura, Munki may need PPPC/TCC privacy permissions to modify some files and update some applications.  
-To grant Munki the needed permissions deploy a [PPPC configuration profile](PPPC-Privacy-permissions) via MDM.
+**A**: Starting with macOS Ventura, Munki may need PPPC/TCC privacy permissions to modify some files and update some applications. To grant Munki the needed permissions deploy a [PPPC configuration profile](PPPC-Privacy-permissions) via MDM.
 
 ---
 
