@@ -1,5 +1,5 @@
 # What is a nopkg?
-A nopkg is a pkginfo item that isn't associated with a .pkg, .dmg, or .mobileconfig "installer." Typically nopkgs will have an installcheck_script to see if the item is "installed" or not, and then will run a postinstall_script if the item is not "installed."
+A nopkg is a pkginfo item that isn't associated with a .pkg or .dmg "installer." Typically nopkgs will have an `installcheck_script` to see if the item is "installed" or not, and then will run a `postinstall_script` if the item is not "installed."
 
 # How does a nopkg differ from a payload-free .pkg?
 A payload-free .pkg will leave a receipt (as a normal .pkg would, too) indicating it ran/installed, and it can be deployed via methods other than Munki. So if you can see yourself running a script once and/or using it in non-Munki contexts, you may want to use a payload-free .pkg.
