@@ -39,12 +39,12 @@ By default, when installed and configured, the `managedsoftwareupdate` process r
 
 If there is no user logged in, by default, Munki proceeds to install or remove the required software without asking. It displays a status window over the loginwindow, effectively preventing users from logging in until the updates are complete. If any of the updates require a restart, Munki will restart the machine at the end of its session.
 
-If there is a user logged in, Munki will launch Managed Software Center to notify the user of available updates. (Munki won't notify the user of the same updates more than once a day, however.) The user is then in control - he or she can elect to perform the updates right away, or defer them until later.
+If there is a user logged in, Munki will notify the user of available updates. (Munki won't notify the user of the same updates more than once a day, however.) The user is then in control - he or she can elect to perform the updates right away, or defer them until later. Learn more about update notification [here](update-notifications-overview).
 
 If the user chooses to perform the updates, there are a couple of possibilities. If any of the updates require a logout or restart, the only choice available will be to logout and update. If none of the updates require a logout or restart, the user can install the updates immediately.
 
 Administrators can customize these behaviors, configuring Munki to never bother the user with available updates (therefore waiting to install all updates when no user is logged in), or the inverse - telling Munki to never automatically install software when at the loginwindow, and instead always requiring user consent for all updates.
 
-Administrators can also mark some updates as safe to install without user confirmation; these usually include a list of "blocking_applications" so that Munki won't try to automatically update software that is in use. See [here](https://github.com/munki/munki/wiki/Pkginfo-Files#unattended-installs-and-uninstalls) for additional information on Munki's support for unattended installs and removals.
+Administrators can also mark some updates as safe to install without user confirmation; these usually include a list of "blocking_applications" so that Munki won't try to automatically update software that is in use. See [here](Unattended-Installs-and-Removals) for additional information on Munki's support for unattended installs and removals.
 
-It's sometimes necessary for Munki to be more aggressive: there may be reasons that a given piece of software or an update must be installed by some deadline. See [here](https://github.com/munki/munki/wiki/Pkginfo-Files#force-install-after-date) for more information about Munki's ability to "force" some installs.
+It's sometimes necessary for Munki to be more aggressive: there may be reasons that a given piece of software or an update must be installed by some deadline. See [here](Force-Install-After-Date) for more information about Munki's ability to "force" some installs.
