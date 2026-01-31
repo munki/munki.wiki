@@ -39,7 +39,7 @@ Some packages will contain multiple application icons. In this case, `iconimport
 
 #### munkiimport
 
-`munkiimport` will now offer to attempt to extract an icon for items that don't already have an icon in the repo:
+`munkiimport` will offer to attempt to extract an icon for items that don't already have an icon in the repo:
 
     % munkiimport GoogleChrome.dmg
     This item is similar to an existing item in the repo:
