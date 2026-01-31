@@ -1,5 +1,3 @@
-### Introduction
-
 Managed Software Center is the primary user-facing component of Munki.
 
 It features a customizable, App Store-like user interface.
