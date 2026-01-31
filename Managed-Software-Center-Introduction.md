@@ -1,5 +1,3 @@
-_Introduction to Managed Software Center_
-
 ### Introduction
 
 Managed Software Center is the primary user-facing component of Munki.
