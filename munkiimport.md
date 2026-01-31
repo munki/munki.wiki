@@ -2,7 +2,7 @@ _Tool for importing packages into your Munki repository_
 
 ### Introduction
 
-`munkiimport` is a command-line-based assistant for importing pkgs, disk images and apps into your Munki repo. It creates a pkginfo file for the installer item, wraps the pkg or app into a disk image if needed, and uploads the disk image or flat package to the repo, optionally under a subdirectory of your choosing. If the pkg/dmg upload is successful, `munkiimport` then uploads the pkginfo and opens it in your preferred editor.
+`munkiimport` is a command-line-based assistant for importing pkgs, disk images and apps into your Munki repo. It creates a pkginfo file for the installer item, wraps the pkg or app into a disk image if needed, and uploads the disk image or flat package to the repo, optionally under a subdirectory of your choosing. If the pkg/dmg upload is successful, `munkiimport` then uploads the pkginfo (optionally allowing you to first edit it).
 
 ### Details
 
@@ -95,7 +95,7 @@ Copied Skype-8.33.0.41.dmg to pkgs/apps/Skype/Skype-8.33.0.41-8.33.dmg.
 Notice that because `8.33` was provided to `munkiimport`, the filename becomes `Skype-8.33.0.41-8.33.dmg` with `8.33` appended.
 
 ### Importing with Drag-n-Drop Options
-By default, if you run `munkiimport` on a .dmg that contains a single .app bundle that should be dragged and dropped to the /Applications folder or a single .pkg that should be installed, `munkiimport` will create a pkginfo for, respectively, copying the .app to the /Applications folder and creating an appropriate installs array for the bundle, or installing the .pkg.
+By default, if you run `munkiimport` on a .dmg that contains a single .app bundle that should be dragged and dropped to the /Applications folder or a single .pkg that should be installed, `munkiimport` will create a pkginfo for copying the .app to the /Applications folder and will create an appropriate `installs` array for the bundle.
 
 But there may be other special cases, which you can address with some additional command options.
 
@@ -103,7 +103,7 @@ But there may be other special cases, which you can address with some additional
 If, instead of a single .app bundle or a single .pkg, you have a .dmg with a single folder you want copied to the /Applications folder (or even another folder), you can add the `--itemname` and `--destinationpath` options.
 
 ```
-munkiimport --itemname ArKaos\ GrandVJ\ 2.6.2 --destinationpath /Applications Downloads/ArKaos_GrandVJ_2_6_2.dmg
+munkiimport --itemname ArKaos\ GrandVJ\ 2.6.2 --destinationpath /Applications ~/Downloads/ArKaos_GrandVJ_2_6_2.dmg
 ```
 
 ### Importing without Interactive Prompts
@@ -126,7 +126,7 @@ makecatalogs
 By default the pkginfo file is opened with the defined pkginfo editor. If you wish to avoid this you can set the pkginfo editor to an empty string (or delete the preference from com.googlecode.munki.munkiimport). If this preference is empty or undefined the pkginfo is not opened in an editor.
 
 #### Preferences
-Preferences set by `--configure` are stored in the OS X preferences domain "com.googlecode.munki.munkiimport", which is stored for the current user account in `~/Library/Preferences/com.googlecode.munki.munkiimport.plist`
+Preferences set by `--configure` are stored in the macOS preferences domain "com.googlecode.munki.munkiimport", which is stored for the current user account in `~/Library/Preferences/com.googlecode.munki.munkiimport.plist`
 
 #### Example Repo URLs:
 
