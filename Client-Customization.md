@@ -111,7 +111,8 @@ Notice the special links for the second and third images. These are URLs interna
 
 #### sidebar_template.html example
 
-> **NOTE:** An older version of Managed Software Center displayed a sidebar of links on the right side of the window. In the current version of Managed Software Center, these links are now displayed in a strip below the banner images. The html template continues to be called "sidebar_template.html" so as not to break existing deployments.
+> [!NOTE]
+> An older version of Managed Software Center displayed a sidebar of links on the right side of the window. In the current version of Managed Software Center, these links are now displayed in a strip below the banner images. The html template continues to be called "sidebar_template.html" so as not to break existing deployments.
 
 Here's an example of a customized sidebar_template.html showing some of the possibilities:
 
