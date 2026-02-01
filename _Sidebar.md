@@ -160,6 +160,8 @@
 - [[Munki 4 Information]]
 - [[macOS Monterey Info]]
 - [[macOS Ventura info]]
+- [make_munki_mpkg.sh](Compiling-from-source-with-make_munki_mpkg.sh)
+- [make_munki_mpkg_from_git.sh](Compiling-from-source-with-make_munki_mpkg_from_git.sh)
 - [[Munki packages and restarts]]
 - [[Pkginfo For Apple Software Updates]]
 - [[Managing Configuration Profiles]]
