@@ -1,3 +1,6 @@
+> [!NOTE]
+> This script is useful only with Munki 6.7 and earlier.
+
 [make_munki_mpkg.sh](https://github.com/munki/munki/blob/main/code/tools/make_munki_mpkg.sh) is a script included in `/munki/code/tools/` to compile Munki from source.
 
 When running `make_munki_mpkg.sh`, a number of flags are available for different options.
