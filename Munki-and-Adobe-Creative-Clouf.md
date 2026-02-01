@@ -4,44 +4,32 @@ Info on installing and removing Adobe Creative Cloud products with Munki.
 
 # Process
 
-Munki can install Adobe CC deployment packages generated with Adobe's Creative Cloud Packager tool. The workflow is similar to that for CS5 and CS6 applications packaged with AAMEE.
+Munki can install Adobe Creative Cloud deployment packages generated with Adobe's Admin Console.
 
 ## Overview:
 
-1. Use Adobe's [Creative Cloud Packager](https://helpx.adobe.com/creative-cloud/packager.html) to package your Adobe CC product.
-2. Import the Creative Cloud Packager's Install package and the Uninstall package for each product.
-
+1. Use Adobe's Admin Console to create a deployment package for your Adobe Creative Cloud product.
+2. Import the installation package and (optionally) the uninstall package for each product.
 3. Make specific changes to some pkginfo files to accommodate problematic Adobe package behavior.
 
 ## Importing into Munki:
-
-As of March 2015, Adobe Creative Cloud Packager lists 23 separate products.  You can use Creative Cloud Packager to create an installer package for each separate product, or any groups of products. If you plan to include updates in the main packages, you should first read the [note on including updates in the main CCP install packages](https://github.com/munki/munki/wiki/Munki-And-Adobe-CC#note-on-including-updates-in-the-main-ccp-install-packages) in the aamporter section towards the bottom.
 
 You can import a specific package into Munki using `munkiimport`:
 ```
 munkiimport /path/to/Build/AdobeCCProduct_Install.pkg --uninstallpkg /path/to/Build/AdobeCCProduct_Uninstall.pkg
 ```  
-However, this will be quite tedious to do 23 times.  Thankfully, [Tim Sutton](https://github.com/timsutton) wrote a helpful script to automate importing the packages into Munki:
-[https://github.com/timsutton/aamporter/blob/master/scripts/munkiimport_cc_installers.py](https://github.com/timsutton/aamporter/blob/master/scripts/munkiimport_cc_installers.py)  
-
-You can make any organization-specific changes by editing [lines 41-44](https://github.com/timsutton/aamporter/blob/master/scripts/munkiimport_cc_installers.py#L41-L44) in the script to set your preferred location, category, and developer.
-
-Execute the script on your CC Packages directory:
-```
-./munkiimport_cc_installers.py /path/to/CCPackages
-```
 
 ## Fixing Broken Packages
 
-**note: several of these issues were fixed with the release of Creative Cloud 2015.**
+> [!Note]
+> Issues listed below were found in the past. They may or may not be present in the current Creative Cloud packages.
+> The issues remain listed so give you an idea of what to look for and how to deal with it.
 
-*Test Test Test*
-
-Using `munkiimport` above with the correct `--uninstallpkg` switch will produce a working Munki install (and removal) for most of the products.  However, some of the Creative Cloud packages don't contain useful information inside that can generate a sane version number, and some of them don't generate the typical Adobe installs key, due to the way Creative Cloud Packager packages them.  
+Using `munkiimport` above with the correct `--uninstallpkg` switch will produce a working Munki install (and removal) for most of the products.  However, some of the Creative Cloud packages don't contain useful information inside that can generate a sane version number, and most of them don't generate a useful `installs` array, due to the way the Creative Cloud Admin Console packages them.  
 
 Specifically, [Adobe Acrobat Pro DC](https://creative.adobe.com/products/acrobat), [Edge Code](https://creative.adobe.com/products/code), [Edge Reflow](https://creative.adobe.com/products/reflow), [GamingSDK](https://creative.adobe.com/products/gaming-sdk), [Lightroom 5](http://www.adobe.com/products/photoshop-lightroom.html), and [Scout](https://creative.adobe.com/products/scout) do not generate useful data about their install, which will cause Munki to [loop these installs endlessly](https://github.com/munki/munki/wiki/FAQ#q-munki-successfully-installed-some-software-but-now-each-time-munki-runs-it-wants-to-install-the-software-again-why-is-this).  They also don't provide useful version numbers - munkiimport will automatically pick "1.0.0.0 - Please edit me!" because it can't find a better option.
 
-Thus, these products need installs arrays.  These examples below may vary as version numbers are updated, but the process will generally be the same.
+Thus, these products need `installs` arrays.  These examples below may vary as version numbers are updated, but the process will generally be the same.
 
 **Acrobat Pro DC:**  
 Acrobat Pro DC installs two applications, "Adobe Acrobat.app" and "Acrobat Distiller.app" (and a shortcut to its uninstaller, contained inside the "Adobe Acrobat.app").  Use `makepkginfo -f /Applications/Adobe\ Acrobat\ DC/Adobe\ Acrobat.app -f /Applications/Adobe\ Acrobat\ DC/Acrobat\ Distiller.app` to generate an installs array and useful version number:
@@ -93,8 +81,10 @@ Notice that Adobe did something stupid, which is to put a series of extraneous s
 
 At least now there's a useful version number (in this case "15.007.20033"), which can replace the "1.0.0.0 - please edit me!" version that munkiimport tried to guess.
 
-**note: Creative Cloud Packager has now fixed Uninstalls for Acrobat DC since v17.0**
-Despite Creative Cloud Packager helpfully providing an uninstaller package, it doesn't actually function properly - it won't actually remove Acrobat Acrobat Pro DC.  However, Acrobat DC does install a number of receipts which list all of the files it brings along for the ride (all 10696 of them!).  You can see this using `pkgutil --pkgs | grep -i com.adobe.acrobat`.  These receipts can be put into a receipts array, which can be used for the "removepackages" uninstall method:
+> [!Note] 
+> Creative Cloud Packager (the tool preceding the Admin Console) fixed Uninstalls for Acrobat DC since v17.0
+
+For Acrobat DC prior to v17, despite Creative Cloud Packager helpfully providing an uninstaller package, it doesn't actually function properly - it won't actually remove Acrobat Acrobat Pro DC.  However, Acrobat DC does install a number of receipts which list all of the files it brings along for the ride (all 10696 of them!).  You can see this using `pkgutil --pkgs | grep -i com.adobe.acrobat`.  These receipts can be put into a receipts array, which can be used for the "removepackages" uninstall method:
 ```
 	<key>receipts</key>
 	<array>
@@ -135,7 +125,7 @@ Despite Creative Cloud Packager helpfully providing an uninstaller package, it d
 	<true/>
 ```
 
-Since an installs array is present, the receipts won't be used to determine if the program is installed - but can be used to remove it on demand.
+Since an `installs` array is present, the receipts won't be used to determine if the program is installed - but can be used to remove it on demand.
 
 Acrobat DC also installs a linkCreation.dotm template into the Office 2011 Startup directory for Word. So Microsoft Word should be in the blocking applications:
 ```
@@ -310,13 +300,11 @@ Again, the uninstaller package won't do the right thing, so an **uninstall_scrip
 
 ## Updating Adobe CC Products
 
-Adobe CC is in the middle of transition of their installer tools, and so the methods available to add updates to Munki depend on exactly which applications and versions. [aamporter](https://github.com/timsutton/aamporter) was a convenient additional tool for automatically adding Adobe's "patch" installers but is of little relevance in early 2017, with most applications having been moved over to the newer installer tools. The old aamporter content in this wiki is preserved in the "2015 and earlier" section below, but if one is packaging current (as of 2017) applications, only a few applications still using the legacy "RIBS" installer remain (Lightroom 2015 being one).
-
-### 2015.5 and later
+### CC 2015.5 and later
 
 All CC 2017 releases and the 2015 ".5" releases from June 2016 ship using a new installer technology known by Adobe as HyperDrive. This supports completely self-contained "update" installers which, to use Adobe's description, can be ["installed without a base version."](https://helpx.adobe.com/enterprise/kb/apps-deployed-without-base-versions.html)
 
-To add these updates, package new versions using CCP and add them as previous versions were added. Any related updates like Camera Raw may be either included in the new packages or added separately as their own Munki items using `update_for` relationships.
+To add these updates, package new versions using the Admin Console and import them the same way as previous versions. Any related updates like Camera Raw may be either included in the new packages or added separately as their own Munki items using `update_for` relationships.
 
 ### 2015 and earlier
 
