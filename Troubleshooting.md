@@ -27,7 +27,7 @@ https://github.com/munki/munki/wiki/Managed-Software-Center-Logging
 
 When installing Apple Installer packages, Munki calls the command-line `/usr/sbin/installer` tool. That tool logs to /var/log/install.log.
 
-Munki can be configured to check for and install Apple software updates; in that case it calls `/usr/sbin/softwareupdate`. Apple's `softwareupdate` tool also logs to /var/log/install.log.
+Munki can be configured to check for and install Apple software updates; in that case it calls `/usr/sbin/softwareupdate`. Apple's `softwareupdate` tool also logs to `/var/log/install.log`.
 
 #### Server troubleshooting
 
@@ -42,4 +42,4 @@ http://(yourmunkiserver)/repo/catalogs/testing
 ```
 
 #### Still stuck?
-Ask for help here: http://groups.google.com/group/munki-discuss
+Ask for help here: http://groups.google.com/group/munki-discuss or in the #munki channel in MacAdmins Slack. Join here: https://macadmins.org/
