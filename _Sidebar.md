@@ -148,12 +148,12 @@
 
 ### Product-specific notes
 - [[App Store Apps]]
-- [Adobe Creative Cloud](Munki-And-Adobe-CC)
+- [Adobe Creative Cloud](Munki-And-Adobe-Creative-Cloud)
+- [Cortex XDR](Cortex-XDR)
 - [[GarageBand]]
 - [[Rosetta2]]
 - [[Xcode]]
 - [[Updating Munki Tools]]
-- [Cortex XDR](Cortex-XDR)
 
 ### Legacy Documentation
 - [[Munki 3 Information]]
