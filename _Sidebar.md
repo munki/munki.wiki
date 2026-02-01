@@ -175,7 +175,6 @@
   - [Office 2011 updates](Munki-And-Office-2011-Updates)
   - [Office 2016](Munki-And-Office-2016)
 - Adobe Products
-  - [[Adobe Reader]]
   - [[Adobe Flash Player]]
   - [Acrobat 9 Pro](Munki-And-Acrobat-9-Pro)
   - [CS3](Munki-And-Adobe-CS3)
