@@ -143,7 +143,6 @@
 - [[Building Munki packages]]
 - [[Signing Munki]]
 - [[Removing Munki]]
-- [[Munki Configuration Script]]
 - [[Who's Using Munki]]
 - [[More Links And Tools]]
 
@@ -170,6 +169,7 @@
 - [[Customizing Python for Munki]]
 - [[Modular Imaging with Munki]]
 - [[Report Broken Client]]
+- [[Munki Configuration Script]]
 - Microsoft Office
   - [Office 2008](Munki-And-Office-2008)
   - [Office 2011 updates](Munki-And-Office-2011-Updates)
