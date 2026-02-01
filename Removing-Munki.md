@@ -4,8 +4,6 @@ While an uninstaller is not provided as a package, you can use the commands belo
 
     sudo /bin/launchctl unload /Library/LaunchDaemons/com.googlecode.munki.*
  
-    # uncomment the following line to remove the app path for pre-Munki 2(!), released late 2014
-    # sudo /bin/rm -rf "/Applications/Utilities/Managed Software Update.app"
     sudo /bin/rm -rf "/Applications/Managed Software Center.app"
     
     sudo /bin/rm -f /Library/LaunchDaemons/com.googlecode.munki.*
@@ -21,6 +19,8 @@ While an uninstaller is not provided as a package, you can use the commands belo
     sudo /usr/sbin/pkgutil --forget com.googlecode.munki.launchd
     sudo /usr/sbin/pkgutil --forget com.googlecode.munki.app_usage
     sudo /usr/sbin/pkgutil --forget com.googlecode.munki.python
+    sudo /usr/sbin/pkgutil --forget com.googlecode.munki.pythonlibs
+    sudo /usr/sbin/pkgutil --forget com.googlecode.munki.libs
 
 If you remove the launchd jobs as shown above, the user launchagents may still be running even after the above.  A simple logout (or even restart) will stop the launch agents. If you'd rather not logout or restart, you might have success stopping the launch agents with code like the following:
 
