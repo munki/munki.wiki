@@ -13,6 +13,9 @@ While an uninstaller is not provided as a package, you can use the commands belo
     sudo /bin/rm -rf /usr/local/munki
     sudo /bin/rm /etc/paths.d/munki
     
+    # not all of these pkg identifiers will necessarily be present,
+    # depending on what versions of Munki have been installed and 
+    # which versions of macOS have been on the Mac
     sudo /usr/sbin/pkgutil --forget com.googlecode.munki.admin
     sudo /usr/sbin/pkgutil --forget com.googlecode.munki.app
     sudo /usr/sbin/pkgutil --forget com.googlecode.munki.core
