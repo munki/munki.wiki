@@ -15,8 +15,7 @@ Basic steps:
 
 When there are updates for the application, repeat steps 2-4 above.
 
-This technique will work for applications that do not do App Store receipt validation. For applications that do App Store receipt validation, you'll need to use something other than Munki to distribute these applications. MDM might be a good choice.
-
+This technique will work for applications that do not do App Store receipt validation. For applications that do App Store receipt validation, you'll need to use something other than Munki to distribute these applications. Using MDM and VPP might be a good choice.
 Related links:
 
 https://support.apple.com/kb/HT5061<br>
