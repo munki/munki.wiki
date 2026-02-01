@@ -22,7 +22,7 @@ ManagedSoftwareUpdate.log is the main log; errors and warnings from the most rec
 You can increase the amount of detail in ManagedSoftwareUpdate.log with `sudo defaults write /Library/Preferences/ManagedInstalls LoggingLevel -int 2` (higher integers for even more detail).
 
 The Managed Software Center application runs as the user, and uses a different path, described here:
-https://github.com/munki/munki/wiki/MSC-Logging
+https://github.com/munki/munki/wiki/Managed-Software-Center-Logging
 
 
 When installing Apple Installer packages, Munki calls the command-line `/usr/sbin/installer` tool. That tool logs to /var/log/install.log.
