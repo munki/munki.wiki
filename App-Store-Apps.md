@@ -16,17 +16,8 @@ Basic steps:
 When there are updates for the application, repeat steps 2-4 above.
 
 This technique will work for applications that do not do App Store receipt validation. For applications that do App Store receipt validation, you'll need to use something other than Munki to distribute these applications. Using MDM and VPP might be a good choice.
-Related links:
 
-https://support.apple.com/kb/HT5061<br>
-https://support.apple.com/kb/ht4781<br>
-https://support.apple.com/kb/HT4831
-
-VPP and Managed Distribution:
-
-https://www.apple.com/business/vpp/<br>
-https://www.apple.com/education/it/vpp/
-
+https://support.apple.com/guide/app-store/volume-purchasing-app-store-mac-firc1767ec54/mac
 
 **Q: How do I know if an application does App Store receipt validation?**<br>
 **A:** I don't know how to tell in advance. You'll know when you try to deploy it and it asks for authorization and refuses to run on deployed machines!
