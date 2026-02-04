@@ -12,7 +12,7 @@ This is a list of supported keys for pkginfo files.  See [[Pkginfo Files]] for e
 | apple_item            | boolean          | Should this item be considered as an Apple update item? See [Apple-Software-Updates-With-Munki](Apple-Software-Updates-With-Munki#apple-update-behavior-notes) Defaults to false. |
 | autoremove            | boolean          | See [[AutoRemove]]. Defaults to false. | 
 | blocking_applications | array of strings | See [[Blocking Applications]] |
-| catalogs              | array of strings | See [[Using Munki Catalogs]] |
+| catalogs              | array of strings | Required. See [[Using Munki Catalogs]] |
 | category              | string           | Optional. The Category the item should appear under in Managed Software Center. |
 | copy_local            | boolean          | (Support removed in Munki 7) Adobe CS5 install items only. Copy update to /tmp before installing. |
 | description           | string           | Description of the item being installed. May contain (escaped) HTML for links (in standard `<a href="https://web.link">link</a>` format) and/or [images](Screenshots-In-Product-Descriptions)|
@@ -64,9 +64,9 @@ This is a list of supported keys for pkginfo files.  See [[Pkginfo Files]] for e
 | uninstall_script      | string           | Script that performs an uninstall. See [[Uninstalling Software]]. |
 | uninstallable         | boolean          | If true, Munki can attempt to uninstall this item. See [[Uninstalling Software]]. |
 | uninstallcheck_script | string           | If present, this script is executed to determine if an item needs to be uninstalled. A return code of 0 means uninstall is needed; any other return code causes uninstall to be skipped. See [[Uninstalling Software]].|
-| uninstaller_item_location | string       | Used with Adobe removal methods that require an uninstaller package. See [[Uninstalling Software]]. |
+| uninstaller_item_location | string       | Used with `uninstall_method` "uninstall_package". See [[Uninstalling Software]]. |
 | update_for            | array of strings | List of other Munki-managed packages that this should be considered an update for. [More info](Defining-Item-Dependencies-or-Relationships#update_for)|
-| version               | string           | Version number string. Examples: `1.0`, `3.6.10`|
+| version               | string           | Required. Version number string. Examples: `1.0`, `3.6.10`|
 | version_script        | string           | If present, this script is executed to determine the version of the installed item. In most cases, using a version_script (if possible) will be superior to using an installcheck_script. [More info](Version-script) |
 
 #### receipts
