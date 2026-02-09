@@ -18,7 +18,38 @@ But if you manage a bunch of machines that are configured to start up at the sam
 
 ### Options
 
-Possible options might include replacing the launchd job with one of your own, or implementing a Munki preflight script that sleeps a random time.
+Possible options might include a script that delays the first run after start up, implementing a Munki preflight script that sleeps a random time, or replacing the launchd job with one of your own.
+
+#### Startup delay script
+
+You might implement a script like the following:
+```bash
+#!/bin/bash
+
+# Useful (maybe) for sites/orgs that have a lot of Macs start up at the same
+# time to prevent them all from running the periodic check at the same time
+#
+# Have this script run at boot.
+#
+# Unloads Munki's periodic background check job;
+# sleeps a random time up to an hour;
+# reloads Munki's periodic background check job
+
+SLEEPTIME=$(( RANDOM % 3600 ))
+
+/bin/launchctl bootout system/com.googlecode.munki.managedsoftwareupdate-check
+/bin/sleep $SLEEPTIME
+/bin/launchctl bootstrap system/ /Library/LaunchDaemons/com.googlecode.munki.managedsoftwareupdate-check.plist
+```
+
+If you use Outset, you could put this script in `/usr/local/outset/boot-every/`; otherwise, you'll need a mechanism to run it at each boot.
+
+#### Munki preflight script
+
+Munki pre- and postflight scripts are documented [here](Preflight-And-Postflight-Scripts).  
+You might implement a preflight script that slept a random number of seconds before continuing. In order for the random sleep to happen only when the automatic background run is triggered, you may want to check the value of the first argument given to the script (in sh/bash/zsh that would be stored in `$1`) -- when the automatic background job is triggered, that argument is "auto".
+
+A downside of this approach is that while an "auto" run is sleeping, no other runs can happen, even manual runs.
 
 #### Replacement LaunchDaemon  
   
@@ -101,8 +132,3 @@ RandomMinute="$(/usr/bin/jot -r 1 5 59)"
 /usr/local/munki/libexec/installhelper launchd
 
 ```
-
-#### Preflight script
-
-Munki pre- and postflight scripts are documented [here](Preflight-And-Postflight-Scripts).  
-You might implement a preflight script that slept a random number of seconds before continuing. In order for the random sleep to happen only when the automatic background run is triggered, you may want to check the value of the first argument given to the script (in sh/bash/zsh that would be stored in `$1`) -- when the automatic background job is triggered, that argument is "auto".
