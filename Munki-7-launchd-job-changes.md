@@ -20,7 +20,7 @@ But if you manage a bunch of machines that are configured to start up at the sam
 
 Possible options might include replacing the launchd job with one of your own, or implementing a Munki preflight script that sleeps a random time.
 
-**Replacement LaunchDaemon**  
+#### Replacement LaunchDaemon  
   
 > [!NOTE]
 > This isn’t part of the official Munki 7 tools and is therefore not supported by the Munki dev team.
@@ -33,7 +33,7 @@ The install_check script will check if the default key is used and if true it wi
   
 When you update new Munki 7 updates in the second Munki run it will replace the default key `StartInterval` for a `StartCalendarInterval` key with a random number again.  
   
-install_check script:  
+installcheck_script:  
 ```
 #!/bin/zsh --no-rcs
 
@@ -69,7 +69,7 @@ exit 1
 
 ```
   
-postinstall script:  
+postinstall_script:  
 ```
 #!/bin/zsh --no-rcs
 
