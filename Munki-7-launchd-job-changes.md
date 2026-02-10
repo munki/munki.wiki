@@ -19,7 +19,7 @@ But if you manage a bunch of machines that are configured to start up at the sam
 ### Options
 
 > [!NOTE]
-> None of these workarounds/solutions are officially supported by the Munki developers. Consider discussing these with other Munki admin s in the munki-discuss Google Group, or in the #munki channel in MacAdmins Slack.
+> None of these workarounds/solutions are officially supported by the Munki developers. Consider discussing these with other Munki admins in the munki-discuss Google Group, or in the #munki channel in MacAdmins Slack.
 
 Possible options might include a script that delays the first run after start up, implementing a Munki preflight script that sleeps a random time, or replacing the launchd job with one of your own.
 
