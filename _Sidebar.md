@@ -49,6 +49,7 @@
   - [Aggressive update notifications](aggressive-update-notifications-in-munki-5)
   - [AggressiveUpdateNotificationDays preference](aggressiveupdatenotificationdays-preference)
 - [[Managed Software Center Logging]]
+- [Localization](Localization-Guide-For-Managed-Software-Center)
 
 ### Command-line Tools
 - [[Introduction]]
