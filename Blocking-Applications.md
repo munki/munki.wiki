@@ -48,8 +48,8 @@ If there is no blocking_applications array, and there is an installs array conta
 </array>
 ```
 
-#### --installonly flag also ignores blocking_applications
-Blocking applications works when you run `managedsoftwareupdate --auto` or use Managed Software Center.app. If you run `managedsoftwareupdate --installonly`, Munki will ignore any blocking applications.
+#### --installonly flag can ignores blocking_applications
+Blocking applications works when you run `managedsoftwareupdate --auto` or use Managed Software Center.app. In versions of Munki prior to version 7.2, if you run `managedsoftwareupdate --installonly`, Munki will ignore any blocking applications, and will just install, potentially causing user data loss. In Munki 7.1 or later, add the `--force` flag to cause `managedsoftwareupdate` to ignore blocking applications and install.
 
 
 #### Deep dive on implementation
