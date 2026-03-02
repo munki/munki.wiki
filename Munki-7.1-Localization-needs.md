@@ -1,0 +1,56 @@
+### Introduction
+Munki 7.1 includes a new feature in Managed Software Center: users can now ask Managed Software Center to attempt to quit (and optionally relaunch) applications that are blocking updates from being completed.
+
+The new UI needs to be translated into the various languages supported by Managed Software Center.
+
+### New UI Elements
+
+<img width="470" height="414" alt="Screenshot 2026-02-25 at 3 51 08 PM" src="https://github.com/user-attachments/assets/427c44f0-4bf6-4a02-881b-868ea066dd5a" />
+
+In a new sheet that offers to quit blocking applications, there are three new buttons with titles that need to be translated. All three of these buttons should be translated:
+- A checkbox with the title "Reopen applications after update". When checked, this causes Managed Software Center to attempt to relaunch the blocking applications after the updates are completed.
+```
+/* Reopen apps after update checkbox */
+"Reopen applications after update" = "Reopen applications after update";
+```
+- The primary action button with the title "Quit Apps and Update". This causes Managed Software Center to attempt to quit the blocking applications.
+```
+/* Quit Apps and Update button title */
+"Quit Apps and Update" = "Quit Apps and Update";
+```
+- A secondary action button with the title "Skip and Update Others". This causes the items with the blocking applications to be skipped, and for `managedsoftwareupdate` to install or remove other pending items not affected by the blocking applications.
+```
+/* Skip and Update Others button title */
+"Skip and Update Others" = "Skip and Update Others";
+```
+
+<img width="474" height="420" alt="Screenshot 2026-02-25 at 3 53 01 PM" src="https://github.com/user-attachments/assets/0c336999-31ba-4ef9-bab2-d679fa3efcee" />
+
+- If the admin has specified a specific item requires a manual quit, or Managed Software Center cannot "politely" quit an application and the admin has not set the preference `OfferToForceQuitBlockingApps` to true, a "Manual quit required" label may be shown next to the item. This label should be translated.
+
+```
+/* Manual quit required label */
+"Manual quit required" = "Manual quit required";
+```
+
+<img width="484" height="433" alt="Screenshot 2026-02-25 at 3 51 31 PM" src="https://github.com/user-attachments/assets/90d132ea-d7d7-4091-a4f8-d7814ea16662" />
+
+- If the admin has set the preference `OfferToForceQuitBlockingApps` to true and Managed Software Center cannot "politely" quit an application, a small "Force Quit" button may be displayed next to the item. Clicking this button will cause Managed Software Center to attempt to force quit the application. The title of this button should be translated.
+```
+/* Force Quit button title */
+"Force Quit" = "Force Quit";
+```
+
+<img width="458" height="404" alt="Screenshot 2026-02-26 at 1 33 41 PM" src="https://github.com/user-attachments/assets/0f6189c5-f932-4aeb-b184-511772b156b2" />
+
+- If the user clicks a "Force Quit" button, a confirmation dialog is shown. Both the title and detail text should be translated.
+```
+/* Force Quit confirmation title */
+"Force Quit Application?" = "Force Quit Application?";
+
+/* Force Quit confirmation message */
+"Are you sure you want to force quit \"%@\"? Any unsaved changes may be lost." = "Are you sure you want to force quit \"%@\"? Any unsaved changes may be lost.";
+```
+
+### Additional tasks
+The intention is that the new sheet for quitting blocking applications will size appropriately for the content, so that languages that take up more horizontal space than English should still result in a legible and reasonably attractive layout of the sheet. But please verify this is the case for each language you work on.
