@@ -3,6 +3,8 @@ Munki 7.1 includes a new feature in Managed Software Center: users can now ask M
 
 The new UI needs to be translated into the various languages supported by Managed Software Center.
 
+(As of this writing, the code for Munki 7.1 is in the `Munki7_1dev` branch.)
+
 ### New UI Elements
 
 <img width="470" height="414" alt="Screenshot 2026-02-25 at 3 51 08 PM" src="https://github.com/user-attachments/assets/427c44f0-4bf6-4a02-881b-868ea066dd5a" />
