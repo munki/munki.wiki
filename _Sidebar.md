@@ -50,6 +50,7 @@
   - [AggressiveUpdateNotificationDays preference](aggressiveupdatenotificationdays-preference)
 - [[Managed Software Center Logging]]
 - [Localization](Localization-Guide-For-Managed-Software-Center)
+  - [[Munki 7.1 Localization needs]]
 
 ### Command-line Tools
 - [[Introduction]]
