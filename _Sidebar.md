@@ -18,6 +18,7 @@
   * [Assisted quit of blocking applications](Munki-7-1-Assisted-Quit)
   * [Updating items that are not blocked](Munki-7-1-update-others)
   * [Download retries](Munki-7-1-download-retries)
+* [[Munki 7.1 Localization needs]]
 
 ### Munki 7
 * [Introduction](Munki-7-Introduction)
