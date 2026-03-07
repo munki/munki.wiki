@@ -15,7 +15,7 @@
 ### Munki 7.1 (currently in beta)
 * [Introduction](Munki-7.1-Introduction)
 * New features
-  * [Assisted quit of blocking applications](Munki-7.1-Assisted-Quit)
+  * [Assisted quit of blocking applications](Munki-7.1-Assisted-App-Quit)
   * [Download retries](Munki-7.1-download-retries)
 * [[Munki 7.1 Localization needs]]
 
