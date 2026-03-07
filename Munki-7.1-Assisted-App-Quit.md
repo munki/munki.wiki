@@ -18,7 +18,7 @@ If the preference `MSCOfferToForceQuitBlockingApps` is set to true, the option t
 
 <img width="390" height="389" alt="image" src="https://github.com/user-attachments/assets/1fd5c3db-d621-477e-b27a-e99246bf51b6" />
 
-Admins can also allow users to decide to skip updates for apps that are still running and complete the other pending updates by setting `MSCOfferToUpdateOthers` to true. This causes the dialog to display a "Skip and Update Others' button. If this preference is false or missing, this button is not displayed.
+Admins can also allow users to decide to skip updates for apps that are still running and complete the other pending updates by setting `MSCOfferToUpdateOthers` to true. This causes the dialog to display a "Skip and Update Others" button. If this preference is false or missing, this button is not displayed.
 
 #### New ManagedInstalls preferences:
 
