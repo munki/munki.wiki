@@ -7,5 +7,8 @@ Munki 7.1, currently in beta, is a feature release of the Munki tools, building 
 * [Download retries](Munki-7.1-download-retries)
 * [LocalOnlyManifest changes](LocalOnlyManifest#munki-71-update)
 
+### Changes
+* [managedsoftwareupate --installonly behavior](Munki-7.1-managedsoftwareupdate-changes)
+
 ### Localization help needed
 * [[Munki 7.1 Localization needs]]
