@@ -1,3 +1,7 @@
+### Introduction
+
+Information about changes to the behavior of `managedsoftwareupdate` in Munki 7.1.
+
 ### Details
 
 In Munki 7.1, the behavior of `managedsoftwareupdate --installonly` and `managedsoftwareupdate --installwithnologout` has changed.
