@@ -24,6 +24,8 @@ Regional variants:
 - English (Canadian) - en_CA
 - English (British) - en_GB
 
+If you'd like to add a localization for a language not listed here, please start by [opening an issue on GitHub](https://github.com/munki/munki/issues).
+
 ## File structure
 
 Localization files are organized as follows:
