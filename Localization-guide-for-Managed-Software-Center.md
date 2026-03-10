@@ -205,6 +205,7 @@ If possible, build and run Managed Software Center to see your translations in c
    ```
 
 4. Push and create a pull request on GitHub
+   See https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request and https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork
 
 ### What to include
 
@@ -216,7 +217,7 @@ In your pull request description:
 
 ## Tips for contributors
 
-### Native Speakers Preferred
+### Native speakers preferred
 Native speakers or those with professional translation experience are best suited to contribute translations.
 
 ### Cultural adaptation
