@@ -2,7 +2,10 @@ This guide helps contributors verify and complete translations for Managed Softw
 
 ## Overview
 
-Managed Software Center is localized into multiple languages. Each language has its own `.lproj` directory containing a `Localizable.strings` file with all translated text.
+Managed Software Center is localized into multiple languages. Each language has its own `.lproj` directory containing several files:
+- `InfoPlist.strings`: Used primarily to translate the displayed name of the Managed Software Center application.
+- `MainMenu.xib`: Used primarily to translate menu and menu item text.
+- `Localizable.strings`: This file contains translated text for all text displayed to the user from code. This is where most of the localization work occurs.
 
 ### Currently supported languages
 
@@ -23,6 +26,10 @@ Regional variants:
 - English (Australian) - en_AU
 - English (Canadian) - en_CA
 - English (British) - en_GB
+
+These English variants generally exist to cause the name of the application to be displayed as "Managed Software Centre".
+
+### Other languages
 
 If you'd like to add a localization for a language not listed here, please start by [opening an issue on GitHub](https://github.com/munki/munki/issues).
 
