@@ -1,4 +1,4 @@
-This guide helps contributors verify and complete translations for Managed Software Center.
+This guide helps contributors verify and complete translations ("localizations") for Managed Software Center.
 
 ## Overview
 
