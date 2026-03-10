@@ -4,7 +4,7 @@ This guide helps contributors verify and complete translations for Managed Softw
 
 Managed Software Center is localized into multiple languages. Each language has its own `.lproj` directory containing a `Localizable.strings` file with all translated text.
 
-### Currently Supported Languages
+### Currently supported languages
 
 - Danish (da)
 - German (de)
@@ -24,7 +24,7 @@ Regional variants:
 - English (Canadian) - en_CA
 - English (British) - en_GB
 
-## File Structure
+## File structure
 
 Localization files are organized as follows:
 
@@ -40,7 +40,7 @@ Managed Software Center/
     └── Localizable.strings
 ```
 
-## Localizable.strings Format
+## Localizable.strings format
 
 Each string entry has three components:
 
@@ -57,7 +57,7 @@ Example:
 
 The comment provides context about where and how the string is used, which is crucial for accurate translation.
 
-## Translation Tags
+## Translation tags
 
 Strings that need attention are marked with special tags in comments:
 
@@ -88,9 +88,9 @@ Example:
 
 **Action needed**: Review the translation for accuracy, naturalness, and proper handling of format specifiers.
 
-## How to Verify and Complete Translations
+## How to verify and complete translations
 
-### Step 1: Find Strings Needing Attention
+### Step 1: Find strings needing attention
 
 Use grep to find tagged strings in a specific language:
 
@@ -104,7 +104,7 @@ grep -n "TODO: TRANSLATE" da.lproj/Localizable.strings
 grep -n "TODO: verify translation" da.lproj/Localizable.strings
 ```
 
-### Step 2: Review Context
+### Step 2: Review context
 
 When translating or verifying:
 
@@ -113,9 +113,9 @@ When translating or verifying:
 3. **Maintain consistent terminology** with other translations in the file
 4. **Consider the UI space** - some translations may be longer than English
 
-### Step 3: Important Translation Guidelines
+### Step 3: Important translation guidelines
 
-#### Format Specifiers
+#### Format ppecifiers
 Format specifiers must be preserved exactly:
 - `%@` - string placeholder
 - `%d` - integer placeholder
@@ -127,7 +127,7 @@ Example:
 "A logout will be forced in less than %@ minutes." = "En tvungen log ud vil ske om mindre end %@ minutter."
 ```
 
-#### Quotation Marks
+#### Quotation marks
 Use proper quotation marks for the target language:
 - English: "text"
 - German: „text"
@@ -141,7 +141,7 @@ Check how similar terms are translated elsewhere in the file:
 grep -i "update" da.lproj/Localizable.strings
 ```
 
-### Step 4: Make Your Changes
+### Step 4: Make your changes
 
 Edit the `Localizable.strings` file in your language's `.lproj` directory:
 
@@ -158,7 +158,7 @@ code da.lproj/Localizable.strings
 - Include the semicolon at the end of each line
 - Keep comments intact
 
-### Step 5: Remove Tags
+### Step 5: Remove TODO tags
 
 After translating or verifying a string, **remove the TODO tag** from the comment:
 
@@ -175,7 +175,7 @@ After translation:
 "Size:" = "Størrelse:";
 ```
 
-### Step 6: Test Your Changes
+### Step 6: Test your changes
 
 If possible, build and run Managed Software Center to see your translations in context:
 
@@ -188,7 +188,7 @@ If possible, build and run Managed Software Center to see your translations in c
    - Proper formatting
    - Natural language flow
 
-## Submitting Your Translations
+## Submitting your translations
 
 ### Via Pull Request
 
@@ -206,7 +206,7 @@ If possible, build and run Managed Software Center to see your translations in c
 
 4. Push and create a pull request on GitHub
 
-### What to Include
+### What to include
 
 In your pull request description:
 - Specify which language you've updated
@@ -214,37 +214,37 @@ In your pull request description:
 - Note any questions or uncertainties about specific strings
 - Mention if you're a native speaker or have native speaker review
 
-## Tips for Contributors
+## Tips for contributors
 
 ### Native Speakers Preferred
 Native speakers or those with professional translation experience are best suited to contribute translations.
 
-### Cultural Adaptation
+### Cultural adaptation
 Some phrases may need cultural adaptation rather than literal translation. Consider:
 - Local conventions for date/time
 - Appropriate formality level
 - Common software terminology in that locale
 
-### Ask for Help
+### Ask for help
 If you're unsure about a translation:
 - Check Apple's standard translations in System Preferences/Settings
 - Look for similar phrases in other macOS apps
 - Ask for review from other native speakers
 - Comment in your pull request about specific uncertainties
 
-### Focus Areas
+### Focus areas
 Priority items to translate:
 1. Strings tagged with `TODO: TRANSLATE`
 2. Strings tagged with `TODO: verify translation`
 
 Feel free to review any other translated strings.
 
-## Getting Help
+## Getting help
 
 - **Issues**: Report translation problems or ask questions at https://github.com/munki/munki/issues
 - **Discussions**: Join the #munki channel on the MacAdmins Slack
 - **Pull Requests**: See existing PRs for translation examples
 
-## Thank You!
+## Thank you!
 
 Your contribution helps make Managed Software Center accessible to users worldwide. Quality localization is essential for a great user experience, and we appreciate your time and expertise!
