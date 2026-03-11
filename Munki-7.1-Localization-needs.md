@@ -7,6 +7,8 @@ The new UI needs to be translated into the various languages supported by Manage
 
 ### New UI Elements
 
+#### Sheet to quit blocking applications
+
 <img width="470" height="414" alt="Screenshot 2026-02-25 at 3 51 08 PM" src="https://github.com/user-attachments/assets/427c44f0-4bf6-4a02-881b-868ea066dd5a" />
 
 In a new sheet that offers to quit blocking applications, there are three new buttons with titles that need to be translated. All three of these buttons should be translated:
