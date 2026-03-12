@@ -73,14 +73,22 @@ installcheck_script:
 #########################
 
 LaunchDaemonPath="/Library/LaunchDaemons/com.googlecode.munki.managedsoftwareupdate-check.plist"
+MunkiVersion=$(/usr/local/munki/managedsoftwareupdate -V | cut -d . -f1)
 
 ###################
 ### Main script ###
 ###################
 
+# Validate if version of Munki is 7 otherwise it will damage managedsoftwareupdate-check.plist LaunchDaemon and Munki 6 or lower won't run automagically anymore
+if [[ $MunkiVersion -lt 7 ]]; then
+    echo $MunkiVersion
+    echo "Munki 6 or lower is installed, can't change managedsoftwareupdate-check.plist LaunchD item"
+    exit 1
+fi
+
 # Validate if a random minute is set in custom LaunchDaemon
 if [[ -f "${LaunchDaemonPath}" ]]; then
-	Minute="$(/usr/bin/plutil -convert json -o - "${LaunchDaemonPath}" | /usr/bin/jq -r '.StartCalendarInterval[0].Minute // empty')"
+	Minute="$(plutil -extract StartCalendarInterval.0.Minute raw "/Library/LaunchDaemons/com.googlecode.munki.managedsoftwareupdate-check.plist")"
 fi
 
 if [[ -z "${Minute}" ]]; then
@@ -97,7 +105,6 @@ if ! (( "${Minute}" >= 5 && "${Minute}" <= 59 )); then
 fi
 
 exit 1
-
 ```
   
 postinstall_script:  
