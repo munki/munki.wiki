@@ -58,3 +58,44 @@ In a new sheet that offers to quit blocking applications, there are three new bu
 
 ### Additional tasks
 The intention is that the new sheet for quitting blocking applications will size appropriately for the content, so that languages that take up more horizontal space than English should still result in a legible and reasonably attractive layout of the sheet. But please verify this is the case for each language you work on.
+
+
+### Munki 7.1b4 changes
+
+There are additional changes in Munki 7.1b4 that require localization. See [here](Munki-7.1-display-of-Apple-updates) for screenshots and context. The actual strings are:
+
+```
+/* Multiple managed updates message */
+"%@ additional pending updates" = "%@ additional pending updates";
+
+/* Multiple Apple updates message */
+"%@ available Apple updates" = "%@ available Apple updates";
+
+/* One managed update message */
+"1 additional pending update" = "1 additional pending update";
+
+/* One Apple update message */
+"1 available Apple update" = "1 available Apple update";
+
+/* No Apple updates message */
+"Apple software is up to date" = "Apple software is up to date";
+
+/* No managed updates message */
+"No additional pending updates" = "No additional pending updates";
+
+/* Show Apple updates button title */
+"Show" = "Show";
+
+/* Skip Apple updates button title */
+"Skip Apple updates" = "Skip Apple updates";
+
+/* Skip updates requiring logout or restart button text */
+"Skip updates requiring logout or restart" = "Skip updates requiring logout or restart";
+
+/* Apple Software Updates Pending detail */
+"You must install these updates using %@." = "You must install these updates using %@.";
+/* Note: in the above string, %@ is replaced with the localized display name of System Preferences.app or System Settings.app */
+
+/* Apple Updates Not volume owner detail */
+"Your user account is not an owner of the current startup volume.\nYou cannot install Apple Software Updates at this time.\n\nContact your systems administrator." = "Your user account is not an owner of the current startup volume.\nYou cannot install Apple Software Updates at this time.\n\nContact your systems administrator.";
+```
