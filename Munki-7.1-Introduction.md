@@ -9,6 +9,7 @@ Munki 7.1, currently in beta, is a feature release of the Munki tools, building 
 
 ### Changes
 * [managedsoftwareupate --installonly behavior](Munki-7.1-managedsoftwareupdate-changes)
+* [Display of Apple updates](Munki-7.1-display-of-Apple-updates)
 
 ### Localization help needed
 * [[Munki 7.1 Localization needs]]
