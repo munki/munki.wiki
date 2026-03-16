@@ -20,6 +20,7 @@
   * [LocalOnlyManifest changes](LocalOnlyManifest#munki-71-update)
 * Changes
   * [managedsoftwareupate --installonly behavior](Munki-7.1-managedsoftwareupdate-changes)
+  * [Display of Apple updates](Munki-7.1-display-of-Apple-updates)
 * [[Munki 7.1 Localization needs]]
 
 ### Munki 7
