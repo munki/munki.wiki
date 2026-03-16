@@ -6,7 +6,7 @@ This page exists primarily to assist those working on localization of the new bu
 
 ### Updates view
 
-<img width="1009" height="574" alt="Screenshot 2026-03-08 at 5 30 08 PM" src="https://github.com/user-attachments/assets/09881998-ba92-43f3-b7f0-3ffc8e42d2e7" />
+<img alt="MSC Updates view screenshot" src="https://github.com/user-attachments/assets/09881998-ba92-43f3-b7f0-3ffc8e42d2e7" />
 
 When displaying available Apple updates, these updates now appear in a new section at the top of the Updates view, with the message "1 available Apple update" (or "N available Apple updates" if there are more than one). The "action" button the right side, instead of saying "Update" or "Update all", is labeled "Show". Clicking the button opens System Preferences/System Settings to the Software Update pane.
 
