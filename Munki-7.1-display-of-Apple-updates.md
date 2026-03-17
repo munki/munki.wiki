@@ -1,3 +1,5 @@
+
+***
 ### Introduction
 
 Starting with Beta 4 of Munki 7.1, the display of available Apple softwareupdates on Managed Software Center's Updates "page" has changed.
@@ -18,7 +20,7 @@ All of these new phrases need to be localized.
 
 When there are available Apple updates _and_ pending managed updates and a user first clicks the Update/Update All button next to the managed updates, the user is reminded that there are Apple updates to be installed:
 
-<img width="782" height="510" alt="InstallViaSystemSettings" src="https://github.com/user-attachments/assets/fab2f29c-9033-4db7-9a55-d740cfd0a817" />
+<img height="400" alt="InstallViaSystemSettings" src="https://github.com/user-attachments/assets/fab2f29c-9033-4db7-9a55-d740cfd0a817" />
 
 The message displayed has been shortened compared to earlier releases of Munki, and the wording is dynamic, referring to "System Preferences" on older versions of macOS that feature that app, and to "System Settings" on newer versions of macOS with the updated naming. Additionally, the icon of the System Preferences or System Settings app is displayed.
 
@@ -28,7 +30,7 @@ Again, this new text needs to be localized.
 
 When a user clicks "Show" next to available Apple updates and the user is not a volume owner on the current startup disk, the warning below is presented:
 
-<img width="263" height="336" alt="Screenshot 2026-03-10 at 9 56 37 PM" src="https://github.com/user-attachments/assets/756cb3b2-88e7-40ed-b7bf-06181f11c9e0" />
+&nbsp;&nbsp;&nbsp;&nbsp;<img width="263" height="336" alt="Screenshot 2026-03-10 at 9 56 37 PM" src="https://github.com/user-attachments/assets/756cb3b2-88e7-40ed-b7bf-06181f11c9e0" />
 
 The warning text needs to be localized.
 
