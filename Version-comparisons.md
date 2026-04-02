@@ -1,6 +1,6 @@
 ## Introduction
 
-When finding the latest version of a software title in a catalog, or when comparing the version of software currently installed with a version Munki has in it's repo, Munki must compare "version strings" to decide which item is newer (or has a higher version).
+When finding the latest version of a software title in a catalog, or when comparing the version of software currently installed with a version Munki has in its repo, Munki must compare "version strings" to decide which item is newer (or has a higher version).
 
 ## Standard version strings
 
