@@ -44,6 +44,8 @@ But in Munki 7:
 8.0 (build 6300) < 8.0.1 (build 6301)
 ```
 
+The key point here is that non-standard version strings may not compare the way you expect, and if they happen to do so in Munki prior to version 7, they may not in Munki 7+.
+
 ## Strategies for non-standard version strings
 
 ### pkginfo version
