@@ -36,12 +36,13 @@ v1.0
 These may or may not compare as you'd expect. Worse, these might compare differently in Munki 6 and earlier than they do in Munki 7 and later (Munki 7 was a rewrite of the core Munki tools from Python to Swift). 
 
 For example, in Munki 6:
-
+```
 8.0 (build 6300) > 8.0.1 (build 6301)
-
+```
 But in Munki 7:
-
+```
 8.0 (build 6300) < 8.0.1 (build 6301)
+```
 
 ## Strategies for non-standard version strings
 
