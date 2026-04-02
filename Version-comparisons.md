@@ -94,7 +94,7 @@ Consider this installs array containing a non-standard version string in `CFBund
 	</array>
 ```
 
-The previous version may have looked like this:
+The previous version looked like this:
 ```
 	<key>installs</key>
 	<array>
