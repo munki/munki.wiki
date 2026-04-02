@@ -103,6 +103,7 @@
 - Pkginfo in Operation:
   - [[How Munki Finds an Item from Catalogs]]
   - [[How Munki Decides What Needs To Be Installed]]
+- [[Version comparisons]]
 
 ### Common Munki operations
 - [[Installing Software]]
