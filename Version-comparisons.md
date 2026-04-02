@@ -130,6 +130,8 @@ to
 ```
 Now Munki will be comparing "6301" to "6300" and the 8.0.1 version will be seen as newer/higher.
 
+You might be tempted to "normalize" the values for `CFBundleShortVersionString` or `CFBundleVersion` in the installs array item(s). Don't do this. Editing the values in the pkginfo won't change the values that are actually on-disk with the installed software, so your changes will not have the desired effect and could easily result in undesired behavior.
+
 ### Other strategies
 
 #### installs array "file" item
