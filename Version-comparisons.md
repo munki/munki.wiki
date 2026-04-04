@@ -47,7 +47,7 @@ But in Munki 7:
 
 The key point here is that non-standard version strings may not compare the way you expect, and if they happen to do so in Munki prior to version 7, they may not in Munki 7+.
 
-### Comparison examples
+### Examples
 
 Here are some examples of comparing non-standard version strings.
 
