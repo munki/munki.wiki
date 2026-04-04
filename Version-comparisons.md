@@ -175,7 +175,7 @@ Now Munki will be comparing "6301" to "6300" and the 8.0.1 version will be seen 
 
 ### Manual normalization of versions in `receipts` or `installs` items
 
-You might be tempted to "normalize" the values for `CFBundleShortVersionString` or `CFBundleVersion` in the `installs` array item(s), or the value of `version` in a `receipts` item. Don't do this. Editing the values in the pkginfo won't change the values that are actually on-disk with the installed software, so your changes will not have the desired effect and could easily result in undesired behavior.
+You might be tempted to "normalize" the values for `CFBundleShortVersionString` or `CFBundleVersion` in the `installs` array item(s), or the value of `version` in a `receipts` item. **Don't do this.** Editing the values in the pkginfo won't change the values that are actually on-disk with the installed software, so your changes will not have the desired effect and could easily result in undesired behavior.
 
 ### Other strategies
 
