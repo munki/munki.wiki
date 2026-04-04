@@ -51,7 +51,7 @@ The key point here is that non-standard version strings may not compare the way 
 
 Here are some examples of comparing non-standard version strings.
 
-### Munki 6 and earlier
+#### Munki 6 and earlier
 
 Note that the results of some of these comparisons are probably _not_ what the developer intended. "1.0b1" compares as newer than "1.0", for example.
 
@@ -68,7 +68,7 @@ Note that the results of some of these comparisons are probably _not_ what the d
 | "1.0.0-rc6" < "1.0.0" | False |
 | "8.0 (build 6300)" < "8.0.1 (build 6301)" | False |
 
-### Munki 7 and later
+#### Munki 7 and later
 
 The results of the same comparisons in Munki 7 differ in some cases. In some specific cases, the result is arguably more "correct" (or rather, what a person might want the result to be). But this is not always guaranteed for comparisons of non-standard version strings.
 
@@ -172,6 +172,8 @@ to
 			<string>CFBundleVersion</string>
 ```
 Now Munki will be comparing "6301" to "6300" and the 8.0.1 version will be seen as newer/higher.
+
+#### ~Manual normalization of receipt or installs item versions~
 
 You might be tempted to "normalize" the values for `CFBundleShortVersionString` or `CFBundleVersion` in the installs array item(s). Don't do this. Editing the values in the pkginfo won't change the values that are actually on-disk with the installed software, so your changes will not have the desired effect and could easily result in undesired behavior.
 
