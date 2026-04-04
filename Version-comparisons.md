@@ -104,13 +104,13 @@ you can and should "normalize" that:
 <string>8.0</string>
 ```
 
-### receipts with non-standard version strings
+### `receipts` with non-standard version strings
 
 If the pkginfo relies on comparing receipts with non-standard version strings, consider adding an [installs array](Pkginfo-Files#installs-array) comparing an application or framework bundle with a more standard version string if available. Alternately, an [`installcheck_script`](#installcheck_script) or [`version_script`](#version_script) might be helpful.
 
-### installs array items with non-standard version strings
+### `installs` array items with non-standard version strings
 
-Consider this installs array containing a non-standard version string in `CFBundleShortVersionString`:
+Consider this `installs` array containing a non-standard version string in `CFBundleShortVersionString`:
 ```xml
 	<key>installs</key>
 	<array>
@@ -160,7 +160,7 @@ The previous version looked like this:
 	</array>
 ```
 
-Munki 6 and earlier would not compare the `CFBundleShortVersionString` values in the way you'd probably want -- "8.0 (build 6300)" would be compared as higher/newer than "8.0.1 (build 6301)". Munki 7 does compare these as most humans would probably want, but, frankly, that's just a happy accident. It could easily compare another set of non-standard strings in a way you _don't_ want. But there's another value in these installs arrays that will definitely be compared as we'd want: `CFBundleVersion`. You can tell Munki to use the value of that key for version comparisons by changing:
+Munki 6 and earlier would not compare the `CFBundleShortVersionString` values in the way you'd probably want -- "8.0 (build 6300)" would be compared as higher/newer than "8.0.1 (build 6301)". Munki 7 does compare these as most humans would probably want, but, frankly, that's just a happy accident. It could easily compare another set of non-standard strings in a way you _don't_ want. But there's another value in these `installs` arrays that will definitely be compared as we'd want: `CFBundleVersion`. You can tell Munki to use the value of that key for version comparisons by changing:
 
 ```xml
 			<key>version_comparison_key</key>
@@ -173,9 +173,9 @@ to
 ```
 Now Munki will be comparing "6301" to "6300" and the 8.0.1 version will be seen as newer/higher.
 
-#### ~Manual normalization of receipt or installs item versions~
+### Manual normalization of receipt or installs item versions
 
-You might be tempted to "normalize" the values for `CFBundleShortVersionString` or `CFBundleVersion` in the installs array item(s). Don't do this. Editing the values in the pkginfo won't change the values that are actually on-disk with the installed software, so your changes will not have the desired effect and could easily result in undesired behavior.
+You might be tempted to "normalize" the values for `CFBundleShortVersionString` or `CFBundleVersion` in the `installs` array item(s), or the value of `version` in a `receipts` item. Don't do this. Editing the values in the pkginfo won't change the values that are actually on-disk with the installed software, so your changes will not have the desired effect and could easily result in undesired behavior.
 
 ### Other strategies
 
