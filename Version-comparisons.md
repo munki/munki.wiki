@@ -62,12 +62,14 @@ Note that the results of some of these comparisons are probably _not_ what the d
 | "1.0d1" < "1.0b1" | False |
 | "v1.0.0" < "v1.0.1" | True |
 | "1.0" < "v1.0v1" | True |
+| "v1.0" < "1.0.1" | False |
+| "1.0.0rc6" < "1.0.0" | False |
 | "1.0.0-rc6" < "1.0.0" | False |
 | "8.0 (build 6300)" < "8.0.1 (build 6301)" | False |
 
 ### Munki 7 and later
 
-The results of the same comparisons in Munki 7 differ in some cases. In these specific cases, the result is arguably more "correct" (or rather, what a person might want the result to be). But this is not always guaranteed for comparisons of non-standard version strings.
+The results of the same comparisons in Munki 7 differ in some cases. In some specific cases, the result is arguably more "correct" (or rather, what a person might want the result to be). But this is not always guaranteed for comparisons of non-standard version strings.
 
 | Comparison | Result |
 | ---------- | ------ |
@@ -77,11 +79,14 @@ The results of the same comparisons in Munki 7 differ in some cases. In these sp
 | "1.0d1" < "1.0b1" | False |
 | "v1.0.0" < "v1.0.1" | True |
 | "1.0" < "v1.0v1" | True |
+| "v1.0" < "1.0.1" | False |
 | "1.0.0rc6" < "1.0.0" | False |
 | "1.0.0-rc6" < "1.0.0" | True |
 | "8.0 (build 6300)" < "8.0.1 (build 6301)" | True |
 
 ## Strategies for non-standard version strings
+
+If the vendor is using non-standard version strings, you will likely need to make sure Munki can compare two versions of the software correctly. This often means making changes to the pkginfo for the item(s) to ensure the version comparisons are as expected.
 
 ### pkginfo version
 
