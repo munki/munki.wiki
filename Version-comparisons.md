@@ -29,6 +29,7 @@ Unfortunately, some software vendors provide version strings that contain additi
 v1.0
 1.0b2
 2.0d1
+3.0rev4
 8.0 (build 6300)
 4 . 0 . 1
 9518b3bc2
