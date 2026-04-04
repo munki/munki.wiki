@@ -106,7 +106,7 @@ you can and should "normalize" that:
 
 ### `receipts` with non-standard version strings
 
-If the pkginfo relies on comparing receipts with non-standard version strings, consider adding an [`installs`](Pkginfo-Files#installs-array) array comparing an application or framework bundle with a more standard version string if available. Alternately, an [`installcheck_script`](#installcheck_script) or [`version_script`](#version_script) might be helpful.
+If the pkginfo relies on comparing receipts with non-standard version strings, consider adding an [`installs`](installs-array) array comparing an application or framework bundle with a more standard version string if available. Alternately, an [`installcheck_script`](#installcheck_script) or [`version_script`](#version_script) might be helpful.
 
 ### `installs` array items with non-standard version strings
 
