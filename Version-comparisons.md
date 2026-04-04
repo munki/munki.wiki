@@ -173,15 +173,15 @@ to
 ```
 Now Munki will be comparing "6301" to "6300" and the 8.0.1 version will be seen as newer/higher.
 
-### Manual normalization of receipt or installs item versions
+### Manual normalization of versions in `receipts` or `installs` items
 
 You might be tempted to "normalize" the values for `CFBundleShortVersionString` or `CFBundleVersion` in the `installs` array item(s), or the value of `version` in a `receipts` item. Don't do this. Editing the values in the pkginfo won't change the values that are actually on-disk with the installed software, so your changes will not have the desired effect and could easily result in undesired behavior.
 
 ### Other strategies
 
-#### installs array "file" item
+#### `installs` array "file" item
 
-If a pkginfo relies on an installs array for version comparisons and there are no plist keys with usable/useful version information, you could instead create an installs array item pointing to a specific file. An example:
+If a pkginfo relies on an `installs` array for version comparisons and there are no plist keys with usable/useful version information, you could instead create an `installs` array item pointing to a specific file. An example:
 ```xml
 	<key>installs</key>
 	<array>
@@ -189,21 +189,21 @@ If a pkginfo relies on an installs array for version comparisons and there are n
 			<key>md5checksum</key>
 			<string>b442add2be680402f3a96b2e7d264448</string>
 			<key>path</key>
-			<string>/Applications/Google Chrome.app/Contents/MacOS/Google Chrome</string>
+			<string>/Applications/Foo.app/Contents/MacOS/Foo</string>
 			<key>type</key>
 			<string>file</string>
 		</dict>
 	</array>
 </dict>
 ```
-In this case, Munki will check for the _existence_ of `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome`, and if the file has the same MD5 checksum as the one given. If the file does not exist, or has a different checksum, Munki will decide it needs to be installed or updated.
+In this case, Munki will check for the _existence_ of `/Applications/Foo.app/Contents/MacOS/Foo`, and if the file has the same MD5 checksum as the one given. If the file does not exist, or has a different checksum, Munki will decide it needs to be installed or updated.
 
 This approach has a significant downside. Munki can't actually tell if what is installed is older, the same, or newer -- it can only tell that what is installed is _different_ than expected. This can lead to Munki _downgrading_ (or at least attempting to downgrade) software installs if what is actually installed is newer/higher than the item in Munki.
 
-#### installcheck_script
+#### `installcheck_script`
 
 An `installcheck_script` can be used to provide a way for Munki to determine if the item needs to be installed. See [here](How-Munki-Decides-What-Needs-To-Be-Installed#install-check-script) for details.
 
-#### version_script
+#### `version_script`
 
 Munki 7 adds support for a `version_script`, which is yet another way for Munki to determine if the item needs to be installed or updated, with the advantage that it can be used for `managed_updates` as well as `managed_installs`. See [here](How-Munki-Decides-What-Needs-To-Be-Installed#version-script) for details.
