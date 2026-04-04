@@ -47,7 +47,7 @@ But in Munki 7:
 
 The key point here is that non-standard version strings may not compare the way you expect, and if they happen to do so in Munki prior to version 7, they may not in Munki 7+.
 
-### Examples
+### Comparison examples
 
 Here are some examples of comparing non-standard version strings.
 
@@ -55,18 +55,18 @@ Note that the results of some of these comparisons are probably _not_ what the d
 
 The results of the same comparisons in Munki 7 differ in some cases. In some specific cases, the result is arguably more "correct" (or rather, what a person might want the result to be). But this is not always guaranteed for comparisons of non-standard version strings.
 
-| Comparison | Munki 6 | Munki 7 |
-| ---------- | ------- | ------- |
-| "1.0b1" < "1.0" | False | False |
-| "1.0b1" < "1.0b2" | True | True |
-| "1.0a1" < "1.0b1" | True | True |
-| "1.0d1" < "1.0b1" | False | False |
-| "v1.0.0" < "v1.0.1" | True | True |
-| "1.0" < "v1.0v1" | True | True |
-| "v1.0" < "1.0.1" | False | False |
-| "1.0.0rc6" < "1.0.0" | False | False |
-| "1.0.0-rc6" < "1.0.0" | False | True |
-| "8.0 (build 6300)" < "8.0.1 (build 6301)" | False | True |
+| Comparison | Presumed Intent | Munki 6 | Munki 7 |
+| ---------- | --------------- | ------- | ------- |
+| "1.0b1" < "1.0" | True | **False** | **False** |
+| "1.0b1" < "1.0b2" | True | True | True |
+| "1.0a1" < "1.0b1" | True | True | True |
+| "1.0d1" < "1.0b1" | True | **False** | **False** |
+| "v1.0.0" < "v1.0.1" | True | True | True |
+| "1.0" < "v1.0v1" | True | True | True |
+| "v1.0" < "1.0.1" | True | **False** | **False** |
+| "1.0.0rc6" < "1.0.0" | True | **False** | **False** |
+| "1.0.0-rc6" < "1.0.0" | True | **False** | True |
+| "8.0 (build 6300)" < "8.0.1 (build 6301)" | True | **False** | True |
 
 ## Strategies for non-standard version strings
 
