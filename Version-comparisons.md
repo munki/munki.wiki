@@ -46,6 +46,41 @@ But in Munki 7:
 
 The key point here is that non-standard version strings may not compare the way you expect, and if they happen to do so in Munki prior to version 7, they may not in Munki 7+.
 
+### Examples
+
+Here are some examples of comparing non-standard version strings.
+
+### Munki 6 and earlier
+
+Note that the results of some of these comparisons are probably _not_ what the developer intended. "1.0b1" compares as newer than "1.0", for example.
+
+| Comparison | Result |
+| ---------- | ------ |
+| "1.0b1" < "1.0" | False |
+| "1.0b1" < "1.0b2" | True |
+| "1.0a1" < "1.0b1" | True |
+| "1.0d1" < "1.0b1" | False |
+| "v1.0.0" < "v1.0.1" | True |
+| "1.0" < "v1.0v1" | True |
+| "1.0.0-rc6" < "1.0.0" | False |
+| "8.0 (build 6300)" < "8.0.1 (build 6301)" | False |
+
+### Munki 7 and later
+
+The results of the same comparisons in Munki 7 differ in some cases. In these specific cases, the result is arguably more "correct" (or rather, what a person might want the result to be). But this is not always guaranteed for comparisons of non-standard version strings.
+
+| Comparison | Result |
+| ---------- | ------ |
+| "1.0b1" < "1.0" | False |
+| "1.0b1" < "1.0b2" | True |
+| "1.0a1" < "1.0b1" | True |
+| "1.0d1" < "1.0b1" | False |
+| "v1.0.0" < "v1.0.1" | True |
+| "1.0" < "v1.0v1" | True |
+| "1.0.0rc6" < "1.0.0" | False |
+| "1.0.0-rc6" < "1.0.0" | True |
+| "8.0 (build 6300)" < "8.0.1 (build 6301)" | True |
+
 ## Strategies for non-standard version strings
 
 ### pkginfo version
