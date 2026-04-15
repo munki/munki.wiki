@@ -1,8 +1,6 @@
-
-***
 ### Introduction
 
-Starting with Beta 4 of Munki 7.1, the display of available Apple softwareupdates on Managed Software Center's Updates "page" has changed.
+In Munki 7.1, the display of available Apple softwareupdates on Managed Software Center's Updates "page" has changed.
 
 This page exists primarily to assist those working on localization of the new button titles and status messages.
 
@@ -25,6 +23,12 @@ When there are available Apple updates _and_ pending managed updates and a user 
 The message displayed has been shortened compared to earlier releases of Munki, and the wording is dynamic, referring to "System Preferences" on older versions of macOS that feature that app, and to "System Settings" on newer versions of macOS with the updated naming. Additionally, the icon of the System Preferences or System Settings app is displayed.
 
 Again, this new text needs to be localized.
+
+### macOS out-of-date message
+
+For Apple updates, Munki 7.1 now tracks how long macOS has been out-of-date. Previously, it would tell you how long the the current macOS update had been available, which for users who've avoided multiple macOS updates, might make them think they are less behind on updates than they actually are. In Munki 7.1, instead of a message telling you how long the current macOS update has been available, instead the message tells you how long macOS has been out-of-date. In the example below, the Mac is running macOS 26.3, and macOS 26.4.1 was released a few days ago.
+
+<img width="1000" alt="macOS out-of-date image" src="https://github.com/user-attachments/assets/3a726beb-0d7d-43c7-8782-40dfa6b36d37" />
 
 ### Not a volume owner on Apple silicon
 
