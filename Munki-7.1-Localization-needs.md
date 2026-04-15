@@ -100,7 +100,7 @@ There are additional changes in Munki 7.1b4 that require localization. See [here
 "Your user account is not an owner of the current startup volume.\nYou cannot install Apple Software Updates at this time.\n\nContact your systems administrator." = "Your user account is not an owner of the current startup volume.\nYou cannot install Apple Software Updates at this time.\n\nContact your systems administrator.";
 ```
 
-### Munki 7.1b7 (not yet released) changes
+### macOS out-of-date message
 
 When there is an available macOS update, but the machine is actually multiple updates behind, Managed Software Center will display "macOS has been out-of-date for X days."
 
