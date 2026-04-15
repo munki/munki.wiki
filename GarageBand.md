@@ -1,36 +1,25 @@
-### Deploying GarageBand with Munki
-Deploying GarageBand itself is pretty straightforward however the Apple Loops element can cause issues if not done correctly.
+# Deploying GarageBand, Logic Pro, MainStage
+Deploying GarageBand, Logic Pro X/Logic Pro, and/or MainStage will require different avenues of deployment depending on the versions of the apps.
 
-#### Import GarageBand
-GarageBand 10 is now a App Store application, please follow the guidelines for the importing GarageBand from the [[ App Store Apps | App-Store-Apps ]] page.
+In January 2026 Apple released new versions of Logic Pro and MainStage and the method that the essential/optional content is deployed.
+Prior to January 2026, these apps used standard package installer files, with the new "modernised" apps, they are distributed as `.aar` (Apple Archive) files.
 
-### Import Audio Content
+## Deployment options
+GarageBand and the "legacy" versions of Logic Pro X and MainStage can still be deployed by re-packaging them (after removing the Mac App Store receipt file) and importing them into Munki, however the new Logic Pro and MainStage apps now seem to require a valid app store purchase either through VPP + MDM distribution, or via the Mac App Store directly.
 
-In shared environments where users aren't admin users, you will want to deploy at least the mandatory Apple Loops so users are not prompted to install themselves on first launch. If you decide to skip installing these mandatory loops, GarageBand will download them on first launch. Followed by prompting an administrator for their authorization to start the installation of these packages.
-
+### Deploying content packs
+There are a few methods of deploying the content packs:
 
 #### Method 1
+Using [loopdown](https://github.com/carlashley/loopdown) to download and deploy the content as either a post-install script (either in the package itself or defined in the pkginfo).
 
-As of January 2017 this is the best practices solution as it mimics how the GarageBand application obtains the loops from Apple.
+For the "modernised" Logic Pro and/or MainStage, other methods such as a Launch Daemon configured to watch specific file paths may be needed to trigger a run.
 
-1. [@carlashley](https://github.com/carlashley/) currently hosts a script that will download the latest loops for you located [appleLoops](https://github.com/carlashley/appleLoops). Please see the repo README for more information.
+This method supports both the "legacy" type deployment and the "modernised" type deployment.
 
-1. Download the appleLoops repo:
+Note: The Python version is deprecated and will be replaced with a Swift implementation by the middle of May 2026.
 
-    ```bash
-    $ git clone https://github.com/carlashley/appleLoops.git
-    $ cd appleLoops
-    ```
-
-1. Download the mandatory apple loops packages.
-
-    ```bash
-    $ ./appleloops --apps garageband -m --destination ~/Desktop/loops
-    ```
-
-1. Import these packages and set them as an `update_for` to your GarageBand application. These 'essential' 33 packages can be mass imported with a something like [@aysiu](https://github.com/aysiu)'s [BulkMunkiImport.sh](https://github.com/aysiu/munkiscripts/blob/master/BulkMunkiImport.sh).
-
-**Note:** As of late 2017, the `appleLoops.py` tool added the capability to install the additional content without importing it into your munki repo. Refer to the [appleLoops Deployment wiki page](https://github.com/carlashley/appleLoops/wiki/Deployment) for more information.
+More details about the `loopdown` utility are [documented in it's wiki](https://github.com/carlashley/loopdown/wiki).
 
 #### Method 2
 
