@@ -1,17 +1,17 @@
 ### Introduction
 
-Munki supports the concept of 'blocking_applications'. This causes Munki to skip unattended_installs or uninstalls if certain applications are running, and causes Managed Software Center.app to warn the user to quit conflicting applications if they are running when the user chooses to update without logging out.
+Munki supports the concept of 'blocking_applications'. This causes Munki to skip unattended installs or uninstalls if certain applications are running, and causes Managed Software Center.app to warn the user to quit conflicting applications if they are running when the user chooses to update without logging out.
 
 ### Details
 
-Munki will skip any unattended_installs or unattended_uninstalls if:
+Munki will skip any unattended installs or unattended uninstalls if:
 
-- There is a blocking_applications key in the pkginfo, and any application listed is running, or
-- There is no blocking_applications key in the pkginfo, and any application in the **installs** list (if it exists) is running.
+- There is a `blocking_applications` key in the pkginfo, and any application listed is running, or
+- There is no `blocking_applications` key in the pkginfo, and any application in the **`installs`** list (if it exists) is running.
 
 Additionally, using similar logic as above, Managed Software Update.app will display an alert asking the user to quit any blocking apps that are running if the user chooses to update without logging out.
 
-The blocking_applications list may be added to the pkginfo for any package, and takes this form:
+The `blocking_applications` list may be added to the pkginfo for any package, and takes this form:
 
 ```xml
     <key>blocking_applications</key>
@@ -49,14 +49,14 @@ If there is no blocking_applications array, and there is an installs array conta
 ```
 
 #### Caution: --installonly flag can ignore blocking_applications
-Blocking applications works when you run `managedsoftwareupdate --auto` or use Managed Software Center.app. In versions of Munki prior to version 7.2, if you run `managedsoftwareupdate --installonly`, Munki will ignore any blocking applications, and will just install, potentially causing user data loss. In Munki 7.1 or later, add the `--force` flag to cause `managedsoftwareupdate` to ignore blocking applications and install.
+Blocking applications works when you run `managedsoftwareupdate --auto` or use Managed Software Center.app. In versions of Munki prior to version 7.1, if you run `managedsoftwareupdate --installonly`, Munki will ignore any blocking applications, and will just install, potentially causing user data loss. In Munki 7.1 or later, add the `--force` flag to cause `managedsoftwareupdate` to ignore blocking applications and install.
 
 
 #### Deep dive on implementation
 
 Here are some notes on the current implementation of blocking applications. With this additional knowledge, you may be use the blocking applications feature to block on non-application processes, or (more likely) prevent unintentional matching against processes that share a name with the the apps you do want to block against.
 
-blocking_applications is an array of strings. `managedsoftwareupdate` uses `ps -axo comm=` to get a list of the full paths of currently-running processes.
+blocking_applications is an array of strings. `managedsoftwareupdate` uses `ps -axo command=` to get a list of the full paths of currently-running processes.
 
 For each string in the blocking_applications array:
 
@@ -68,7 +68,7 @@ If the string does not start with a "/" and does not end with ".app", `managedso
 
 If that search fails to find anything, `managedsoftwareupdate` does one last check before giving up. It searches the list for anything containing `"/" + appname + ".app/Contents/MacOS/"`. This means a blocking_applications item of "Firefox" would end up searching for `"/Firefox.app/Contents/MacOS/"`.
 
-In the case where there is no "blocking_applications" array, and `managedsoftwareupdate` uses applications found in the "installs" array, it uses the "basename" of the path of each application item in the installs array. For example, given this installs array:
+In the case where there is no "blocking_applications" array, and `managedsoftwareupdate` uses applications found in the `installs` array, it uses the "basename" of the path of each application item in the `installs` array. For example, given this `installs` array:
 ```xml
 	<key>installs</key>
 	<array>
@@ -93,6 +93,6 @@ In the case where there is no "blocking_applications" array, and `managedsoftwar
 	</array>
 ```
 
-The string "Firefox.app" would be used as a virtual blocking_application.
+The string "Firefox.app" would be used as a virtual `blocking_applications` item.
 
 Knowing these details may help you avoid accidentally matching on unexpected processes, like background helper processes that might live in the main application's bundle.
