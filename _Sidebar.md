@@ -57,7 +57,7 @@
   - [Overview](update-notifications-overview)
   - [[Notification Center Support]]
   - [Additional update encouragement](additional-update-encouragement-in-munki-5)
-  - [Aggressive update notifications](aggressive-update-notifications-in-munki-5)
+  - [Aggressive update notifications](aggressive-update-notifications-in-munki)
   - [AggressiveUpdateNotificationDays preference](aggressiveupdatenotificationdays-preference)
 - [[Managed Software Center Logging]]
 - [Localization](Localization-Guide-For-Managed-Software-Center)
