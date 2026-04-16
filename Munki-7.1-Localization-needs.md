@@ -1,4 +1,8 @@
+> [!NOTE]
+> Currently there are no strings needing new translation for Munki 7.1. Translation improvements are always possible, though.
+
 ### Introduction
+
 Munki 7.1 includes a new feature in Managed Software Center: users can now ask Managed Software Center to attempt to quit (and optionally relaunch) applications that are blocking updates from being completed.
 
 The new UI needs to be translated into the various languages supported by Managed Software Center.
