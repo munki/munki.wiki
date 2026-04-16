@@ -56,7 +56,7 @@
 - Update Notifications:
   - [Overview](update-notifications-overview)
   - [[Notification Center Support]]
-  - [Additional update encouragement](additional-update-encouragement-in-munki-5)
+  - [Additional update encouragement](additional-update-encouragement)
   - [Aggressive update notifications](aggressive-update-notifications-in-munki)
   - [AggressiveUpdateNotificationDays preference](aggressiveupdatenotificationdays-preference)
 - [[Managed Software Center Logging]]
