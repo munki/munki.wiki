@@ -1,6 +1,6 @@
 ### Introduction
 
-Munki supports the concept of 'blocking_applications'. This causes Munki to skip unattended installs or uninstalls if certain applications are running, and causes Managed Software Center.app to warn the user to quit conflicting applications if they are running when the user chooses to update without logging out.
+Munki supports the concept of "blocking applications". This causes Munki to skip unattended installs or uninstalls if certain applications are running, and causes Managed Software Center.app to warn the user to quit conflicting applications if they are running when the user chooses to update without logging out.
 
 ### Details
 
