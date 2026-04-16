@@ -33,9 +33,9 @@ or
     </array>
 ```
 
-This sample blocking_applications list would be suitable for use with the Adobe Flash Player installation package.
+This sample `blocking_applications` list would be suitable for use with the Adobe Flash Player installation package.
 
-The string used to identify the application should be the name of the application bundle -- the ".app" extension is optional. Apps do not have to be installed or managed by munki to be included in a blocking_applications list.
+The string used to identify the application should be the name of the application bundle -- the ".app" extension is optional. Apps do not have to be installed or managed by Munki to be included in a blocking_applications list.
 
 Even though it might be useful to block on faceless background applications (like iTunesHelper) or other processes, since normal users do not have the ability to easily quit such processes, don't use them as blocking_applications; instead specify the item needs a logout or restart as applicable (alternately, a `preinstall_script` could quit these processes if that can be done safely). It would be confusing and frustrating for a user to be notified that installation cannot continue because "Microsoft Database Daemon" is running.
 
