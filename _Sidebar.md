@@ -12,7 +12,7 @@
 * [[Contributing to Munki]]
 * [[Release Notes]]
 
-### Munki 7.1 (currently in beta)
+### Munki 7.1
 * [Introduction](Munki-7.1-Introduction)
 * New features
   * [Assisted quit of blocking applications](Munki-7.1-Assisted-App-Quit)
