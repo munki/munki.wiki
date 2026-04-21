@@ -1,6 +1,6 @@
 ### Introduction
 
-Munki 7.1, currently in beta, is a feature release of the Munki tools, building upon the major changes in Munki 7.
+Munki 7.1 is a feature release of the Munki tools, building upon the major changes in Munki 7.
 
 ### New features
 * [Assisted quit of blocking applications](Munki-7.1-Assisted-App-Quit)
