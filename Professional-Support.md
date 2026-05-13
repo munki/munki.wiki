@@ -18,6 +18,7 @@ Finland:
 France:
 * [Amaris](http://www.amaris.com)
 * [Abelionni](https://www.abelionni.com)
+* [Helixen](https://www.helixen.fr)
 
 Germany:
 * [AgenturAdmin](https://www.agenturadmin.de)
