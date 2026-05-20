@@ -36,7 +36,7 @@ A CodeRequirement that works for the Mac Admins Open Source-signed builds of bot
 
 `(identifier munkishim or identifier managedsoftwareupdate) and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = T4SK8ZXCXG`
 
-If you build and sign Munki yourself, you'll need to generate your own CodeRequirement. This can be done with `codesign -dr - /usr/local/munki/managedsoftwareupdate`. You'll use the output after "designated => ".
+If you build and sign Munki yourself, you'll need to generate your own CodeRequirement, as detailed previously.
 
 ## Example custom configuration profile
 
