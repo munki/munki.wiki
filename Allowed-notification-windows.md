@@ -22,6 +22,7 @@ This new feature is controlled via three new preferences in the ManagedInstalls 
 - If the admin sets a `MSCAllowedNotificationWindowEnd` that is less than `MSCAllowedNotificationWindowStart`, the range displayed will cross midnight. For example, here `MSCAllowedNotificationWindowStart` is set to 22, and `MSCAllowedNotificationWindowEnd` is set to 6:
 <img width="684" height="132" alt="image" src="https://github.com/user-attachments/assets/7b65f243-89b0-43f9-81e1-3ff5f70ecf47" />  
 <br/>This could be useful for orgs with employees with different working hours.
+- As part of this new feature, Managed Software Center now supports a new "munki://settings" URL, which causes the settings/preferences window to be displayed. This might be useful if you want to link to the settings to help bring attention to it. (You could even add it as a custom sidebar item with this method).
 
 ## Localization notes
 - Locales (or date/time preferences) that use 24 hour time will display 24 hour time in the preferences window. For 12 hour time, "a" is always used to indicate AM and "p" is always used to indicate PM. That may not actually reflect local convention.
