@@ -1,5 +1,6 @@
 ## Introduction
-Munki 7.2 adds a new feature: Allowed Notification Windows.  
+Munki 7.2 adds a new feature: Allowed notification windows for Managed Software Center.
+
 This new feature is disabled by default. Admins can choose to enable it, and can manage some parts of it.  
 When enabled, user can open a new Settings/Preferences window to select time periods in which it is "OK" for Managed Software Center to notify about pending updates:  
 <img width="684" height="132" alt="image" src="https://github.com/user-attachments/assets/1a4a3a50-e39f-43a0-ac0d-b6c5dafb85be" />
