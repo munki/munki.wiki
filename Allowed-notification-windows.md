@@ -17,12 +17,13 @@ This new feature is controlled via three new preferences in the ManagedInstalls 
 `MSCAllowedNotificationWindowStart` and `MSCAllowedNotificationWindowEnd` can be used to force the user to pick at least one hour inside your normal business hours; preventing them from allowing MSC to only notify between 2am and 3am, for example. In the example window displayed above, `MSCAllowedNotificationWindowStart` is set to 8 and `MSCAllowedNotificationWindowEnd` is set to 18.
 
 ## Additional notes
+- As part of this new feature, Managed Software Center now supports a new "munki://settings" URL, which causes the settings/preferences window to be displayed. This might be useful if you want to link to the settings to help bring attention to it. (You could even add it as a custom sidebar item with this method).
 - Users must select at least one hour within the managed range of hours; they cannot deselect all hours and thereby prevent MSC from notifying altogether.
 - User choices are stored in the "com.googlecode.munki.ManagedSoftwareCenter" preferences domain under the key `NotificationHours`, which is an array of integers. For the above example window, the stored array is (8,9,16,17), indicating it's OK to notify during those hours.
 - If the admin sets a `MSCAllowedNotificationWindowEnd` that is less than `MSCAllowedNotificationWindowStart`, the range displayed will cross midnight. For example, here `MSCAllowedNotificationWindowStart` is set to 22, and `MSCAllowedNotificationWindowEnd` is set to 6:
 <img width="684" height="132" alt="image" src="https://github.com/user-attachments/assets/7b65f243-89b0-43f9-81e1-3ff5f70ecf47" />  
-<br/>This could be useful for orgs with employees with different working hours.
-- As part of this new feature, Managed Software Center now supports a new "munki://settings" URL, which causes the settings/preferences window to be displayed. This might be useful if you want to link to the settings to help bring attention to it. (You could even add it as a custom sidebar item with this method).
+<br/>This could be useful for orgs with employees with different working hours.  
+
 
 ## Localization notes
 - Locales (or date/time preferences) that use 24 hour time will display 24 hour time in the preferences window. For 12 hour time, "a" is always used to indicate AM and "p" is always used to indicate PM. That may not actually reflect local convention.
