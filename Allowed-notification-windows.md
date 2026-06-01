@@ -20,7 +20,7 @@ This new feature is controlled via three new preferences in the ManagedInstalls 
 - Users must select at least one hour within the managed range of hours; they cannot deselect all hours and thereby prevent MSC from notifying altogether.
 - User choices are stored in the "com.googlecode.munki.ManagedSoftwareCenter" preferences domain under the key `NotificationHours`, which is an array of integers. For the above example window, the stored array is (8,9,16,17), indicating it's OK to notify during those hours.
 - If the admin sets a `MSCAllowedNotificationWindowEnd` that is less than `MSCAllowedNotificationWindowStart`, the range displayed will cross midnight. For example, here `MSCAllowedNotificationWindowStart` is set to 22, and `MSCAllowedNotificationWindowEnd` is set to 6:
-<img width="684" height="132" alt="image" src="https://github.com/user-attachments/assets/7b65f243-89b0-43f9-81e1-3ff5f70ecf47" />. 
+<img width="684" height="132" alt="image" src="https://github.com/user-attachments/assets/7b65f243-89b0-43f9-81e1-3ff5f70ecf47" />  
 This could be useful for orgs with employees with different working hours.
 
 ## Localization notes
