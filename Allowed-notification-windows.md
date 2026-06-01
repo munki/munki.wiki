@@ -21,7 +21,7 @@ This new feature is controlled via three new preferences in the ManagedInstalls 
 - User choices are stored in the "com.googlecode.munki.ManagedSoftwareCenter" preferences domain under the key `NotificationHours`, which is an array of integers. For the above example window, the stored array is (8,9,16,17), indicating it's OK to notify during those hours.
 - If the admin sets a `MSCAllowedNotificationWindowEnd` that is less than `MSCAllowedNotificationWindowStart`, the range displayed will cross midnight. For example, here `MSCAllowedNotificationWindowStart` is set to 22, and `MSCAllowedNotificationWindowEnd` is set to 6:
 <img width="684" height="132" alt="image" src="https://github.com/user-attachments/assets/7b65f243-89b0-43f9-81e1-3ff5f70ecf47" />  
-This could be useful for orgs with employees with different working hours.
+<br/>This could be useful for orgs with employees with different working hours.
 
 ## Localization notes
 - Locales (or date/time preferences) that use 24 hour time will display 24 hour time in the preferences window. For 12 hour time, "a" is always used to indicate AM and "p" is always used to indicate PM. That may not actually reflect local convention.
