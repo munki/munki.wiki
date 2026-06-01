@@ -14,7 +14,7 @@
 
 ### Munki 7.2 (soon in beta)
 * New feature
-  * [Allowed notification windows]
+  * [[Allowed notification windows]]
 
 ### Munki 7.1
 * [Introduction](Munki-7.1-Introduction)
