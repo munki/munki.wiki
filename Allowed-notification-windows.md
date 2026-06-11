@@ -14,7 +14,8 @@ This new feature is controlled via three new preferences in the ManagedInstalls 
 | MSCAllowedNotificationWindowStart | Integer | 0 | (0-23) The earliest hour that can be chosen for allowed notifications |
 | MSCAllowedNotificationWindowEnd | Integer | 24 | (0-24) The latest hour that can be chosen for allowed notifications |
 
-`MSCAllowNotificationWindow` enables or disables the feature entirely.  
+`MSCAllowNotificationWindow` enables or disables the feature entirely.
+
 `MSCAllowedNotificationWindowStart` and `MSCAllowedNotificationWindowEnd` can be used to force the user to pick at least one hour inside your normal business hours; preventing them from allowing MSC to only notify between 2am and 3am, for example. In the example window displayed above, `MSCAllowedNotificationWindowStart` is set to 8 and `MSCAllowedNotificationWindowEnd` is set to 18.
 
 If you don't set `MSCAllowedNotificationWindowStart` and `MSCAllowedNotificationWindowEnd`, all 24 hours will be available to choose. Clever users might set their allowed notification time to some time entirely outside of "business hours" on the thought that then they'll never be interrupted with an update notification. Consider if that's what you'd like to allow.<br/>
