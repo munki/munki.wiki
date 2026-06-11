@@ -17,6 +17,10 @@ This new feature is controlled via three new preferences in the ManagedInstalls 
 `MSCAllowNotificationWindow` enables or disables the feature entirely.  
 `MSCAllowedNotificationWindowStart` and `MSCAllowedNotificationWindowEnd` can be used to force the user to pick at least one hour inside your normal business hours; preventing them from allowing MSC to only notify between 2am and 3am, for example. In the example window displayed above, `MSCAllowedNotificationWindowStart` is set to 8 and `MSCAllowedNotificationWindowEnd` is set to 18.
 
+If you don't set `MSCAllowedNotificationWindowStart` and `MSCAllowedNotificationWindowEnd`, all 24 hours will be available to choose. Clever users might set their allowed notification time to some time entirely outside of "business hours" on the thought that then they'll never be interrupted with an update notification. Consider if that's what you'd like to allow.<br/>
+<img width="684" height="132" alt="image" src="https://github.com/user-attachments/assets/8aa87469-209c-4b55-9031-7323ca65212f" />
+
+
 ## Additional notes
 - As part of this new feature, Managed Software Center now supports a new "munki://settings" URL, which causes the settings/preferences window to be displayed. This might be useful if you want to link to the settings to help bring attention to it. (You could even add it as a custom sidebar item with this method).
 - Users must select at least one hour within the managed range of hours; they cannot deselect all hours and thereby prevent MSC from notifying altogether.
