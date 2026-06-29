@@ -20,7 +20,7 @@ If the preference `MSCOfferToForceQuitBlockingApps` is set to true, the option t
 
 Admins can also allow users to decide to skip updates for apps that are still running and complete the other pending updates by setting `MSCOfferToUpdateOthers` to true. This causes the dialog to display a "Skip and Update Others" button. If this preference is false or missing, this button is not displayed.
 
-Starting with Munki 7.1b4, setting `MSCOfferToUpdateOthers` to true also allows users to skip updates that require a logout or restart, installing or removing the other updates.
+Setting `MSCOfferToUpdateOthers` to true also allows users to skip updates that require a logout or restart, installing or removing the other updates.
 
 #### New ManagedInstalls preferences:
 
