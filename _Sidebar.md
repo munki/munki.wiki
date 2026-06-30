@@ -12,8 +12,7 @@
 * [[Contributing to Munki]]
 * [[Release Notes]]
 
-### Munki 7.2 (currently a release candidate)
-* New feature
+### Munki 7.2
   * [[Allowed notification windows]]
 
 ### Munki 7.1
