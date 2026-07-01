@@ -18,7 +18,7 @@
 ### Munki 7.1
 * [Introduction](Munki-7.1-Introduction)
 * New features
-  * [Assisted quit of blocking applications](Munki-7.1-Assisted-App-Quit)
+  * [[Assisted quit of blocking applications]]
   * [Download retries](Munki-7.1-download-retries)
   * [LocalOnlyManifest changes](LocalOnlyManifest#munki-71-update)
 * Changes
