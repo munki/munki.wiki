@@ -1,6 +1,6 @@
 ### Introduction
 
-Managed Software Center can now assist the user with quitting (and relaunching) running applications that block the install of pending updates.
+As of Munki 7.1, Managed Software Center can now assist the user with quitting (and relaunching) running applications that block the install of pending updates.
 
 This new feature is not enabled by default. Admins must set one or more preferences to enable (and configure) this new feature.
 
