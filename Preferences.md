@@ -64,6 +64,9 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 | LogToSyslog | boolean | false | If true, log to syslog in addition to ManagedSoftwareUpdate.log.|
 | ManagedInstallDir | string | /Library/Managed Installs | Folder where Munki keeps its data on the client.|
 | ManifestURL | string | `<SoftwareRepoURL>`/manifests | Base URL for Munki manifests. Useful if your manifests are served from a different server than your catalogs or packages.|
+| MSCOfferToQuitBlockingApps | Boolean | false | If true, if there are any running blocking_applications for pending updates, a sheet will be displayed allowing the user to direct Managed Software Center to attempt to quit the blocking applications.|
+| MSCOfferToForceQuitBlockingApps | Boolean | false | If this (and MSCOfferToQuitBlockingApps) is true, if a "polite" attempt to quit an application fails, a button to force quit the application will be displayed. If false or undefined, a message telling the user to manually quit the app is displayed instead. |
+| MSCOfferToUpdateOthers | Boolean | false | If there is a mix of pending updates, some of which are blocked by open applications, and some that are not, and this preference is true (and so is MSCOfferToQuitBlockingApps), a button will be shown to allow users to proceed with updating the non-blocked updates. |
 | MSUDebugLogEnabled | boolean | false | Debug logging for Managed Software Center. See [[Managed Software Center Logging]] |
 | MSULogEnabled | boolean | false | Log user actions in the GUI. See [[Managed Software Center Logging]] |
 | PackageURL | string | `<SoftwareRepoURL>`/pkgs | Base URL for Munki pkgs. Useful if your packages are served from a different server than your catalogs or manifests.|
