@@ -159,11 +159,19 @@ With Munki 3.1 or later you can use `sudo managedsoftwareupdate --show-config` t
 
 **VERY IMPORTANT NOTE**: the following preferences are **required** to be defined in `/Library/Preferences/ManagedInstalls.plist` (or set via MCX or configuration profile), as the GUI portion of Munki runs as the logged in user, not root. **Do not** place them in `/var/root/Library/Preferences/ManagedInstalls.plist`, or you may encounter unexpected behavior from Managed Software Center.app, since it can't read the contents of `/var/root/Library/Preferences/ManagedInstalls.plist`:
 
-- ManagedInstallDir
-- InstallAppleSoftwareUpdates
 - AppleSoftwareUpdatesOnly
-- InstallRequiresLogout
 - HelpURL
+- InstallAppleSoftwareUpdates
+- InstallRequiresLogout
+- ManagedInstallDir
+- MSCAllowNotificationWindow
+- MSCAllowedNotificationWindowStart
+- MSCAllowedNotificationWindowEnd
+- MSCOfferToQuitBlockingApps
+- MSCOfferToForceQuitBlockingApps
+- MSCOfferToUpdateOthers
+- MSUDebugLogEnabled
+- MSULogEnabled
 
 ### Editing Munki's preferences
 
