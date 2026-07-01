@@ -28,7 +28,8 @@ If you don't set `MSCAllowedNotificationWindowStart` and `MSCAllowedNotification
 - User choices are stored in the "com.googlecode.munki.ManagedSoftwareCenter" preferences domain under the key `NotificationHours`, which is an array of integers. For the above example window, the stored array is (8,9,16,17), indicating it's OK to notify during those hours.
 - If the admin sets a `MSCAllowedNotificationWindowEnd` that is less than `MSCAllowedNotificationWindowStart`, the range displayed will cross midnight. For example, here `MSCAllowedNotificationWindowStart` is set to 22, and `MSCAllowedNotificationWindowEnd` is set to 6:
 <img width="684" height="132" alt="image" src="https://github.com/user-attachments/assets/fc8d78a8-2352-496f-b5f9-8512ea16261e" />
-<br/>This could be useful for organizations with different working hours.  
+<br/>This could be useful for organizations with different working hours.
+- The preferences that control this feature must be defined either via configuration profile, or in `/Library/Preferences/ManagedInstalls.plist`. Since Managed Software Center runs as the unprivileged GUI user, it cannot read preferences stored in `/var/root/Library/Preferences`.
 
 
 ## Localization notes
