@@ -23,14 +23,13 @@ If you don't set `MSCAllowedNotificationWindowStart` and `MSCAllowedNotification
 
 
 ## Additional notes
+- The preferences that control this feature must be defined either via configuration profile, or in `/Library/Preferences/ManagedInstalls.plist`. Since Managed Software Center runs as the unprivileged GUI user, it cannot read preferences stored in `/var/root/Library/Preferences`.
 - As part of this new feature, Managed Software Center now supports a new "munki://settings" URL, which causes the settings/preferences window to be displayed. This might be useful if you want to link to the settings to help bring attention to it. (You could even add it as a custom sidebar item with this method).
 - Users must select at least one hour within the managed range of hours; they cannot deselect all hours and thereby prevent MSC from notifying altogether.
 - User choices are stored in the "com.googlecode.munki.ManagedSoftwareCenter" preferences domain under the key `NotificationHours`, which is an array of integers. For the above example window, the stored array is (8,9,16,17), indicating it's OK to notify during those hours.
 - If the admin sets a `MSCAllowedNotificationWindowEnd` that is less than `MSCAllowedNotificationWindowStart`, the range displayed will cross midnight. For example, here `MSCAllowedNotificationWindowStart` is set to 22, and `MSCAllowedNotificationWindowEnd` is set to 6:
 <img width="684" height="132" alt="image" src="https://github.com/user-attachments/assets/fc8d78a8-2352-496f-b5f9-8512ea16261e" />
 <br/>This could be useful for organizations with different working hours.
-- The preferences that control this feature must be defined either via configuration profile, or in `/Library/Preferences/ManagedInstalls.plist`. Since Managed Software Center runs as the unprivileged GUI user, it cannot read preferences stored in `/var/root/Library/Preferences`.
-
 
 ## Localization notes
 - Locales (or date/time preferences) that use 24 hour time will display 24 hour time in the preferences window. For 12 hour time, "a" is always used to indicate AM and "p" is always used to indicate PM. That may not actually reflect local convention.
