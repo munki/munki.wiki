@@ -32,6 +32,8 @@ These preferences allow the admin to "opt-in" to the new assisted quit feature i
 | MSCOfferToForceQuitBlockingApps | Boolean | false | If this (and MSCOfferToQuitBlockingApps) is true, if a "polite" attempt to quit an application fails, a button to force quit the application will be displayed. If false or undefined, a message telling the user to manually quit the app is displayed instead. |
 | MSCOfferToUpdateOthers | Boolean | false | If there is a mix of pending updates, some of which are blocked by open applications, and some that are not, and this preference is true (and so is MSCOfferToQuitBlockingApps), a button will be shown to allow users to proceed with updating the non-blocked updates. |
 
+The preferences that control this feature must be defined either via configuration profile, or in `/Library/Preferences/ManagedInstalls.plist`. Since Managed Software Center runs as the unprivileged GUI user, it cannot read preferences stored in `/var/root/Library/Preferences`.
+
 ### Per-item customization
 
 Admins can customize some of the behavior for specific items if needed. If it's not possible for Managed Software Center to properly quit all blocking processes before updating, you may add a key to the pkginfo for that item:
