@@ -64,7 +64,7 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 | LogToSyslog | boolean | false | If true, log to syslog in addition to ManagedSoftwareUpdate.log.|
 | ManagedInstallDir | string | /Library/Managed Installs | Folder where Munki keeps its data on the client.|
 | ManifestURL | string | `<SoftwareRepoURL>`/manifests | Base URL for Munki manifests. Useful if your manifests are served from a different server than your catalogs or packages.|
-| MSCAllowNotificationWindow | Boolean | false | If true, users can open the Managed Software Center settings window to specify allowed time windows for notifications. |
+| MSCAllowNotificationWindow | Boolean | false | If true, users can open the Managed Software Center settings window to specify allowed time windows for notifications. See [[Allowed notification windows]]|
 | MSCAllowedNotificationWindowStart | Integer | 0 | (0-23) The earliest hour that can be chosen for allowed notifications |
 | MSCAllowedNotificationWindowEnd | Integer | 24 | (0-24) The latest hour that can be chosen for allowed notifications |
 | MSCOfferToQuitBlockingApps | Boolean | false | If true, if there are any running blocking_applications for pending updates, a sheet will be displayed allowing the user to direct Managed Software Center to attempt to quit the blocking applications.|
