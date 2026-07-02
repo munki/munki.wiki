@@ -33,7 +33,7 @@ If you don't set `MSCAllowedNotificationWindowStart` and `MSCAllowedNotification
 
 ## Localization notes
 - Locales (or date/time preferences) that use 24 hour time will display 24 hour time in the preferences window. For 12 hour time, "a" is always used to indicate AM and "p" is always used to indicate PM. That may not actually reflect local convention.
-- There is one new text string ("Restrict update notifications to selected hours") that needs to be translated into the other 11 languages currently supported by Managed Software Center. 
+- There is one new text string ("Restrict update notifications to selected hours") that has been translated into the other 11 languages currently supported by Managed Software Center. 
 
 
 
