@@ -11,8 +11,8 @@ This new feature is controlled via three new preferences in the ManagedInstalls 
 | Key | Type | Default | Description |
 | --- | -------- | ------- | ----------- |
 | MSCAllowNotificationWindow | Boolean | false | If true, users can open the Managed Software Center settings window to specify allowed time windows for notifications. |
-| MSCAllowedNotificationWindowStart | Integer | 0 | (0-23) The earliest hour that can be chosen for allowed notifications |
-| MSCAllowedNotificationWindowEnd | Integer | 24 | (0-24) The latest hour that can be chosen for allowed notifications |
+| MSCAllowedNotificationWindowStart | Integer | 0 | (0-23) The earliest hour that can be selected for allowed notifications |
+| MSCAllowedNotificationWindowEnd | Integer | 24 | (0-24) Only hours earlier than this can be selected (non-inclusive) |
 
 `MSCAllowNotificationWindow` enables or disables the feature entirely.
 
