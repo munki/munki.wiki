@@ -67,8 +67,8 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 | ManagedInstallDir | string | /Library/Managed Installs | Folder where Munki keeps its data on the client.|
 | ManifestURL | string | `<SoftwareRepoURL>`/manifests | Base URL for Munki manifests. Useful if your manifests are served from a different server than your catalogs or packages.|
 | MSCAllowNotificationWindow | Boolean | false | If true, users can open the Managed Software Center settings window to specify allowed time windows for notifications. See [[Allowed notification windows]]|
-| MSCAllowedNotificationWindowStart | Integer | 0 | (0-23) The earliest hour that can be chosen for allowed notifications |
-| MSCAllowedNotificationWindowEnd | Integer | 24 | (0-24) The latest hour that can be chosen for allowed notifications |
+| MSCAllowedNotificationWindowStart | Integer | 0 | (0-23) The earliest hour that can be selected for allowed notifications |
+| MSCAllowedNotificationWindowEnd | Integer | 24 | (0-24) Only hours earlier than this can be selected (non-inclusive) |
 | MSCOfferToQuitBlockingApps | Boolean | false | If true, if there are any running blocking_applications for pending updates, a sheet will be displayed allowing the user to direct Managed Software Center to attempt to quit the blocking applications. See [[Assisted Quit of Blocking Applications]] |
 | MSCOfferToForceQuitBlockingApps | Boolean | false | If this (and MSCOfferToQuitBlockingApps) is true, if a "polite" attempt to quit an application fails, a button to force quit the application will be displayed. If false or undefined, a message telling the user to manually quit the app is displayed instead. |
 | MSCOfferToUpdateOthers | Boolean | false | If there is a mix of pending updates, some of which are blocked by open applications, and some that are not, and this preference is true (and so is MSCOfferToQuitBlockingApps), a button will be shown to allow users to proceed with updating the non-blocked updates. |
