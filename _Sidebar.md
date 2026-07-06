@@ -19,7 +19,7 @@
 * [Introduction](Munki-7.1-Introduction)
 * New features
   * [[Assisted quit of blocking applications]]
-  * [Download retries](Munki-7.1-download-retries)
+  * [[Download retries]]
   * [LocalOnlyManifest changes](LocalOnlyManifest#munki-71-update)
 * Changes
   * [managedsoftwareupate --installonly behavior](Munki-7.1-managedsoftwareupdate-changes)
