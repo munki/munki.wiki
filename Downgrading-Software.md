@@ -50,7 +50,7 @@ You'd then copy the installs array into the pkginfo for the version you want to 
 
 ### Blocking applications
 
-If the item you are modifying to support downgrading had an `installs` array containing one or more application entries, you'll probably want to add those applications to the `blocking_applications` array, creating one if needed. Munki will use any applications in an `installs` array as "virtual" blocking_applications if there is no `blocking_applications` array. If your modifications remove those application entries from the `installs` array, you'll need to explictly add them to `blocking_applications` if you want Munki to avoid updating an application that is in use.
+If the item you are modifying to support downgrading had an `installs` array containing one or more application entries, you'll probably want to add those applications to the `blocking_applications` array, creating one if needed. Munki will use any applications in an `installs` array as "virtual" blocking_applications if there is no `blocking_applications` array. If your modifications remove those application entries from the `installs` array, you'll need to explicitly add them to `blocking_applications` if you want Munki to avoid updating an application that is in use.
 
 ### Catalog considerations
 

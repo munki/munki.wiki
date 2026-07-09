@@ -88,7 +88,7 @@ This one is a bit trickier and makes use of the underdocumented "SUBQUERY" featu
 
 Since versions are strings, you cannot reliably query for apps that are greater than or less than a certain version, as it will do simple string comparisons and not "version-number-aware" comparisons. Version "16.100" will compare as _lower_ than version "16.82", for example, and version "16.9" will compare as _higher_ than version "16.82".
 
-NSPredicates do support LIKE and MATCHES (for regex) comparisions, so with effort, one might be able to cobble together an expression that works for some needs.
+NSPredicates do support LIKE and MATCHES (for regex) comparisons, so with effort, one might be able to cobble together an expression that works for some needs.
 
 
 ### Usage examples
@@ -163,4 +163,4 @@ If you want to offer the Sonoma upgrade to all Macs that don't have some importa
 
 ### More implementation notes
 
-Unlike other conditional "facts", the value of the "applications" data is not written to /Library/Managed Installs/ManagedInstallReport.plist under the `Conditions` key. The same application data (with minor formatting changes) is available in /Libarary/Managed Installs/ApplicationInventory.plist. Adding it also to /Library/Managed Installs/ManagedInstallReport.plist would make that plist nearly unreadable and huge in size. It also might have adverse effects on other software that uses the info from ManagedInstallReport.plist -- software like MunkiReport and Sal, for example.
+Unlike other conditional "facts", the value of the "applications" data is not written to /Library/Managed Installs/ManagedInstallReport.plist under the `Conditions` key. The same application data (with minor formatting changes) is available in /Library/Managed Installs/ApplicationInventory.plist. Adding it also to /Library/Managed Installs/ManagedInstallReport.plist would make that plist nearly unreadable and huge in size. It also might have adverse effects on other software that uses the info from ManagedInstallReport.plist -- software like MunkiReport and Sal, for example.

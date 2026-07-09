@@ -74,7 +74,7 @@ The CGI approach opens the possibility for pattern matching and more logic in th
 
 Next, the client asks for more detail on each managed install.
 
-As we get more detail on each managed install, we may discover some dependancies, so we request more info on these as well.
+As we get more detail on each managed install, we may discover some dependencies, so we request more info on these as well.
 
 We then check the items to see if they are already installed.
 
@@ -83,4 +83,4 @@ For items that are not installed, or have an older version, we download installe
 (any items previously staged that have no corresponding catalog item are removed from the staging folder - this covers the case where an item is erroneously added to a manifest and then removed before it is actually installed)
 Using the dependency info and the catalog items, we build a list of items to be installed and their order. (InstallInfo.plist)
 
-Unless the `--auto` option is passed, after checking for and downloading updates, `managedsoftwareupdate` will quit. You'll need to run it a second time with `--installonly` to get it to install the updates.  This is a safety measure to make it less likely you'll accidently install something that requires a restart underneath a logged-in user.
+Unless the `--auto` option is passed, after checking for and downloading updates, `managedsoftwareupdate` will quit. You'll need to run it a second time with `--installonly` to get it to install the updates.  This is a safety measure to make it less likely you'll accidentally install something that requires a restart underneath a logged-in user.

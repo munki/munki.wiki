@@ -41,12 +41,12 @@ When using the `--configure` option with `manifestutil` and `munkiimport`, there
 - You will be prompted for a plugin name. For traditional file-based repos (either local or those available via fileshare, the default FileRepo plugin can be used. If plugin is not defined, the FileRepo plugin will be used.)
 
 ### Workflow changes
-The most noticable change to workflows using the modified tools is around editing pkginfo items in a text editor when using munkiimport.
+The most noticeable change to workflows using the modified tools is around editing pkginfo items in a text editor when using munkiimport.
 
 Since we can't guarantee direct file access to the pkginfo item after it's been uploaded to the Munki repo, we ask _before_ we upload it if you want to edit it.
 
 If you answer 'yes', the pkginfo is opened in your editor of choice. 
-- If the editor is command-line based (like vi), once you exit the editor, the munkiimport session will resume and the pkginfo file will be uploded to the repo.
+- If the editor is command-line based (like vi), once you exit the editor, the munkiimport session will resume and the pkginfo file will be uploaded to the repo.
 - If the editor is an application (like SublimeText), munkiimport will wait for you to manually indicate you are done editing the file before proceeding.
 - The pkginfo is saved to a temp file before it is opened in the text editor, so don't be concerned about the strange path you might see.
 

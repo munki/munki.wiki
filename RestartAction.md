@@ -2,7 +2,7 @@
 
 `makepkginfo/munkiimport` will extract the RestartAction from an Apple installer package and include it in the pkginfo, so you rarely need to manually create or specify this value.
 
-If you have an item installed by a method other than Apple pacakge, and it needs a logout or restart, you will have to specify this key manually.
+If you have an item installed by a method other than Apple package, and it needs a logout or restart, you will have to specify this key manually.
 
 Note that Apple packages technically can have values like "RecommendRestart" and "RequireShutdown", but for items you decide to manually specify a RestartAction, you should confine your choices to "RequireRestart" and "RequireLogout".
 

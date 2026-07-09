@@ -31,7 +31,7 @@ An `uninstall_method` of `removepackages` attempts to perform an uninstall by us
 
 If these conditions are met, `managedsoftwareupdate` can compile a list of files to remove and attempt to remove them, and thus uninstall the software.  
 
-The `removepackages` uninstall method can fail to have the expected results if the installer package installs files not present in the package payload; for example if it does significant installation work in a package preinstall or postinstall script. A primary example would be packages for Adobe products created via tha Adobe Admin Console. Such packages don't actually make use of the traditional Apple package payload, but instead serve as a wrapper for several proprietary Adobe installation tools. 
+The `removepackages` uninstall method can fail to have the expected results if the installer package installs files not present in the package payload; for example if it does significant installation work in a package preinstall or postinstall script. A primary example would be packages for Adobe products created via the Adobe Admin Console. Such packages don't actually make use of the traditional Apple package payload, but instead serve as a wrapper for several proprietary Adobe installation tools. 
 
 #### remove_copied_items
 This uninstall method is typically used with `copy_from_dmg` installer_types. It simply uses the `items_to_copy` array in the pkginfo to determine what was copied from the disk image to the local disk, and then removes those items.

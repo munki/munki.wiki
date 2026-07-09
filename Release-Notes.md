@@ -48,13 +48,13 @@ any key starting with `"*"` from pkginfo before adding the pkginfo to a catalog.
 
 #### 0.9.2 Build 1846 release notes - 22 Oct 2013
 
-**This is a testing build -- please test throughly before widespread deployment**
+**This is a testing build -- please test thoroughly before widespread deployment**
 
 - Fix for a bug in the new firmware update warning code.
 
 #### 0.9.2 Build 1842 release notes - 14 Oct 2013
 
-**This is a testing build -- please test throughly before widespread deployment**
+**This is a testing build -- please test thoroughly before widespread deployment**
 
 - Managed Software Update displays warnings when a firmware update is to be installed.
 
@@ -452,7 +452,7 @@ One could use this to obtain a cookie in a preflight script and update ManagedIn
 - http://code.google.com/p/munki/issues/detail?id=22
 - http://code.google.com/p/munki/issues/detail?id=23
 
-#### 0.5.2 Build 572 Relase notes -16 Jul 2010
+#### 0.5.2 Build 572 Release notes -16 Jul 2010
 
 - Support for Adobe CS5 installers and updaters.  This support is still subject to the underlying issues with the Adobe installers. See [MunkiAndAdobeCS5](http://code.google.com/p/munki/wiki/MunkiAndAdobeCS5)
 
@@ -567,8 +567,8 @@ Fixed version number returned by managedsoftwareupdate -V
 #### 0.4.6 Release notes - Nov 02 2009
 
 - /usr/local/munki/managedsoftwareupdate -V now prints the release version number.
-- Changes to the dependancy model:
-- The 'modifies' dependancy type is now deprecated and support will be removed in a future release.
+- Changes to the dependency model:
+- The 'modifies' dependency type is now deprecated and support will be removed in a future release.
 - New pkginfo key: 'update_for'
 - This takes an array of strings, each of which refers to another pkginfo item:
 

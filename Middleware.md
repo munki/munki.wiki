@@ -59,7 +59,7 @@ sudo chmod 600 /usr/local/munki/middleware*.py
 
 ##### The "process_request_options" function
 
-This is the function that Munki is looking for. Think of it as the "main" fuction for the middleware. If Munki doesn't find this function it will abandon the middleware, and continue on as if it wasn't there.
+This is the function that Munki is looking for. Think of it as the "main" function for the middleware. If Munki doesn't find this function it will abandon the middleware, and continue on as if it wasn't there.
 
 _Example function_
 

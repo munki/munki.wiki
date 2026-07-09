@@ -36,7 +36,7 @@ Updates verified to work:
 - Adobe Flash Professional CS5 Update 11.0.1
 - Adobe !OnLocation CS5 5.0.1
 
-Older updates that work -- these have been superceded by later cumulative updates:
+Older updates that work -- these have been superseded by later cumulative updates:
 
 - Adobe Dreamweaver 11.0.2 update
 - Adobe Camera Raw 6.1 update

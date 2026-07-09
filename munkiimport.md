@@ -32,7 +32,7 @@ Unattended uninstall: True
 
 Import this item? [y/n] y
 Upload item to subdirectory path []: apps/Google
-Path pkgsinfo/apps/Google doesnt exist. Create it? [y/n] y
+Path pkgsinfo/apps/Google doesn't exist. Create it? [y/n] y
 No existing product icon found.
 Attempt to create a product icon? [y/n] y
 Attempting to extract and upload icon...

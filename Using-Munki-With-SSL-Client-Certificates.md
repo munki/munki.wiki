@@ -60,7 +60,7 @@ To setup the CA and other actions, we will use a series of scripts. These script
     1. `countryName_default = AU` --> Country Code. Two letters.
     1. `stateOrProvinceName_default` = Some-State --> Province/State. Not abbreviated.
     1. `localityName_default`	= Locality Name (eg, city) --> City
-    1. `0.organizationName_default` = Internet Widgits Pty Ltd --> Company
+    1. `0.organizationName_default` = Internet Widgets Pty Ltd --> Company
     1. `organizationalUnitName_default` = Organizational Unit Name (eg, section) --> Department
     1. `commonName_default` = Common Name (eg, YOUR name) --> MUNKI_CA
        - This last default is singular. Unlike the rest of the defaults, *each certificate you create will have a unique CN*. I would suggest using a default indicated above.

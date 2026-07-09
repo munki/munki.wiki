@@ -97,7 +97,7 @@ Attribute names must not be wrapped in quotes inside a predicate string. `arch =
 
 Important: since pkginfo files are XML, you must escape the characters `&` and `<` to `&amp;` and `&lt;` if you are hand-editing the predicates. (You may also escape `>` as `&gt;` but it is not necessary.)
 
-#### Literal types in comparisions
+#### Literal types in comparisons
 
   - Strings are delimited by either single or double-quotes: `os_vers BEGINSWITH "10.7"`
 

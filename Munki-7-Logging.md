@@ -24,7 +24,7 @@ When the ManagedInstalls preference `LogToSyslog` is true, in addition to writin
 
 > Earlier versions of Munki used the Python `logging` module, and more specifically the `logging.handlers.SysLogHandler` handler to log to syslog. A long time ago, that resulted in log entries being added to `/var/log/system.log`. But frankly, I have no idea where those log entries ended up in recent versions of macOS.
 
-You can retreive the logging for `managedsoftwareupdate` with
+You can retrieve the logging for `managedsoftwareupdate` with
 ```
 sudo log show --predicate 'subsystem==[c]"com.googlecode.munki.managedsoftwareupdate"'
 ```

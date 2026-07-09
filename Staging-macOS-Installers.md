@@ -90,7 +90,7 @@ By default, a `stage_os_installer` item is marked with `uninstallable` = `True` 
 
 ### Alternate optional install workflows
 
-One requested/desired workflow is this: have Munki pre-stage the macOS installer, ready to go. Then an "Install macOS Foo" item can be an optional install that can be triggered quickly, without the user waiting for the download of the installer (and possibly also the lengthy copy and verfication stage.)
+One requested/desired workflow is this: have Munki pre-stage the macOS installer, ready to go. Then an "Install macOS Foo" item can be an optional install that can be triggered quickly, without the user waiting for the download of the installer (and possibly also the lengthy copy and verification stage.)
 
 With startosinstall items, this can be achieved by adding the item to optional_installs and also marking it with `precache` as True (More info on [precache](Pkginfo-Files#precache)). Munki will precache the disk image containing the installer in its download cache folder. If/when the user selects the item for install from Managed Software Center's optional installs, the user does not have to wait for the download of the item, and the install can commence nearly immediately.
 

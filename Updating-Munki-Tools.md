@@ -93,7 +93,7 @@ All of these require installing only a subset of the packages included in the di
 
 #### Easier approach
 
-An easier approach is to extract the component pkgs from the distribution pkg, and then import each component pkg seperately.  
+An easier approach is to extract the component pkgs from the distribution pkg, and then import each component pkg separately.  
 
 You can create pkginfo items for munki-core, munki-admin, munki-app, munki-launchd, munki-app_usage and munki-python and use Munki's dependency relationships to ensure everything needed gets installed and that reboots are enforced only when necessary.
 

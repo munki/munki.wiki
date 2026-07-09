@@ -28,7 +28,7 @@ The second issue is worked around by monitoring the install log and using that t
 
 Finally, the third issue is addressed by creating some symlinks on the local disk pointing back to resources on the mounted disk image. This fools the Adobe installer into thinking the installation payloads are on a non-removable disk, and it proceeds with installation.
 
-To use an AAMEE-1.0-generated installer package with munki, create the pacakge using the "final" 1.0 release of AAMEE, or a later release. Do not use the "preview" release or any pre-release version of the AAMEE tool. 
+To use an AAMEE-1.0-generated installer package with munki, create the package using the "final" 1.0 release of AAMEE, or a later release. Do not use the "preview" release or any pre-release version of the AAMEE tool. 
 
 Use `munkiimport` to import the AAMEE-generated install package into your Munki server.
 
