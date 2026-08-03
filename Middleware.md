@@ -17,7 +17,7 @@ Several popular middleware modules have been ported to Swift using Munki 7's mid
 
 Though these ported middleware modules are believed to work, they are not officially supported at this time. My preference would be for others who actually use the modules to take over development, support, and maintenance.
 
-Middleware modules must be installed in a `/usr/local/munki/middleware` directory. Only a single module will be loaded, so only a single middleware module should be installed in that directory.
+Middleware modules must be installed in a `/usr/local/munki/middleware` directory and have a `.plugin` extension. Only a single module will be loaded, so only a single middleware module should be installed in that directory.
 
 ### Munki 2.7 - 6.7 Notes
 
