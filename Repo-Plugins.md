@@ -4,7 +4,7 @@ _Admin tool plug-in support for different types of Munki repos_
 Munki supports repo plugins: adapters that allow the Munki command-line admin tools to work with repos that aren't local file-based repos, or to add extra capabilities to the tools. The primary use-case for repo plugins is to allow third-party vendors to provide a way for admins to use Munki's command-line tools like `munkiimport`, `iconimporter`, `manifestutil` and the like to work with their cloud-based repos.
 
 ### Munki 7 notes
-In Munki 7, repo plugs are implemented as dylibs. An example of a repo plugin using s3 is here: https://github.com/munki/S3Middleware.  
+In Munki 7, repo plugs are implemented as dylibs. An example of a repo plugin using MunkiWebAdmin2 is here: https://github.com/munki/MWA2APIRepo.  
 Munki 7's repo plugins should be installed in `/usr/local/munki/repoplugins`.
 
 ### Munki 3-6 notes
