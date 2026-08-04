@@ -61,6 +61,9 @@ If you answer 'yes', the pkginfo is opened in your editor of choice.
 `iconimporter` has to download dmgs and pkgs from the repo in order to process them for possible icons. This is slower and uses more disk than the direct file access possible when only file-based repos were supported. Running `iconimporter` against an entire repo should be an infrequent operation, so it's not likely this is worth optimizing in any way.
 
 ### Plugin developer notes
+
+>NOTE: the following refers to the old Python plugins supported in Munki 3-6.
+
 The "API" of the new-style repo plugins is greatly simplified over the previous style of repo plugins. It's possible I've over-simplfied it and it might need extension to cover things I haven't thought of. See the munkilib/munkirepo/FileRepo.py, munkilib/munkirepo/GitFileRepo.py and munkilib/munkirepo/MWA2APIRepo.py files for concrete examples of the new-style repo plugins.
 
 Repo subclasses need to implement these methods:
