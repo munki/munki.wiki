@@ -207,6 +207,10 @@ See [[How Munki Decides What Needs To Be Installed|How-Munki-Decides-What-Needs-
 
 **A**: Starting with macOS Ventura, Munki may need PPPC/TCC privacy permissions to modify some files and update some applications. To grant Munki the needed permissions deploy a [PPPC configuration profile](PPPC-Privacy-permissions) via MDM.
 
+#### Q: I've just updated to Munki 7 and it wants to (re)install Munki 7 every time Munki runs. How do I fix this?
+
+**A**: The Munki 7 distribution package contains a "com.googlecode.munki.libs" component package. This package installs a Swift runtime dynamic library needed for some of the Munki command-line tools on macOS 10.15 and macOS 11. In a Munki pkginfo for this release, you should mark that receipt as optional, since it is not installed on macOS 12 and later.
+
 ---
 
 ## More
