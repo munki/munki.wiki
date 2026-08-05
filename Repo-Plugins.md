@@ -45,7 +45,7 @@ When using the `--configure` option with `manifestutil` and `munkiimport`, there
 
 - You will be prompted for a plugin name. For traditional file-based repos (either local or those available via fileshare, the default FileRepo plugin can be used. If plugin is not defined, the FileRepo plugin will be used.)
 
-> As an example, if your plugin is `/usr/local/munki/repoplugins/MyCoolPlugin.plugin`, when prompted you should specific `MyCoolPlugin`.
+   > As an example, if your plugin is `/usr/local/munki/repoplugins/MyCoolPlugin.plugin`, when prompted you should specific `MyCoolPlugin`.
 
 ### Workflow changes
 The most noticeable change to workflows using the modified tools is around editing pkginfo items in a text editor when using munkiimport.
