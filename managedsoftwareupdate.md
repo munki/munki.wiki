@@ -19,14 +19,15 @@ This is the main client tool. It functions in a similar manner to Apple's `softw
 | -V | --version | Print the version of the munki tools and exit. |
 | -v | --verbose | More verbose output. May be specified multiple times. |
 | | --checkonly | Check for updates, but don't install them. This is the default behavior when no other options are specified. |
-| | --installonly | Skip checking and install any pending updates. No safety checks. |
+| | --installonly | Skip checking and install any pending updates. With Munki prior to version 7.2, no safety checks. In Munki 7.2 and later, will skip items with running blocking applications and those that require a logout or restart unless --force is used.|
+| | --force | New in Munki 7.2. Used with --installonly. Installs or remove updates, regardless of running blocking applications or the need for logout or restart. |
 | | --applesuspkgsonly  |  When checking for updates, check only for Apple SUS packages and skip Munki packages. |
 | | --munkipkgsonly | When checking for updates, check only for Munki packages and skip Apple SUS. |
 | | --show-config | Print the current configuration and exit. |
 | | --id=ID | Use ID string as ClientIdentifer for this run only. |
 | | --set-bootstrap-mode | Set up 'bootstrapping' mode for managedsoftwareupdate and exit. See [Bootstrapping with Munki](https://github.com/munki/munki/wiki/Bootstrapping-With-Munki) for more details. |
 | | --clear-bootstrap-mode | Clear 'bootstrapping' mode for managedsoftwareupdate and exit. |
-| -a | --auto | Used by launchd LaunchDaemon for scheduled/background runs. In Munki 6 and early, no user feedback or intervention. In Munki 7, you can suppress user feedback by appending the `--quiet` option as well. Not tested or supported with other options. Safer than `--installonly` to install pending updates since only unattended updates are installed if there is an active user. No progress feedback at the command-line. |
+| -a | --auto | Used by launchd LaunchDaemon for scheduled/background runs. In Munki 6 and earlier, no user feedback or intervention. In Munki 7, you can suppress user feedback by appending the `--quiet` option as well. Not tested or supported with other options. In Munki prior to version 7.2, this is safer than `--installonly` to install pending updates since only unattended updates are installed if there is an active user. |
 | -l | --logoutinstall | Used by launchd LaunchAgent when running at the loginwindow. Not for general use. |
 | | --installwithnologout | Used by Managed Software Update.app when user triggers an install without logging out. Not for general use. |
 | | --manualcheck  | Used by launchd LaunchAgent when checking manually. Not for general use. |
