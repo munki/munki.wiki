@@ -19,6 +19,8 @@ Though these ported middleware modules are believed to work, they are not offici
 
 Middleware modules must be installed in a `/usr/local/munki/middleware` directory and have a `.plugin` extension. Only a single module will be loaded, so only a single middleware module should be installed in that directory.
 
+> NOTE: Technically, the middleware plugin is looked for in a directory named "middleware" in the same directory as the `managedsoftwareupdate`. Since the Munki tools are typically installed in `/usr/local/munki/`, this means the plugin should be located in `/usr/local/munki/middleware`. If, for whatever reason, you are using Munki tools installed in a different location, you'll need to also change the location of the plugin to match.
+
 ### Munki 2.7 - 6.7 Notes
 
 This optional feature, introduced in Munki 2.7, allows a Munki admin to use third party code, or create their own code to manipulate Munki's HTTP requests. The primary use case for this feature is to provide interaction with APIs, although it is not limited to that. Middleware is activated by the presence of a Python file. If it's there it gets called, if it's not it won't, it's as simple as that.
