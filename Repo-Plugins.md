@@ -7,6 +7,8 @@ Munki supports repo plugins: adapters that allow the Munki command-line admin to
 In Munki 7, repo plugins are implemented as dylibs. An example of a repo plugin using MunkiWebAdmin2 is here: https://github.com/munki/MWA2APIRepo.  
 Munki 7's repo plugins should be installed in `/usr/local/munki/repoplugins` with an extension of `.plugin`.
 
+> NOTE: Technically, the plugin is looked for in a directory named "repoplugins" in the same directory as the Munki admin tools. Since the Munki admin tools are typically installed in `/usr/local/munki/`, this means the plugins should be located in `/usr/local/munki/repoplugins`. If, for whatever reason, you are using a Munki admin tool installed in a different location, you'll need to also change the location of the plugin to match.
+
 #### Looking for Munki client-side middleware instead?
 
 See https://github.com/munki/munki/wiki/Middleware.
