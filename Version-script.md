@@ -16,6 +16,7 @@ Even though Munki will consider the item not installed (due to the non-zero exit
 Instead, you'll see something like
 ```
  	Version script error 1: 
+
     NAMEOFITEM does not appear to be installed, so no managed updates.
 ```
 If you want the output to show, you should do something like this:
