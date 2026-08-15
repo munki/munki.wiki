@@ -105,7 +105,7 @@ If it's something that must be done at the user level, you may need to look at o
 
 #### Q: How often do Munki clients check for updates?
 
-**A**: In Munki 7, the client checks once per hour. The exact tine it checks depends on when the Mac started up and/or when it last work from sleep. In earlier versions of Munki, it checked once an hour on average. The exact time between checks was randomized somewhat to prevent every client from hitting the Munki server all at once.  
+**A**: In Munki 7, the client checks once per hour. The exact time it checks depends on when the Mac started up and/or when it last work from sleep. In earlier versions of Munki, it checked once an hour on average. The exact time between checks was randomized somewhat to prevent every client from hitting the Munki server all at once.  
 A launchd job defined at [/Library/LaunchDaemons/com.googlecode.munki.managedsoftwareupdate-check.plist](https://github.com/munki/munki/blob/master/launchd/LaunchDaemons/com.googlecode.munki.managedsoftwareupdate-check.plist) controls the periodic background run. (See [[Launchd Jobs and Changing When Munki Runs]] for more info.)
 
 #### Q:  How is a user notified of available updates?
