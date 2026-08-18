@@ -15,7 +15,7 @@ The expected value for this key is a string, containing a script that outputs th
 ```
 
 ### Security considerations
-Since `managedsoftwareupdate` runs as root, the `version_script` will also run with root privileges. If you call binary as root, and that binary is compromised, you could be running malicious code as root. Consider using `su` to drop privileges. The above example could be re-written as:
+Since `managedsoftwareupdate` runs as root, the `version_script` will also run with root privileges. If you call a binary as root, and that binary is compromised, you could be running malicious code as root. Consider using `su` to drop privileges. The above example could be re-written as:
 ```xml
 <key>version_script</key>
 <string>#!/bin/sh
