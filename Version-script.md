@@ -14,6 +14,17 @@ The expected value for this key is a string, containing a script that outputs th
 </string>
 ```
 
+### Security considerations
+Since `managedsoftwareupdate` runs as root, the `version_script` will also run with root privileges. If you call binary as root, and that binary is compromised, you could be running malicious code as root. Consider using `su` to drop privileges. The above example could be re-written as:
+```xml
+<key>version_script</key>
+<string>#!/bin/sh
+
+/usr/bin/su -m nobody -c "/usr/local/munki/managedsoftwareupdate -V"
+</string>
+```
+This causes the script to run the `managedsoftwareupdate` as the `nobody` user when getting version info.
+
 ### Adding output for when an item is not installed
 If you have a rather complicated version_script (with several checks) and want to `echo` or `print()` why the item is not installed when one of the checks fails, you cannot simply include something like
 ```
