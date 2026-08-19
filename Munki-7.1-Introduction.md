@@ -5,7 +5,7 @@ Munki 7.1 is a feature release of the Munki tools, building upon the major chang
 ### New features
 * [[Assisted quit of blocking applications]]
 * [[Download retries]]
-* [[LocalOnlyManifest changes]]
+* [LocalOnlyManifest changes](LocalOnlyManifest#munki-71-update)
 
 ### Changes
 * [managedsoftwareupate --installonly behavior](Munki-7.1-managedsoftwareupdate-changes)
