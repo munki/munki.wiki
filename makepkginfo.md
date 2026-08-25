@@ -184,7 +184,7 @@ Here's makepkginfo run against a Firefox dmg:
 
 ### Options
 
-`makepkginfo` supports a lot of options:
+`makepkginfo` supports a lot of options. Most of them are described below; use `makepkginfo --help` for a current list for your version of `makepkginfo`.
 
 <table>
   <tr><td>-h</td><td>--help</td><td>Show a help message and exit</td></tr>
