@@ -251,7 +251,11 @@ The labour of setting up your secure web site is about to pay off. Configuring a
     1. Edit the boolean `UseClientCertificate` key so that is is *true*
         - Configuration of the client is complete.
         - Do not close Terminal.app.
-	
+    1. If the server requests a client certificate but does not advertise acceptable certificate-issuing authorities, configure [`ClientCertificateAcceptableCAs`](https://github.com/munki/munki/wiki/Preferences#clientcertificateacceptablecas).
+        - This requires Munki 7.3 or later.
+        - Add the distinguished name of the CA that issued the client certificate. To get this value from the CA certificate, run: `openssl x509 -in client-ca.pem -noout -subject -nameopt RFC2253 | sed 's/^subject=//'`
+        - If the server advertises acceptable CA names, this preference is normally unnecessary. If configured, its values are combined with the server-advertised values.
+
 With the Munki preferences file configured and the certificate/key combo file securely installed, we should no be able to access the secure repo.
 				
 - Test the Setup
