@@ -44,6 +44,7 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 | AppleSoftwareUpdatesIncludeMajorOSUpdates | boolean | false | If true (and InstallAppleSoftwareUpdates is true), include Major OS updates when displaying/notifying about Apple updates. |
 | AppleSoftwareUpdatesOnly | boolean | false | If true, only check for/install updates from an Apple Software Update server. No Munki repository is needed or used. No longer really useful in Munki 7+. |
 | CatalogURL | string | `<SoftwareRepoURL>`/catalogs | Base URL for Munki catalogs. Useful if your catalogs are served from a different server than your packages or manifests.|
+| ClientCertificateAcceptableCAs | array of strings | (empty) | Acceptable client certificate issuing CA distinguished names. Meant to be used when a server does not advertise CA names. Values must use RFC 4514-style distinguished names like `CN=Munki Client CA,O=ExampleOrg`. Requires `UseClientCertificate` to be true. New in Munki 7.3. |
 | ClientCertificatePath | string | /Library/Managed Installs/certs/[munki.pem\|client.pem\|cert.pem] | Absolute path to a client certificate. There are 3 defaults for this key. Concatenated cert/key PEM file accepted.|
 | ClientIdentifier | string | See [[Default Manifest Resolution]] | Identifier for Munki client. Usually is the same as a manifest name on the Munki server. If this is empty or undefined, Munki will attempt the following identifiers, in order: fully-qualified hostname, "short" hostname, serial number and finally, "site_default" |
 | ClientKeyPath | string | (empty) | Absolute path to a client private key.|
@@ -142,6 +143,21 @@ This key provides the ability to specify custom HTTP headers to be sent with all
 ```
 
 One could use this to obtain a cookie in a preflight script and update ManagedInstalls.plist with the appropriate header.  However, it is recommended that you use Secure Config for sensitive data (i.e. cookie) since ManagedInstalls.plist is world-readable.
+
+##### ClientCertificateAcceptableCAs
+
+Some TLS servers request a client certificate but do not send a list of acceptable certificate-issuing authorities in their TLS CertificateRequest. In that case, Munki cannot select a matching keychain identity unless `ClientCertificateAcceptableCAs` is configured. This occurs with Google Cloud external HTTPS load balancers and may occur with other load balancers or TLS servers.
+
+Set this preference to an array of the client certificate issuing CA distinguished names. Each value must be an RFC 4514-style distinguished name. To get the distinguished name for the CA that issued the client certificate run: `openssl x509 -in client-ca.pem -noout -subject -nameopt RFC2253 | sed 's/^subject=//'`
+
+```xml
+<key>ClientCertificateAcceptableCAs</key>
+<array>
+    <string>CN=Munki Client CA,O=ExampleOrg</string>
+</array>
+```
+
+The configured CA names are added to any names advertised by the server. This allows the same client configuration to work with both a server that advertises acceptable CAs and one that does not.
 
 ##### FollowHTTPRedirects
 
