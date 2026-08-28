@@ -27,30 +27,30 @@ This causes the script to run the `managedsoftwareupdate` as the `nobody` user w
 
 ### Adding output for when an item is not installed
 If you have a rather complicated version_script (with several checks) and want to `echo` or `print()` why the item is not installed when one of the checks fails, you cannot simply include something like
-```
+```bash
 echo "Launch daemon $launch_daemon not loaded, so not installed"
 exit 1
 ```
 Even though Munki will consider the item not installed (due to the non-zero exit code), the `echo` statement itself won't show in `managedsoftwareupdate -vvv` output.
 
 Instead, you'll see something like
-```
- 	Version script error 1: 
+```bash
+    Version script error 1: 
 
     NAMEOFITEM does not appear to be installed, so no managed updates.
 ```
 If you want the output to show, you should do something like this:
-```
+```bash
 echo "Launch daemon $launch_daemon not loaded, so not installed" >&2
 exit 1
 ```
 which will output something like
-```
-    	Version script error 1: Launch daemon NAMEOFLAUNCHDAEMON not loaded, so not installed
+```bash
+    Version script error 1: Launch daemon NAMEOFLAUNCHDAEMON not loaded, so not installed
 
     NAMEOFITEM does not appear to be installed, so no managed updates.
 ```
 If you want to do this with a Python script, you'd `import sys`, and then do:
-```
+```python
     print(f"Launch daemon {launch_daemon} not loaded, so not installed", file=sys.stderr)
 ```
