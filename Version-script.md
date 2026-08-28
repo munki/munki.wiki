@@ -50,3 +50,7 @@ which will output something like
 
     NAMEOFITEM does not appear to be installed, so no managed updates.
 ```
+If you want to do this with a Python script, you'd `import sys`, and then do:
+```
+    print(f"Launch daemon {launch_daemon} not loaded, so not installed", file=sys.stderr)
+```
