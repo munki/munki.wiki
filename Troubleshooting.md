@@ -24,10 +24,9 @@ You can increase the amount of detail in ManagedSoftwareUpdate.log with `sudo de
 The Managed Software Center application runs as the user, and uses a different path, described here:
 https://github.com/munki/munki/wiki/Managed-Software-Center-Logging
 
+When installing Apple Installer packages, Munki calls the command-line `/usr/sbin/installer` tool. That tool logs to `/var/log/install.log`.
 
-When installing Apple Installer packages, Munki calls the command-line `/usr/sbin/installer` tool. That tool logs to /var/log/install.log.
-
-Munki can be configured to check for and install Apple software updates; in that case it calls `/usr/sbin/softwareupdate`. Apple's `softwareupdate` tool also logs to `/var/log/install.log`.
+Munki can be configured to check for and (prior to version 7, in some cases) install Apple software updates; in that case it calls `/usr/sbin/softwareupdate`. Apple's `softwareupdate` tool also logs to `/var/log/install.log`.
 
 #### Server troubleshooting
 
