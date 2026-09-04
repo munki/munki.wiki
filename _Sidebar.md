@@ -28,7 +28,6 @@
 * Changes
   * [managedsoftwareupate --installonly behavior](Munki-7.1-managedsoftwareupdate-changes)
   * [Display of Apple updates](Munki-7.1-display-of-Apple-updates)
-* [[Munki 7.1 Localization needs]]
 
 ### Munki 7
 * [Introduction](Munki-7-Introduction)
@@ -68,7 +67,7 @@
   - [AggressiveUpdateNotificationDays preference](aggressiveupdatenotificationdays-preference)
 - [[Managed Software Center Logging]]
 - [Localization](Localization-Guide-For-Managed-Software-Center)
-  - [[Munki 7.1 Localization needs]]
+  - [[Munki 7.4 Localization needs]]
 
 ### Command-line Tools
 - [[Introduction]]
