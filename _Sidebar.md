@@ -14,6 +14,9 @@
 
 ### Munki 7.4 (in development)
   * [[Munki 7.4 changes]]
+    * [[Low Data Connection Support]]
+    * [[Launch arguments for relaunched applications]]
+    * [[Suggested Removals]]
   * [[Munki 7.4 localization needs]]
 
 ### Munki 7.2
