@@ -12,6 +12,10 @@
 * [[Contributing to Munki]]
 * [[Release Notes]]
 
+### Munki 7.4 (in development)
+  * [[Munki 7.4 changes]]
+  * [[Munki 7.4 localization needs]]
+
 ### Munki 7.2
   * [[Allowed notification windows]]
 
