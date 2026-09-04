@@ -124,7 +124,7 @@ When translating or verifying:
 
 ### Step 3: Important translation guidelines
 
-#### Format ppecifiers
+#### Format specifiers
 Format specifiers must be preserved exactly:
 - `%@` - string placeholder
 - `%d` - integer placeholder
