@@ -38,3 +38,5 @@
 /* Optional Uninstalls more info text */
 "These items are no longer recommended or supported by your organization. You should consider removing them." = "These items are no longer recommended or supported by your organization. You should consider removing them.";
 ```
+
+See also [here](Localization-guide-for-Managed-Software-Center).
