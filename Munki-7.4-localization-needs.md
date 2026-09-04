@@ -38,7 +38,7 @@
 /* Optional Uninstalls more info text */
 "These items are no longer recommended or supported by your organization. You should consider removing them." = "These items are no longer recommended or supported by your organization. You should consider removing them.";
 ```
-<img width="800" alt="MSC image" src="https://github.com/user-attachments/assets/698a4578-b684-46af-b8f3-bf4fc05dd920" />
+<img width="800" alt="MSC image" src="https://github.com/user-attachments/assets/698a4578-b684-46af-b8f3-bf4fc05dd920" /><br/>
 (This image is an example/demonstration and does not imply any particular endorsement or criticism of the depicted products)
 
 ### More localization info
