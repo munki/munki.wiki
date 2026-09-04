@@ -1,3 +1,4 @@
+### [[macOS Golden Gate info]]
 ### [[macOS Tahoe info]]
 ### [[macOS Sequoia info]]
 ### [[macOS Sonoma info]]
