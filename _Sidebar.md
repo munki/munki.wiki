@@ -1,7 +1,6 @@
 ### [[macOS Golden Gate info]]
 ### [[macOS Tahoe info]]
 ### [[macOS Sequoia info]]
-### [[macOS Sonoma info]]
 
 ### Introduction
 * [Getting Started](Home)
@@ -179,6 +178,7 @@
 ### Legacy Documentation
 - [[Munki 3 Information]]
 - [[Munki 4 Information]]
+- [[macOS Sonoma info]]
 - [[macOS Monterey Info]]
 - [[macOS Ventura info]]
 - [make_munki_mpkg.sh](Compiling-from-source-with-make_munki_mpkg.sh)
