@@ -9,7 +9,7 @@ Changes from Munki 7.3:
 - A fix for issues with caching manifests locally when the server-side organization changes, causing what was once a directory to be a file or vice-versa. Thanks to Nathaniel Strauss. [#1384](https://github.com/munki/munki/pull/1384)
 - makecatalogs can optionally verify installer item hashes using a new `--check-hashes` option. Thanks to Alan Siu. [#1386](https://github.com/munki/munki/pull/1386)
 - An improvement for error messages/error reporting when a download fails. Thanks to Rod Christiansen. [#1388](https://github.com/munki/munki/pull/1388)
-- A fix for spurious error messages when using unused_software_removal_info. Thanks to Rod Christiansen. [#1390](https://github.com/munki/munki/pull/1390)
+- A fix for spurious error messages when using `unused_software_removal_info`. Thanks to Rod Christiansen. [#1390](https://github.com/munki/munki/pull/1390)
 
 Installer package:
 https://github.com/macadmins/munki-builds/releases/download/v7.4.0.5850/munkitools-7.4.0.5850.pkg
