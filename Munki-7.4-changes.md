@@ -4,12 +4,12 @@ Changes from Munki 7.3:
 - Support for building makecatalogs for Linux
 - MSC.app assisted quit: Better handling of blocking processes that aren't application bundles
 - managedsoftwareupdate/MSC.app: support for "optional_uninstalls"
-- Graham Gilbert's support for deferring large downloads on low data connections [#1371](https://github.com/munki/munki/pull/1371) (and subsequent tweaks/improvements) [#1385](https://github.com/munki/munki/pull/1385) [#1387](https://github.com/munki/munki/pull/1387) [#1389](https://github.com/munki/munki/pull/1389)
-- Nathaniel Strauss's support for additional launch arguments MSC re-launches blocking applications [#1379](https://github.com/munki/munki/pull/1379) and [#1381](https://github.com/munki/munki/pull/1381)
-- Nathaniel Strauss's fix for issues with caching manifests locally when the server-side organization changes, causing what was once a directory to be a file or vice-versa [#1384](https://github.com/munki/munki/pull/1384)
-- Alan Siu's contribution to makecatalogs to have it verify installer item hashes: [#1386](https://github.com/munki/munki/pull/1386)
-- Rod Christiansen's improvement for error messages/error reporting when a download fails [#1388](https://github.com/munki/munki/pull/1388)
-- Rod Christiansen's bugfix for an issue with unused_software_removal_info [#1390](https://github.com/munki/munki/pull/1390)
+- Support for deferring large downloads on low data connections. Thanks to Graham Gilbert. [#1371](https://github.com/munki/munki/pull/1371) [#1385](https://github.com/munki/munki/pull/1385) [#1387](https://github.com/munki/munki/pull/1387) [#1389](https://github.com/munki/munki/pull/1389)
+- Support for additional launch arguments MSC re-launches blocking applications. Thanks to Nathaniel Strauss. [#1379](https://github.com/munki/munki/pull/1379) and [#1381](https://github.com/munki/munki/pull/1381)
+- A fix for issues with caching manifests locally when the server-side organization changes, causing what was once a directory to be a file or vice-versa. Thanks to Nathaniel Strauss. [#1384](https://github.com/munki/munki/pull/1384)
+- makecatalogs can optionally verify installer item hashes using a new `--check-hashes` option. Thanks to Alan Siu. [#1386](https://github.com/munki/munki/pull/1386)
+- An improvement for error messages/error reporting when a download fails. Thanks to Rod Christiansen. [#1388](https://github.com/munki/munki/pull/1388)
+- A fix for spurious error messages when using unused_software_removal_info. Thanks to Rod Christiansen. [#1390](https://github.com/munki/munki/pull/1390)
 
 Installer package:
 https://github.com/macadmins/munki-builds/releases/download/v7.4.0.5850/munkitools-7.4.0.5850.pkg
