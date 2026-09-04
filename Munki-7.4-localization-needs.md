@@ -40,4 +40,5 @@
 ```
 <img width="800" alt="MSC image" src="https://github.com/user-attachments/assets/698a4578-b684-46af-b8f3-bf4fc05dd920" />
 
+### More localization info
 Additional information on Managed Software Center localization is [here].
