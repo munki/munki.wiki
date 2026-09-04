@@ -13,7 +13,7 @@ Just like optional_installs is a list of software that users can choose to insta
 
 ### pkginfo changes
 
-No changes to an item's pkginfo are required to support this feature, but a pkginfo must have `uninstallable` set to `true` and must have a valid and functional `uninstall_method`. You might consider changing the `description` for the item to explain that the item is no longer supported/recommended, and perhaps provide information on possible alternatives to the software. (This might be a good place to use munki:// links to link to recommended replacements).
+No changes to an item's pkginfo are required to support this feature, but a pkginfo must have `uninstallable` set to `true` and must have a valid and functional `uninstall_method`. You might consider changing the `description` for the item to explain that the item is no longer supported/recommended, and perhaps provide information on possible alternatives to the software. (This might be a good place to use [munki:// links](Munki-Links) to link to recommended replacements).
 
 ### UI changes
 
