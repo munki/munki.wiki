@@ -17,6 +17,6 @@ No changes to an item's pkginfo are required to support this feature, but a pkgi
 
 ### UI changes
 
-<to be updated>
-
+Managed Software Center showing a Suggested removal:
+<img width="800" alt="MSC image" src="https://github.com/user-attachments/assets/db9cbb51-83b1-45b1-b450-1bd5fca179ff" />
 
