@@ -61,7 +61,7 @@ Each string entry has three components:
 Example:
 ```
 /* Cancel button title/short action text */
-"Cancel" = "Annuller";
+"Cancel" = "Cancelar";
 ```
 
 The comment provides context about where and how the string is used, which is crucial for accurate translation.
