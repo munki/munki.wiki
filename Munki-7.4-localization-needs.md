@@ -19,7 +19,7 @@
 "This item was not downloaded because this Mac is on a low data connection." = "This item was not downloaded because this Mac is on a low data connection.";
 ```
 
-- Button to trigger a downlaod even though there is a low data connection
+- Button to trigger a download even though there is a low data connection
 ```
 /* Download anyway button title */
 "Download anyway" = "Download anyway";
