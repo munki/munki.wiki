@@ -70,28 +70,26 @@ The comment provides context about where and how the string is used, which is cr
 
 Strings that need attention are marked with special tags in comments:
 
-### `/* TODO: TRANSLATE */`
+### `TODO: TRANSLATE:`
 The string is **not translated** and uses English text. These require translation.
 
 Example:
 ```
-/* TODO: TRANSLATE */
-/* Sidebar Size label */
+/* TODO: TRANSLATE: Sidebar Size label */
 "Size:" = "Size:";
 ```
 
 **Action needed**: Translate the right-hand side to the target language.
 
-### `/* TODO: verify translation */`
-The translation exists but should be **reviewed for accuracy**. This may indicate:
+### `TODO: VERIFY:`
+A translation exists but should be **reviewed for accuracy**. This may indicate:
 - Recent changes to the source English text
 - Uncertainty about the translation quality
 - Context that may affect the translation
 
 Example:
 ```
-/* TODO: verify translation */
-/* Force Quit confirmation message */
+/* TODO: VERIFY: Force Quit confirmation message */
 "Are you sure you want to force quit \"%@\"? Any unsaved changes may be lost." = "Er du sikker på, at du vil tvinge \"%@\" til at afslutte ? Eventuelle ikke-gemte ændringer kan gå tabt.";
 ```
 
@@ -110,7 +108,7 @@ cd "Managed Software Center"
 grep -n "TODO: TRANSLATE" da.lproj/Localizable.strings
 
 # Find strings needing verification
-grep -n "TODO: verify translation" da.lproj/Localizable.strings
+grep -n "TODO: VERIFY" da.lproj/Localizable.strings
 ```
 
 ### Step 2: Review context
@@ -173,8 +171,7 @@ After translating or verifying a string, **remove the TODO tag** from the commen
 
 Before:
 ```
-/* TODO: TRANSLATE */
-/* Sidebar Size label */
+/* TODO: TRANSLATE: Sidebar Size label */
 "Size:" = "Size:";
 ```
 
@@ -245,8 +242,8 @@ If you're unsure about a translation:
 
 ### Focus areas
 Priority items to translate:
-1. Strings tagged with `TODO: TRANSLATE`
-2. Strings tagged with `TODO: verify translation`
+1. Strings tagged with `TODO: TRANSLATE:`
+2. Strings tagged with `TODO: VERIFY:`
 
 Feel free to review any other translated strings.
 
