@@ -102,14 +102,16 @@ Example:
 Use grep to find tagged strings in a specific language:
 
 ```bash
-cd "Managed Software Center"
+cd "<path_to_local_clone_of_munki_repo>"
+cd "code/apps/Managed Software Center/Managed Software Center"
 
 # Find untranslated strings
-grep -n "TODO: TRANSLATE" da.lproj/Localizable.strings
+grep -n -A1 "TODO: TRANSLATE" da.lproj/Localizable.strings
 
 # Find strings needing verification
-grep -n "TODO: VERIFY" da.lproj/Localizable.strings
+grep -n -A1 "TODO: VERIFY" da.lproj/Localizable.strings
 ```
+Or open the file in Xcode and find the "TODO: TRANSLATE" and "TODO: VERIFY" strings.
 
 ### Step 2: Review context
 
