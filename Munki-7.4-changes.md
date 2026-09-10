@@ -12,7 +12,7 @@ Changes from Munki 7.3:
 - A fix for spurious error messages when using `unused_software_removal_info`. Thanks to Rod Christiansen. [#1390](https://github.com/munki/munki/pull/1390)
 
 Installer package:
-https://github.com/macadmins/munki-builds/releases/download/v7.4.0.5850/munkitools-7.4.0.5850.pkg
+https://github.com/macadmins/munki-builds/releases/download/v7.4.0.5858/munkitools-7.4.0.5858.pkg
 
 Linux build of makecatalogs:
 https://github.com/munki/munki/actions/runs/34403565183/artifacts/10124491134
