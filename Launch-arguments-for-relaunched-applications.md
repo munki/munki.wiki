@@ -1,4 +1,4 @@
-> Note
+> [!NOTE]
 >
 > This page describes a Munki 7.4 feature. Munki 7.4 is currently in development. Test this configuration with a Munki 7.4 development or beta client before deploying it broadly.
 
