@@ -15,4 +15,4 @@ Installer package:
 https://github.com/macadmins/munki-builds/releases/download/v7.4.0.5850/munkitools-7.4.0.5850.pkg
 
 Linux build of makecatalogs:
-https://github.com/munki/munki/actions/runs/33818463119/artifacts/9917431636
+https://github.com/munki/munki/actions/runs/34403565183/artifacts/10124491134
