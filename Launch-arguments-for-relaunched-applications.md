@@ -2,6 +2,8 @@
 >
 > This page describes a Munki 7.4 feature. Munki 7.4 is currently in development. Test this configuration with a Munki 7.4 development or beta client before deploying it broadly.
 
+This new feature requires a build of Munki 7.4.0.5858 or later.
+
 Managed Software Center can assist a user in quitting applications that block a pending update. After a successful update, it can also reopen applications it closed when the user leaves **Reopen applications after update** selected.
 
 By default, an application is reopened without additional arguments. Some applications have launch arguments that control how they restore state. The `blocking_applications_with_launch_args` pkginfo key supplies arguments for individual applications when Managed Software Center reopens them.
