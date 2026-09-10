@@ -13,7 +13,7 @@
 * [[Release Notes]]
 
 ### Munki 7.4 (in development)
-  * [[Munki 7.4 changes]]
+  * [[Munki 7.4 Developer Preview]]
     * [[Low Data Connection Support]]
     * [[Launch arguments for relaunched applications]]
     * [[Suggested Removals]]
