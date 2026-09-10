@@ -1,4 +1,4 @@
-4 Sep 2026 -- Munki 7.4 "developer preview” (definitely not yet a beta)
+10 Sep 2026 -- Munki 7.4 "developer preview”
 
 Changes from Munki 7.3:
 - Support for building makecatalogs for Linux
