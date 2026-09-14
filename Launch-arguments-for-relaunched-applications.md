@@ -2,7 +2,7 @@
 >
 > This page describes a Munki 7.4 feature. Munki 7.4 is currently in development. Test this configuration with a Munki 7.4 development or beta client before deploying it broadly.
 
-This new feature requires a build of Munki 7.4.0.5858 or later.
+**This new feature requires a build of Munki 7.4.0.5858 or later.**
 
 Managed Software Center can assist a user in quitting applications that block a pending update. After a successful update, it can also reopen applications it closed when the user leaves **Reopen applications after update** selected.
 
