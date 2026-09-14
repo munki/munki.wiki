@@ -17,6 +17,7 @@ This is a list of supported keys for pkginfo files.  See [[Pkginfo Files]] for e
 | copy_local            | boolean          | (Support removed in Munki 7) Adobe CS5 install items only. Copy update to /tmp before installing. |
 | description           | string           | Description of the item being installed. May contain (escaped) HTML for links (in standard `<a href="https://web.link">link</a>` format) and/or [images](Screenshots-In-Product-Descriptions)|
 | description_staged    | string           | Specific to `stage_os_installer` type items. Description used in Managed Software Center after the OS installer is staged and ready to be launched. See [[Staging macOS Installers]] for details. |
+| download_on_low_data  | string           | Controls whether this item is downloaded on a low-data connection. `auto`, or an absent key, follows `MaxSizeOverLowDataConnection`; `always` downloads regardless of the threshold; `never` defers regardless of size. Invalid values are treated as `auto`. Low-data deferral is disabled when `MaxSizeOverLowDataConnection` is `-1`. |
 | developer             | string           | Optional. Used for grouping software by Developer in Managed Software Center. |
 | display_name          | string           | "User-facing" display name that is used in Managed Software Center. |
 | display_name_staged   | string           | Specific to `stage_os_installer` type items. Display name used in Managed Software Center after the OS installer is staged and ready to be launched. See [[Staging macOS Installers]] for details. |
