@@ -43,6 +43,7 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 | AggressiveUpdateNotificationDays| integer | 14 | Munki 5's more aggressive update behaviors begin when one or more updates have been pending for more than 14 days by default. Set it to 0 to never trigger the aggressive behavior.|
 | AppleSoftwareUpdatesIncludeMajorOSUpdates | boolean | false | If true (and InstallAppleSoftwareUpdates is true), include Major OS updates when displaying/notifying about Apple updates. |
 | AppleSoftwareUpdatesOnly | boolean | false | If true, only check for/install updates from an Apple Software Update server. No Munki repository is needed or used. No longer really useful in Munki 7+. |
+| AllowLowDataOverride | boolean | true | When true, Managed Software Center lets users choose **Download anyway** for an item deferred on a low-data connection. When false, no user override is offered. |
 | CatalogURL | string | `<SoftwareRepoURL>`/catalogs | Base URL for Munki catalogs. Useful if your catalogs are served from a different server than your packages or manifests.|
 | ClientCertificateAcceptableCAs | array of strings | (empty) | Acceptable client certificate issuing CA distinguished names. Meant to be used when a server does not advertise CA names. Values must use RFC 4514-style distinguished names like `CN=Munki Client CA,O=ExampleOrg`. Requires `UseClientCertificate` to be true. New in Munki 7.3. |
 | ClientCertificatePath | string | /Library/Managed Installs/certs/[munki.pem\|client.pem\|cert.pem] | Absolute path to a client certificate. There are 3 defaults for this key. Concatenated cert/key PEM file accepted.|
@@ -67,6 +68,7 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 | LogToSyslog | boolean | false | If true, log to syslog in addition to ManagedSoftwareUpdate.log.|
 | ManagedInstallDir | string | /Library/Managed Installs | Folder where Munki keeps its data on the client.|
 | ManifestURL | string | `<SoftwareRepoURL>`/manifests | Base URL for Munki manifests. Useful if your manifests are served from a different server than your catalogs or packages.|
+| MaxSizeOverLowDataConnection | integer | -1 | Per-item installer-size threshold, in KB, for deferring auto/default downloads on a low-data connection. `-1` disables low-data deferral. `0` defers items with a positive `installer_item_size`. A positive value defers items whose `installer_item_size` exceeds the threshold. `download_on_low_data` can override the threshold for an item. |
 | MSCAllowNotificationWindow | Boolean | false | If true, users can open the Managed Software Center settings window to specify allowed time windows for notifications. See [[Allowed notification windows]]|
 | MSCAllowedNotificationWindowStart | Integer | 0 | (0-23) The earliest hour that can be selected for allowed notifications |
 | MSCAllowedNotificationWindowEnd | Integer | 24 | (0-24) Only hours earlier than this can be selected (non-inclusive) |
