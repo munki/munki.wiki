@@ -53,7 +53,7 @@ OnDemand example:
       </dict>
 ```
 
-Note that the label string use normal capitalization even though the button labels become upper-cased.
+Note that the label strings use normal capitalization even though the button labels become upper-cased.
 
 ### Localization
 You may provide customizations in multiple languages via the same mechanism used for localizing `display_name`, `description`, and other user-visiable pkginfo keys. See [Pkginfo Localized Strings](Pkginfo-Localized-Strings).
