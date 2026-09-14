@@ -11,7 +11,7 @@ If the "OnDemand" key is present and set to True:
     * In `optional_installs`: **This is the only functional choice.**
 1. If chosen by the user for optional install, the item will be installed and then removed from the local SelfServeManifest--thus making it available for a future re-install
 
-A coming feature in Munki may be the ability to customize the text label on the button so that you can more clearly indicate to the user that the 'action' behind the button is something will 'run' instead of install. Without that ability to customize the text it defaults to any other optional install text label for the button as it goes through it's states of 'installing' (all-caps) once pressed and resetting to 'install' since, as mentioned above, it is never 'cleared' by being considered installed. Localization would be achievable as well, see [Customizing Text Button Labels for On Demand or Optional Installs](Customizing-Text-Button-Labels-for-On-Demand-or-Optional-Installs).
+A future release of Munki will support the ability to customize the text label on the button so that you can more clearly indicate to the user that the 'action' behind the button is something will 'run' instead of install. See [[Customizing Buttons for On Demand or Optional Installs]].
 
 To illustrate one possible workflow around adding an OnDemand item, please see the use case documented by Shea Craig:
 https://sheagcraig.github.io/configuring-and-reconfiguring-the-default-mail-reader-self-service-through-munki-and-a-tale-of-woe/
