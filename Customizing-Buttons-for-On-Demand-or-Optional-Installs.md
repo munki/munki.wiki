@@ -18,7 +18,11 @@ Munki 7.4 introduces support for customizing the "action" labels for specific it
 
 For OnDemand items, only "Install" and "Installing" make sense to customize, since Munki never treats an OnDemand item as currently installed (and therefore the other action "states" don't apply).
 
-### pkginfo key
+For other optional items that are not OnDemand, you can customize all six action labels if you'd like.
+
+Action labels are customized on a per-item basis by adding a `custom_action_labels` dictionary to the item's pkginfo.
+
+### `custom_action_labels` dictionary
 `custom_action_labels` is a dictionary. Supported keys are the six listed above in lowercase. All are optional; any key not provided will use Managed Software Center's default action label.
 
 The value for each key is a string. These are button labels, and should be brief, simple text. Avoid characters that can be intepreted as HTML control characters -- if you must use these, you are responsible for encoding them correctly.
