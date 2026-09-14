@@ -17,7 +17,7 @@
     * [[Low Data Connection Support]]
     * [[Launch arguments for relaunched applications]]
     * [[Suggested Removals]]
-    * [[Customizing Text Button Labels for On Demand or Optional Installs]]
+    * [[Customizing Buttons for On Demand or Optional Installs]]
   * [[Munki 7.4 localization needs]]
 
 ### Munki 7.2
