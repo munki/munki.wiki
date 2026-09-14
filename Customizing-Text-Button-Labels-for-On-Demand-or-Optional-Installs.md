@@ -1,16 +1,36 @@
-Up until Munki 7.4 (unreleased/tentative at time of this wiki page creation), you could not customize the text on the buttons for On Demand, Optional Installs, or the new and 'dynamic' or automatically generated Optional Uninstall capability. Historically the introduction of On Demand even pre-dated localization altogether - while this would feel limiting if you wanted to mimic the interface for Apple's App Store for the Mac using the verb "Get" on its labels, it was even more incongruous for an On Demand task that explicitly never reaches an 'installed' state.
+> [!NOTE]
+>
+> This page describes a Munki 7.4 feature. Munki 7.4 is currently in development. Test this configuration with a Munki 7.4 development or beta client before deploying it broadly.
 
-Further, when you click the 'install' button for an On Demand item, by default the button read 'installing' while in progress and showed status text in the Update view to that effect, which could be a poor experience for the user.
+**This new feature requires a build of Munki 7.4.0.5861 or later.**
 
-To both enable the customization for Optional Installs and counteract this less-reassuring feedback during interaction with an On Demand item, custom_action_labels have been introduced. As a (contrived, convoluted) theoretical, perhaps you want an Optional Install nopkg item to allow users to request access to a software title or service or system, (we'll wave our hands about wiring up removals/updates and auth in general 😅). A pkginfo that would like to customize the button to a stanza in this format, at the 'root', depth-wise in the pkginfo, in the form of an opening dict and sub-keys as strings:
+### Introduction
+[OnDemand Items](On Demand Items) are sometimes used to trigger something that is not strictly a a software install. Some admins use OnDemand items to allow users to run scripts or do other actions. Until Munki 7.4, all items in Managed Software Update would have buttons with action labels like "Install", "Update", or "Remove", which might not be the best fit for, say, running a script.
 
+Munki 7.4 introduces support for customizing the "action" labels for specific items in Managed Software Center. There are six action labels that can be customized:
+
+- "Install" - this is the default button label to trigger an install of an item
+- "Installing" - this is the default text displayed while the item is being downloaded and installed
+- "Installed" - this is the default text displayed for an item that is currently installed and that cannot be removed.
+- "Remove" - this is the default button label to trigger a removal (uninstall) of an item
+- "Removing" - this is the default text displayed while the item is being removed
+- "Update" - this is the default button label for an item that is present, but out-of-date, and for which Munki has an update.
+
+For OnDemand items, only "Install" and "Installing" make sense to customize, since Munki never treats an OnDemand item as currently installed (and therefore the other action "states" don't apply).
+
+### pkginfo key
+`custom_action_labels` is a dictionary. Supported keys are the six listed above in lowercase. All are optional; any key not provided will use Managed Software Center's default action label.
+
+The value for each key is a string. These are button labels, and should be brief, simple text. Avoid characters that can be intepreted as HTML control characters -- if you must use these, you are responsible for encoding them correctly.
+
+Generic example:
 ```xml
       <key>custom_action_labels</key>
       <dict>
           <key>install</key>
           <string>Request</string>
           <key>installing</key>
-          <string>Requesting…</string>
+          <string>Requesting</string>
           <key>installed</key>
           <string>Requested</string>
           <key>remove</key>
@@ -22,10 +42,18 @@ To both enable the customization for Optional Installs and counteract this less-
       </dict>
 ```
 
-Note that capital-casing is used even though the button labels become upper-cased, as they appear in status text alongside progress indicators on the Update view.
+OnDemand example:
+```xml
+      <key>custom_action_labels</key>
+      <dict>
+          <key>install</key>
+          <string>Reconfigure</string>
+          <key>installing</key>
+          <string>Reconfiguring</string>
+      </dict>
+```
 
-On Demand items only need (and only use) the `install` and `installing` key values.
+Note that the label string use normal capitalization even though the button labels become upper-cased.
 
-For Optional Installs you should also put consideration into if you want an item to be removable, which makes customizing `installed` somewhat superfluous as the logic path would not be reached.
-
-Localization will respect the fallback_locale and the same dict/key/string stanza can be customized per language you wish to support as per [Pkginfo Localized Strings](Pkginfo-Localized-Strings)
+### Localization
+You may provide customizations in multiple languages via the same mechanism used for localizing `display_name`, `description`, and other user-visiable pkginfo keys. See [Pkginfo Localized Strings](Pkginfo-Localized-Strings).
