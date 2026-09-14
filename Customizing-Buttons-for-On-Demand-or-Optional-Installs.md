@@ -16,6 +16,9 @@ Munki 7.4 introduces support for customizing the "action" labels for specific it
 - "Removing" - this is the default text displayed while the item is being removed
 - "Update" - this is the default button label for an item that is present, but out-of-date, and for which Munki has an update.
 
+<img width="777" height="254" alt="image" src="https://github.com/user-attachments/assets/f12d577e-7c7b-4737-82f4-90833e527775" /><br/>
+<img width="311" height="119" alt="image" src="https://github.com/user-attachments/assets/02c831e9-da3e-411d-b2b4-b6bdedadb0d5" />
+
 For OnDemand items, only "Install" and "Installing" make sense to customize, since Munki never treats an OnDemand item as currently installed (and therefore the other action "states" don't apply).
 
 For other optional items that are not OnDemand, you can customize all six action labels if you'd like.
