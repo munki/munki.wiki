@@ -5,7 +5,7 @@
 **This new feature requires a build of Munki 7.4.0.5861 or later.**
 
 ### Introduction
-[OnDemand Items](On-Demand-Items) are sometimes used to trigger something that is not strictly a a software install. Some admins use OnDemand items to allow users to run scripts or do other actions. Until Munki 7.4, all items in Managed Software Update would have buttons with action labels like "Install", "Update", or "Remove", which might not be the best fit for, say, running a script.
+[OnDemand Items](On-Demand-Items) are sometimes used to trigger something that is not strictly a software install. Some admins use OnDemand items to allow users to run scripts or do other actions. Until Munki 7.4, all items in Managed Software Update would have buttons with action labels like "Install", "Update", or "Remove", which might not be the best fit for, say, running a script.
 
 Munki 7.4 introduces support for customizing the "action" labels for specific items in Managed Software Center. There are six action labels that can be customized:
 
@@ -28,7 +28,7 @@ Action labels are customized on a per-item basis by adding a `custom_action_labe
 ### `custom_action_labels` dictionary
 `custom_action_labels` is a dictionary. Supported keys are the six listed above in lowercase. All are optional; any key not provided will use Managed Software Center's default action label.
 
-The value for each key is a string. These are button labels, and should be brief, simple text. Avoid characters that can be intepreted as HTML control characters -- if you must use these, you are responsible for encoding them correctly.
+The value for each key is a string. These are button labels, and should be brief, simple text. Avoid characters that can be interpreted as HTML tags -- they will almost certainly not work correctly, and may cause parts of the text to be omitted entirely.
 
 Generic example:
 ```xml
@@ -60,7 +60,7 @@ OnDemand example:
       </dict>
 ```
 
-Note that the label strings use normal capitalization even though the button labels become upper-cased.
+Note that the label strings use normal capitalization even though the button labels become upper-cased. Status messages in the Updates window may use the same text while an action is in progress, so capitalizing the text is recommended.
 
 ### Localization
-You may provide customizations in multiple languages via the same mechanism used for localizing `display_name`, `description`, and other user-visiable pkginfo keys. See [Pkginfo Localized Strings](Pkginfo-Localized-Strings).
+You may provide customizations in multiple languages via the same mechanism used for localizing `display_name`, `description`, and other user-visible pkginfo keys. See [Pkginfo Localized Strings](Pkginfo-Localized-Strings).
