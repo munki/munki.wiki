@@ -5,7 +5,7 @@
 **This new feature requires a build of Munki 7.4.0.5861 or later.**
 
 ### Introduction
-[OnDemand Items](On Demand Items) are sometimes used to trigger something that is not strictly a a software install. Some admins use OnDemand items to allow users to run scripts or do other actions. Until Munki 7.4, all items in Managed Software Update would have buttons with action labels like "Install", "Update", or "Remove", which might not be the best fit for, say, running a script.
+[OnDemand Items](On-Demand-Items) are sometimes used to trigger something that is not strictly a a software install. Some admins use OnDemand items to allow users to run scripts or do other actions. Until Munki 7.4, all items in Managed Software Update would have buttons with action labels like "Install", "Update", or "Remove", which might not be the best fit for, say, running a script.
 
 Munki 7.4 introduces support for customizing the "action" labels for specific items in Managed Software Center. There are six action labels that can be customized:
 
