@@ -10,7 +10,7 @@ Changes from Munki 7.3:
 - makecatalogs can optionally verify installer item hashes using a new `--check-hashes` option. Thanks to Alan Siu. [#1386](https://github.com/munki/munki/pull/1386)
 - An improvement for error messages/error reporting when a download fails. Thanks to Rod Christiansen. [#1388](https://github.com/munki/munki/pull/1388)
 - A fix for spurious error messages when using `unused_software_removal_info`. Thanks to Rod Christiansen. [#1390](https://github.com/munki/munki/pull/1390)
-- Support for custom button/action labels for items in Managed Software Center. Thanks to Allister Banks. [#1383] See [[Customizing Text Button Labels for On Demand or Optional Installs]]
+- Support for custom button/action labels for items in Managed Software Center. Thanks to Allister Banks. [#1383] See [[Customizing Buttons for On Demand or Optional Installs]]
 
 Installer package:
 https://github.com/macadmins/munki-builds/releases/download/v7.4.0.5861/munkitools-7.4.0.5861.pkg
