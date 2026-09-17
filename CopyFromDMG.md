@@ -1,15 +1,17 @@
 ### Introduction
 
-The copy_from_dmg installer type is typically used for "drag-n-drop" disk images; where the vendor has supplied their software on a disk image and expects the user to drag the software from the mounted disk image to some place on the the startup disk (typically, but not always, `/Applications/`).
+The `copy_from_dmg` installer type is typically used for "drag-n-drop" disk images; where the vendor has supplied their software on a disk image and expects the user to drag the software from the mounted disk image to some place on the the startup disk (typically, but not always, `/Applications/`).
 
-copy_from_dmg supports copying arbitrary items from a disk image to arbitrary locations on the startup disk. You can also specify owner, group, and mode for the copied items.
+`copy_from_dmg` supports copying arbitrary items from a disk image to arbitrary locations on the startup disk. You can also specify owner, group, and mode for the copied items.
 
 
 ### Details
 
 The `munkiimport` tool will automatically generate a pkginfo file using copy_from_dmg if the item to be imported is a disk image that contains an application at the root of the mounted filesystem.
 
-You can manually create a pkginfo file using the copy_from_dmg method. Use `makepkginfo` to create a pkginfo item like so:
+Starting with Munki 7.3, if munkiimport does not find a package or application at the top level of a disk image, it will look for a top-level folder that contains one or more applications. If it finds one, it will create a pkginfo causing that folder to be copied to /Applications, (using `copy_from_dmg`) and will create `installs` items for each of the applications.
+
+You can also manually create a pkginfo file using the `copy_from_dmg` method. Use `makepkginfo` to create a pkginfo item like so:
 
 ```bash
 makepkginfo /Volumes/repo/pkgs/apps/GoogleEarthMacNoUpdate-Intel-5.2.dmg --owner=root --group=admin --mode=go-w --item="Google Earth Web Plug-in.plugin" --destinationpath="/Library/Internet Plug-ins"
