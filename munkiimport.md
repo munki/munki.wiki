@@ -97,6 +97,8 @@ Notice that because `8.33` was provided to `munkiimport`, the filename becomes `
 ### Importing with Drag-n-Drop Options
 By default, if you run `munkiimport` on a .dmg that contains a single .app bundle that should be dragged and dropped to the /Applications folder or a single .pkg that should be installed, `munkiimport` will create a pkginfo for copying the .app to the /Applications folder and will create an appropriate `installs` array for the bundle.
 
+NOTE: starting with Munki 7.3, if `munkiimport` does not find a package or application at the top level of a disk image, it will look for a top-level folder that contains one or more applications. If it finds one, it will create a pkginfo causing that folder to be copied to /Applications, and will create `installs` items for each of the applications.
+
 But there may be other special cases, which you can address with some additional command options.
 
 #### Import a .dmg that has a folder inside
