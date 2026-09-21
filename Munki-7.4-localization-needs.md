@@ -27,6 +27,7 @@
 ```
 
 #### optional_uninstalls/Suggested Removals
+(See https://github.com/munki/munki/wiki/Suggested-Removals)
 
 - Header text for the section displaying "Suggested Removals":
 ```
