@@ -1,6 +1,7 @@
 ### Munki 7.4 new strings to localize:
 
 #### Low data support
+(See https://github.com/munki/munki/wiki/Low-Data-Connection-Support)
 
 - A button to display a dialog showing more information about why an item was not downloaded
 ```
