@@ -46,3 +46,10 @@ An installer already in Munki’s download cache is not deferred, because instal
 Munki skips background precaching while on a low-data connection. This applies regardless of the size threshold or per-item exception settings.
 
 This feature governs installer downloads only. It does not prevent all Munki network activity.
+
+## Screenshots
+
+<img width="800" alt="Low data deferred download image" src="https://github.com/user-attachments/assets/2e470d90-5c26-42c5-96e3-9d2e67291a1e" />
+<img width="800" alt="Low data more info image" src="https://github.com/user-attachments/assets/d3d641cf-68e2-4501-bcf1-61c4a31ffba5" />
+
+
