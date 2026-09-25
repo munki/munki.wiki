@@ -76,7 +76,7 @@ Currently available built-in attributes for conditional comparison:
 | os_build_last_component | integer | _Added in v3.3._ Last component of the full build number for easy comparison e.g. '202' | os_build_last_component < 202 |
 | machine_model | string | 'Macmini1,1', 'iMac4,1', 'MacBookPro8,2' | machine_model == "iMac4,1" |
 | machine_type | string | 'laptop' or 'desktop' | machine_type == "laptop" |
-| catalogs | array of strings |  This contains the current catalog list for the manifest being processed. | catalogs CONTAINS "testing" |
+| catalogs | array of strings |  This contains the current catalog list for the manifest being processed. Defined only for `conditional_items` in manifests. Not defined for `installable_condition` in pkginfo files. | catalogs CONTAINS "testing" |
 | ipv4_address | array of strings | This contains current IPv4 addresses for all interfaces. | ANY ipv4_address CONTAINS '192.168.161.' |
 | munki_version | string | Full version of the installed munkitools | munki_version LIKE '`*`0.8.3`*`' |
 | serial_number | string | Machine serial number | serial_number == "W9999999U2P" |
