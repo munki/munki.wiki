@@ -8,6 +8,13 @@
 /* Low data More Info button title */
 "More Info" = "More Info";
 ```
+
+- Note shown for an item whose download is paused on a low-data connection
+```
+/* Low data connection deferred download note */
+"Download paused — low data connection" = "Download paused — low data connection";
+```
+
 - Title of the dialog explaining why an item was not downloaded
 ```
 /* Download Anyway alert title */
