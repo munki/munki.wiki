@@ -18,6 +18,7 @@
     * [[Launch arguments for relaunched applications]]
     * [[Suggested Removals]]
     * [[Customizing Buttons for On Demand or Optional Installs]]
+    * [[RestartActionForUninstall]]
   * [[Munki 7.4 localization needs]]
 
 ### Munki 7.2
