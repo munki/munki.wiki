@@ -18,6 +18,6 @@ This key takes the same string values as the existing `RestartAction` key. It it
 ```
   to the pkginfo.
 
-If this key is not present, the value for `RestartAction` (if it exists) will be used.
+If this key is not present, the value for `RestartAction` (if it exists) will be used for uninstalls as well as for installs.
 
 `makepkginfo` and `munkiimport` have been updated to accept a new `--RestartActionForUninstall` option. Again, this takes the same values as the previously existing `--RestartAction` option.
