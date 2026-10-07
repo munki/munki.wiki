@@ -1,6 +1,6 @@
 Munki 7.4b2 adds support for a new `RestartActionForUninstall` key in pkginfos.
 
-This key takes the same string values as the existing `RestartAction` key. It it useful in two scenarios:
+This key takes the same string values as the existing [`RestartAction`](RestartAction) key. It it useful in two scenarios:
 
 1) Installing an item requires a restart, but uninstalling the item does not.  
   In this case, you'd add
