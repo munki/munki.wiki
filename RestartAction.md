@@ -34,4 +34,4 @@ If an Apple package actually requires a logout or restart, and you "override" th
 
 Items with a `RestartAction` other than None cannot be marked for `unattended_install` or `unattended_uninstall`.
 
-The `RestartAction` applies to both install and uninstall (if supported). There is currently no way to tell Munki an item needs a restart upon install, but not upon removal, or vice-versa.
+The `RestartAction` applies to both install and uninstall (if supported). There is currently no way to tell Munki an item needs a restart upon install, but not upon removal, or vice-versa. (But Munki 7.4 will add support for this: see [[RestartActionForUninstall]].
