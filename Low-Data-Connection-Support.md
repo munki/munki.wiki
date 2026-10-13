@@ -5,7 +5,7 @@ Munki can defer installer downloads when macOS reports that the Mac is using a l
 
 ## What Munki considers a low-data connection
 
-Munki uses the network state reported by macOS. A connection is considered low data when macOS marks it as [expensive](https://developer.apple.com/documentation/network/nwpath/isexpensive) or [constrained](https://developer.apple.com/documentation/network/nwpath/isconstrained). This includes cellular and personal-hotspot connections, and networks using Low Data Mode (currently only authoritatively documented for [iOS/iPadOS](https://support.apple.com/102433).
+Munki uses the network state reported by macOS. A connection is considered low data when macOS marks it as [expensive](https://developer.apple.com/documentation/network/nwpath/isexpensive) or [constrained](https://developer.apple.com/documentation/network/nwpath/isconstrained). This includes cellular and personal-hotspot connections, and networks using Low Data Mode (currently only authoritatively documented for [iOS/iPadOS](https://support.apple.com/102433)).
 
 Munki does not measure connection speed, signal strength, or a data allowance. A slow connection is not necessarily a low-data connection.
 
