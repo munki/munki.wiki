@@ -1,6 +1,6 @@
 Optional keys in pkginfo can allow you to define dependencies or relationships between items.
 
-There are two kinds of dependency/relationship keys, which define how various install items are related to each other. This provides a mechanism for munki to automatically discover related items without the admin having to explicitly include one or many of them in a manifest, as long as munki has the related item in an accessible catalog.
+There are two kinds of dependency/relationship keys, which define how various install items are related to each other. This provides a mechanism for Munki to automatically discover related items without the admin having to explicitly include one or many of them in a manifest, as long as Munki has the related item in an accessible catalog.
 
 ### requires
 
@@ -32,9 +32,9 @@ If the above dependencies key was included in the pkginfo for ServerAdminTools, 
 ### update_for
 
 This is also a list of other pkginfo items.
-When processing managed_installs, munki looks at each item in turn. When considering item 'A', if it is installed, or scheduled to be installed, munki looks through the available catalogs, looking for other items that declare that they are updates for 'A'. If it finds any, and they are not currently installed, it adds them to the install list.
+When processing managed_installs, Munki looks at each item in turn. When considering item 'A', if it is installed, or scheduled to be installed, Munki looks through the available catalogs, looking for other items that declare that they are updates for 'A'. If it finds any, and they are not currently installed, it adds them to the install list.
 
-As with **requires** above, this provides a mechanism for munki to automatically discover new updates for items without the admin having to edit existing manifest files. Items that declare (via update_for) they are updates for other items generally are *not* added to a manifest; Munki finds and applies them "automatically".
+As with **requires** above, this provides a mechanism for Munki to automatically discover new updates for items without the admin having to edit existing manifest files. Items that declare (via update_for) they are updates for other items generally are *not* added to a manifest; Munki finds and applies them "automatically".
 
 Some examples:
 
@@ -75,6 +75,6 @@ Note also this construction:
     <string>iWork09_Update-4.0.2.0.0</string>
 ```
 
-This tells munki to look for a specific version (in this case '4.0.2.0.0') of 'iWork09_Update'.  Without the version extension, munki always uses the most recent (or "highest") version it can find in the catalogs that are available. You can use this construction anywhere you'd refer to a package, including in the managed_installs key of a manifest.
+This tells Munki to look for a specific version (in this case '4.0.2.0.0') of 'iWork09_Update'.  Without the version extension, Munki always uses the most recent (or "highest") version it can find in the catalogs that are available. You can use this construction anywhere you'd refer to a package, including in the managed_installs key of a manifest.
 
 When processing removals, if item 'A' is scheduled to be removed, any item that declares it is an update for 'A' is also scheduled for removal if it is installed.
