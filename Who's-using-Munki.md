@@ -335,6 +335,10 @@ That's when the presentation was given or the blog post posted. Sometimes a rang
 ## Thumbtack
 2023 [Beta Buddies: Testing With Friends](https://www.youtube.com/watch?v=CnBjyzkW7UM)
 
+## Universidad Peruana de Ciencias Aplicadas UPC
+2014
+[Mac Admins: Ambientes Académicos](https://www.upc.edu.pe/nosotros/campus/)
+
 ## University of Bergen
 2017
 [Mac OS X: Managed Software Center](https://it.uib.no/en/Mac_OS_X:_Managed_Software_Center)
