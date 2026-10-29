@@ -12,7 +12,7 @@
 * [[Contributing to Munki]]
 * [[Release Notes]]
 
-### Munki 7.4 (in beta)
+### Munki 7.4
   * [Introduction](Munki-7.4-Introduction)
     * [[Low Data Connection Support]]
     * [[Launch arguments for relaunched applications]]
