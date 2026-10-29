@@ -1,8 +1,6 @@
 > [!NOTE]
 >
-> This page describes a Munki 7.4 feature. Munki 7.4 is currently in development. Test this configuration with a Munki 7.4 development or beta client before deploying it broadly.
-
-**This new feature requires a build of Munki 7.4.0.5861 or later.**
+> This page describes a new feature in Munki 7.4.
 
 ### Introduction
 [OnDemand Items](On-Demand-Items) are sometimes used to trigger something that is not strictly a software install. Some admins use OnDemand items to allow users to run scripts or do other actions. Until Munki 7.4, all items in Managed Software Update would have buttons with action labels like "Install", "Update", or "Remove", which might not be the best fit for, say, running a script.
