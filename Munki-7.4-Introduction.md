@@ -1,4 +1,4 @@
-Munki 7.4 (currently in beta) is a new feature and bug fix release of the Munki tools.
+Munki 7.4 is a new feature and bug fix release of the Munki tools.
 
 ### New features:
   * [[Low Data Connection Support]]
