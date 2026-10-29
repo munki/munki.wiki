@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page describes a new feature planned for Munki 7.4, currently in development.
+> This page describes a new feature in Munki 7.4.
 
 ### Scenario
 
