@@ -15,12 +15,14 @@ This is a list of supported keys for pkginfo files.  See [[Pkginfo Files]] for e
 | blocking_applications | array of strings | See [[Blocking Applications]] and [[Assisted Quit of Blocking Applications]]. |
 | blocking_applications_manual_quit_only | boolean          | Munki 7.1 and later. If true, the user must manually quit this item's blocking applications; Managed Software Center will not attempt to quit them. Defaults to false. Applies when `MSCOfferToQuitBlockingApps` is true. See [[Assisted Quit of Blocking Applications]]. |
 | blocking_applications_quit_script | string           | Munki 7.1 and later. Optional script to quit this item's blocking applications when `MSCOfferToQuitBlockingApps` is true. Runs as the current GUI user, not as root. See [[Assisted Quit of Blocking Applications]]. |
+| blocking_applications_with_launch_args | dictionary       | Munki 7.4 and later. Maps blocking application identifiers to arrays of strings passed as arguments when Assisted Quit reopens applications after a successful update. Dictionary keys also define blocking applications and are combined with `blocking_applications`. An empty argument array defines a blocker without launch arguments. See [Launch arguments for relaunched applications](Launch-arguments-for-relaunched-applications). |
 | catalogs              | array of strings | Required. See [[Using Munki Catalogs]] |
 | category              | string           | Optional. The Category the item should appear under in Managed Software Center. |
 | copy_local            | boolean          | (Support removed in Munki 7) Adobe CS5 install items only. Copy update to /tmp before installing. |
+| custom_action_labels  | dictionary       | Munki 7.4 and later. Customizes action labels for optional installs, including OnDemand items. Missing labels retain their defaults. Supports localization via `localized_strings`. See [custom_action_labels](#custom_action_labels) and [Customizing Buttons for On Demand or Optional Installs](Customizing-Buttons-for-On-Demand-or-Optional-Installs). |
 | description           | string           | Description of the item being installed. May contain (escaped) HTML for links (in standard `<a href="https://web.link">link</a>` format) and/or [images](Screenshots-In-Product-Descriptions)|
 | description_staged    | string           | Specific to `stage_os_installer` type items. Description used in Managed Software Center after the OS installer is staged and ready to be launched. See [[Staging macOS Installers]] for details. |
-| download_on_low_data  | string           | Controls whether this item is downloaded on a low-data connection. `auto`, or an absent key, follows `MaxSizeOverLowDataConnection`; `always` downloads regardless of the threshold; `never` defers regardless of size. Invalid values are treated as `auto`. Low-data deferral is disabled when `MaxSizeOverLowDataConnection` is `-1`. |
+| download_on_low_data  | string           | Munki 7.4 and later. Controls whether this item is downloaded on a low-data connection. `auto`, or an absent key, follows `MaxSizeOverLowDataConnection`; `always` downloads regardless of the threshold; `never` defers regardless of size. Invalid values are treated as `auto`. Low-data deferral is disabled when `MaxSizeOverLowDataConnection` is `-1`. Items past `force_install_after_date` and their required dependencies are exempt from deferral. See [Low Data Connection Support](Low-Data-Connection-Support#configuring-download-deferral). |
 | developer             | string           | Optional. Used for grouping software by Developer in Managed Software Center. |
 | display_name          | string           | "User-facing" display name that is used in Managed Software Center. |
 | display_name_staged   | string           | Specific to `stage_os_installer` type items. Display name used in Managed Software Center after the OS installer is staged and ready to be launched. See [[Staging macOS Installers]] for details. |
@@ -64,6 +66,7 @@ This is a list of supported keys for pkginfo files.  See [[Pkginfo Files]] for e
 | receipts              | array of dictionaries | A list of package receipts left by this item. See [Receipts](#receipts). |
 | requires              | array of strings | A list of other Munki-managed packages that are required to be installed before this item can be installed. [More info](Defining-Item-Dependencies-or-Relationships#requires) |
 | RestartAction         | string           | Possible values: `RequireShutdown`, `RequireRestart`, `RecommendRestart`, `RequireLogout`, `None`. See [[RestartAction]]. |
+| RestartActionForUninstall | string           | Munki 7.4 and later. Overrides `RestartAction` for uninstalls. Possible values: `RequireShutdown`, `RequireRestart`, `RecommendRestart`, `RequireLogout`, `None`. If absent, uninstalls use `RestartAction`. See [[RestartActionForUninstall]]. |
 | supported_architectures | array of strings | Currently useful values: `arm64` or `x86_64`. See [[supported_architectures]]. |
 | suppress_bundle_relocation | boolean     | Deprecated. If true, Munki will attempt to suppress the Apple Installer feature that causes it to update applications and other bundle types that have been moved from their default location. Functional _only_ on bundle-style packages; this option has no effect on flat packages.|
 | unattended_install    | boolean          | If true, Munki can attempt to install this item without notifying the current GUI user. Note: this is an optional key. Setting it to false is the same as omitting the key altogether.|
@@ -152,6 +155,21 @@ Used to specify arbitrary environment variables for use by /usr/sbin/installer. 
 |	Key	|	Type	|	Notes	|
 |---------------|-----------------------|-----------------------|
 |VARIABLE_NAME|string| |
+
+#### custom_action_labels
+
+**Dictionary**
+
+Munki 7.4 and later. Used to customize action labels for optional installs in Managed Software Center. All keys are optional and have string values; omitted keys use the default labels. Use brief, plain text labels. For OnDemand items, only `install` and `installing` apply. Labels can be localized using `localized_strings`. See [Customizing Buttons for On Demand or Optional Installs](Customizing-Buttons-for-On-Demand-or-Optional-Installs) for examples.
+
+| Key | Type | Notes |
+|---------------|-----------------------|-----------------------|
+|install|string|Replaces the "Install" action label.|
+|installing|string|Replaces the "Installing" status label.|
+|installed|string|Replaces the "Installed" status label for an installed item that cannot be removed.|
+|remove|string|Replaces the "Remove" action label.|
+|removing|string|Replaces the "Removing" status label.|
+|update|string|Replaces the "Update" action label.|
 
 #### unused_software_removal_info
 
