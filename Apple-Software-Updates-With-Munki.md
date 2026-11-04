@@ -1,6 +1,6 @@
 ### Introduction
 
-Munki can be configured to notify users about (and in some increasingly limited cases, _install_) available Apple Software Updates.
+Munki can be configured to notify users about available Apple Software Updates. Version 6 and earlier of Munki can also install a subset of Apple Software Updates on Intel Macs.
 
 ### Recent developments
 
@@ -10,7 +10,9 @@ Munki can be configured to notify users about (and in some increasingly limited 
 
 ### Details
 
-To notify about/install Apple Software Updates with Munki, set InstallAppleSoftwareUpdates to True in [[Munki's preferences|Preferences]]:
+To notify about availabile Apple Software Updates with Munki, set InstallAppleSoftwareUpdates to True in [[Munki's preferences|Preferences]]:
+
+> Yes, this key has the verb "Install", and Munki (as of version 7) can no longer install Apple updates. This key dates back many years from a time where Munki could indeed install Apple updates. Over time, Apple changes have prevented the install of a larger and larger number of updates, and finally in Munki 7, all support for _installing_ Apple updates has been removed. But Munki 7 can still notify your users of pending updates (optionally with increasing urgency), and also direct users to the System Settings pane to actually perform the installs.
 
 ```xml
 <key>InstallAppleSoftwareUpdates</key>
