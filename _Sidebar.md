@@ -12,6 +12,9 @@
 * [[Contributing to Munki]]
 * [[Release Notes]]
 
+### Munki 7.5
+  * [[Deployment]]
+
 ### Munki 7.4
   * [Introduction](Munki-7.4-Introduction)
     * [[Low Data Connection Support]]

@@ -53,6 +53,7 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 | ClientResourceURL | string | `<SoftwareRepoURL>`/client_resources | Base URL for custom client resources for Managed Software Center. Useful if your resources are served from a different server or different directory than the default.|
 | CustomSidebarItems | array of dicts | (empty) | New in Munki 7. See [[Customizing Managed Software Center sidebar]]. |
 | DaysBetweenNotifications | integer | 1 | Number of days between user notifications from Managed Software Center. Set to 0 to have Managed Software Center notify every time a background check runs if there are available updates.|
+| DeployPercentOverride | integer | None | Munki 7.5 and later. A number from 1 to 100 that replaces this machine's deploy percent for every item. 1 puts the machine in the first group of every deployment, and 100 in the last. See [[Deployment]] |
 | DownloadRetries | Integer | 0 | Number of times to retry a failed download. Valid values are 0-10. |
 | DownloadRetrySleepSeconds | Integer | 10 | How many seconds to wait between retries. Valid values are 1-30. |
 | FollowHTTPRedirects | string | none | Defines whether Munki will follow all, some or no redirects from the web server. See [FollowHTTPRedirects](#followhttpredirects) |
