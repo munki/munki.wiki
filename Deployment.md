@@ -333,10 +333,10 @@ Edit the pkginfo and run `makecatalogs`. Clients use the new values at their nex
 
 - **Other conditions:** A version must pass `minimum_munki_version`, `minimum_os_version`, `maximum_os_version`, `supported_architectures`, and `installable_condition` before its deployment is checked. If any of them fails, Munki moves on to the next-highest version.
 - **Optional installs:** Managed Software Center only offers versions available to the machine. An item with no available version doesn't appear until its deployment includes the machine, and users can't get a version early.
-- **`requires`:** As a best practice, set a `deployment` on the main item and no `deployment` on the items it requires. Those items install with the main item, and anything else that needs them gets them right away. Each item follows its own deployment, and a version the machine can use always comes first. If a required item has no available version only because its deployment doesn't include the machine:
-  - An item whose own `deployment` includes the machine brings the required item's highest version with it, whatever that item's schedule says, including before its `start` or while it's paused. The same applies down the chain. The report shows `eligible: true` for the required item, and `deploymentutil --serial` still shows `no` under `ELIGIBLE` for it.
-  - An item with no `deployment` gets a warning and a `Can't install` problem item, the same as for a failed `installable_condition`, and users see it under Problem updates in Managed Software Center. It installs once the requirement is available.
-  - An invalid deployment is never brought along, and neither is a version that also failed another check.
+- **`requires`:** As a best practice, set a `deployment` on the main item and none on the items it requires. Those items install with the main item, and anything else that needs them gets them right away. If a required item has its own `deployment`, any available version is used first. If that `deployment` is the only reason no version is available:
+  - **The main item's `deployment` includes the machine:** the required item's highest version installs with it, ignoring the required item's schedule, and the same applies to anything it requires. The report shows `eligible: true`, and `deploymentutil --serial` shows `no` under `ELIGIBLE`.
+  - **The main item has no `deployment`:** it gets a warning and a `Can't install` problem item, as with a failed `installable_condition`, and users see it under Problem updates in Managed Software Center until the required item is available.
+  - **Exceptions:** a version with an invalid `deployment`, or one that failed another check, never installs this way.
 - **`update_for`:** Each item follows its own deployment, and is never brought along.
 - **`managed_uninstalls`:** Removals aren't affected by deployments.
 - **`autoremove`:** Not affected by deployments.
